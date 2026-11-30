@@ -1,0 +1,3915 @@
+{
+  "id": "311805",
+  "auctionType": "BIDDING",
+  "biddingFee": "5775.00",
+  "biddingFeeCorporate": "7438.00",
+  "mediationFee": 0,
+  "mediationFeeCorporate": 0,
+  "buyNow": false,
+  "closedAt": "2026-11-30T12:05:47.362654+00:00",
+  "publishedAt": "2026-11-25T06:55:18.616065+00:00",
+  "countdownDuration": 210,
+  "countdownStartAt": "2026-11-30T11:44:30+00:00",
+  "createdAt": "2026-11-18T10:07:05.956407+00:00",
+  "readyForAuctionAt": "2026-11-22",
+  "currency": "SEK",
+  "maxBidRaise": 100000,
+  "minBidRaise": 500,
+  "startBid": 129000,
+  "openedAt": "2026-11-25T15:12:21.528659+00:00",
+  "processObjectId": "7293588",
+  "readyForCheckout": true,
+  "soldFor": 204000,
+  "sellMethod": "BIDDING",
+  "slug": "volvo-v60-b4-cross-country-awd-mildhybrid-diesel-197hk",
+  "auctionUrl": "https://www.kvd.se/auktioner/volvo-v60-b4-cross-country-awd-mildhybrid-diesel-197hk-311805",
+  "state": "WINNER_CHECKOUT_PENDING",
+  "targetedAuctionGroupId": null,
+  "updatedAt": "2026-11-30T12:05:47.605990+00:00",
+  "releasing": null,
+  "loan": {
+    "loanCost": 1738,
+    "loanCostBuyNow": null
+  },
+  "buyNowAmount": null,
+  "buyNowAvailable": false,
+  "buyNowUntil": null,
+  "eligibleForAdditionalServices": true,
+  "comingSoon": false,
+  "preliminaryPrice": 290000,
+  "maxAllowedBid": 435000,
+  "isReserved": false,
+  "isSoldByBuyNow": false,
+  "favouriteCount": 27,
+  "eurBuyNowAmount": null,
+  "winningBid": {
+    "id": 18844303,
+    "type": "NORMAL",
+    "amount": 204000,
+    "auctionId": 311805,
+    "createdAt": "2026-11-30T12:02:17.360794+00:00",
+    "maxBidId": 11010700,
+    "updatedAt": "2026-11-30T12:02:17.360796+00:00",
+    "bidderAlias": null,
+    "triggeredBy": 11010700,
+    "evaluationType": "AUTOMATIC"
+  },
+  "processObject": {
+    "displayCar360Spin": true,
+    "isReleasable": false,
+    "testDriveAllowed": true,
+    "baseObject": {
+      "authorityRegisterInformation": {
+        "vehicleOrigin": {
+          "originCode": "YTILLV",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 125315,
+              "dateOfInspection": "2026-08-10"
+            },
+            {
+              "inspectionType": "5",
+              "odometerReading": 77789,
+              "dateOfInspection": "2024-06-25"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 125315,
+          "inspectionPeriod": "2026-08-10 - 2027-10-31",
+          "dateOfInspection": "2026-08-10",
+          "inspectionValidToDate": "2027-10-31",
+          "inspectionExemptionGroup": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "SCG55T",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        },
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": 135,
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Diesel",
+              "hcThcNox": "",
+              "consumption": 5.3,
+              "noiseLevel": 68,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "5,3",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": 6.3,
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": 4.7,
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": "ELHYBRID",
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": "6"
+        },
+        "vehicleInformation": {
+          "vin": "YV1ZZK5VCN1086243",
+          "body": "AC",
+          "type": "CAR",
+          "year": "2021",
+          "model": "V60 CROSS COUNTRY",
+          "rawType": "PB",
+          "modelYear": null,
+          "categoryEu": "e4*2007/46*1315*13",
+          "groupNumber": "VO 022303",
+          "modelNumber": "VO 000000",
+          "chassisNumber": "YV1ZZK5VCN1086243",
+          "exteriorColor": "Black",
+          "fabricAndMake": "VOLVO",
+          "baseObjectType": "CAR",
+          "manufactureCode": null,
+          "manufactureMonth": "202106",
+          "registrationDate": "2021-06-22",
+          "initialTrafficDate": "2021-06-24",
+          "registrationPlateReused": null
+        },
+        "generalTechSpecification": {
+          "eeg": "e4*2007/46*1315*13",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 145,
+              "enginePowerHp": 197,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 1893,
+          "height": 1486,
+          "length": 4784,
+          "gearbox": "Automatic",
+          "variant": "ZZK5",
+          "version": "ZZK5VC0?",
+          "taxWeight": 1950,
+          "curbWeight": 1953,
+          "maxPayload": 457,
+          "totalWeight": 2410,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "1969",
+          "numPassengers": "4",
+          "numberOfSeats": 5,
+          "fourWheelDrive": true,
+          "maxPullWeightB": 1090,
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": 2000,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2875,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 180,
+          "numAxleShafts": 2,
+          "passengerAirBag": true,
+          "tyreDimensionRear": "215/55R18 99V",
+          "tyreDimensionFront": "215/55R18 99V",
+          "dualSteeringControl": null
+        },
+        "vehicleStatus": {
+          "tax": 3744
+        }
+      },
+      "baseObjectType": "CAR",
+      "odometerReading": null,
+      "brand": "Volvo",
+      "gearbox": "Automatic",
+      "registrationPlate": "SCG55T",
+      "registrationCountry": "se",
+      "createdAt": "2026-10-26T14:37:51.899910+00:00",
+      "modelId": null,
+      "modelName": "V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+      "year": "2022",
+      "fabricAndMake": "VOLVO",
+      "earliestAvailableAt": null,
+      "odometerUnit": "km",
+      "exteriorColor": "Black",
+      "body": "Wagon",
+      "salesFlow": "CORPORATE_CARS",
+      "id": "525556",
+      "familyName": "V60 Cross Country",
+      "fuels": [
+        {
+          "fuelCode": "Diesel",
+          "powerUnit": "EG",
+          "enginePower": 145,
+          "enginePowerHp": 197,
+          "fuelTankVolume": ""
+        }
+      ],
+      "state": "MANUAL_VALUATION_PENDING",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": "Volvo",
+          "body": "Wagon",
+          "modelName": "V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+          "familyName": "V60 Cross Country"
+        },
+        "year": "2022"
+      }
+    },
+    "offsiteSalesContact": null,
+    "vehicleType": "CAR",
+    "presentationApproved": false,
+    "sellMethod": "BIDDING",
+    "objectType": "CAR",
+    "initialBuyNowAmount": null,
+    "createdAt": "2026-10-26 14:37:52.315810+00:00",
+    "proactiveBrokering": null,
+    "baseObjectId": "525556",
+    "car360Spin": null,
+    "certified": false,
+    "leaseReturnProperties": {},
+    "statisticalValuation": null,
+    "buyNowAmount": null,
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": true,
+      "insurance": true,
+      "finance": true,
+      "warranty": true,
+      "extraTires": false
+    },
+    "conditionClassification": "TESTED",
+    "reducedPrice": false,
+    "isFixedPrice": false,
+    "id": "7293588",
+    "state": "AUCTION_RESOLUTION",
+    "properties": {
+      "adHeader": "V60 B4 Cross Country AWD Diesel (197hk) Advanced",
+      "towbar": false,
+      "totalWeight": 2410,
+      "importedForPersonalUse": false,
+      "brand": "Volvo",
+      "inspectionPeriod": "2026-08-10 - 2027-10-31",
+      "remarksLocalized": {
+        "TIRES": "Däck, snedslitna",
+        "BRAKES": "Vibrerar vid inbromsning. Bromsskivor och belägg bak, bör bytas",
+        "EXTERIOR": "Flertal repor",
+        "INTERIOR": "Klädsel smutsig. Innertak skadat",
+        "ENGINE_AND_GEARBOX": "Mindre avgasläckage turbo, medför högre ljud än normalt",
+        "TECHNOLOGY_AND_EQUIPMENT": "Däcktrycksövervakningslampa lyser. Missljud hjullager bak, Ratt står snett, hjulinställning rekommenderas"
+      },
+      "numberOfKeys": 2,
+      "heavyEquipment": false,
+      "exteriorColor": "Black",
+      "body": "Wagon",
+      "mediation": true,
+      "fuels": [
+        {
+          "enginePower": 197,
+          "consumption": 5.3,
+          "fuelCode": "Diesel",
+          "co2": 135
+        }
+      ],
+      "equipment": [
+        "4WD",
+        "Autobroms",
+        "Backkamera",
+        "Bluetooth",
+        "Elspeglar",
+        "Fjärrlås",
+        "GPS",
+        "Radio",
+        "Regnsensor",
+        "Stolsvärme fram",
+        "Volvo On Call",
+        "Adaptiv farthållare",
+        "Antisladdsystem",
+        "Auto hold",
+        "Eldriven baklucka",
+        "Elhiss bak",
+        "Elhiss fram",
+        "Elinfällbara speglar",
+        "Filbytesvarnare",
+        "Infällbar dragkrok",
+        "Isofix bak",
+        "Klimatanläggning",
+        "LED-strålkastare",
+        "Nyckellöst startsystem",
+        "Parkeringssensorer bak",
+        "Parkeringssensorer fram",
+        "Parkeringsvärmare med tidur",
+        "Start/Stop-funktion",
+        "USB-ingång",
+        "Smartphone Integration"
+      ],
+      "height": 1486,
+      "length": 4784,
+      "registrationPlateCountry": "se",
+      "finishType": "Solid",
+      "package": "Advanced",
+      "textile": "Textil",
+      "title": "Volvo V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+      "maxTrailerWeight": 2000,
+      "maxPullWeightB": 1090,
+      "odometerUnit": "km",
+      "residualLoanValue": 0,
+      "inspectionValidToDate": "2027-10-31",
+      "deductibleVat": true,
+      "familyName": "V60 Cross Country",
+      "initialTrafficDate": "2021-06-24",
+      "mustExport": false,
+      "gearbox": "Automatic",
+      "ecoFriendly": false,
+      "exportable": true,
+      "curbWeight": 1953,
+      "drivingBan": false,
+      "maxPayload": 457,
+      "manufactureMonth": "202106",
+      "modelYear": 2022,
+      "width": 1893,
+      "saleLimitedToCorporate": false,
+      "remarks": {
+        "TIRES": [
+          {
+            "key": "Däck, snedslitna",
+            "id": "0",
+            "category": "TIRES"
+          }
+        ],
+        "INTERIOR": [
+          {
+            "key": "Klädsel smutsig",
+            "id": "0",
+            "category": "INTERIOR"
+          },
+          {
+            "key": "Innertak skadat",
+            "id": "1",
+            "category": "INTERIOR"
+          }
+        ],
+        "ENGINE_AND_GEARBOX": [
+          {
+            "key": "Mindre avgasläckage turbo, medför högre ljud än normalt",
+            "id": "0",
+            "category": "ENGINE_AND_GEARBOX"
+          }
+        ],
+        "BRAKES": [
+          {
+            "key": "Vibrerar vid inbromsning",
+            "id": "0",
+            "category": "BRAKES"
+          },
+          {
+            "key": "Bromsskivor och belägg bak, bör bytas",
+            "id": "1",
+            "category": "BRAKES"
+          }
+        ],
+        "EXTERIOR": [
+          {
+            "key": "Flertal repor",
+            "id": "0",
+            "category": "EXTERIOR"
+          }
+        ],
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "key": "Däcktrycksövervakningslampa lyser",
+            "id": "0",
+            "category": "TECHNOLOGY_AND_EQUIPMENT"
+          },
+          {
+            "key": "Missljud hjullager bak, Ratt står snett, hjulinställning rekommenderas",
+            "id": "1",
+            "category": "TECHNOLOGY_AND_EQUIPMENT"
+          }
+        ]
+      },
+      "formattedEquipment": [
+        {
+          "key": "4WD",
+          "title": "4WD",
+          "description": "Konstant eller inkopplingsbar fyrhjulsdrift",
+          "priority": 0
+        },
+        {
+          "key": "AUTOBROMS",
+          "title": "Autobroms",
+          "description": "Automatisk inbromsning vid lägre hastigheter för mötande fordon och hinder framför bilen (City Safety)",
+          "priority": 1
+        },
+        {
+          "key": "BACKKAMERA",
+          "title": "Backkamera",
+          "description": "Kamera som underlättar vid backning",
+          "priority": 2
+        },
+        {
+          "key": "BLUETOOTH",
+          "title": "Bluetooth",
+          "description": "Trådlös uppkoppling mot mobila enheter",
+          "priority": 3
+        },
+        {
+          "key": "ELSPEGLAR",
+          "title": "Elspeglar",
+          "description": "Elektroniskt ställbara sidospeglar",
+          "priority": 4
+        },
+        {
+          "key": "FJARRLAS",
+          "title": "Fjärrlås",
+          "description": "Möjliggör att du på distans kan låsa och låsa upp bilen",
+          "priority": 5
+        },
+        {
+          "key": "GPS",
+          "title": "GPS",
+          "description": "Navigationssystem med vägbeskrivning",
+          "priority": 6
+        },
+        {
+          "key": "RADIO",
+          "title": "Radio",
+          "description": "Radiospelare",
+          "priority": 7
+        },
+        {
+          "key": "REGNSENSOR",
+          "title": "Regnsensor",
+          "description": "Automatiska vindrutetorkare, sensorer som reagerar på vatten",
+          "priority": 8
+        },
+        {
+          "key": "STOLSVARME_FRAM",
+          "title": "Stolsvärme fram",
+          "description": "Olika nivåer av värme i stolarna fram som ställs in via en knapp",
+          "priority": 9
+        },
+        {
+          "key": "VOLVO_ON_CALL",
+          "title": "Volvo On Call",
+          "description": "Uppkopplad tjänst för att exempelvis kunna kontrollera din Volvo på distans med hjälp av en mobilapp. Funktioner som bygger på 2G eller 3G-uppkoppling kan sluta fungera i samband med att dessa nätverk stängs ner av operatörerna.",
+          "priority": 10
+        },
+        {
+          "key": "ADAPTIV_FARTHALLARE",
+          "title": "Adaptiv farthållare",
+          "description": "Farthållare som hjälper till att hålla ett givet avstånd till framförvarande fordon.",
+          "priority": 11
+        },
+        {
+          "key": "ANTISLADDSYSTEM",
+          "title": "Antisladdsystem",
+          "description": "Ett system som känner av om bilen håller på att sladda. Genom att bromsa enskilda hjul stabiliseras bilen och sladden förhindras, även kallat ESP.",
+          "priority": 12
+        },
+        {
+          "key": "AUTO_HOLD",
+          "title": "Auto hold",
+          "description": "Hindrar bilen tillfälligt från att rulla bakåt när du startar i motlut",
+          "priority": 13
+        },
+        {
+          "key": "ELDRIVEN_BAKLUCKA",
+          "title": "Eldriven baklucka",
+          "description": "Baklucka som öppnas/stängs elektroniskt.",
+          "priority": 14
+        },
+        {
+          "key": "ELHISS_BAK",
+          "title": "Elhiss bak",
+          "description": "Elektroniska fönsterhissar bak",
+          "priority": 15
+        },
+        {
+          "key": "ELHISS_FRAM",
+          "title": "Elhiss fram",
+          "description": "Elektronisk fönsterhiss fram",
+          "priority": 16
+        },
+        {
+          "key": "ELINFALLBARA_SPEGLAR",
+          "title": "Elinfällbara backspeglar",
+          "description": "Speglar som fälls in automatiskt när bilen låses eller manuellt via knapp",
+          "priority": 17
+        },
+        {
+          "key": "FILBYTESVARNARE",
+          "title": "Filbytesvarnare",
+          "description": "Elektroniskt säkerhetssystem som varnar vid oplanerade filbyten",
+          "priority": 18
+        },
+        {
+          "key": "INFALLBAR_DRAGKROK",
+          "title": "Infällbar dragkrok",
+          "description": " Anordning för att dra exempelvis personbilssläp, båttrailer mm. Kan fällas in/ut.",
+          "priority": 19
+        },
+        {
+          "key": "ISOFIX_BAK",
+          "title": "Isofix bak",
+          "description": "  Fästsystem för bilbarnstolar enligt internationell standard, även kallat Isofix",
+          "priority": 20
+        },
+        {
+          "key": "KLIMATANLAGGNING",
+          "title": "Klimatanläggning",
+          "description": "Luftkonditionering med möjlighet till automatisk temperaturinställning",
+          "priority": 21
+        },
+        {
+          "key": "LED_STRALKASTARE",
+          "title": "LED-strålkastare",
+          "description": "Strålkastare med LED-ljus har ett konstant vitt ljus och har samma ljusstyrka från star",
+          "priority": 22
+        },
+        {
+          "key": "NYCKELLOST_STARTSYSTEM",
+          "title": "Nyckellöst startsystem",
+          "description": "Startknapp i bilen utan tändningslås. Även kallat Keyless-go",
+          "priority": 23
+        },
+        {
+          "key": "PARKERINGSSENSORER_BAK",
+          "title": "Parkeringssensorer bak",
+          "description": "Sensorer på stötfångare baktill som varnar för hinder bakom bilen",
+          "priority": 24
+        },
+        {
+          "key": "PARKERINGSSENSORER_FRAM",
+          "title": "Parkeringssensorer fram",
+          "description": "Sensorer på stötfångare som varnar för hinder framför bilen",
+          "priority": 25
+        },
+        {
+          "key": "PARKERINGSVARMARE_MED_TIDUR",
+          "title": "Parkeringsvärmare med tidur",
+          "description": null,
+          "priority": 26
+        },
+        {
+          "key": "START_STOP_FUNKTION",
+          "title": "Start/Stopp-funktion",
+          "description": "Automatisk på och avstängning av motor vid exempelvis trafikljus",
+          "priority": 27
+        },
+        {
+          "key": "USB_INGANG",
+          "title": "USB-ingång",
+          "description": "Inkoppling av mobil enhet via USB-kontakt",
+          "priority": 28
+        },
+        {
+          "key": "SMARTPHONE_INTEGRATION",
+          "title": "Smartphone integration",
+          "description": null,
+          "priority": 29
+        }
+      ],
+      "taxWeight": 1950,
+      "dateOfInspection": "2026-08-10",
+      "environmentalClassEuro": "6",
+      "grades": {
+        "TOTAL": {
+          "max": 5,
+          "value": 2,
+          "min": 1
+        },
+        "INTERIOR": {
+          "max": 5,
+          "value": 3,
+          "min": 1
+        },
+        "ENGINE_AND_GEARBOX": {
+          "max": 3,
+          "value": 2,
+          "min": 1
+        },
+        "BRAKES": {
+          "max": 3,
+          "value": 2,
+          "min": 1
+        },
+        "EXTERIOR": {
+          "max": 5,
+          "value": 3,
+          "min": 1
+        },
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "max": 3,
+          "value": 2,
+          "min": 1
+        }
+      },
+      "odometerReading": 129030,
+      "taxFee": 3744,
+      "numberOfSeats": 5,
+      "registrationPlate": "SCG55T",
+      "isRepairObject": false,
+      "registrationCountry": "se",
+      "chassisNumber": "YV1ZZK5VCN1086243",
+      "hasUnpaidLoan": false,
+      "modelName": "V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+      "numberOfPreviousOwners": 1,
+      "heading1": "Volvo V60 Cross Country",
+      "heading2": "V60 B4 Cross Country AWD Mildhybrid, Diesel",
+      "heading3": "Advanced"
+    },
+    "exportable": true,
+    "deductibleVat": true,
+    "collisionWarranty": null,
+    "title": "Volvo V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+    "brand": "Volvo",
+    "familyName": "V60 Cross Country",
+    "modelName": "V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+    "package": "Advanced",
+    "heading1": "Volvo V60 Cross Country",
+    "heading2": "V60 B4 Cross Country AWD Mildhybrid, Diesel",
+    "heading3": "Advanced",
+    "media": [
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/7c0f5939.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/7c0f5939.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 1
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/54b789a3.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/54b789a3.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 1
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/13919438.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/13919438.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/7dbc03fc.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/7dbc03fc.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/b88b68cb.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/b88b68cb.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 3
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/4bb424d5.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/4bb424d5.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 3
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/c2eac3c4.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/c2eac3c4.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 4
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/e7f74ed5.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/e7f74ed5.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/75a24243.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/75a24243.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/4e711bf0.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/4e711bf0.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 6
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/ec37c98d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/ec37c98d.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/6eccb7c9.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/6eccb7c9.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/8227c0d4.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/8227c0d4.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/09d79266.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/09d79266.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/a184556f.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/a184556f.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/e16abbe8.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/e16abbe8.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/85831c0a.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/85831c0a.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/11293e8d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/11293e8d.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/f7014d90.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/f7014d90.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 11
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/d1373b7b.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/d1373b7b.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 11
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/fca0fd2d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/fca0fd2d.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 12
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/9444f84f.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/9444f84f.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 12
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/3e46bc1d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/3e46bc1d.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 13
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/11bd5007.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/11bd5007.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 13
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/fb161ac8.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/fb161ac8.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 14
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/5e35db8f.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/5e35db8f.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 14
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/187a80f2.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/187a80f2.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 15
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/8001ac70.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/8001ac70.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 15
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/ba247c2d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/ba247c2d.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 16
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/3c7f60bc.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/3c7f60bc.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 16
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/a6386fcc.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/a6386fcc.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 17
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/8fe04f00.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/8fe04f00.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 17
+      },
+      {
+        "processObjectId": "7293588",
+        "uri": "https://kvdbil-images.imgix.net/7293588/a5c23ae7.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/a5c23ae7.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 18
+      }
+    ],
+    "locationInfo": {
+      "id": "557757",
+      "processObjectId": "7293588",
+      "locationType": "FACILITY",
+      "createdAt": "2026-11-16T08:01:11.638293+00:00",
+      "updatedAt": "2026-11-16T08:01:11.638296+00:00",
+      "facilityId": "00000001-0001-0001-0001-000000000001",
+      "parkingZone": "A",
+      "parkingNumber": null,
+      "outgoingTime": null,
+      "leftAt": null,
+      "outgoingType": null,
+      "publicFacilityId": "00000001-0001-0001-0001-000000000001",
+      "facility": {
+        "id": "00000001-0001-0001-0001-000000000001",
+        "name": "Kungälv (Ellesbo)",
+        "operator": "KVD",
+        "legacyIdentifiers": [
+          "GBG, Kungälv",
+          "Kungälv (Ellesbo)"
+        ],
+        "objectTypes": [
+          "CAR",
+          "LIGHT_TRANSPORT",
+          "RECREATIONAL_VEHICLE"
+        ],
+        "createdAt": "2018-03-04T13:18:23.295898+00:00",
+        "calendarOrganisationalUnitId": "3",
+        "parkingAreas": [
+          {
+            "id": 1,
+            "name": "A1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          },
+          {
+            "id": 2,
+            "name": "B1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          }
+        ],
+        "active": true,
+        "latitude": 57.8325714,
+        "longitude": 12.0013274,
+        "distance": null,
+        "address": "Ellesbovägen 150",
+        "postCode": "44290",
+        "city": "Kungälv",
+        "facilityType": "MAXI",
+        "facilityMapUrl": "https://www.google.com/maps/dir/57.8325714,12.0013274/@57.8325714,12.0013274,z13",
+        "contactPhone": "+46101673040",
+        "contactEmail": "leverans.kungalv@kvdbil.se",
+        "allowIncomingTransport": true,
+        "allowLeaseReturns": true,
+        "allowUnplannedDropOffFleetManager": true,
+        "parentFacilityId": null,
+        "publicFacilityId": "00000001-0001-0001-0001-000000000001"
+      }
+    },
+    "valuation": {
+      "id": 240708,
+      "processObjectId": "7293588",
+      "valuatorComment": {
+        "da": "Forestil dig at køre i en Volvo V60 Cross Country med automatgear, der gør hver tur smidig og afslappet. Firehjulstræk giver tryghed hele året rundt, mens adaptiv fartpilot hjælper dig med at holde afstand på motorvejen. Bakkamera og LED-forlygter gør både parkering og kørsel i mørke lettere. Synet til oktober 2027, men har anmærkninger, der skal efterses på værkstedet.",
+        "de": "Stellen Sie sich vor, Sie fahren einen Volvo V60 Cross Country mit Automatikgetriebe, das jede Fahrt bequem und entspannt macht. Allradantrieb sorgt das ganze Jahr über für Sicherheit, während der adaptive Tempomat Ihnen hilft, auf der Autobahn Abstand zu halten. Rückfahrkamera und LED-Scheinwerfer erleichtern sowohl das Einparken als auch das Fahren bei Dunkelheit. Abgenommen bis Oktober 2027, aber mit Mängeln, die in der Werkstatt überprüft werden müssen.",
+        "en": "Imagine driving a Volvo V60 Cross Country with an automatic transmission that makes every trip smooth and relaxed. All-wheel drive provides confidence year-round, while adaptive cruise control helps you maintain distance on the highway. Rearview camera and LED headlights make parking and driving in the dark easier. Inspected until October 2027 but has remarks that need to be checked at a workshop.",
+        "et": "Kujutage ette, et sõidate Volvo V60 Cross Country automaatkäigukastiga, mis teeb iga sõidu sujuvaks ja lõõgastavaks. Nelikvedu pakub turvalisust aastaringselt, samal ajal kui adaptiivne püsikiirusehoidja aitab hoida vahemaad maanteel. Tagurduskaamera ja LED-esituled lihtsustavad nii parkimist kui ka sõitmist pimedas. Kontroll kuni oktoober 2027, kuid on puudusi, mida tuleb töökojas üle vaadata.",
+        "fi": "Kuvittele ajavasi Volvo V60 Cross Countrya automaattivaihteistuksella, joka tekee jokaisesta matkasta sujuvan ja rentouttavan. Neliveto tarjoaa varmuutta ympäri vuoden, kun taas adaptiivinen vakionopeudensäädin auttaa pitämään etäisyyden moottoritiellä. Peruutuskamera ja LED-ajovalot helpottavat sekä pysäköintiä että ajamista pimeällä. Katsastettu lokakuuhun 2027 asti, mutta siinä on huomautuksia, jotka täytyy tarkistaa korjaamolla.",
+        "pl": "Wyobraź sobie jazdę Volvo V60 Cross Country z automatyczną skrzynią biegów, która sprawia, że każda podróż jest płynna i relaksująca. Napęd na cztery koła zapewnia bezpieczeństwo przez cały rok, a adaptacyjny tempomat pomaga utrzymać odstęp na autostradzie. Kamera cofania i reflektory LED ułatwiają parkowanie i jazdę po zmroku. Przegląd ważny do października 2027, ale są uwagi, które trzeba sprawdzić w warsztacie.",
+        "sv": "Tänk dig att åka i en Volvo V60 Cross Country med automat som gör varje resa smidig och avslappnad. Fyrhjulsdrift ger trygghet året runt medan adaptiv farthållare hjälper dig att hålla avståndet på motorvägen. Backkamera och LED-strålkastare underlättar både parkering och körning i mörker. Besiktigad till oktober 2027 men har anmärkningar som behöver ses över på verkstad."
+      },
+      "generatedValuatorComment": {
+        "en": "",
+        "sv": "Tänk dig att åka i en Volvo V60 Cross Country med automat som gör varje resa smidig och avslappnad. Fyrhjulsdrift ger trygghet året runt medan adaptiv farthållare hjälper dig att hålla avståndet på motorvägen. Backkamera och LED-strålkastare underlättar både parkering och körning i mörker. Besiktigad till oktober 2027."
+      },
+      "carDealerPrice": 290000,
+      "endUserTestProtocol": {
+        "tires": {
+          "extraTires": {
+            "other": {
+              "rimSize": "18",
+              "rimType": "Alu.fälg",
+              "tireType": "Sommardäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "SUMMER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 3,
+              "frontLeft": 3,
+              "rearRight": 2,
+              "frontRight": 3
+            },
+            "treadDepths": {
+              "rearLeft": 6,
+              "frontLeft": 5,
+              "rearRight": 4,
+              "frontRight": 5
+            }
+          },
+          "mountedTires": {
+            "other": {
+              "rimSize": "18",
+              "rimType": "Alu.fälg",
+              "tireType": "Odubbade vinterdäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "UNSTUDDED_WINTER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 2,
+              "frontLeft": 2,
+              "rearRight": 2,
+              "frontRight": 3
+            },
+            "treadDepths": {
+              "rearLeft": 5,
+              "frontLeft": 5,
+              "rearRight": 5,
+              "frontRight": 6
+            }
+          }
+        },
+        "grades": {
+          "TOTAL": {
+            "max": 5,
+            "min": 1,
+            "value": 2
+          },
+          "BRAKES": {
+            "max": 3,
+            "min": 1,
+            "value": 2
+          },
+          "EXTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "INTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "ENGINE_AND_GEARBOX": {
+            "max": 3,
+            "min": 1,
+            "value": 2
+          },
+          "TECHNOLOGY_AND_EQUIPMENT": {
+            "max": 3,
+            "min": 1,
+            "value": 2
+          }
+        },
+        "towbar": false,
+        "remarks": {
+          "BRAKES": [
+            {
+              "id": "72935883",
+              "key": "Vibrerar vid inbromsning. Bromsskivor och belägg bak, bör bytas.",
+              "other": null,
+              "point": 0,
+              "category": "BRAKES",
+              "text": "Vibrerar vid inbromsning. Bromsskivor och belägg bak, bör bytas."
+            }
+          ],
+          "EXTERIOR": [
+            {
+              "id": "72935882",
+              "key": "Flertal repor.",
+              "other": null,
+              "point": 0,
+              "category": "EXTERIOR",
+              "text": "Flertal repor."
+            }
+          ],
+          "INTERIOR": [
+            {
+              "id": "72935881",
+              "key": "Klädsel smutsig. Innertak skadat.",
+              "other": null,
+              "point": 0,
+              "category": "INTERIOR",
+              "text": "Klädsel smutsig. Innertak skadat."
+            }
+          ],
+          "ENGINE_AND_GEARBOX": [
+            {
+              "id": "72935885",
+              "key": "Mindre avgasläckage turbo, medför högre ljud än normalt",
+              "other": null,
+              "point": 0,
+              "category": "ENGINE_AND_GEARBOX",
+              "text": "Mindre avgasläckage turbo, medför högre ljud än normalt"
+            }
+          ],
+          "TECHNOLOGY_AND_EQUIPMENT": [
+            {
+              "id": "72935884",
+              "key": "Däcktrycksövervakningslampa lyser. Missljud hjullager bak, Ratt står snett, hjulinställning rekommenderas.",
+              "other": null,
+              "point": 0,
+              "category": "TECHNOLOGY_AND_EQUIPMENT",
+              "text": "Däcktrycksövervakningslampa lyser. Missljud hjullager bak, Ratt står snett, hjulinställning rekommenderas."
+            }
+          ]
+        },
+        "textile": "Textil",
+        "boatType": null,
+        "equipment": [
+          "Backkamera",
+          "GPS",
+          "4WD",
+          "Volvo On Call",
+          "Adaptiv farthållare",
+          "Infällbar dragkrok",
+          "Nyckellöst startsystem",
+          "Autobroms",
+          "Bluetooth",
+          "Eldriven baklucka",
+          "Filbytesvarnare",
+          "Klimatanläggning",
+          "LED-strålkastare",
+          "Start/Stop-funktion",
+          "USB-ingång",
+          "Elspeglar",
+          "Fjärrlås",
+          "Radio",
+          "Regnsensor",
+          "Stolsvärme fram",
+          "Antisladdsystem",
+          "Auto hold",
+          "Elhiss bak",
+          "Elhiss fram",
+          "Elinfällbara speglar",
+          "Isofix bak",
+          "Parkeringssensorer bak",
+          "Parkeringssensorer fram",
+          "Parkeringsvärmare med tidur",
+          "Smartphone Integration"
+        ],
+        "boatWidth": null,
+        "createdAt": "2026-11-18T11:05:25",
+        "boatEngine": null,
+        "boatLength": null,
+        "boatWeight": null,
+        "finishType": "Solid",
+        "protocolId": "263365",
+        "stoveFlames": null,
+        "heatingSystem": null,
+        "numberOfKeys": 2,
+        "boatCeBranded": false,
+        "boatGearModel": null,
+        "numberOfBunks": null,
+        "numberOfSeats": 5,
+        "boatEngineFuel": null,
+        "boatSepticTank": false,
+        "isRepairObject": false,
+        "boatEnginePower": null,
+        "serviceBookType": "EXISTS",
+        "boatExteriorColor": null,
+        "serviceBookStatus": "Service utförd vid följande mil: 2921, 5657, 7828, 10079, 12271 mil, senast 2026-06-26",
+        "serviceBookStatusI18N": {
+          "da": "Service udført ved følgende km: 29210, 56570, 78280, 100790, 122710 km, senest 2026-06-26",
+          "de": "Service durchgeführt bei folgenden km: 29210, 56570, 78280, 100790, 122710 km, zuletzt am 2026-06-26",
+          "en": "Service performed at the following km: 29210, 56570, 78280, 100790, 122710 km, latest 2026-06-26",
+          "et": "Hooldus tehtud järgmistel km: 29210, 56570, 78280, 100790, 122710 km, viimati 2026-06-26",
+          "fi": "Huolto tehty seuraavilla km-määrillä: 29210, 56570, 78280, 100790, 122710 km, viimeksi 2026-06-26",
+          "pl": "Serwis wykonany przy następujących km: 29210, 56570, 78280, 100790, 122710 km, ostatni 2026-06-26",
+          "sv": "Service utförd vid följande mil: 2921, 5657, 7828, 10079, 12271 mil, senast 2026-06-26"
+        },
+        "boatEngineSerialNumber": null,
+        "odometerReadingAfterTest": {
+          "unit": "Mil",
+          "value": 12903
+        },
+        "odometerReadingAfterTestInKm": 129030
+      },
+      "auctionPriceValuation": {
+        "currency": "SEK"
+      },
+      "finalised": true,
+      "includedImageIds": null,
+      "createdAt": "2026-11-18T10:07:06.065899+00:00",
+      "updatedAt": "2026-11-25T06:55:25.493068+00:00",
+      "generatingInProgress": false,
+      "valuatorCommentLocalized": "Tänk dig att åka i en Volvo V60 Cross Country med automat som gör varje resa smidig och avslappnad. Fyrhjulsdrift ger trygghet året runt medan adaptiv farthållare hjälper dig att hålla avståndet på motorvägen. Backkamera och LED-strålkastare underlättar både parkering och körning i mörker. Besiktigad till oktober 2027 men har anmärkningar som behöver ses över på verkstad."
+    },
+    "facts": {
+      "default": [
+        {
+          "key": "NUMBER_OF_PREVIOUS_OWNERS",
+          "text": "Antal tidigare ägare",
+          "value": 1,
+          "type": "string"
+        },
+        {
+          "key": "REGISTRATION_PLATE",
+          "text": "Registreringsnummer",
+          "value": "SCG55T",
+          "type": "string"
+        },
+        {
+          "key": "MODEL_YEAR",
+          "text": "Modellår",
+          "value": 2022,
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURE_MONTH",
+          "text": "Tillverkningsmånad",
+          "value": "202106",
+          "type": "manufacture_month"
+        },
+        {
+          "key": "ODOMETER_READING",
+          "text": "Mätarställning",
+          "value": 129030,
+          "type": "distance"
+        },
+        {
+          "key": "INITIAL_TRAFFIC_DATE",
+          "text": "Första datum i trafik i Sverige",
+          "value": "2021-06-24",
+          "type": "date"
+        },
+        {
+          "key": "SERVICE_BOOK",
+          "text": "Servicehistorik",
+          "value": "Service utförd vid följande mil: 2921, 5657, 7828, 10079, 12271 mil, senast 2026-06-26",
+          "type": "string"
+        },
+        {
+          "key": "SERVICE_BOOK_TYPE",
+          "text": "Servicebok",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "GEARBOX",
+          "text": "Växellåda",
+          "value": "Automat",
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_SEATS",
+          "text": "Antal säten",
+          "value": 5,
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_KEYS",
+          "text": "Antal nycklar",
+          "value": 2,
+          "type": "string"
+        },
+        {
+          "key": "EXTERIOR_COLOR",
+          "text": "Färg",
+          "value": "Svart",
+          "type": "string"
+        },
+        {
+          "key": "FINISH_TYPE",
+          "text": "Lack",
+          "value": "Solid",
+          "type": "string"
+        },
+        {
+          "key": "TEXTILE",
+          "text": "Klädsel",
+          "value": "Textil",
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURER_WARRANTY",
+          "text": "Nybilsgaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "COLLISION_WARRANTY",
+          "text": "Vagnskadegaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "TAX_FEE",
+          "text": "Skatt årsavgift",
+          "value": "3744 SEK",
+          "type": "string"
+        }
+      ],
+      "additional": [
+        {
+          "key": "CHASSIS_NUMBER",
+          "text": "Chassinummer",
+          "value": "YV1ZZK5VCN1086243",
+          "type": "string"
+        },
+        {
+          "key": "ENGINE_EFFECT_DIESEL",
+          "text": "Motoreffekt (diesel)",
+          "value": 197,
+          "type": "engine_power"
+        },
+        {
+          "key": "TOWBAR",
+          "text": "Dragkrok",
+          "value": "Nej",
+          "type": "string"
+        },
+        {
+          "key": "MAX_PAYLOAD",
+          "text": "Maxlastvikt",
+          "value": 457,
+          "type": "weight"
+        },
+        {
+          "key": "CONSUMPTION_DIESEL",
+          "text": "Bränsleförbr. blandad körning (diesel)",
+          "value": 5.3,
+          "type": "consumption"
+        },
+        {
+          "key": "CO2_DIESEL",
+          "text": "CO2-utsläpp (diesel)",
+          "value": 135,
+          "type": "emission"
+        },
+        {
+          "key": "INSPECTION_VALID_TO_DATE",
+          "text": "Nästa besiktning senast",
+          "value": "2027-10-31",
+          "type": "string"
+        },
+        {
+          "key": "CURB_WEIGHT",
+          "text": "Tjänstevikt",
+          "value": 1953,
+          "type": "weight"
+        },
+        {
+          "key": "TAX_WEIGHT",
+          "text": "Skattevikt",
+          "value": 1950,
+          "type": "weight"
+        },
+        {
+          "key": "MAX_TRAILER_WEIGHT",
+          "text": "Maximal släpvagnsvikt",
+          "value": 2000,
+          "type": "weight"
+        },
+        {
+          "key": "TOTAL_WEIGHT",
+          "text": "Fordonets totalvikt",
+          "value": 2410,
+          "type": "weight"
+        },
+        {
+          "key": "LENGTH",
+          "text": "Längd",
+          "value": 4784,
+          "type": "length"
+        },
+        {
+          "key": "WIDTH",
+          "text": "Bredd",
+          "value": 1893,
+          "type": "length"
+        },
+        {
+          "key": "HEIGHT",
+          "text": "Höjd",
+          "value": 1486,
+          "type": "length"
+        }
+      ],
+      "other": [
+        {
+          "key": "SOLD_IN_SWEDEN",
+          "text": "Svensksåld",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "EXPORTABLE",
+          "text": "Kan exporteras",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "DEDUCTIBLE_VAT",
+          "text": "Avlyftbar moms",
+          "value": "Ja",
+          "type": "string"
+        }
+      ]
+    },
+    "majorFeature": [
+      {
+        "key": "4WD",
+        "title": "4WD",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Konstant eller inkopplingsbar fyrhjulsdrift"
+      },
+      {
+        "key": "INFALLBAR_DRAGKROK",
+        "title": "Infällbar dragkrok",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": " Anordning för att dra exempelvis personbilssläp, båttrailer mm. Kan fällas in/ut."
+      },
+      {
+        "key": "ADAPTIV_FARTHALLARE",
+        "title": "Adaptiv farthållare",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Farthållare som hjälper till att hålla ett givet avstånd till framförvarande fordon."
+      },
+      {
+        "key": "BACKKAMERA",
+        "title": "Backkamera",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Kamera som underlättar vid backning"
+      }
+    ],
+    "batteryTestCertificateAvailable": false
+  },
+  "previewImages": [
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/7c0f5939.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/7c0f5939.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 1
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/54b789a3.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/54b789a3.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 1
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/13919438.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/13919438.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/7dbc03fc.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/7dbc03fc.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/b88b68cb.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/b88b68cb.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 3
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/4bb424d5.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/4bb424d5.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 3
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/c2eac3c4.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/c2eac3c4.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 4
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/e7f74ed5.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/e7f74ed5.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/75a24243.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/75a24243.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/4e711bf0.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/4e711bf0.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 6
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/ec37c98d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/ec37c98d.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/6eccb7c9.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/6eccb7c9.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/8227c0d4.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/8227c0d4.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/09d79266.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/09d79266.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/a184556f.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/a184556f.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/e16abbe8.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/e16abbe8.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/85831c0a.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/85831c0a.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/11293e8d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/11293e8d.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/f7014d90.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/f7014d90.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 11
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/d1373b7b.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/d1373b7b.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 11
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/fca0fd2d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/fca0fd2d.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 12
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/9444f84f.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/9444f84f.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 12
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/3e46bc1d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/3e46bc1d.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 13
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/11bd5007.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/11bd5007.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 13
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/fb161ac8.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/fb161ac8.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 14
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/5e35db8f.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/5e35db8f.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 14
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/187a80f2.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/187a80f2.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 15
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/8001ac70.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/8001ac70.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 15
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/ba247c2d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/ba247c2d.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 16
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/3c7f60bc.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/3c7f60bc.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 16
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/a6386fcc.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/a6386fcc.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 17
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/8fe04f00.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/8fe04f00.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 17
+    },
+    {
+      "processObjectId": "7293588",
+      "uri": "https://kvdbil-images.imgix.net/7293588/a5c23ae7.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293588/a5c23ae7.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 18
+    }
+  ],
+  "similarAuctions": [
+    {
+      "id": "312877",
+      "auctionType": "BIDDING",
+      "biddingFee": "5775.00",
+      "biddingFeeCorporate": "7438.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-11-26T15:53:37.976376+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-01T18:43:30+00:00",
+      "createdAt": "2026-11-26T09:22:24.007737+00:00",
+      "readyForAuctionAt": "2026-11-29",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 98000,
+      "openedAt": "2026-11-26T15:53:37.961717+00:00",
+      "processObjectId": "7294757",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "volvo-v60-b4-cross-country-awd-mildhybrid-diesel-197hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/volvo-v60-b4-cross-country-awd-mildhybrid-diesel-197hk-312877",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-11-30T12:23:06.890474+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 877,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 195000,
+      "maxAllowedBid": 292500,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 42,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "312877",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-01T18:47:00+00:00",
+        "createdAt": "2026-11-26T15:53:37.963921+00:00",
+        "updatedAt": "2026-11-26T15:53:39.020708+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18838950,
+            "auctionId": 312877,
+            "bidderAlias": "3",
+            "amount": 103000,
+            "type": "AUTO",
+            "maxBidId": 11006278,
+            "triggeredBy": 11007669,
+            "createdAt": "2026-11-29T18:08:50.899466+00:00",
+            "updatedAt": "2026-11-29T18:08:50.899469+00:00"
+          },
+          {
+            "id": 18838949,
+            "auctionId": 312877,
+            "bidderAlias": "5",
+            "amount": 102500,
+            "type": "NORMAL",
+            "maxBidId": 11007669,
+            "triggeredBy": 11007669,
+            "createdAt": "2026-11-29T18:08:50.899454+00:00",
+            "updatedAt": "2026-11-29T18:08:50.899462+00:00"
+          },
+          {
+            "id": 18836705,
+            "auctionId": 312877,
+            "bidderAlias": "3",
+            "amount": 102000,
+            "type": "AUTO",
+            "maxBidId": 11006278,
+            "triggeredBy": 11006403,
+            "createdAt": "2026-11-28T20:15:55.070060+00:00",
+            "updatedAt": "2026-11-28T20:15:55.070063+00:00"
+          },
+          {
+            "id": 18836704,
+            "auctionId": 312877,
+            "bidderAlias": "4",
+            "amount": 101500,
+            "type": "NORMAL",
+            "maxBidId": 11006403,
+            "triggeredBy": 11006403,
+            "createdAt": "2026-11-28T20:15:55.070047+00:00",
+            "updatedAt": "2026-11-28T20:15:55.070056+00:00"
+          },
+          {
+            "id": 18836478,
+            "auctionId": 312877,
+            "bidderAlias": "3",
+            "amount": 100500,
+            "type": "NORMAL",
+            "maxBidId": 11006278,
+            "triggeredBy": 11006278,
+            "createdAt": "2026-11-28T18:40:47.009330+00:00",
+            "updatedAt": "2026-11-28T18:40:47.009333+00:00"
+          },
+          {
+            "id": 18836477,
+            "auctionId": 312877,
+            "bidderAlias": "1",
+            "amount": 100000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11003241,
+            "triggeredBy": 11006278,
+            "createdAt": "2026-11-28T18:40:47.009321+00:00",
+            "updatedAt": "2026-11-28T18:40:47.009327+00:00"
+          },
+          {
+            "id": 18835387,
+            "auctionId": 312877,
+            "bidderAlias": "1",
+            "amount": 99500,
+            "type": "AUTO",
+            "maxBidId": 11003241,
+            "triggeredBy": 11005669,
+            "createdAt": "2026-11-27T21:57:22.813911+00:00",
+            "updatedAt": "2026-11-27T21:57:22.813915+00:00"
+          },
+          {
+            "id": 18835386,
+            "auctionId": 312877,
+            "bidderAlias": "2",
+            "amount": 99000,
+            "type": "NORMAL",
+            "maxBidId": 11005669,
+            "triggeredBy": 11005669,
+            "createdAt": "2026-11-27T21:57:22.813895+00:00",
+            "updatedAt": "2026-11-27T21:57:22.813906+00:00"
+          },
+          {
+            "id": 18831207,
+            "auctionId": 312877,
+            "bidderAlias": "1",
+            "amount": 98000,
+            "type": "NORMAL",
+            "maxBidId": 11003241,
+            "triggeredBy": 11003241,
+            "createdAt": "2026-11-26T23:49:02.059322+00:00",
+            "updatedAt": "2026-11-26T23:49:02.059331+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18838950,
+          "auctionId": 312877,
+          "bidderAlias": null,
+          "amount": 103000,
+          "type": "AUTO",
+          "maxBidId": 11006278,
+          "triggeredBy": 11007669,
+          "createdAt": "2026-11-29T18:08:50.899466+00:00",
+          "updatedAt": "2026-11-29T18:08:50.899469+00:00",
+          "eurAmount": 9190
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": 272610,
+          "brand": "Volvo",
+          "gearbox": "Automatic",
+          "registrationPlate": "ZOS16M",
+          "registrationCountry": "se",
+          "createdAt": "2026-10-27T14:37:40.358401+00:00",
+          "modelId": null,
+          "modelName": "V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+          "year": "2023",
+          "fabricAndMake": "VOLVO",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "Black",
+          "body": "Wagon",
+          "salesFlow": "CONSUMER_CARS",
+          "id": "525850",
+          "familyName": "V60 Cross Country",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 145,
+              "enginePowerHp": 197,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "PREPARING_SALES_AGREEMENT",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volvo",
+              "body": "Wagon",
+              "modelName": "V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+              "familyName": "V60 Cross Country"
+            },
+            "year": "2023"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BIDDING",
+        "objectType": "CAR",
+        "initialBuyNowAmount": null,
+        "createdAt": "2026-11-06 09:51:05.329249+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "525850",
+        "car360Spin": null,
+        "certified": false,
+        "leaseReturnProperties": {},
+        "statisticalValuation": {
+          "marketPrice": 283800,
+          "bpOrange": 283800,
+          "bpGreen": null,
+          "bpWhite": 283800
+        },
+        "buyNowAmount": null,
+        "conditionClassification": "TESTED",
+        "reducedPrice": false,
+        "isFixedPrice": false,
+        "id": "7294757",
+        "state": "AUCTION",
+        "properties": {
+          "mustExport": false,
+          "brand": "Volvo",
+          "odometerReading": 278220,
+          "gearbox": "Automatic",
+          "registrationPlate": "ZOS16M",
+          "ecoFriendly": false,
+          "exportable": true,
+          "title": "Volvo V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+          "hasUnpaidLoan": false,
+          "modelName": "V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "Black",
+          "modelYear": 2023,
+          "body": "Wagon",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "V60 Cross Country",
+          "numberOfPreviousOwners": 5,
+          "fuels": [
+            {
+              "enginePower": 197,
+              "consumption": 5.3,
+              "fuelCode": "Diesel",
+              "co2": 135
+            }
+          ],
+          "heading1": "Volvo V60 Cross Country",
+          "heading2": "V60 B4 Cross Country AWD Mildhybrid, Diesel",
+          "heading3": null
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "Volvo V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+        "brand": "Volvo",
+        "familyName": "V60 Cross Country",
+        "modelName": "V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+        "package": null,
+        "heading1": "Volvo V60 Cross Country",
+        "heading2": "V60 B4 Cross Country AWD Mildhybrid, Diesel",
+        "heading3": null
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7294757",
+          "uri": "https://kvdbil-images.imgix.net/7294757/40d6a366.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294757/40d6a366.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7294757",
+          "uri": "https://kvdbil-images.imgix.net/7294757/523ef7a9.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294757/523ef7a9.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7294757/40d6a366.jpg"
+    },
+    {
+      "id": "312833",
+      "auctionType": "BIDDING",
+      "biddingFee": "5775.00",
+      "biddingFeeCorporate": "7438.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-11-26T08:41:02.151740+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-01T17:22:30+00:00",
+      "createdAt": "2026-11-25T15:34:13.489959+00:00",
+      "readyForAuctionAt": "2026-11-22",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 95000,
+      "openedAt": "2026-11-26T15:53:34.626889+00:00",
+      "processObjectId": "7295311",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "volvo-v60-d4-cross-country-awd-190hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/volvo-v60-d4-cross-country-awd-190hk-312833",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-11-30T11:59:54.564850+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 856,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 190000,
+      "maxAllowedBid": 285000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 24,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "312833",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-01T17:26:00+00:00",
+        "createdAt": "2026-11-26T15:53:34.629897+00:00",
+        "updatedAt": "2026-11-26T15:53:35.708615+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18834269,
+            "auctionId": 312833,
+            "bidderAlias": "2",
+            "amount": 100500,
+            "type": "NORMAL",
+            "maxBidId": 11005002,
+            "triggeredBy": 11005002,
+            "createdAt": "2026-11-27T11:25:50.333729+00:00",
+            "updatedAt": "2026-11-27T11:25:50.333732+00:00"
+          },
+          {
+            "id": 18834268,
+            "auctionId": 312833,
+            "bidderAlias": "1",
+            "amount": 100000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11002781,
+            "triggeredBy": 11005002,
+            "createdAt": "2026-11-27T11:25:50.333715+00:00",
+            "updatedAt": "2026-11-27T11:25:50.333724+00:00"
+          },
+          {
+            "id": 18834254,
+            "auctionId": 312833,
+            "bidderAlias": "1",
+            "amount": 97500,
+            "type": "AUTO",
+            "maxBidId": 11002781,
+            "triggeredBy": 11004993,
+            "createdAt": "2026-11-27T11:24:45.572770+00:00",
+            "updatedAt": "2026-11-27T11:24:45.572772+00:00"
+          },
+          {
+            "id": 18834253,
+            "auctionId": 312833,
+            "bidderAlias": "2",
+            "amount": 97000,
+            "type": "NORMAL",
+            "maxBidId": 11004993,
+            "triggeredBy": 11004993,
+            "createdAt": "2026-11-27T11:24:45.572761+00:00",
+            "updatedAt": "2026-11-27T11:24:45.572767+00:00"
+          },
+          {
+            "id": 18834242,
+            "auctionId": 312833,
+            "bidderAlias": "1",
+            "amount": 96500,
+            "type": "AUTO",
+            "maxBidId": 11002781,
+            "triggeredBy": 11004987,
+            "createdAt": "2026-11-27T11:23:51.481584+00:00",
+            "updatedAt": "2026-11-27T11:23:51.481585+00:00"
+          },
+          {
+            "id": 18834241,
+            "auctionId": 312833,
+            "bidderAlias": "2",
+            "amount": 96000,
+            "type": "NORMAL",
+            "maxBidId": 11004987,
+            "triggeredBy": 11004987,
+            "createdAt": "2026-11-27T11:23:51.481574+00:00",
+            "updatedAt": "2026-11-27T11:23:51.481581+00:00"
+          },
+          {
+            "id": 18830488,
+            "auctionId": 312833,
+            "bidderAlias": "1",
+            "amount": 95000,
+            "type": "NORMAL",
+            "maxBidId": 11002781,
+            "triggeredBy": 11002781,
+            "createdAt": "2026-11-26T19:04:42.431478+00:00",
+            "updatedAt": "2026-11-26T19:04:42.431484+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18834269,
+          "auctionId": 312833,
+          "bidderAlias": null,
+          "amount": 100500,
+          "type": "NORMAL",
+          "maxBidId": 11005002,
+          "triggeredBy": 11005002,
+          "createdAt": "2026-11-27T11:25:50.333729+00:00",
+          "updatedAt": "2026-11-27T11:25:50.333732+00:00",
+          "eurAmount": 8970
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": 230000,
+          "brand": "Volvo",
+          "gearbox": "Automatic",
+          "registrationPlate": "YSF09F",
+          "registrationCountry": "se",
+          "createdAt": "2026-11-12T10:40:05.658600+00:00",
+          "modelId": null,
+          "modelName": "V60 D4 Cross Country AWD (190hk)",
+          "year": "2019",
+          "fabricAndMake": "VOLVO",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "Grey",
+          "body": "Wagon",
+          "salesFlow": "CONSUMER_CARS",
+          "id": "529256",
+          "familyName": "V60 Cross Country",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 140,
+              "enginePowerHp": 190,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "PREPARING_SALES_AGREEMENT",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volvo",
+              "body": "Wagon",
+              "modelName": "V60 D4 Cross Country AWD (190hk)",
+              "familyName": "V60 Cross Country"
+            },
+            "year": "2019"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BIDDING",
+        "objectType": "CAR",
+        "initialBuyNowAmount": null,
+        "createdAt": "2026-11-12 10:43:37.572036+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "529256",
+        "car360Spin": null,
+        "certified": false,
+        "leaseReturnProperties": {},
+        "statisticalValuation": {
+          "marketPrice": 207259,
+          "bpOrange": 207259,
+          "bpGreen": null,
+          "bpWhite": 207259
+        },
+        "buyNowAmount": null,
+        "conditionClassification": "TESTED",
+        "reducedPrice": false,
+        "isFixedPrice": false,
+        "id": "7295311",
+        "state": "AUCTION",
+        "properties": {
+          "adHeader": "V60 D4 Cross Country AWD 190hk SE II GPS Dubbdäck",
+          "mustExport": false,
+          "package": "SE II GPS Dubbdäck",
+          "brand": "Volvo",
+          "odometerReading": 230300,
+          "gearbox": "Automatic",
+          "registrationPlate": "YSF09F",
+          "ecoFriendly": false,
+          "exportable": true,
+          "title": "Volvo V60 D4 Cross Country AWD (190hk)",
+          "hasUnpaidLoan": false,
+          "modelName": "V60 D4 Cross Country AWD (190hk)",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "Grey",
+          "modelYear": 2019,
+          "body": "Wagon",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "V60 Cross Country",
+          "numberOfPreviousOwners": 2,
+          "fuels": [
+            {
+              "enginePower": 190,
+              "consumption": 5.1,
+              "fuelCode": "Diesel",
+              "co2": 135
+            }
+          ],
+          "heading1": "Volvo V60 Cross Country",
+          "heading2": "V60 D4 Cross Country AWD",
+          "heading3": "SE II GPS Dubbdäck"
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "Volvo V60 D4 Cross Country AWD (190hk)",
+        "brand": "Volvo",
+        "familyName": "V60 Cross Country",
+        "modelName": "V60 D4 Cross Country AWD (190hk)",
+        "package": "SE II GPS Dubbdäck",
+        "heading1": "Volvo V60 Cross Country",
+        "heading2": "V60 D4 Cross Country AWD",
+        "heading3": "SE II GPS Dubbdäck"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7295311",
+          "uri": "https://kvdbil-images.imgix.net/7295311/03b4a187.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295311/03b4a187.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7295311",
+          "uri": "https://kvdbil-images.imgix.net/7295311/05cb5408.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295311/05cb5408.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7295311/03b4a187.jpg"
+    },
+    {
+      "id": "306592",
+      "auctionType": "BUY_NOW",
+      "biddingFee": "0.00",
+      "biddingFeeCorporate": "0.00",
+      "mediationFee": 5775,
+      "mediationFeeCorporate": 7438,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-10-09T10:30:00.035762+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": null,
+      "createdAt": "2026-10-08T10:43:02.421919+00:00",
+      "readyForAuctionAt": null,
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": null,
+      "openedAt": "2026-10-09T10:30:00.019745+00:00",
+      "processObjectId": "7291548",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "volvo-v60-cross-country-v60-d4-cross-country-awd-190hk",
+      "auctionUrl": "https://www.kvd.se/fast-pris/volvo-v60-cross-country-v60-d4-cross-country-awd-190hk-306592",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-11-29T16:58:00.161172+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": null,
+        "loanCostBuyNow": 1959
+      },
+      "buyNowAmount": 229900,
+      "buyNowAvailable": true,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": null,
+      "maxAllowedBid": null,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 31,
+      "winningBid": null,
+      "activeAuction": null,
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": null,
+          "brand": "Volvo",
+          "gearbox": "Automatic",
+          "registrationPlate": "JOX39J",
+          "registrationCountry": "se",
+          "createdAt": "2026-10-08T10:41:53.457121+00:00",
+          "modelId": null,
+          "modelName": "V60 D4 Cross Country AWD (190hk)",
+          "year": "2019",
+          "fabricAndMake": "VOLVO",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "Dark Brown",
+          "body": "Wagon",
+          "salesFlow": "CONSUMER_CARS",
+          "id": "521406",
+          "familyName": "V60 Cross Country",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 140,
+              "enginePowerHp": 190,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "MANUAL_VALUATION_PENDING",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volvo",
+              "body": "Wagon",
+              "modelName": "V60 D4 Cross Country AWD (190hk)",
+              "familyName": "V60 Cross Country"
+            },
+            "year": "2019"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BUY_NOW",
+        "objectType": "CAR",
+        "initialBuyNowAmount": 229900,
+        "createdAt": "2026-10-08 10:41:53.799016+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "521406",
+        "car360Spin": null,
+        "certified": false,
+        "leaseReturnProperties": {},
+        "statisticalValuation": null,
+        "buyNowAmount": 229900,
+        "conditionClassification": "TESTED",
+        "reducedPrice": false,
+        "isFixedPrice": false,
+        "id": "7291548",
+        "state": "AUCTION",
+        "properties": {
+          "adHeader": "V60 D4 Cross Country AWD Advanced SE II Teknik",
+          "mustExport": false,
+          "package": "Advanced SE Ii Teknikpaket",
+          "brand": "Volvo",
+          "odometerReading": 163800,
+          "gearbox": "Automatic",
+          "registrationPlate": "JOX39J",
+          "ecoFriendly": false,
+          "exportable": true,
+          "title": "Volvo V60 D4 Cross Country AWD (190hk)",
+          "hasUnpaidLoan": false,
+          "modelName": "V60 D4 Cross Country AWD (190hk)",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "Dark Brown",
+          "modelYear": 2019,
+          "body": "Wagon",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "V60 Cross Country",
+          "numberOfPreviousOwners": 5,
+          "fuels": [
+            {
+              "enginePower": 190,
+              "consumption": 5.1,
+              "fuelCode": "Diesel",
+              "co2": 135
+            }
+          ],
+          "heading1": "Volvo V60 Cross Country",
+          "heading2": "V60 D4 Cross Country AWD",
+          "heading3": "Advanced SE Ii Teknikpaket"
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "Volvo V60 D4 Cross Country AWD (190hk)",
+        "brand": "Volvo",
+        "familyName": "V60 Cross Country",
+        "modelName": "V60 D4 Cross Country AWD (190hk)",
+        "package": "Advanced SE Ii Teknikpaket",
+        "heading1": "Volvo V60 Cross Country",
+        "heading2": "V60 D4 Cross Country AWD",
+        "heading3": "Advanced SE Ii Teknikpaket"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7291548",
+          "uri": "https://kvdbil-images.imgix.net/7291548/e6bc722b.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7291548/e6bc722b.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7291548",
+          "uri": "https://kvdbil-images.imgix.net/7291548/9c164a7e.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7291548/9c164a7e.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7291548/e6bc722b.jpg"
+    },
+    {
+      "id": "306662",
+      "auctionType": "BUY_NOW",
+      "biddingFee": "0.00",
+      "biddingFeeCorporate": "0.00",
+      "mediationFee": 6900,
+      "mediationFeeCorporate": 9875,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-10-14T08:15:00.059544+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": null,
+      "createdAt": "2026-10-08T13:57:54.272630+00:00",
+      "readyForAuctionAt": null,
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": null,
+      "openedAt": "2026-10-14T08:15:00.028708+00:00",
+      "processObjectId": "7291597",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "volvo-v60-cross-country-v60-d4-cross-country-awd-190hk",
+      "auctionUrl": "https://www.kvd.se/fast-pris/volvo-v60-cross-country-v60-d4-cross-country-awd-190hk-306662",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-11-29T21:39:13.526942+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": null,
+        "loanCostBuyNow": 2597
+      },
+      "buyNowAmount": 304800,
+      "buyNowAvailable": true,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": null,
+      "maxAllowedBid": null,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 32,
+      "winningBid": null,
+      "activeAuction": null,
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": null,
+          "brand": "Volvo",
+          "gearbox": "Automatic",
+          "registrationPlate": "JHN39H",
+          "registrationCountry": "se",
+          "createdAt": "2026-10-08T13:56:51.795409+00:00",
+          "modelId": null,
+          "modelName": "V60 D4 Cross Country AWD (190hk)",
+          "year": "2021",
+          "fabricAndMake": "VOLVO",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "Dark Grey",
+          "body": "Wagon",
+          "salesFlow": "CONSUMER_CARS",
+          "id": "521477",
+          "familyName": "V60 Cross Country",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 140,
+              "enginePowerHp": 190,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "MANUAL_VALUATION_PENDING",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volvo",
+              "body": "Wagon",
+              "modelName": "V60 D4 Cross Country AWD (190hk)",
+              "familyName": "V60 Cross Country"
+            },
+            "year": "2021"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BUY_NOW",
+        "objectType": "CAR",
+        "initialBuyNowAmount": 314800,
+        "createdAt": "2026-10-08 13:56:52.010692+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "521477",
+        "car360Spin": null,
+        "certified": true,
+        "leaseReturnProperties": {},
+        "statisticalValuation": null,
+        "buyNowAmount": 304800,
+        "conditionClassification": "CERTIFIED",
+        "reducedPrice": true,
+        "isFixedPrice": false,
+        "id": "7291597",
+        "state": "AUCTION",
+        "properties": {
+          "adHeader": "V60 D4 Cross Country AWD (190hk) Advanced Edition",
+          "mustExport": false,
+          "package": "Advanced Edition",
+          "brand": "Volvo",
+          "odometerReading": 108400,
+          "gearbox": "Automatic",
+          "registrationPlate": "JHN39H",
+          "ecoFriendly": false,
+          "exportable": true,
+          "title": "Volvo V60 D4 Cross Country AWD (190hk)",
+          "hasUnpaidLoan": false,
+          "modelName": "V60 D4 Cross Country AWD (190hk)",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "Dark Grey",
+          "modelYear": 2021,
+          "body": "Wagon",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "V60 Cross Country",
+          "numberOfPreviousOwners": 1,
+          "fuels": [
+            {
+              "enginePower": 190,
+              "consumption": 5.1,
+              "fuelCode": "Diesel",
+              "co2": 135
+            }
+          ],
+          "heading1": "Volvo V60 Cross Country",
+          "heading2": "V60 D4 Cross Country AWD",
+          "heading3": "Advanced Edition"
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "Volvo V60 D4 Cross Country AWD (190hk)",
+        "brand": "Volvo",
+        "familyName": "V60 Cross Country",
+        "modelName": "V60 D4 Cross Country AWD (190hk)",
+        "package": "Advanced Edition",
+        "heading1": "Volvo V60 Cross Country",
+        "heading2": "V60 D4 Cross Country AWD",
+        "heading3": "Advanced Edition"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7291597",
+          "uri": "https://kvdbil-images.imgix.net/7291597/bd388cf2.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7291597/bd388cf2.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7291597",
+          "uri": "https://kvdbil-images.imgix.net/7291597/5a934c17.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7291597/5a934c17.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7291597/bd388cf2.jpg"
+    },
+    {
+      "id": "306241",
+      "auctionType": "BUY_NOW",
+      "biddingFee": "0.00",
+      "biddingFeeCorporate": "0.00",
+      "mediationFee": 6900,
+      "mediationFeeCorporate": 9875,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-10-07T11:25:00.058344+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": null,
+      "createdAt": "2026-10-06T12:41:10.876187+00:00",
+      "readyForAuctionAt": null,
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": null,
+      "openedAt": "2026-10-07T11:25:00.041281+00:00",
+      "processObjectId": "7290876",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "volvo-v60-cross-country-v60-b4-cross-country-awd-mildhybrid-diesel-197hk",
+      "auctionUrl": "https://www.kvd.se/fast-pris/volvo-v60-cross-country-v60-b4-cross-country-awd-mildhybrid-diesel-197hk-306241",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-11-29T22:15:41.680085+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": null,
+        "loanCostBuyNow": 2213
+      },
+      "buyNowAmount": 259800,
+      "buyNowAvailable": true,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": null,
+      "maxAllowedBid": null,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 27,
+      "winningBid": null,
+      "activeAuction": null,
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": null,
+          "brand": "Volvo",
+          "gearbox": "Automatic",
+          "registrationPlate": "FRD56B",
+          "registrationCountry": "se",
+          "createdAt": "2026-10-02T13:40:25.339916+00:00",
+          "modelId": null,
+          "modelName": "V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+          "year": "2022",
+          "fabricAndMake": "VOLVO",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "Dark Blue",
+          "body": "Wagon",
+          "salesFlow": "CONSUMER_CARS",
+          "id": "520098",
+          "familyName": "V60 Cross Country",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 145,
+              "enginePowerHp": 197,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "MANUAL_VALUATION_PENDING",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volvo",
+              "body": "Wagon",
+              "modelName": "V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+              "familyName": "V60 Cross Country"
+            },
+            "year": "2022"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BUY_NOW",
+        "objectType": "CAR",
+        "initialBuyNowAmount": 289800,
+        "createdAt": "2026-10-02 13:40:25.639893+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "520098",
+        "car360Spin": null,
+        "certified": false,
+        "leaseReturnProperties": {},
+        "statisticalValuation": null,
+        "buyNowAmount": 259800,
+        "conditionClassification": "TESTED",
+        "reducedPrice": true,
+        "isFixedPrice": false,
+        "id": "7290876",
+        "state": "AUCTION",
+        "properties": {
+          "adHeader": "V60 B4 Cross Country AWD Diesel 197hk Adv NaviP",
+          "mustExport": false,
+          "package": "Advanced NaviP Edition",
+          "brand": "Volvo",
+          "odometerReading": 140820,
+          "gearbox": "Automatic",
+          "registrationPlate": "FRD56B",
+          "ecoFriendly": false,
+          "exportable": true,
+          "title": "Volvo V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+          "hasUnpaidLoan": false,
+          "modelName": "V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "Dark Blue",
+          "modelYear": 2022,
+          "body": "Wagon",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "V60 Cross Country",
+          "numberOfPreviousOwners": 3,
+          "fuels": [
+            {
+              "enginePower": 197,
+              "consumption": 5.3,
+              "fuelCode": "Diesel",
+              "co2": 135
+            }
+          ],
+          "heading1": "Volvo V60 Cross Country",
+          "heading2": "V60 B4 Cross Country AWD Mildhybrid, Diesel",
+          "heading3": "Advanced NaviP Edition"
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "Volvo V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+        "brand": "Volvo",
+        "familyName": "V60 Cross Country",
+        "modelName": "V60 B4 Cross Country AWD Mildhybrid, Diesel (197hk)",
+        "package": "Advanced NaviP Edition",
+        "heading1": "Volvo V60 Cross Country",
+        "heading2": "V60 B4 Cross Country AWD Mildhybrid, Diesel",
+        "heading3": "Advanced NaviP Edition"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7290876",
+          "uri": "https://kvdbil-images.imgix.net/7290876/130b9a0b.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290876/130b9a0b.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7290876",
+          "uri": "https://kvdbil-images.imgix.net/7290876/6a864c11.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290876/6a864c11.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7290876/130b9a0b.jpg"
+    },
+    {
+      "id": "310499",
+      "auctionType": "BUY_NOW",
+      "biddingFee": "0.00",
+      "biddingFeeCorporate": "0.00",
+      "mediationFee": 5775,
+      "mediationFeeCorporate": 7438,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-11-10T09:05:00.041609+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": null,
+      "createdAt": "2026-11-09T08:18:45.545504+00:00",
+      "readyForAuctionAt": null,
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": null,
+      "openedAt": "2026-11-10T09:05:00.017118+00:00",
+      "processObjectId": "7294851",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "volvo-v60-cross-country-v60-d4-cross-country-190hk",
+      "auctionUrl": "https://www.kvd.se/fast-pris/volvo-v60-cross-country-v60-d4-cross-country-190hk-310499",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-11-29T00:48:54.101450+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": null,
+        "loanCostBuyNow": 1830
+      },
+      "buyNowAmount": 214800,
+      "buyNowAvailable": true,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": null,
+      "maxAllowedBid": null,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 21,
+      "winningBid": null,
+      "activeAuction": null,
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": null,
+          "brand": "Volvo",
+          "gearbox": "Automatic",
+          "registrationPlate": "YBX271",
+          "registrationCountry": "se",
+          "createdAt": "2026-11-09T08:17:46.592751+00:00",
+          "modelId": null,
+          "modelName": "V60 D4 Cross Country (190hk)",
+          "year": "2016",
+          "fabricAndMake": "VOLVO",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "Silver",
+          "body": "Wagon",
+          "salesFlow": "CONSUMER_CARS",
+          "id": "528448",
+          "familyName": "V60 Cross Country",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 140,
+              "enginePowerHp": 190,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "MANUAL_VALUATION_PENDING",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volvo",
+              "body": "Wagon",
+              "modelName": "V60 D4 Cross Country (190hk)",
+              "familyName": "V60 Cross Country"
+            },
+            "year": "2016"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BUY_NOW",
+        "objectType": "CAR",
+        "initialBuyNowAmount": 224800,
+        "createdAt": "2026-11-09 08:17:46.786419+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "528448",
+        "car360Spin": null,
+        "certified": false,
+        "leaseReturnProperties": {},
+        "statisticalValuation": null,
+        "buyNowAmount": 214800,
+        "conditionClassification": "TESTED",
+        "reducedPrice": true,
+        "isFixedPrice": false,
+        "id": "7294851",
+        "state": "AUCTION",
+        "properties": {
+          "adHeader": "V60 D4 Cross Country 190hk Summum Värmare V-hjul",
+          "mustExport": false,
+          "package": "Summum Värmare V-hjul",
+          "brand": "Volvo",
+          "odometerReading": 69440,
+          "gearbox": "Automatic",
+          "registrationPlate": "YBX271",
+          "ecoFriendly": false,
+          "exportable": true,
+          "title": "Volvo V60 D4 Cross Country (190hk)",
+          "hasUnpaidLoan": false,
+          "modelName": "V60 D4 Cross Country (190hk)",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "Silver",
+          "modelYear": 2016,
+          "body": "Wagon",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "V60 Cross Country",
+          "numberOfPreviousOwners": 3,
+          "fuels": [
+            {
+              "enginePower": 190,
+              "consumption": 4.6,
+              "fuelCode": "Diesel",
+              "co2": 120
+            }
+          ],
+          "heading1": "Volvo V60 Cross Country",
+          "heading2": "V60 D4 Cross Country",
+          "heading3": "Summum Värmare V-hjul"
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "Volvo V60 D4 Cross Country (190hk)",
+        "brand": "Volvo",
+        "familyName": "V60 Cross Country",
+        "modelName": "V60 D4 Cross Country (190hk)",
+        "package": "Summum Värmare V-hjul",
+        "heading1": "Volvo V60 Cross Country",
+        "heading2": "V60 D4 Cross Country",
+        "heading3": "Summum Värmare V-hjul"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7294851",
+          "uri": "https://kvdbil-images.imgix.net/7294851/62d04ddd.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294851/62d04ddd.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7294851",
+          "uri": "https://kvdbil-images.imgix.net/7294851/354b3300.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294851/354b3300.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7294851/62d04ddd.jpg"
+    }
+  ],
+  "activeAuction": {
+    "auctionId": "311805",
+    "closed": true,
+    "countdownInProgress": true,
+    "preliminaryCloseAt": "2026-11-30T12:05:47.356291+00:00",
+    "createdAt": "2026-11-25T15:12:21.530460+00:00",
+    "updatedAt": "2026-11-30T12:05:47.364454+00:00",
+    "vatExcludedBiddingAllowed": false,
+    "reservationPriceReached": true,
+    "bids": [
+      {
+        "id": 18844303,
+        "auctionId": 311805,
+        "bidderAlias": "5",
+        "amount": 204000,
+        "type": "NORMAL",
+        "maxBidId": 11010700,
+        "triggeredBy": 11010700,
+        "createdAt": "2026-11-30T12:02:17.360794+00:00",
+        "updatedAt": "2026-11-30T12:02:17.360796+00:00"
+      },
+      {
+        "id": 18844302,
+        "auctionId": 311805,
+        "bidderAlias": "7",
+        "amount": 203500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11010682,
+        "triggeredBy": 11010700,
+        "createdAt": "2026-11-30T12:02:17.360786+00:00",
+        "updatedAt": "2026-11-30T12:02:17.360791+00:00"
+      },
+      {
+        "id": 18844272,
+        "auctionId": 311805,
+        "bidderAlias": "7",
+        "amount": 203000,
+        "type": "NORMAL",
+        "maxBidId": 11010682,
+        "triggeredBy": 11010682,
+        "createdAt": "2026-11-30T11:59:50.092692+00:00",
+        "updatedAt": "2026-11-30T11:59:50.092700+00:00"
+      },
+      {
+        "id": 18844269,
+        "auctionId": 311805,
+        "bidderAlias": "5",
+        "amount": 202500,
+        "type": "NORMAL",
+        "maxBidId": 11010680,
+        "triggeredBy": 11010680,
+        "createdAt": "2026-11-30T11:59:39.729849+00:00",
+        "updatedAt": "2026-11-30T11:59:39.729851+00:00"
+      },
+      {
+        "id": 18844268,
+        "auctionId": 311805,
+        "bidderAlias": "7",
+        "amount": 202000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11010662,
+        "triggeredBy": 11010680,
+        "createdAt": "2026-11-30T11:59:39.729840+00:00",
+        "updatedAt": "2026-11-30T11:59:39.729846+00:00"
+      },
+      {
+        "id": 18844235,
+        "auctionId": 311805,
+        "bidderAlias": "7",
+        "amount": 201000,
+        "type": "NORMAL",
+        "maxBidId": 11010662,
+        "triggeredBy": 11010662,
+        "createdAt": "2026-11-30T11:57:45.020262+00:00",
+        "updatedAt": "2026-11-30T11:57:45.020264+00:00"
+      },
+      {
+        "id": 18844234,
+        "auctionId": 311805,
+        "bidderAlias": "4",
+        "amount": 200500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11010646,
+        "triggeredBy": 11010662,
+        "createdAt": "2026-11-30T11:57:45.020254+00:00",
+        "updatedAt": "2026-11-30T11:57:45.020260+00:00"
+      },
+      {
+        "id": 18844233,
+        "auctionId": 311805,
+        "bidderAlias": "4",
+        "amount": 200000,
+        "type": "AUTO",
+        "maxBidId": 11010646,
+        "triggeredBy": 11010661,
+        "createdAt": "2026-11-30T11:57:36.651676+00:00",
+        "updatedAt": "2026-11-30T11:57:36.651678+00:00"
+      },
+      {
+        "id": 18844232,
+        "auctionId": 311805,
+        "bidderAlias": "7",
+        "amount": 199500,
+        "type": "NORMAL",
+        "maxBidId": 11010661,
+        "triggeredBy": 11010661,
+        "createdAt": "2026-11-30T11:57:36.651666+00:00",
+        "updatedAt": "2026-11-30T11:57:36.651673+00:00"
+      },
+      {
+        "id": 18844209,
+        "auctionId": 311805,
+        "bidderAlias": "4",
+        "amount": 198000,
+        "type": "NORMAL",
+        "maxBidId": 11010646,
+        "triggeredBy": 11010646,
+        "createdAt": "2026-11-30T11:54:28.375349+00:00",
+        "updatedAt": "2026-11-30T11:54:28.375360+00:00"
+      },
+      {
+        "id": 18844203,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 197500,
+        "type": "NORMAL",
+        "maxBidId": 11010642,
+        "triggeredBy": 11010642,
+        "createdAt": "2026-11-30T11:54:07.646544+00:00",
+        "updatedAt": "2026-11-30T11:54:07.646546+00:00"
+      },
+      {
+        "id": 18844202,
+        "auctionId": 311805,
+        "bidderAlias": "4",
+        "amount": 197000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11010636,
+        "triggeredBy": 11010642,
+        "createdAt": "2026-11-30T11:54:07.646535+00:00",
+        "updatedAt": "2026-11-30T11:54:07.646542+00:00"
+      },
+      {
+        "id": 18844195,
+        "auctionId": 311805,
+        "bidderAlias": "4",
+        "amount": 196500,
+        "type": "NORMAL",
+        "maxBidId": 11010636,
+        "triggeredBy": 11010636,
+        "createdAt": "2026-11-30T11:53:11.300484+00:00",
+        "updatedAt": "2026-11-30T11:53:11.300490+00:00"
+      },
+      {
+        "id": 18844184,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 196000,
+        "type": "NORMAL",
+        "maxBidId": 11010629,
+        "triggeredBy": 11010629,
+        "createdAt": "2026-11-30T11:51:18.152130+00:00",
+        "updatedAt": "2026-11-30T11:51:18.152139+00:00"
+      },
+      {
+        "id": 18844179,
+        "auctionId": 311805,
+        "bidderAlias": "4",
+        "amount": 195500,
+        "type": "AUTO",
+        "maxBidId": 11010617,
+        "triggeredBy": 11010626,
+        "createdAt": "2026-11-30T11:51:08.394299+00:00",
+        "updatedAt": "2026-11-30T11:51:08.394301+00:00"
+      },
+      {
+        "id": 18844178,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 195000,
+        "type": "NORMAL",
+        "maxBidId": 11010626,
+        "triggeredBy": 11010626,
+        "createdAt": "2026-11-30T11:51:08.394282+00:00",
+        "updatedAt": "2026-11-30T11:51:08.394296+00:00"
+      },
+      {
+        "id": 18844174,
+        "auctionId": 311805,
+        "bidderAlias": "4",
+        "amount": 194500,
+        "type": "AUTO",
+        "maxBidId": 11010617,
+        "triggeredBy": 11010623,
+        "createdAt": "2026-11-30T11:50:53.988371+00:00",
+        "updatedAt": "2026-11-30T11:50:53.988375+00:00"
+      },
+      {
+        "id": 18844173,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 194000,
+        "type": "NORMAL",
+        "maxBidId": 11010623,
+        "triggeredBy": 11010623,
+        "createdAt": "2026-11-30T11:50:53.988358+00:00",
+        "updatedAt": "2026-11-30T11:50:53.988367+00:00"
+      },
+      {
+        "id": 18844166,
+        "auctionId": 311805,
+        "bidderAlias": "4",
+        "amount": 193500,
+        "type": "NORMAL",
+        "maxBidId": 11010617,
+        "triggeredBy": 11010617,
+        "createdAt": "2026-11-30T11:49:58.770647+00:00",
+        "updatedAt": "2026-11-30T11:49:58.770649+00:00"
+      },
+      {
+        "id": 18844165,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 193000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11010597,
+        "triggeredBy": 11010617,
+        "createdAt": "2026-11-30T11:49:58.770638+00:00",
+        "updatedAt": "2026-11-30T11:49:58.770644+00:00"
+      },
+      {
+        "id": 18844164,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 192500,
+        "type": "AUTO",
+        "maxBidId": 11010597,
+        "triggeredBy": 11010616,
+        "createdAt": "2026-11-30T11:49:52.633689+00:00",
+        "updatedAt": "2026-11-30T11:49:52.633691+00:00"
+      },
+      {
+        "id": 18844163,
+        "auctionId": 311805,
+        "bidderAlias": "4",
+        "amount": 192000,
+        "type": "NORMAL",
+        "maxBidId": 11010616,
+        "triggeredBy": 11010616,
+        "createdAt": "2026-11-30T11:49:52.633679+00:00",
+        "updatedAt": "2026-11-30T11:49:52.633686+00:00"
+      },
+      {
+        "id": 18844129,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 191500,
+        "type": "NORMAL",
+        "maxBidId": 11010597,
+        "triggeredBy": 11010597,
+        "createdAt": "2026-11-30T11:47:40.854919+00:00",
+        "updatedAt": "2026-11-30T11:47:40.854921+00:00"
+      },
+      {
+        "id": 18844128,
+        "auctionId": 311805,
+        "bidderAlias": "6",
+        "amount": 191000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11010590,
+        "triggeredBy": 11010597,
+        "createdAt": "2026-11-30T11:47:40.854910+00:00",
+        "updatedAt": "2026-11-30T11:47:40.854916+00:00"
+      },
+      {
+        "id": 18844117,
+        "auctionId": 311805,
+        "bidderAlias": "6",
+        "amount": 190500,
+        "type": "NORMAL",
+        "maxBidId": 11010590,
+        "triggeredBy": 11010590,
+        "createdAt": "2026-11-30T11:46:09.098841+00:00",
+        "updatedAt": "2026-11-30T11:46:09.098843+00:00"
+      },
+      {
+        "id": 18844116,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 190000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11010588,
+        "triggeredBy": 11010590,
+        "createdAt": "2026-11-30T11:46:09.098833+00:00",
+        "updatedAt": "2026-11-30T11:46:09.098838+00:00"
+      },
+      {
+        "id": 18844113,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 189500,
+        "type": "NORMAL",
+        "maxBidId": 11010588,
+        "triggeredBy": 11010588,
+        "createdAt": "2026-11-30T11:45:34.962168+00:00",
+        "updatedAt": "2026-11-30T11:45:34.962174+00:00"
+      },
+      {
+        "id": 18844110,
+        "auctionId": 311805,
+        "bidderAlias": "6",
+        "amount": 189000,
+        "type": "NORMAL",
+        "maxBidId": 11010586,
+        "triggeredBy": 11010586,
+        "createdAt": "2026-11-30T11:45:18.307889+00:00",
+        "updatedAt": "2026-11-30T11:45:18.307897+00:00"
+      },
+      {
+        "id": 18844109,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 188500,
+        "type": "NORMAL",
+        "maxBidId": 11010585,
+        "triggeredBy": 11010585,
+        "createdAt": "2026-11-30T11:45:16.542538+00:00",
+        "updatedAt": "2026-11-30T11:45:16.542541+00:00"
+      },
+      {
+        "id": 18844108,
+        "auctionId": 311805,
+        "bidderAlias": "5",
+        "amount": 188000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11010581,
+        "triggeredBy": 11010585,
+        "createdAt": "2026-11-30T11:45:16.542526+00:00",
+        "updatedAt": "2026-11-30T11:45:16.542535+00:00"
+      },
+      {
+        "id": 18844102,
+        "auctionId": 311805,
+        "bidderAlias": "5",
+        "amount": 186000,
+        "type": "NORMAL",
+        "maxBidId": 11010581,
+        "triggeredBy": 11010581,
+        "createdAt": "2026-11-30T11:44:24.136773+00:00",
+        "updatedAt": "2026-11-30T11:44:24.136780+00:00"
+      },
+      {
+        "id": 18844098,
+        "auctionId": 311805,
+        "bidderAlias": "4",
+        "amount": 185500,
+        "type": "AUTO",
+        "maxBidId": 11010525,
+        "triggeredBy": 11010578,
+        "createdAt": "2026-11-30T11:43:38.909051+00:00",
+        "updatedAt": "2026-11-30T11:43:38.909053+00:00"
+      },
+      {
+        "id": 18844097,
+        "auctionId": 311805,
+        "bidderAlias": "5",
+        "amount": 185000,
+        "type": "NORMAL",
+        "maxBidId": 11010578,
+        "triggeredBy": 11010578,
+        "createdAt": "2026-11-30T11:43:38.909043+00:00",
+        "updatedAt": "2026-11-30T11:43:38.909049+00:00"
+      },
+      {
+        "id": 18844094,
+        "auctionId": 311805,
+        "bidderAlias": "4",
+        "amount": 182000,
+        "type": "AUTO",
+        "maxBidId": 11010525,
+        "triggeredBy": 11010576,
+        "createdAt": "2026-11-30T11:43:26.902268+00:00",
+        "updatedAt": "2026-11-30T11:43:26.902270+00:00"
+      },
+      {
+        "id": 18844093,
+        "auctionId": 311805,
+        "bidderAlias": "5",
+        "amount": 181500,
+        "type": "NORMAL",
+        "maxBidId": 11010576,
+        "triggeredBy": 11010576,
+        "createdAt": "2026-11-30T11:43:26.902258+00:00",
+        "updatedAt": "2026-11-30T11:43:26.902264+00:00"
+      },
+      {
+        "id": 18844011,
+        "auctionId": 311805,
+        "bidderAlias": "4",
+        "amount": 181000,
+        "type": "NORMAL",
+        "maxBidId": 11010525,
+        "triggeredBy": 11010525,
+        "createdAt": "2026-11-30T11:33:08.801108+00:00",
+        "updatedAt": "2026-11-30T11:33:08.801110+00:00"
+      },
+      {
+        "id": 18844010,
+        "auctionId": 311805,
+        "bidderAlias": "3",
+        "amount": 180500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11010298,
+        "triggeredBy": 11010525,
+        "createdAt": "2026-11-30T11:33:08.801096+00:00",
+        "updatedAt": "2026-11-30T11:33:08.801103+00:00"
+      },
+      {
+        "id": 18843689,
+        "auctionId": 311805,
+        "bidderAlias": "3",
+        "amount": 172500,
+        "type": "AUTO",
+        "maxBidId": 11010298,
+        "triggeredBy": 11010349,
+        "createdAt": "2026-11-30T11:10:30.894723+00:00",
+        "updatedAt": "2026-11-30T11:10:30.894725+00:00"
+      },
+      {
+        "id": 18843688,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 172000,
+        "type": "NORMAL",
+        "maxBidId": 11010349,
+        "triggeredBy": 11010349,
+        "createdAt": "2026-11-30T11:10:30.894714+00:00",
+        "updatedAt": "2026-11-30T11:10:30.894720+00:00"
+      },
+      {
+        "id": 18843684,
+        "auctionId": 311805,
+        "bidderAlias": "3",
+        "amount": 171500,
+        "type": "AUTO",
+        "maxBidId": 11010298,
+        "triggeredBy": 11010346,
+        "createdAt": "2026-11-30T11:10:23.004282+00:00",
+        "updatedAt": "2026-11-30T11:10:23.004286+00:00"
+      },
+      {
+        "id": 18843683,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 171000,
+        "type": "NORMAL",
+        "maxBidId": 11010346,
+        "triggeredBy": 11010346,
+        "createdAt": "2026-11-30T11:10:23.004270+00:00",
+        "updatedAt": "2026-11-30T11:10:23.004278+00:00"
+      },
+      {
+        "id": 18843643,
+        "auctionId": 311805,
+        "bidderAlias": "3",
+        "amount": 170500,
+        "type": "AUTO",
+        "maxBidId": 11010298,
+        "triggeredBy": 11010325,
+        "createdAt": "2026-11-30T11:08:57.088225+00:00",
+        "updatedAt": "2026-11-30T11:08:57.088229+00:00"
+      },
+      {
+        "id": 18843642,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 170000,
+        "type": "NORMAL",
+        "maxBidId": 11010325,
+        "triggeredBy": 11010325,
+        "createdAt": "2026-11-30T11:08:57.088212+00:00",
+        "updatedAt": "2026-11-30T11:08:57.088221+00:00"
+      },
+      {
+        "id": 18843637,
+        "auctionId": 311805,
+        "bidderAlias": "3",
+        "amount": 168500,
+        "type": "AUTO",
+        "maxBidId": 11010298,
+        "triggeredBy": 11010322,
+        "createdAt": "2026-11-30T11:08:51.023149+00:00",
+        "updatedAt": "2026-11-30T11:08:51.023152+00:00"
+      },
+      {
+        "id": 18843636,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 168000,
+        "type": "NORMAL",
+        "maxBidId": 11010322,
+        "triggeredBy": 11010322,
+        "createdAt": "2026-11-30T11:08:51.023134+00:00",
+        "updatedAt": "2026-11-30T11:08:51.023144+00:00"
+      },
+      {
+        "id": 18843633,
+        "auctionId": 311805,
+        "bidderAlias": "3",
+        "amount": 166500,
+        "type": "AUTO",
+        "maxBidId": 11010298,
+        "triggeredBy": 11010320,
+        "createdAt": "2026-11-30T11:08:44.605797+00:00",
+        "updatedAt": "2026-11-30T11:08:44.605801+00:00"
+      },
+      {
+        "id": 18843632,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 166000,
+        "type": "NORMAL",
+        "maxBidId": 11010320,
+        "triggeredBy": 11010320,
+        "createdAt": "2026-11-30T11:08:44.605780+00:00",
+        "updatedAt": "2026-11-30T11:08:44.605791+00:00"
+      },
+      {
+        "id": 18843624,
+        "auctionId": 311805,
+        "bidderAlias": "3",
+        "amount": 165500,
+        "type": "AUTO",
+        "maxBidId": 11010298,
+        "triggeredBy": 11010315,
+        "createdAt": "2026-11-30T11:08:12.578965+00:00",
+        "updatedAt": "2026-11-30T11:08:12.578967+00:00"
+      },
+      {
+        "id": 18843623,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 165000,
+        "type": "NORMAL",
+        "maxBidId": 11010315,
+        "triggeredBy": 11010315,
+        "createdAt": "2026-11-30T11:08:12.578956+00:00",
+        "updatedAt": "2026-11-30T11:08:12.578962+00:00"
+      },
+      {
+        "id": 18843620,
+        "auctionId": 311805,
+        "bidderAlias": "3",
+        "amount": 162500,
+        "type": "AUTO",
+        "maxBidId": 11010298,
+        "triggeredBy": 11010313,
+        "createdAt": "2026-11-30T11:08:01.202142+00:00",
+        "updatedAt": "2026-11-30T11:08:01.202145+00:00"
+      },
+      {
+        "id": 18843619,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 162000,
+        "type": "NORMAL",
+        "maxBidId": 11010313,
+        "triggeredBy": 11010313,
+        "createdAt": "2026-11-30T11:08:01.202128+00:00",
+        "updatedAt": "2026-11-30T11:08:01.202138+00:00"
+      },
+      {
+        "id": 18843613,
+        "auctionId": 311805,
+        "bidderAlias": "3",
+        "amount": 160500,
+        "type": "AUTO",
+        "maxBidId": 11010298,
+        "triggeredBy": 11010309,
+        "createdAt": "2026-11-30T11:07:54.004182+00:00",
+        "updatedAt": "2026-11-30T11:07:54.004184+00:00"
+      },
+      {
+        "id": 18843612,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 160000,
+        "type": "NORMAL",
+        "maxBidId": 11010309,
+        "triggeredBy": 11010309,
+        "createdAt": "2026-11-30T11:07:54.004172+00:00",
+        "updatedAt": "2026-11-30T11:07:54.004179+00:00"
+      },
+      {
+        "id": 18843611,
+        "auctionId": 311805,
+        "bidderAlias": "3",
+        "amount": 155500,
+        "type": "AUTO",
+        "maxBidId": 11010298,
+        "triggeredBy": 11010308,
+        "createdAt": "2026-11-30T11:07:44.455154+00:00",
+        "updatedAt": "2026-11-30T11:07:44.455156+00:00"
+      },
+      {
+        "id": 18843610,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 155000,
+        "type": "NORMAL",
+        "maxBidId": 11010308,
+        "triggeredBy": 11010308,
+        "createdAt": "2026-11-30T11:07:44.455145+00:00",
+        "updatedAt": "2026-11-30T11:07:44.455151+00:00"
+      },
+      {
+        "id": 18843607,
+        "auctionId": 311805,
+        "bidderAlias": "3",
+        "amount": 152500,
+        "type": "AUTO",
+        "maxBidId": 11010298,
+        "triggeredBy": 11010306,
+        "createdAt": "2026-11-30T11:07:36.328018+00:00",
+        "updatedAt": "2026-11-30T11:07:36.328020+00:00"
+      },
+      {
+        "id": 18843606,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 152000,
+        "type": "NORMAL",
+        "maxBidId": 11010306,
+        "triggeredBy": 11010306,
+        "createdAt": "2026-11-30T11:07:36.328009+00:00",
+        "updatedAt": "2026-11-30T11:07:36.328015+00:00"
+      },
+      {
+        "id": 18843593,
+        "auctionId": 311805,
+        "bidderAlias": "3",
+        "amount": 151000,
+        "type": "NORMAL",
+        "maxBidId": 11010298,
+        "triggeredBy": 11010298,
+        "createdAt": "2026-11-30T11:06:38.702659+00:00",
+        "updatedAt": "2026-11-30T11:06:38.702665+00:00"
+      },
+      {
+        "id": 18843456,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 150500,
+        "type": "NORMAL",
+        "maxBidId": 11010224,
+        "triggeredBy": 11010224,
+        "createdAt": "2026-11-30T10:58:27.699751+00:00",
+        "updatedAt": "2026-11-30T10:58:27.699753+00:00"
+      },
+      {
+        "id": 18843455,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 150000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11010017,
+        "triggeredBy": 11010224,
+        "createdAt": "2026-11-30T10:58:27.699741+00:00",
+        "updatedAt": "2026-11-30T10:58:27.699747+00:00"
+      },
+      {
+        "id": 18843444,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 147500,
+        "type": "AUTO",
+        "maxBidId": 11010017,
+        "triggeredBy": 11010218,
+        "createdAt": "2026-11-30T10:58:06.365098+00:00",
+        "updatedAt": "2026-11-30T10:58:06.365124+00:00"
+      },
+      {
+        "id": 18843443,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 147000,
+        "type": "NORMAL",
+        "maxBidId": 11010218,
+        "triggeredBy": 11010218,
+        "createdAt": "2026-11-30T10:58:06.365089+00:00",
+        "updatedAt": "2026-11-30T10:58:06.365096+00:00"
+      },
+      {
+        "id": 18843438,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 145500,
+        "type": "AUTO",
+        "maxBidId": 11010017,
+        "triggeredBy": 11010215,
+        "createdAt": "2026-11-30T10:57:57.460465+00:00",
+        "updatedAt": "2026-11-30T10:57:57.460469+00:00"
+      },
+      {
+        "id": 18843437,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 145000,
+        "type": "NORMAL",
+        "maxBidId": 11010215,
+        "triggeredBy": 11010215,
+        "createdAt": "2026-11-30T10:57:57.460452+00:00",
+        "updatedAt": "2026-11-30T10:57:57.460460+00:00"
+      },
+      {
+        "id": 18843430,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 144500,
+        "type": "AUTO",
+        "maxBidId": 11010017,
+        "triggeredBy": 11010211,
+        "createdAt": "2026-11-30T10:57:51.250009+00:00",
+        "updatedAt": "2026-11-30T10:57:51.250012+00:00"
+      },
+      {
+        "id": 18843429,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 144000,
+        "type": "NORMAL",
+        "maxBidId": 11010211,
+        "triggeredBy": 11010211,
+        "createdAt": "2026-11-30T10:57:51.249998+00:00",
+        "updatedAt": "2026-11-30T10:57:51.250006+00:00"
+      },
+      {
+        "id": 18843428,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 142500,
+        "type": "AUTO",
+        "maxBidId": 11010017,
+        "triggeredBy": 11010210,
+        "createdAt": "2026-11-30T10:57:43.499791+00:00",
+        "updatedAt": "2026-11-30T10:57:43.499793+00:00"
+      },
+      {
+        "id": 18843427,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 142000,
+        "type": "NORMAL",
+        "maxBidId": 11010210,
+        "triggeredBy": 11010210,
+        "createdAt": "2026-11-30T10:57:43.499782+00:00",
+        "updatedAt": "2026-11-30T10:57:43.499788+00:00"
+      },
+      {
+        "id": 18843425,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 140500,
+        "type": "AUTO",
+        "maxBidId": 11010017,
+        "triggeredBy": 11010208,
+        "createdAt": "2026-11-30T10:57:34.944953+00:00",
+        "updatedAt": "2026-11-30T10:57:34.944955+00:00"
+      },
+      {
+        "id": 18843424,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 140000,
+        "type": "NORMAL",
+        "maxBidId": 11010208,
+        "triggeredBy": 11010208,
+        "createdAt": "2026-11-30T10:57:34.944943+00:00",
+        "updatedAt": "2026-11-30T10:57:34.944950+00:00"
+      },
+      {
+        "id": 18843421,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 138500,
+        "type": "AUTO",
+        "maxBidId": 11010017,
+        "triggeredBy": 11010206,
+        "createdAt": "2026-11-30T10:57:28.719679+00:00",
+        "updatedAt": "2026-11-30T10:57:28.719681+00:00"
+      },
+      {
+        "id": 18843420,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 138000,
+        "type": "NORMAL",
+        "maxBidId": 11010206,
+        "triggeredBy": 11010206,
+        "createdAt": "2026-11-30T10:57:28.719670+00:00",
+        "updatedAt": "2026-11-30T10:57:28.719676+00:00"
+      },
+      {
+        "id": 18843415,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 135500,
+        "type": "AUTO",
+        "maxBidId": 11010017,
+        "triggeredBy": 11010203,
+        "createdAt": "2026-11-30T10:57:14.225924+00:00",
+        "updatedAt": "2026-11-30T10:57:14.225927+00:00"
+      },
+      {
+        "id": 18843414,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 135000,
+        "type": "NORMAL",
+        "maxBidId": 11010203,
+        "triggeredBy": 11010203,
+        "createdAt": "2026-11-30T10:57:14.225914+00:00",
+        "updatedAt": "2026-11-30T10:57:14.225921+00:00"
+      },
+      {
+        "id": 18843412,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 133500,
+        "type": "AUTO",
+        "maxBidId": 11010017,
+        "triggeredBy": 11010201,
+        "createdAt": "2026-11-30T10:57:06.298457+00:00",
+        "updatedAt": "2026-11-30T10:57:06.298462+00:00"
+      },
+      {
+        "id": 18843411,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 133000,
+        "type": "NORMAL",
+        "maxBidId": 11010201,
+        "triggeredBy": 11010201,
+        "createdAt": "2026-11-30T10:57:06.298436+00:00",
+        "updatedAt": "2026-11-30T10:57:06.298450+00:00"
+      },
+      {
+        "id": 18843410,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 130500,
+        "type": "AUTO",
+        "maxBidId": 11010017,
+        "triggeredBy": 11010200,
+        "createdAt": "2026-11-30T10:56:55.568357+00:00",
+        "updatedAt": "2026-11-30T10:56:55.568360+00:00"
+      },
+      {
+        "id": 18843409,
+        "auctionId": 311805,
+        "bidderAlias": "2",
+        "amount": 130000,
+        "type": "NORMAL",
+        "maxBidId": 11010200,
+        "triggeredBy": 11010200,
+        "createdAt": "2026-11-30T10:56:55.568337+00:00",
+        "updatedAt": "2026-11-30T10:56:55.568353+00:00"
+      },
+      {
+        "id": 18843073,
+        "auctionId": 311805,
+        "bidderAlias": "1",
+        "amount": 129000,
+        "type": "NORMAL",
+        "maxBidId": 11010017,
+        "triggeredBy": 11010017,
+        "createdAt": "2026-11-30T10:34:58.504074+00:00",
+        "updatedAt": "2026-11-30T10:34:58.504080+00:00"
+      }
+    ],
+    "myBidderAlias": null,
+    "myMaxBid": null,
+    "highestBid": {
+      "id": 18844303,
+      "auctionId": 311805,
+      "bidderAlias": null,
+      "amount": 204000,
+      "type": "NORMAL",
+      "maxBidId": 11010700,
+      "triggeredBy": 11010700,
+      "createdAt": "2026-11-30T12:02:17.360794+00:00",
+      "updatedAt": "2026-11-30T12:02:17.360796+00:00",
+      "eurAmount": 18210
+    },
+    "buyNowAvailable": false,
+    "releasing": null,
+    "isHighestBidLowerThanResidualLoanValue": false
+  },
+  "checkoutOrder": null,
+  "previewImage": "https://kvdbil-images.imgix.net/7293588/7c0f5939.jpg",
+  "_list_meta": {
+    "id": "311805",
+    "slug": "volvo-v60-b4-cross-country-awd-mildhybrid-diesel-197hk",
+    "auctionType": "BIDDING",
+    "closedAt": "2026-11-30T12:05:47.362654+00:00",
+    "updatedAt": "2026-11-30T12:05:47.605990+00:00"
+  },
+  "_scraped_at": "2026-11-30T12:31:33.534490+00:00",
+  "_url": "https://www.kvd.se/auktioner/volvo-v60-b4-cross-country-awd-mildhybrid-diesel-197hk-311805"
+}
