@@ -1,0 +1,5706 @@
+{
+  "id": "312579",
+  "auctionType": "BIDDING",
+  "biddingFee": "5775.00",
+  "biddingFeeCorporate": "7438.00",
+  "mediationFee": 0,
+  "mediationFeeCorporate": 0,
+  "buyNow": false,
+  "closedAt": "2026-12-01T12:13:54.670318+00:00",
+  "publishedAt": "2026-11-26T12:10:46.862482+00:00",
+  "countdownDuration": 210,
+  "countdownStartAt": "2026-12-01T11:56:30+00:00",
+  "createdAt": "2026-11-24T13:53:21.760684+00:00",
+  "readyForAuctionAt": "2026-11-29",
+  "currency": "SEK",
+  "maxBidRaise": 100000,
+  "minBidRaise": 500,
+  "startBid": 112000,
+  "openedAt": "2026-11-26T15:57:11.267812+00:00",
+  "processObjectId": "7294299",
+  "readyForCheckout": true,
+  "soldFor": 175500,
+  "sellMethod": "BIDDING",
+  "slug": "vw-passat-alltrack-2-0-tdi-4motion-190hk",
+  "auctionUrl": "https://www.kvd.se/auktioner/vw-passat-alltrack-2-0-tdi-4motion-190hk-312579",
+  "state": "WINNER_CHECKOUT_PENDING",
+  "targetedAuctionGroupId": null,
+  "updatedAt": "2026-12-01T12:13:54.742703+00:00",
+  "releasing": null,
+  "loan": {
+    "loanCost": 1495,
+    "loanCostBuyNow": null
+  },
+  "buyNowAmount": null,
+  "buyNowAvailable": false,
+  "buyNowUntil": null,
+  "eligibleForAdditionalServices": true,
+  "comingSoon": false,
+  "preliminaryPrice": 225000,
+  "maxAllowedBid": 337500,
+  "isReserved": false,
+  "isSoldByBuyNow": false,
+  "favouriteCount": 29,
+  "eurBuyNowAmount": null,
+  "winningBid": {
+    "id": 18852210,
+    "type": "NORMAL",
+    "amount": 175500,
+    "auctionId": 312579,
+    "createdAt": "2026-12-01T12:10:24.667689+00:00",
+    "maxBidId": 11015188,
+    "updatedAt": "2026-12-01T12:10:24.667692+00:00",
+    "bidderAlias": null,
+    "triggeredBy": 11015188,
+    "evaluationType": "AUTOMATIC"
+  },
+  "processObject": {
+    "displayCar360Spin": true,
+    "isReleasable": false,
+    "testDriveAllowed": true,
+    "baseObject": {
+      "authorityRegisterInformation": {
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "6",
+              "odometerReading": 109801,
+              "dateOfInspection": "2025-11-07"
+            },
+            {
+              "inspectionType": "5",
+              "odometerReading": 109676,
+              "dateOfInspection": "2025-10-31"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 109801,
+          "inspectionPeriod": "2025-11-07 - 2026-12-31",
+          "dateOfInspection": "2025-11-07",
+          "inspectionValidToDate": "2026-12-31",
+          "inspectionExemptionGroup": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "SDD57C",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        },
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": 133,
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Diesel",
+              "hcThcNox": "",
+              "consumption": 5.1,
+              "noiseLevel": 69,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "5,1",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": 5.8,
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": 4.6,
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": "EURO 6",
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": "6"
+        },
+        "vehicleInformation": {
+          "vin": "WVWZZZ3CZLE016220",
+          "body": "AC",
+          "type": "CAR",
+          "year": "2019",
+          "model": "PASSAT",
+          "rawType": "PB",
+          "modelYear": null,
+          "categoryEu": "e1*2001/116*0307*58",
+          "groupNumber": "VW 825081",
+          "modelNumber": "VW 000000",
+          "chassisNumber": "WVWZZZ3CZLE016220",
+          "exteriorColor": "Red",
+          "fabricAndMake": "VOLKSWAGEN, VW",
+          "baseObjectType": "CAR",
+          "manufactureCode": null,
+          "manufactureMonth": "201908",
+          "registrationDate": "2019-08-21",
+          "initialTrafficDate": "2019-09-12",
+          "registrationPlateReused": null
+        },
+        "generalTechSpecification": {
+          "eeg": "e1*2001/116*0307*58",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 140,
+              "enginePowerHp": 190,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 1853,
+          "height": 1503,
+          "length": 4780,
+          "gearbox": "Automatic",
+          "variant": "ACDFHAX1",
+          "version": "AD7AD7GC005CH4BFVR21CB",
+          "taxWeight": 1790,
+          "curbWeight": 1796,
+          "maxPayload": 524,
+          "totalWeight": 2320,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "1968",
+          "numPassengers": "4",
+          "numberOfSeats": 5,
+          "fourWheelDrive": true,
+          "maxPullWeightB": 1180,
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": 2200,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2788,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 223,
+          "numAxleShafts": "",
+          "passengerAirBag": false,
+          "tyreDimensionRear": "245/45 R18 96W",
+          "tyreDimensionFront": "245/45 R18 96W",
+          "dualSteeringControl": null
+        },
+        "vehicleStatus": {
+          "tax": 2892
+        }
+      },
+      "baseObjectType": "CAR",
+      "odometerReading": 109801,
+      "brand": "Volkswagen",
+      "gearbox": "Automatic",
+      "registrationPlate": "SDD57C",
+      "registrationCountry": "se",
+      "createdAt": "2026-11-02T14:53:34.175703+00:00",
+      "modelId": null,
+      "modelName": "Passat Alltrack 2.0 TDI 4MOTION (190hk)",
+      "year": "2020",
+      "fabricAndMake": "VOLKSWAGEN, VW",
+      "earliestAvailableAt": null,
+      "odometerUnit": "km",
+      "exteriorColor": "Red",
+      "body": "Wagon",
+      "salesFlow": "CORPORATE_CARS_SMALL",
+      "id": "527097",
+      "familyName": "Passat",
+      "fuels": [
+        {
+          "fuelCode": "Diesel",
+          "powerUnit": "EG",
+          "enginePower": 140,
+          "enginePowerHp": 190,
+          "fuelTankVolume": ""
+        }
+      ],
+      "state": "CREATED",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": "Volkswagen",
+          "body": "Wagon",
+          "modelName": "Passat Alltrack 2.0 TDI 4MOTION (190hk)",
+          "familyName": "Passat"
+        },
+        "year": "2020"
+      }
+    },
+    "offsiteSalesContact": null,
+    "vehicleType": "CAR",
+    "presentationApproved": false,
+    "sellMethod": "BIDDING",
+    "objectType": "CAR",
+    "initialBuyNowAmount": null,
+    "createdAt": "2026-11-02 14:53:46.432506+00:00",
+    "proactiveBrokering": null,
+    "baseObjectId": "527097",
+    "car360Spin": null,
+    "certified": false,
+    "leaseReturnProperties": {},
+    "statisticalValuation": null,
+    "buyNowAmount": null,
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": true,
+      "insurance": true,
+      "finance": true,
+      "warranty": true,
+      "extraTires": false
+    },
+    "conditionClassification": "TESTED",
+    "reducedPrice": false,
+    "isFixedPrice": false,
+    "id": "7294299",
+    "state": "AUCTION_RESOLUTION",
+    "properties": {
+      "towbar": false,
+      "totalWeight": 2320,
+      "importedForPersonalUse": false,
+      "brand": "Volkswagen",
+      "inspectionPeriod": "2026-11-19 - 2028-01-31",
+      "remarksLocalized": {
+        "TIRES": null,
+        "BRAKES": "Vibrerar vid inbromsning. Bromsskivor fram är slitna, behöver bytas inom 6 månader",
+        "EXTERIOR": "Stenskott i vindruta. Flertal lackskador. 12v uttag bagage skadat",
+        "INTERIOR": "Invändigt flertal repor, fläckar och märken. Klädsel skadad bak. Ratten är sliten. Klädsel skadad fram vänster",
+        "ENGINE_AND_GEARBOX": null,
+        "TECHNOLOGY_AND_EQUIPMENT": "Ratt står snett, hjulinställning rekommenderas. Gnekande missljud framvagn"
+      },
+      "numberOfKeys": 2,
+      "heavyEquipment": false,
+      "exteriorColor": "Red",
+      "body": "Wagon",
+      "mediation": true,
+      "fuels": [
+        {
+          "enginePower": 190,
+          "consumption": 5.1,
+          "fuelCode": "Diesel",
+          "co2": 133
+        }
+      ],
+      "equipment": [
+        "4WD",
+        "Adaptiv farthållare",
+        "Antisladdsystem",
+        "Assistanssystem",
+        "Auto hold",
+        "Autobroms",
+        "Backkamera",
+        "Bluetooth",
+        "Eldriven baklucka",
+        "Elhiss bak",
+        "Elhiss fram",
+        "Elinfällbara speglar",
+        "Elspeglar",
+        "Filbytesvarnare",
+        "Fjärrlås",
+        "GPS",
+        "Infällbar dragkrok",
+        "Isofix bak",
+        "Klimatanläggning",
+        "LED-strålkastare",
+        "Nyckellöst startsystem",
+        "Parkeringssensorer bak",
+        "Parkeringssensorer fram",
+        "Parkeringsvärmare med fjärrstyrning",
+        "Radio",
+        "Rattvärme",
+        "Regnsensor",
+        "Start/Stop-funktion",
+        "Stolsvärme fram",
+        "Urkopplingsbar passagerarairbag",
+        "USB-ingång"
+      ],
+      "height": 1503,
+      "length": 4780,
+      "registrationPlateCountry": "se",
+      "finishType": "Solid",
+      "textile": "Helläder",
+      "title": "VW Passat Alltrack 2.0 TDI 4MOTION (190hk)",
+      "maxTrailerWeight": 2200,
+      "maxPullWeightB": 1180,
+      "odometerUnit": "km",
+      "residualLoanValue": 0,
+      "inspectionValidToDate": "2028-01-31",
+      "deductibleVat": false,
+      "familyName": "Passat",
+      "initialTrafficDate": "2019-09-12",
+      "mustExport": false,
+      "gearbox": "Automatic",
+      "ecoFriendly": false,
+      "exportable": true,
+      "curbWeight": 1796,
+      "drivingBan": false,
+      "maxPayload": 524,
+      "manufactureMonth": "201908",
+      "modelYear": 2020,
+      "width": 1853,
+      "saleLimitedToCorporate": false,
+      "remarks": {
+        "TIRES": [],
+        "INTERIOR": [
+          {
+            "key": "Invändigt flertal repor, fläckar och märken",
+            "id": "0",
+            "category": "INTERIOR"
+          },
+          {
+            "key": "Klädsel skadad bak",
+            "id": "1",
+            "category": "INTERIOR"
+          },
+          {
+            "key": "Ratten är sliten",
+            "id": "2",
+            "category": "INTERIOR"
+          },
+          {
+            "key": "Klädsel skadad fram vänster",
+            "id": "3",
+            "category": "INTERIOR"
+          }
+        ],
+        "ENGINE_AND_GEARBOX": [],
+        "BRAKES": [
+          {
+            "key": "Vibrerar vid inbromsning",
+            "id": "0",
+            "category": "BRAKES"
+          },
+          {
+            "key": "Bromsskivor fram är slitna, behöver bytas inom 6 månader",
+            "id": "1",
+            "category": "BRAKES"
+          }
+        ],
+        "EXTERIOR": [
+          {
+            "key": "Stenskott i vindruta",
+            "id": "0",
+            "category": "EXTERIOR"
+          },
+          {
+            "key": "Flertal lackskador",
+            "id": "1",
+            "category": "EXTERIOR"
+          },
+          {
+            "key": "12v uttag bagage skadat",
+            "id": "2",
+            "category": "EXTERIOR"
+          }
+        ],
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "key": "Ratt står snett, hjulinställning rekommenderas",
+            "id": "0",
+            "category": "TECHNOLOGY_AND_EQUIPMENT"
+          },
+          {
+            "key": "Gnekande missljud framvagn",
+            "id": "1",
+            "category": "TECHNOLOGY_AND_EQUIPMENT"
+          }
+        ]
+      },
+      "formattedEquipment": [
+        {
+          "key": "4WD",
+          "title": "4WD",
+          "description": "Konstant eller inkopplingsbar fyrhjulsdrift",
+          "priority": 0
+        },
+        {
+          "key": "ADAPTIV_FARTHALLARE",
+          "title": "Adaptiv farthållare",
+          "description": "Farthållare som hjälper till att hålla ett givet avstånd till framförvarande fordon.",
+          "priority": 1
+        },
+        {
+          "key": "ANTISLADDSYSTEM",
+          "title": "Antisladdsystem",
+          "description": "Ett system som känner av om bilen håller på att sladda. Genom att bromsa enskilda hjul stabiliseras bilen och sladden förhindras, även kallat ESP.",
+          "priority": 2
+        },
+        {
+          "key": "ASSISTANSSYSTEM",
+          "title": "Assistanssystem",
+          "description": "Uppkopplad tjänst för att exempelvis kunna kontrollera din bil på distans med hjälp av en mobilapp. Funktioner som bygger på 2G eller 3G-uppkoppling kan sluta fungera i samband med att dessa nätverk stängs ner av operatörerna.",
+          "priority": 3
+        },
+        {
+          "key": "AUTO_HOLD",
+          "title": "Auto hold",
+          "description": "Hindrar bilen tillfälligt från att rulla bakåt när du startar i motlut",
+          "priority": 4
+        },
+        {
+          "key": "AUTOBROMS",
+          "title": "Autobroms",
+          "description": "Automatisk inbromsning vid lägre hastigheter för mötande fordon och hinder framför bilen (City Safety)",
+          "priority": 5
+        },
+        {
+          "key": "BACKKAMERA",
+          "title": "Backkamera",
+          "description": "Kamera som underlättar vid backning",
+          "priority": 6
+        },
+        {
+          "key": "BLUETOOTH",
+          "title": "Bluetooth",
+          "description": "Trådlös uppkoppling mot mobila enheter",
+          "priority": 7
+        },
+        {
+          "key": "ELDRIVEN_BAKLUCKA",
+          "title": "Eldriven baklucka",
+          "description": "Baklucka som öppnas/stängs elektroniskt.",
+          "priority": 8
+        },
+        {
+          "key": "ELHISS_BAK",
+          "title": "Elhiss bak",
+          "description": "Elektroniska fönsterhissar bak",
+          "priority": 9
+        },
+        {
+          "key": "ELHISS_FRAM",
+          "title": "Elhiss fram",
+          "description": "Elektronisk fönsterhiss fram",
+          "priority": 10
+        },
+        {
+          "key": "ELINFALLBARA_SPEGLAR",
+          "title": "Elinfällbara backspeglar",
+          "description": "Speglar som fälls in automatiskt när bilen låses eller manuellt via knapp",
+          "priority": 11
+        },
+        {
+          "key": "ELSPEGLAR",
+          "title": "Elspeglar",
+          "description": "Elektroniskt ställbara sidospeglar",
+          "priority": 12
+        },
+        {
+          "key": "FILBYTESVARNARE",
+          "title": "Filbytesvarnare",
+          "description": "Elektroniskt säkerhetssystem som varnar vid oplanerade filbyten",
+          "priority": 13
+        },
+        {
+          "key": "FJARRLAS",
+          "title": "Fjärrlås",
+          "description": "Möjliggör att du på distans kan låsa och låsa upp bilen",
+          "priority": 14
+        },
+        {
+          "key": "GPS",
+          "title": "GPS",
+          "description": "Navigationssystem med vägbeskrivning",
+          "priority": 15
+        },
+        {
+          "key": "INFALLBAR_DRAGKROK",
+          "title": "Infällbar dragkrok",
+          "description": " Anordning för att dra exempelvis personbilssläp, båttrailer mm. Kan fällas in/ut.",
+          "priority": 16
+        },
+        {
+          "key": "ISOFIX_BAK",
+          "title": "Isofix bak",
+          "description": "  Fästsystem för bilbarnstolar enligt internationell standard, även kallat Isofix",
+          "priority": 17
+        },
+        {
+          "key": "KLIMATANLAGGNING",
+          "title": "Klimatanläggning",
+          "description": "Luftkonditionering med möjlighet till automatisk temperaturinställning",
+          "priority": 18
+        },
+        {
+          "key": "LED_STRALKASTARE",
+          "title": "LED-strålkastare",
+          "description": "Strålkastare med LED-ljus har ett konstant vitt ljus och har samma ljusstyrka från star",
+          "priority": 19
+        },
+        {
+          "key": "NYCKELLOST_STARTSYSTEM",
+          "title": "Nyckellöst startsystem",
+          "description": "Startknapp i bilen utan tändningslås. Även kallat Keyless-go",
+          "priority": 20
+        },
+        {
+          "key": "PARKERINGSSENSORER_BAK",
+          "title": "Parkeringssensorer bak",
+          "description": "Sensorer på stötfångare baktill som varnar för hinder bakom bilen",
+          "priority": 21
+        },
+        {
+          "key": "PARKERINGSSENSORER_FRAM",
+          "title": "Parkeringssensorer fram",
+          "description": "Sensorer på stötfångare som varnar för hinder framför bilen",
+          "priority": 22
+        },
+        {
+          "key": "PARKERINGSVARMARE_MED_FJARRSTYRNING",
+          "title": "Parkeringsvärmare med fjärrstyrning",
+          "description": null,
+          "priority": 23
+        },
+        {
+          "key": "RADIO",
+          "title": "Radio",
+          "description": "Radiospelare",
+          "priority": 24
+        },
+        {
+          "key": "RATTVARME",
+          "title": "Rattvärme",
+          "description": "Eluppvärmd ratt",
+          "priority": 25
+        },
+        {
+          "key": "REGNSENSOR",
+          "title": "Regnsensor",
+          "description": "Automatiska vindrutetorkare, sensorer som reagerar på vatten",
+          "priority": 26
+        },
+        {
+          "key": "START_STOP_FUNKTION",
+          "title": "Start/Stopp-funktion",
+          "description": "Automatisk på och avstängning av motor vid exempelvis trafikljus",
+          "priority": 27
+        },
+        {
+          "key": "STOLSVARME_FRAM",
+          "title": "Stolsvärme fram",
+          "description": "Olika nivåer av värme i stolarna fram som ställs in via en knapp",
+          "priority": 28
+        },
+        {
+          "key": "URKOPPLINGSBAR_PASSAGERARAIRBAG",
+          "title": "Urkopplingsbar passagerarairbag",
+          "description": "Möjlighet att koppla till och från airbagen på passagerarsidan",
+          "priority": 29
+        },
+        {
+          "key": "USB_INGANG",
+          "title": "USB-ingång",
+          "description": "Inkoppling av mobil enhet via USB-kontakt",
+          "priority": 30
+        }
+      ],
+      "taxWeight": 1790,
+      "dateOfInspection": "2026-11-19",
+      "environmentalClassEuro": "6",
+      "grades": {
+        "TOTAL": {
+          "max": 5,
+          "value": 3,
+          "min": 1
+        },
+        "INTERIOR": {
+          "max": 5,
+          "value": 3,
+          "min": 1
+        },
+        "ENGINE_AND_GEARBOX": {
+          "max": 3,
+          "value": 3,
+          "min": 1
+        },
+        "BRAKES": {
+          "max": 3,
+          "value": 2,
+          "min": 1
+        },
+        "EXTERIOR": {
+          "max": 5,
+          "value": 3,
+          "min": 1
+        },
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "max": 3,
+          "value": 2,
+          "min": 1
+        }
+      },
+      "odometerReading": 131250,
+      "taxFee": 2892,
+      "numberOfSeats": 5,
+      "registrationPlate": "SDD57C",
+      "isRepairObject": false,
+      "registrationCountry": "se",
+      "chassisNumber": "WVWZZZ3CZLE016220",
+      "hasUnpaidLoan": false,
+      "modelName": "Passat Alltrack 2.0 TDI 4MOTION (190hk)",
+      "numberOfPreviousOwners": 4,
+      "heading1": "Volkswagen Passat",
+      "heading2": "Alltrack 2.0 TDI 4MOTION",
+      "heading3": null
+    },
+    "exportable": true,
+    "deductibleVat": false,
+    "collisionWarranty": null,
+    "title": "VW Passat Alltrack 2.0 TDI 4MOTION (190hk)",
+    "brand": "Volkswagen",
+    "familyName": "Passat",
+    "modelName": "Passat Alltrack 2.0 TDI 4MOTION (190hk)",
+    "package": null,
+    "heading1": "Volkswagen Passat",
+    "heading2": "Alltrack 2.0 TDI 4MOTION",
+    "heading3": null,
+    "media": [
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/501bf3e3.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/501bf3e3.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 1
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/8a46026e.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/8a46026e.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 1
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/df8910ce.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/df8910ce.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/03296a5c.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/03296a5c.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/9af2cfec.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/9af2cfec.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 3
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/dbcf2a5f.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/dbcf2a5f.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 3
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/49a12834.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/49a12834.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 4
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/73cc233f.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/73cc233f.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 4
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/8868f880.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/8868f880.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/982c6d58.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/982c6d58.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/5019deb6.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/5019deb6.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 6
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/dca9af9e.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/dca9af9e.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/eb5e105a.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/eb5e105a.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/ec400bc0.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/ec400bc0.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/70e817c3.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/70e817c3.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/1516c970.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/1516c970.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/383e8391.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/383e8391.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 11
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/34ac2568.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/34ac2568.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 12
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/f8a87788.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/f8a87788.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 12
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/1462a730.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/1462a730.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 13
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/65ef9e16.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/65ef9e16.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 13
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/69d8f87d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/69d8f87d.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 15
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/08829f39.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/08829f39.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 15
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/7c194d89.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/7c194d89.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 16
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/53199917.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/53199917.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 20
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/48a6e271.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/48a6e271.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 25
+      },
+      {
+        "processObjectId": "7294299",
+        "uri": "https://kvdbil-images.imgix.net/7294299/85e61156.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/85e61156.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 28
+      }
+    ],
+    "locationInfo": {
+      "id": "558616",
+      "processObjectId": "7294299",
+      "locationType": "FACILITY",
+      "createdAt": "2026-11-20T08:25:01.169941+00:00",
+      "updatedAt": "2026-11-20T08:25:01.169944+00:00",
+      "facilityId": "00000001-0001-0001-0001-000000000001",
+      "parkingZone": "A",
+      "parkingNumber": null,
+      "outgoingTime": null,
+      "leftAt": null,
+      "outgoingType": null,
+      "publicFacilityId": "00000001-0001-0001-0001-000000000001",
+      "facility": {
+        "id": "00000001-0001-0001-0001-000000000001",
+        "name": "Kungälv (Ellesbo)",
+        "operator": "KVD",
+        "legacyIdentifiers": [
+          "GBG, Kungälv",
+          "Kungälv (Ellesbo)"
+        ],
+        "objectTypes": [
+          "CAR",
+          "LIGHT_TRANSPORT",
+          "RECREATIONAL_VEHICLE"
+        ],
+        "createdAt": "2018-03-04T13:18:23.295898+00:00",
+        "calendarOrganisationalUnitId": "3",
+        "parkingAreas": [
+          {
+            "id": 1,
+            "name": "A1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          },
+          {
+            "id": 2,
+            "name": "B1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          }
+        ],
+        "active": true,
+        "latitude": 57.8325714,
+        "longitude": 12.0013274,
+        "distance": null,
+        "address": "Ellesbovägen 150",
+        "postCode": "44290",
+        "city": "Kungälv",
+        "facilityType": "MAXI",
+        "facilityMapUrl": "https://www.google.com/maps/dir/57.8325714,12.0013274/@57.8325714,12.0013274,z13",
+        "contactPhone": "+46101673040",
+        "contactEmail": "leverans.kungalv@kvdbil.se",
+        "allowIncomingTransport": true,
+        "allowLeaseReturns": true,
+        "allowUnplannedDropOffFleetManager": true,
+        "parentFacilityId": null,
+        "publicFacilityId": "00000001-0001-0001-0001-000000000001"
+      }
+    },
+    "valuation": {
+      "id": 241203,
+      "processObjectId": "7294299",
+      "valuatorComment": {
+        "da": "Her præsenterer vi en Volkswagen Passat med automatgear, der gør hver tur smidig og behagelig. Firehjulstræk giver tryghed hele året, mens adaptiv fartpilot gør langture mere afslappende. Ægte læderindtræk giver en hyggelig og luksuriøs følelse, og LED-forlygter sammen med bakkamera letter både udsyn og parkering. Synet til januar 2028.",
+        "de": "Hier präsentieren wir einen Volkswagen Passat mit Automatik, der jede Fahrt reibungslos und komfortabel macht. Allradantrieb sorgt das ganze Jahr über für Sicherheit, während der adaptive Tempomat Langstrecken entspannter gestaltet. Vollleder im Innenraum vermittelt ein wohnliches und luxuriöses Gefühl, und LED-Scheinwerfer zusammen mit Rückfahrkamera erleichtern Sicht und Einparken. Abgenommen bis Januar 2028.",
+        "en": "Here we present a Volkswagen Passat with automatic transmission that makes every journey smooth and comfortable. All-wheel drive provides security all year round while adaptive cruise control makes long drives more relaxing. Full leather interior offers a cozy and luxurious feel, and LED headlights together with a rearview camera facilitate both visibility and parking. Inspected until January 2028.",
+        "et": "Siin tutvustame Volkswagen Passatit automaatkäigukastiga, mis muudab iga sõidu sujuvaks ja mugavaks. Nelikveoga on tagatud turvalisus aastaringselt, samas kui adaptiivne püsikiirusehoidja muudab pikad sõidud lõõgastavamaks. Täisnahkkattega sisustus annab hubase ja luksusliku tunde ning LED-esituled koos tagurduskaameraga hõlbustavad nii nähtavust kui parkimist. Kontrollitud kuni jaanuar 2028.",
+        "fi": "Tässä esittelemme Volkswagen Passatin automaattivaihteistolla, joka tekee jokaisesta matkasta sujuvan ja mukavan. Neliveto tarjoaa turvallisuutta ympäri vuoden, ja adaptiivinen vakionopeudensäädin tekee pitkistä matkoista rentouttavampia. Täysnahkainen sisusta luo kodikkaan ja ylellisen tunnelman, ja LED-ajovalot yhdessä peruutuskameran kanssa helpottavat sekä näkyvyyttä että pysäköintiä. Katsastettu tammikuuhun 2028 asti.",
+        "pl": "Tutaj prezentujemy Volkswagen Passat z automatyczną skrzynią biegów, który sprawia, że każda podróż jest płynna i komfortowa. Napęd na cztery koła zapewnia bezpieczeństwo przez cały rok, a adaptacyjny tempomat uprzyjemnia długie trasy. Pełna skórzana tapicerka daje przytulne i luksusowe wrażenie, a reflektory LED wraz z kamerą cofania ułatwiają widoczność i parkowanie. Przegląd ważny do stycznia 2028.",
+        "sv": "Här presenterar vi en Volkswagen Passat med automat som gör varje resa smidig och bekväm. Fyrhjulsdrift ger trygghet året runt medan adaptiv farthållare gör långkörningar mer avkopplande. Helläder invändigt ger en ombonad och lyxig känsla, och led-strålkastare tillsammans med backkamera underlättar både sikt och parkering. Besiktigad till januari 2028."
+      },
+      "generatedValuatorComment": {
+        "en": "",
+        "sv": "Här presenterar vi en Volkswagen Passat med automat som gör varje resa smidig och bekväm. Fyrhjulsdrift ger trygghet året runt medan adaptiv farthållare gör långkörningar mer avkopplande. Helläder invändigt ger en ombonad och lyxig känsla, och led-strålkastare tillsammans med backkamera underlättar både sikt och parkering. Besiktigad till januari 2028."
+      },
+      "carDealerPrice": 225000,
+      "endUserTestProtocol": {
+        "tires": {
+          "extraTires": {
+            "other": {
+              "rimSize": "18",
+              "rimType": "Alu.fälg",
+              "tireType": "Sommardäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "SUMMER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 2,
+              "frontLeft": 2,
+              "rearRight": 2,
+              "frontRight": 2
+            },
+            "treadDepths": {
+              "rearLeft": 3,
+              "frontLeft": 4,
+              "rearRight": 3,
+              "frontRight": 4
+            }
+          },
+          "mountedTires": {
+            "other": {
+              "rimSize": "17",
+              "rimType": "Alu.fälg",
+              "tireType": "Odubbade vinterdäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "UNSTUDDED_WINTER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 3,
+              "frontLeft": 2,
+              "rearRight": 3,
+              "frontRight": 2
+            },
+            "treadDepths": {
+              "rearLeft": 6,
+              "frontLeft": 5,
+              "rearRight": 6,
+              "frontRight": 5
+            }
+          }
+        },
+        "grades": {
+          "TOTAL": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "BRAKES": {
+            "max": 3,
+            "min": 1,
+            "value": 2
+          },
+          "EXTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "INTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "ENGINE_AND_GEARBOX": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          },
+          "TECHNOLOGY_AND_EQUIPMENT": {
+            "max": 3,
+            "min": 1,
+            "value": 2
+          }
+        },
+        "towbar": false,
+        "remarks": {
+          "BRAKES": [
+            {
+              "id": "72942993",
+              "key": "Vibrerar vid inbromsning. Bromsskivor fram är slitna, behöver bytas inom 6 månader",
+              "other": null,
+              "point": 0,
+              "category": "BRAKES",
+              "text": "Vibrerar vid inbromsning. Bromsskivor fram är slitna, behöver bytas inom 6 månader"
+            }
+          ],
+          "EXTERIOR": [
+            {
+              "id": "72942992",
+              "key": "Stenskott i vindruta. Flertal lackskador. 12v uttag bagage skadat.",
+              "other": null,
+              "point": 0,
+              "category": "EXTERIOR",
+              "text": "Stenskott i vindruta. Flertal lackskador. 12v uttag bagage skadat."
+            }
+          ],
+          "INTERIOR": [
+            {
+              "id": "72942991",
+              "key": "Invändigt flertal repor, fläckar och märken. Klädsel skadad bak. Ratten är sliten. Klädsel skadad fram vänster.",
+              "other": null,
+              "point": 0,
+              "category": "INTERIOR",
+              "text": "Invändigt flertal repor, fläckar och märken. Klädsel skadad bak. Ratten är sliten. Klädsel skadad fram vänster."
+            }
+          ],
+          "ENGINE_AND_GEARBOX": [],
+          "TECHNOLOGY_AND_EQUIPMENT": [
+            {
+              "id": "72942994",
+              "key": "Ratt står snett, hjulinställning rekommenderas. Gnekande missljud framvagn.",
+              "other": null,
+              "point": 0,
+              "category": "TECHNOLOGY_AND_EQUIPMENT",
+              "text": "Ratt står snett, hjulinställning rekommenderas. Gnekande missljud framvagn."
+            }
+          ]
+        },
+        "textile": "Helläder",
+        "boatType": null,
+        "equipment": [
+          "Backkamera",
+          "GPS",
+          "4WD",
+          "Adaptiv farthållare",
+          "Assistanssystem",
+          "Infällbar dragkrok",
+          "Nyckellöst startsystem",
+          "Autobroms",
+          "Bluetooth",
+          "Eldriven baklucka",
+          "Filbytesvarnare",
+          "Klimatanläggning",
+          "LED-strålkastare",
+          "Rattvärme",
+          "Start/Stop-funktion",
+          "USB-ingång",
+          "Antisladdsystem",
+          "Auto hold",
+          "Elhiss bak",
+          "Elhiss fram",
+          "Elinfällbara speglar",
+          "Elspeglar",
+          "Fjärrlås",
+          "Isofix bak",
+          "Parkeringssensorer bak",
+          "Parkeringssensorer fram",
+          "Parkeringsvärmare med fjärrstyrning",
+          "Radio",
+          "Regnsensor",
+          "Stolsvärme fram",
+          "Urkopplingsbar passagerarairbag"
+        ],
+        "boatWidth": null,
+        "createdAt": "2026-11-24T14:51:59",
+        "boatEngine": null,
+        "boatLength": null,
+        "boatWeight": null,
+        "finishType": "Solid",
+        "protocolId": "263860",
+        "stoveFlames": null,
+        "heatingSystem": null,
+        "numberOfKeys": 2,
+        "boatCeBranded": false,
+        "boatGearModel": null,
+        "numberOfBunks": null,
+        "numberOfSeats": 5,
+        "boatEngineFuel": null,
+        "boatSepticTank": false,
+        "isRepairObject": false,
+        "boatEnginePower": null,
+        "serviceBookType": "ELECTRONIC",
+        "boatExteriorColor": null,
+        "serviceBookStatus": "Service utförd vid följande mil: 2958, 4385, 5236, 7633, 8324, 9540, 11329 mil, senast 2026-01-20",
+        "serviceBookStatusI18N": {
+          "da": "Service udført ved følgende km: 29580, 43850, 52360, 76330, 83240, 95400, 113290 km, senest 2026-01-20",
+          "de": "Wartung durchgeführt bei folgenden km: 29580, 43850, 52360, 76330, 83240, 95400, 113290 km, zuletzt 2026-01-20",
+          "en": "Service performed at the following km: 29580, 43850, 52360, 76330, 83240, 95400, 113290 km, last on 2026-01-20",
+          "et": "Hooldus tehtud järgmistel km: 29580, 43850, 52360, 76330, 83240, 95400, 113290 km, viimane 2026-01-20",
+          "fi": "Huolto suoritettu seuraavilla km-määrillä: 29580, 43850, 52360, 76330, 83240, 95400, 113290 km, viimeksi 2026-01-20",
+          "pl": "Serwis wykonany przy następujących km: 29580, 43850, 52360, 76330, 83240, 95400, 113290 km, ostatnio 2026-01-20",
+          "sv": "Service utförd vid följande mil: 2958, 4385, 5236, 7633, 8324, 9540, 11329 mil, senast 2026-01-20"
+        },
+        "boatEngineSerialNumber": null,
+        "odometerReadingAfterTest": {
+          "unit": "Mil",
+          "value": 13125
+        },
+        "odometerReadingAfterTestInKm": 131250
+      },
+      "auctionPriceValuation": {
+        "currency": "SEK"
+      },
+      "finalised": true,
+      "includedImageIds": null,
+      "createdAt": "2026-11-24T13:53:21.786260+00:00",
+      "updatedAt": "2026-11-26T12:10:55.369364+00:00",
+      "generatingInProgress": false,
+      "valuatorCommentLocalized": "Här presenterar vi en Volkswagen Passat med automat som gör varje resa smidig och bekväm. Fyrhjulsdrift ger trygghet året runt medan adaptiv farthållare gör långkörningar mer avkopplande. Helläder invändigt ger en ombonad och lyxig känsla, och led-strålkastare tillsammans med backkamera underlättar både sikt och parkering. Besiktigad till januari 2028."
+    },
+    "facts": {
+      "default": [
+        {
+          "key": "NUMBER_OF_PREVIOUS_OWNERS",
+          "text": "Antal tidigare ägare",
+          "value": 4,
+          "type": "string"
+        },
+        {
+          "key": "REGISTRATION_PLATE",
+          "text": "Registreringsnummer",
+          "value": "SDD57C",
+          "type": "string"
+        },
+        {
+          "key": "MODEL_YEAR",
+          "text": "Modellår",
+          "value": 2020,
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURE_MONTH",
+          "text": "Tillverkningsmånad",
+          "value": "201908",
+          "type": "manufacture_month"
+        },
+        {
+          "key": "ODOMETER_READING",
+          "text": "Mätarställning",
+          "value": 131250,
+          "type": "distance"
+        },
+        {
+          "key": "INITIAL_TRAFFIC_DATE",
+          "text": "Första datum i trafik i Sverige",
+          "value": "2019-09-12",
+          "type": "date"
+        },
+        {
+          "key": "SERVICE_BOOK",
+          "text": "Servicehistorik",
+          "value": "Service utförd vid följande mil: 2958, 4385, 5236, 7633, 8324, 9540, 11329 mil, senast 2026-01-20",
+          "type": "string"
+        },
+        {
+          "key": "SERVICE_BOOK_TYPE",
+          "text": "Servicebok",
+          "value": "Elektronisk",
+          "type": "string"
+        },
+        {
+          "key": "GEARBOX",
+          "text": "Växellåda",
+          "value": "Automat",
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_SEATS",
+          "text": "Antal säten",
+          "value": 5,
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_KEYS",
+          "text": "Antal nycklar",
+          "value": 2,
+          "type": "string"
+        },
+        {
+          "key": "EXTERIOR_COLOR",
+          "text": "Färg",
+          "value": "Röd",
+          "type": "string"
+        },
+        {
+          "key": "FINISH_TYPE",
+          "text": "Lack",
+          "value": "Solid",
+          "type": "string"
+        },
+        {
+          "key": "TEXTILE",
+          "text": "Klädsel",
+          "value": "Helläder",
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURER_WARRANTY",
+          "text": "Nybilsgaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "COLLISION_WARRANTY",
+          "text": "Vagnskadegaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "TAX_FEE",
+          "text": "Skatt årsavgift",
+          "value": "2892 SEK",
+          "type": "string"
+        }
+      ],
+      "additional": [
+        {
+          "key": "CHASSIS_NUMBER",
+          "text": "Chassinummer",
+          "value": "WVWZZZ3CZLE016220",
+          "type": "string"
+        },
+        {
+          "key": "ENGINE_EFFECT_DIESEL",
+          "text": "Motoreffekt (diesel)",
+          "value": 190,
+          "type": "engine_power"
+        },
+        {
+          "key": "TOWBAR",
+          "text": "Dragkrok",
+          "value": "Nej",
+          "type": "string"
+        },
+        {
+          "key": "MAX_PAYLOAD",
+          "text": "Maxlastvikt",
+          "value": 524,
+          "type": "weight"
+        },
+        {
+          "key": "CONSUMPTION_DIESEL",
+          "text": "Bränsleförbr. blandad körning (diesel)",
+          "value": 5.1,
+          "type": "consumption"
+        },
+        {
+          "key": "CO2_DIESEL",
+          "text": "CO2-utsläpp (diesel)",
+          "value": 133,
+          "type": "emission"
+        },
+        {
+          "key": "INSPECTION_VALID_TO_DATE",
+          "text": "Nästa besiktning senast",
+          "value": "2028-01-31",
+          "type": "string"
+        },
+        {
+          "key": "CURB_WEIGHT",
+          "text": "Tjänstevikt",
+          "value": 1796,
+          "type": "weight"
+        },
+        {
+          "key": "TAX_WEIGHT",
+          "text": "Skattevikt",
+          "value": 1790,
+          "type": "weight"
+        },
+        {
+          "key": "MAX_TRAILER_WEIGHT",
+          "text": "Maximal släpvagnsvikt",
+          "value": 2200,
+          "type": "weight"
+        },
+        {
+          "key": "TOTAL_WEIGHT",
+          "text": "Fordonets totalvikt",
+          "value": 2320,
+          "type": "weight"
+        },
+        {
+          "key": "LENGTH",
+          "text": "Längd",
+          "value": 4780,
+          "type": "length"
+        },
+        {
+          "key": "WIDTH",
+          "text": "Bredd",
+          "value": 1853,
+          "type": "length"
+        },
+        {
+          "key": "HEIGHT",
+          "text": "Höjd",
+          "value": 1503,
+          "type": "length"
+        }
+      ],
+      "other": [
+        {
+          "key": "SOLD_IN_SWEDEN",
+          "text": "Svensksåld",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "EXPORTABLE",
+          "text": "Kan exporteras",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "DEDUCTIBLE_VAT",
+          "text": "Avlyftbar moms",
+          "value": "Nej",
+          "type": "string"
+        }
+      ]
+    },
+    "majorFeature": [
+      {
+        "key": "4WD",
+        "title": "4WD",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Konstant eller inkopplingsbar fyrhjulsdrift"
+      },
+      {
+        "key": "INFALLBAR_DRAGKROK",
+        "title": "Infällbar dragkrok",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": " Anordning för att dra exempelvis personbilssläp, båttrailer mm. Kan fällas in/ut."
+      },
+      {
+        "key": "ADAPTIV_FARTHALLARE",
+        "title": "Adaptiv farthållare",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Farthållare som hjälper till att hålla ett givet avstånd till framförvarande fordon."
+      },
+      {
+        "key": "BACKKAMERA",
+        "title": "Backkamera",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Kamera som underlättar vid backning"
+      }
+    ],
+    "batteryTestCertificateAvailable": false
+  },
+  "previewImages": [
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/501bf3e3.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/501bf3e3.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 1
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/8a46026e.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/8a46026e.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 1
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/df8910ce.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/df8910ce.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/03296a5c.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/03296a5c.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/9af2cfec.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/9af2cfec.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 3
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/dbcf2a5f.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/dbcf2a5f.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 3
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/49a12834.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/49a12834.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 4
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/73cc233f.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/73cc233f.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 4
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/8868f880.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/8868f880.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/982c6d58.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/982c6d58.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/5019deb6.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/5019deb6.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 6
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/dca9af9e.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/dca9af9e.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/eb5e105a.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/eb5e105a.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/ec400bc0.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/ec400bc0.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/70e817c3.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/70e817c3.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/1516c970.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/1516c970.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/383e8391.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/383e8391.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 11
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/34ac2568.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/34ac2568.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 12
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/f8a87788.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/f8a87788.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 12
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/1462a730.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/1462a730.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 13
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/65ef9e16.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/65ef9e16.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 13
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/69d8f87d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/69d8f87d.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 15
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/08829f39.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/08829f39.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 15
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/7c194d89.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/7c194d89.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 16
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/53199917.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/53199917.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 20
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/48a6e271.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/48a6e271.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 25
+    },
+    {
+      "processObjectId": "7294299",
+      "uri": "https://kvdbil-images.imgix.net/7294299/85e61156.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294299/85e61156.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 28
+    }
+  ],
+  "similarAuctions": [
+    {
+      "id": "313298",
+      "auctionType": "BIDDING",
+      "biddingFee": "4425.00",
+      "biddingFeeCorporate": "5613.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-11-30T15:06:56.498232+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-03T10:13:30+00:00",
+      "createdAt": "2026-11-30T10:03:19.144422+00:00",
+      "readyForAuctionAt": "2026-11-29",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 35000,
+      "openedAt": "2026-11-30T15:06:56.474755+00:00",
+      "processObjectId": "7293327",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "vw-passat-1-4-plug-in-hybrid-sportscombi-218hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/vw-passat-1-4-plug-in-hybrid-sportscombi-218hk-313298",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-01T11:32:11.299700+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 298,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 130000,
+      "maxAllowedBid": 195000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 10,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "313298",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-03T10:17:00+00:00",
+        "createdAt": "2026-11-30T15:06:56.476875+00:00",
+        "updatedAt": "2026-11-30T15:06:57.558983+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18846921,
+            "auctionId": 313298,
+            "bidderAlias": "1",
+            "amount": 35000,
+            "type": "NORMAL",
+            "maxBidId": 11012228,
+            "triggeredBy": 11012228,
+            "createdAt": "2026-11-30T21:04:10.140071+00:00",
+            "updatedAt": "2026-11-30T21:04:10.140080+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18846921,
+          "auctionId": 313298,
+          "bidderAlias": null,
+          "amount": 35000,
+          "type": "NORMAL",
+          "maxBidId": 11012228,
+          "triggeredBy": 11012228,
+          "createdAt": "2026-11-30T21:04:10.140071+00:00",
+          "updatedAt": "2026-11-30T21:04:10.140080+00:00",
+          "eurAmount": 3120
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": null,
+          "brand": "Volkswagen",
+          "gearbox": "Automatic",
+          "registrationPlate": "ZDC136",
+          "registrationCountry": "se",
+          "createdAt": "2026-10-23T07:01:31.353665+00:00",
+          "modelId": null,
+          "modelName": "Passat 1.4 Plug-in-Hybrid Sportscombi (218hk)",
+          "year": "2018",
+          "fabricAndMake": "VOLKSWAGEN, VW",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "White",
+          "body": "Wagon",
+          "salesFlow": "CORPORATE_CARS",
+          "id": "524986",
+          "familyName": "Passat",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 115,
+              "enginePowerHp": 156,
+              "fuelTankVolume": ""
+            },
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 85,
+              "enginePowerHp": 116,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "MANUAL_VALUATION_PENDING",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volkswagen",
+              "body": "Wagon",
+              "modelName": "Passat 1.4 Plug-in-Hybrid Sportscombi (218hk)",
+              "familyName": "Passat"
+            },
+            "year": "2018"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BIDDING",
+        "objectType": "CAR",
+        "initialBuyNowAmount": null,
+        "createdAt": "2026-10-23 07:01:31.821781+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "524986",
+        "car360Spin": null,
+        "certified": false,
+        "leaseReturnProperties": {},
+        "statisticalValuation": null,
+        "buyNowAmount": null,
+        "conditionClassification": "TESTED",
+        "reducedPrice": false,
+        "isFixedPrice": false,
+        "id": "7293327",
+        "state": "AUCTION",
+        "properties": {
+          "adHeader": "Passat GTE Sportscombi (218hk) Dragpaket",
+          "electricType": "Plug-in hybrid",
+          "mustExport": false,
+          "package": "Dragpaket",
+          "brand": "Volkswagen",
+          "odometerReading": 199080,
+          "gearbox": "Automatic",
+          "registrationPlate": "ZDC136",
+          "ecoFriendly": true,
+          "exportable": true,
+          "title": "VW Passat 1.4 Plug-in-Hybrid Sportscombi (218hk)",
+          "hasUnpaidLoan": false,
+          "modelName": "Passat 1.4 Plug-in-Hybrid Sportscombi (218hk)",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "White",
+          "modelYear": 2018,
+          "body": "Wagon",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "Passat",
+          "numberOfPreviousOwners": 3,
+          "fuels": [
+            {
+              "enginePower": 156,
+              "fuelCode": "Petrol",
+              "rangeNedcDrive": 50
+            },
+            {
+              "enginePower": 116,
+              "fuelCode": "Electric"
+            }
+          ],
+          "battstatResult": {
+            "rankingRangeMin": 1,
+            "rankingRangeMax": 3,
+            "ranking": 2,
+            "sohPercent": 85
+          },
+          "heading1": "Volkswagen Passat",
+          "heading2": "1.4 Plug-in-Hybrid Sportscombi",
+          "heading3": "Dragpaket"
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "VW Passat 1.4 Plug-in-Hybrid Sportscombi (218hk)",
+        "brand": "Volkswagen",
+        "familyName": "Passat",
+        "modelName": "Passat 1.4 Plug-in-Hybrid Sportscombi (218hk)",
+        "package": "Dragpaket",
+        "heading1": "Volkswagen Passat",
+        "heading2": "1.4 Plug-in-Hybrid Sportscombi",
+        "heading3": "Dragpaket"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7293327",
+          "uri": "https://kvdbil-images.imgix.net/7293327/cbc797f0.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293327/cbc797f0.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7293327",
+          "uri": "https://kvdbil-images.imgix.net/7293327/9ab8d78b.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293327/9ab8d78b.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7293327/cbc797f0.jpg"
+    },
+    {
+      "id": "312136",
+      "auctionType": "BIDDING",
+      "biddingFee": "4425.00",
+      "biddingFeeCorporate": "5613.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-11-27T08:48:23.364055+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-02T18:00:30+00:00",
+      "createdAt": "2026-11-20T10:11:23.420930+00:00",
+      "readyForAuctionAt": "2026-11-29",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 0,
+      "openedAt": "2026-11-27T14:49:32.412908+00:00",
+      "processObjectId": "7295958",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "vw-passat-2-0-tdi-bluemotion-technology-variant-4motion-177hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/vw-passat-2-0-tdi-bluemotion-technology-variant-4motion-177hk-312136",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-01T10:20:40.403468+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 200,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 75000,
+      "maxAllowedBid": 112500,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 21,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "312136",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-02T18:04:00+00:00",
+        "createdAt": "2026-11-27T14:49:32.416910+00:00",
+        "updatedAt": "2026-11-27T14:49:33.469923+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18841881,
+            "auctionId": 312136,
+            "bidderAlias": "1",
+            "amount": 23500,
+            "type": "AUTO",
+            "maxBidId": 11005310,
+            "triggeredBy": 11009338,
+            "createdAt": "2026-11-30T09:26:26.086056+00:00",
+            "updatedAt": "2026-11-30T09:26:26.086058+00:00"
+          },
+          {
+            "id": 18841880,
+            "auctionId": 312136,
+            "bidderAlias": "5",
+            "amount": 23000,
+            "type": "NORMAL",
+            "maxBidId": 11009338,
+            "triggeredBy": 11009338,
+            "createdAt": "2026-11-30T09:26:26.086045+00:00",
+            "updatedAt": "2026-11-30T09:26:26.086053+00:00"
+          },
+          {
+            "id": 18841869,
+            "auctionId": 312136,
+            "bidderAlias": "1",
+            "amount": 22500,
+            "type": "AUTO",
+            "maxBidId": 11005310,
+            "triggeredBy": 11009331,
+            "createdAt": "2026-11-30T09:25:57.225515+00:00",
+            "updatedAt": "2026-11-30T09:25:57.225518+00:00"
+          },
+          {
+            "id": 18841868,
+            "auctionId": 312136,
+            "bidderAlias": "5",
+            "amount": 22000,
+            "type": "NORMAL",
+            "maxBidId": 11009331,
+            "triggeredBy": 11009331,
+            "createdAt": "2026-11-30T09:25:57.225507+00:00",
+            "updatedAt": "2026-11-30T09:25:57.225513+00:00"
+          },
+          {
+            "id": 18841843,
+            "auctionId": 312136,
+            "bidderAlias": "1",
+            "amount": 21500,
+            "type": "AUTO",
+            "maxBidId": 11005310,
+            "triggeredBy": 11009317,
+            "createdAt": "2026-11-30T09:24:27.802167+00:00",
+            "updatedAt": "2026-11-30T09:24:27.802169+00:00"
+          },
+          {
+            "id": 18841842,
+            "auctionId": 312136,
+            "bidderAlias": "5",
+            "amount": 21000,
+            "type": "NORMAL",
+            "maxBidId": 11009317,
+            "triggeredBy": 11009317,
+            "createdAt": "2026-11-30T09:24:27.802158+00:00",
+            "updatedAt": "2026-11-30T09:24:27.802164+00:00"
+          },
+          {
+            "id": 18837106,
+            "auctionId": 312136,
+            "bidderAlias": "1",
+            "amount": 20000,
+            "type": "AUTO",
+            "maxBidId": 11005310,
+            "triggeredBy": 11006622,
+            "createdAt": "2026-11-29T00:23:20.105730+00:00",
+            "updatedAt": "2026-11-29T00:23:20.105732+00:00"
+          },
+          {
+            "id": 18837105,
+            "auctionId": 312136,
+            "bidderAlias": "4",
+            "amount": 19500,
+            "type": "NORMAL",
+            "maxBidId": 11006622,
+            "triggeredBy": 11006622,
+            "createdAt": "2026-11-29T00:23:20.105721+00:00",
+            "updatedAt": "2026-11-29T00:23:20.105727+00:00"
+          },
+          {
+            "id": 18836035,
+            "auctionId": 312136,
+            "bidderAlias": "1",
+            "amount": 19000,
+            "type": "AUTO",
+            "maxBidId": 11005310,
+            "triggeredBy": 11006034,
+            "createdAt": "2026-11-28T13:03:09.617465+00:00",
+            "updatedAt": "2026-11-28T13:03:09.617469+00:00"
+          },
+          {
+            "id": 18836034,
+            "auctionId": 312136,
+            "bidderAlias": "3",
+            "amount": 18500,
+            "type": "NORMAL",
+            "maxBidId": 11006034,
+            "triggeredBy": 11006034,
+            "createdAt": "2026-11-28T13:03:09.617452+00:00",
+            "updatedAt": "2026-11-28T13:03:09.617461+00:00"
+          },
+          {
+            "id": 18836033,
+            "auctionId": 312136,
+            "bidderAlias": "1",
+            "amount": 17500,
+            "type": "AUTO",
+            "maxBidId": 11005310,
+            "triggeredBy": 11006033,
+            "createdAt": "2026-11-28T13:03:01.914990+00:00",
+            "updatedAt": "2026-11-28T13:03:01.914992+00:00"
+          },
+          {
+            "id": 18836032,
+            "auctionId": 312136,
+            "bidderAlias": "3",
+            "amount": 17000,
+            "type": "NORMAL",
+            "maxBidId": 11006033,
+            "triggeredBy": 11006033,
+            "createdAt": "2026-11-28T13:03:01.914980+00:00",
+            "updatedAt": "2026-11-28T13:03:01.914987+00:00"
+          },
+          {
+            "id": 18835582,
+            "auctionId": 312136,
+            "bidderAlias": "1",
+            "amount": 15500,
+            "type": "AUTO",
+            "maxBidId": 11005310,
+            "triggeredBy": 11005781,
+            "createdAt": "2026-11-28T05:34:38.143625+00:00",
+            "updatedAt": "2026-11-28T05:34:38.143627+00:00"
+          },
+          {
+            "id": 18835581,
+            "auctionId": 312136,
+            "bidderAlias": "3",
+            "amount": 15000,
+            "type": "NORMAL",
+            "maxBidId": 11005781,
+            "triggeredBy": 11005781,
+            "createdAt": "2026-11-28T05:34:38.143614+00:00",
+            "updatedAt": "2026-11-28T05:34:38.143622+00:00"
+          },
+          {
+            "id": 18835580,
+            "auctionId": 312136,
+            "bidderAlias": "1",
+            "amount": 10500,
+            "type": "AUTO",
+            "maxBidId": 11005310,
+            "triggeredBy": 11005780,
+            "createdAt": "2026-11-28T05:34:31.727855+00:00",
+            "updatedAt": "2026-11-28T05:34:31.727858+00:00"
+          },
+          {
+            "id": 18835579,
+            "auctionId": 312136,
+            "bidderAlias": "3",
+            "amount": 10000,
+            "type": "NORMAL",
+            "maxBidId": 11005780,
+            "triggeredBy": 11005780,
+            "createdAt": "2026-11-28T05:34:31.727842+00:00",
+            "updatedAt": "2026-11-28T05:34:31.727851+00:00"
+          },
+          {
+            "id": 18835222,
+            "auctionId": 312136,
+            "bidderAlias": "1",
+            "amount": 2500,
+            "type": "AUTO",
+            "maxBidId": 11005310,
+            "triggeredBy": 11005574,
+            "createdAt": "2026-11-27T20:30:39.483648+00:00",
+            "updatedAt": "2026-11-27T20:30:39.483652+00:00"
+          },
+          {
+            "id": 18835221,
+            "auctionId": 312136,
+            "bidderAlias": "2",
+            "amount": 2000,
+            "type": "NORMAL",
+            "maxBidId": 11005574,
+            "triggeredBy": 11005574,
+            "createdAt": "2026-11-27T20:30:39.483635+00:00",
+            "updatedAt": "2026-11-27T20:30:39.483643+00:00"
+          },
+          {
+            "id": 18834776,
+            "auctionId": 312136,
+            "bidderAlias": "1",
+            "amount": 500,
+            "type": "NORMAL",
+            "maxBidId": 11005310,
+            "triggeredBy": 11005310,
+            "createdAt": "2026-11-27T15:31:40.880089+00:00",
+            "updatedAt": "2026-11-27T15:31:40.880098+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18841881,
+          "auctionId": 312136,
+          "bidderAlias": null,
+          "amount": 23500,
+          "type": "AUTO",
+          "maxBidId": 11005310,
+          "triggeredBy": 11009338,
+          "createdAt": "2026-11-30T09:26:26.086056+00:00",
+          "updatedAt": "2026-11-30T09:26:26.086058+00:00",
+          "eurAmount": 2100
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": 210000,
+          "brand": "Volkswagen",
+          "gearbox": "Automatic",
+          "registrationPlate": "JLY436",
+          "registrationCountry": "se",
+          "createdAt": "2026-11-18T10:48:55.523391+00:00",
+          "modelId": null,
+          "modelName": "Passat 2.0 TDI BlueMotion Technology Variant 4Motion (177hk)",
+          "year": "2014",
+          "fabricAndMake": "VOLKSWAGEN, VW  3C",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "White",
+          "body": "Wagon",
+          "salesFlow": "CONSUMER_CARS",
+          "id": "530419",
+          "familyName": "Passat",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 130,
+              "enginePowerHp": 177,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "PREPARING_SALES_AGREEMENT",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volkswagen",
+              "body": "Wagon",
+              "modelName": "Passat 2.0 TDI BlueMotion Technology Variant 4Motion (177hk)",
+              "familyName": "Passat"
+            },
+            "year": "2014"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BIDDING",
+        "objectType": "CAR",
+        "initialBuyNowAmount": null,
+        "createdAt": "2026-11-18 13:09:28.226025+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "530419",
+        "car360Spin": null,
+        "certified": false,
+        "leaseReturnProperties": {},
+        "statisticalValuation": {
+          "marketPrice": 93087,
+          "bpOrange": 93087,
+          "bpGreen": null,
+          "bpWhite": 93087
+        },
+        "buyNowAmount": null,
+        "conditionClassification": "TESTED",
+        "reducedPrice": false,
+        "isFixedPrice": false,
+        "id": "7295958",
+        "state": "AUCTION",
+        "properties": {
+          "mustExport": false,
+          "brand": "Volkswagen",
+          "odometerReading": 210470,
+          "gearbox": "Automatic",
+          "registrationPlate": "JLY436",
+          "ecoFriendly": false,
+          "exportable": true,
+          "title": "VW Passat 2.0 TDI BlueMotion Technology Variant 4Motion (177hk)",
+          "hasUnpaidLoan": false,
+          "modelName": "Passat 2.0 TDI BlueMotion Technology Variant 4Motion (177hk)",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "White",
+          "modelYear": 2014,
+          "body": "Wagon",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "Passat",
+          "numberOfPreviousOwners": 6,
+          "fuels": [
+            {
+              "enginePower": 177,
+              "consumption": 5.7,
+              "fuelCode": "Diesel",
+              "co2": 149
+            }
+          ],
+          "heading1": "Volkswagen Passat",
+          "heading2": "2.0 TDI BlueMotion Technology Variant 4Motion",
+          "heading3": null
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "VW Passat 2.0 TDI BlueMotion Technology Variant 4Motion (177hk)",
+        "brand": "Volkswagen",
+        "familyName": "Passat",
+        "modelName": "Passat 2.0 TDI BlueMotion Technology Variant 4Motion (177hk)",
+        "package": null,
+        "heading1": "Volkswagen Passat",
+        "heading2": "2.0 TDI BlueMotion Technology Variant 4Motion",
+        "heading3": null
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7295958",
+          "uri": "https://kvdbil-images.imgix.net/7295958/4d9ec581.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295958/4d9ec581.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7295958",
+          "uri": "https://kvdbil-images.imgix.net/7295958/98f13731.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295958/98f13731.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7295958/4d9ec581.jpg"
+    },
+    {
+      "id": "312165",
+      "auctionType": "BIDDING",
+      "biddingFee": "4425.00",
+      "biddingFeeCorporate": "5613.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-11-27T15:06:50.099358+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-03T18:44:30+00:00",
+      "createdAt": "2026-11-20T12:14:07.399373+00:00",
+      "readyForAuctionAt": "2026-11-29",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 30000,
+      "openedAt": "2026-11-27T15:55:09.048130+00:00",
+      "processObjectId": "7295408",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "vw-passat-2-0-tdi-bluemotion-technology-170hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/vw-passat-2-0-tdi-bluemotion-technology-170hk-312165",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-11-30T19:12:36.752022+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 303,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 99000,
+      "maxAllowedBid": 148500,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 27,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "312165",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-03T18:48:00+00:00",
+        "createdAt": "2026-11-27T15:55:09.050065+00:00",
+        "updatedAt": "2026-11-30T17:28:50.054830+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18835475,
+            "auctionId": 312165,
+            "bidderAlias": "1",
+            "amount": 35500,
+            "type": "AUTO",
+            "maxBidId": 11005395,
+            "triggeredBy": 11005721,
+            "createdAt": "2026-11-27T23:26:10.676377+00:00",
+            "updatedAt": "2026-11-27T23:26:10.676379+00:00"
+          },
+          {
+            "id": 18835474,
+            "auctionId": 312165,
+            "bidderAlias": "3",
+            "amount": 35000,
+            "type": "NORMAL",
+            "maxBidId": 11005721,
+            "triggeredBy": 11005721,
+            "createdAt": "2026-11-27T23:26:10.676369+00:00",
+            "updatedAt": "2026-11-27T23:26:10.676374+00:00"
+          },
+          {
+            "id": 18835354,
+            "auctionId": 312165,
+            "bidderAlias": "1",
+            "amount": 31000,
+            "type": "AUTO",
+            "maxBidId": 11005395,
+            "triggeredBy": 11005651,
+            "createdAt": "2026-11-27T21:48:32.538010+00:00",
+            "updatedAt": "2026-11-27T21:48:32.538012+00:00"
+          },
+          {
+            "id": 18835353,
+            "auctionId": 312165,
+            "bidderAlias": "2",
+            "amount": 30500,
+            "type": "NORMAL",
+            "maxBidId": 11005651,
+            "triggeredBy": 11005651,
+            "createdAt": "2026-11-27T21:48:32.538000+00:00",
+            "updatedAt": "2026-11-27T21:48:32.538007+00:00"
+          },
+          {
+            "id": 18834914,
+            "auctionId": 312165,
+            "bidderAlias": "1",
+            "amount": 30000,
+            "type": "NORMAL",
+            "maxBidId": 11005395,
+            "triggeredBy": 11005395,
+            "createdAt": "2026-11-27T17:38:52.195923+00:00",
+            "updatedAt": "2026-11-27T17:38:52.195930+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18835475,
+          "auctionId": 312165,
+          "bidderAlias": null,
+          "amount": 35500,
+          "type": "AUTO",
+          "maxBidId": 11005395,
+          "triggeredBy": 11005721,
+          "createdAt": "2026-11-27T23:26:10.676377+00:00",
+          "updatedAt": "2026-11-27T23:26:10.676379+00:00",
+          "eurAmount": 3170
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": 87500,
+          "brand": "Volkswagen",
+          "gearbox": "Manual",
+          "registrationPlate": "CPZ906",
+          "registrationCountry": "se",
+          "createdAt": "2026-11-05T19:10:52.804092+00:00",
+          "modelId": null,
+          "modelName": "Passat 2.0 TDI BlueMotion Technology (170hk)",
+          "year": "2012",
+          "fabricAndMake": "VOLKSWAGEN, VW  3C",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "Red",
+          "body": "Sedan",
+          "salesFlow": "CONSUMER_CARS",
+          "id": "528007",
+          "familyName": "Passat",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 125,
+              "enginePowerHp": 170,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "PREPARING_SALES_AGREEMENT",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volkswagen",
+              "body": "Sedan",
+              "modelName": "Passat 2.0 TDI BlueMotion Technology (170hk)",
+              "familyName": "Passat"
+            },
+            "year": "2012"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BIDDING",
+        "objectType": "CAR",
+        "initialBuyNowAmount": null,
+        "createdAt": "2026-11-13 10:31:08.336085+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "528007",
+        "car360Spin": null,
+        "certified": false,
+        "leaseReturnProperties": {},
+        "statisticalValuation": {
+          "marketPrice": 113625,
+          "bpOrange": 113625,
+          "bpGreen": null,
+          "bpWhite": 113625
+        },
+        "buyNowAmount": null,
+        "conditionClassification": "TESTED",
+        "reducedPrice": false,
+        "isFixedPrice": false,
+        "id": "7295408",
+        "state": "AUCTION",
+        "properties": {
+          "mustExport": false,
+          "brand": "Volkswagen",
+          "odometerReading": 87140,
+          "gearbox": "Manual",
+          "registrationPlate": "CPZ906",
+          "ecoFriendly": false,
+          "exportable": true,
+          "title": "VW Passat 2.0 TDI BlueMotion Technology (170hk)",
+          "hasUnpaidLoan": false,
+          "modelName": "Passat 2.0 TDI BlueMotion Technology (170hk)",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "Red",
+          "modelYear": 2012,
+          "body": "Sedan",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "Passat",
+          "numberOfPreviousOwners": 2,
+          "fuels": [
+            {
+              "enginePower": 170,
+              "consumption": 4.6,
+              "fuelCode": "Diesel",
+              "co2": 120
+            }
+          ],
+          "heading1": "Volkswagen Passat",
+          "heading2": "2.0 TDI BlueMotion Technology",
+          "heading3": null
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "VW Passat 2.0 TDI BlueMotion Technology (170hk)",
+        "brand": "Volkswagen",
+        "familyName": "Passat",
+        "modelName": "Passat 2.0 TDI BlueMotion Technology (170hk)",
+        "package": null,
+        "heading1": "Volkswagen Passat",
+        "heading2": "2.0 TDI BlueMotion Technology",
+        "heading3": null
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7295408",
+          "uri": "https://kvdbil-images.imgix.net/7295408/944af674.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295408/944af674.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7295408",
+          "uri": "https://kvdbil-images.imgix.net/7295408/b24b21d2.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295408/b24b21d2.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7295408/944af674.jpg"
+    },
+    {
+      "id": "311233",
+      "auctionType": "BUY_NOW",
+      "biddingFee": "0.00",
+      "biddingFeeCorporate": "0.00",
+      "mediationFee": 5238,
+      "mediationFeeCorporate": 6663,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-11-17T10:00:00.093867+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": null,
+      "createdAt": "2026-11-13T09:54:54.532360+00:00",
+      "readyForAuctionAt": null,
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": null,
+      "openedAt": "2026-11-17T10:00:00.054537+00:00",
+      "processObjectId": "7295404",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "volkswagen-passat-1-4-gte-sportscombi-218hk",
+      "auctionUrl": "https://www.kvd.se/fast-pris/volkswagen-passat-1-4-gte-sportscombi-218hk-311233",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-01T09:34:12.870389+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": null,
+        "loanCostBuyNow": 1430
+      },
+      "buyNowAmount": 167800,
+      "buyNowAvailable": true,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": null,
+      "maxAllowedBid": null,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 36,
+      "winningBid": null,
+      "activeAuction": null,
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": null,
+          "brand": "Volkswagen",
+          "gearbox": "Automatic",
+          "registrationPlate": "HPE69E",
+          "registrationCountry": "se",
+          "createdAt": "2026-11-13T09:52:33.674530+00:00",
+          "modelId": null,
+          "modelName": "Passat 1.4 GTE Sportscombi (218hk)",
+          "year": "2021",
+          "fabricAndMake": "VOLKSWAGEN, VW",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "White",
+          "body": "Wagon",
+          "salesFlow": "CONSUMER_CARS",
+          "id": "529449",
+          "familyName": "Passat",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 115,
+              "enginePowerHp": 156,
+              "fuelTankVolume": ""
+            },
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "",
+              "enginePower": 85,
+              "enginePowerHp": 116,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "MANUAL_VALUATION_PENDING",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volkswagen",
+              "body": "Wagon",
+              "modelName": "Passat 1.4 GTE Sportscombi (218hk)",
+              "familyName": "Passat"
+            },
+            "year": "2021"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BUY_NOW",
+        "objectType": "CAR",
+        "initialBuyNowAmount": 174800,
+        "createdAt": "2026-11-13 09:52:33.921256+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "529449",
+        "car360Spin": null,
+        "certified": false,
+        "leaseReturnProperties": {},
+        "statisticalValuation": null,
+        "buyNowAmount": 167800,
+        "conditionClassification": "TESTED",
+        "reducedPrice": true,
+        "isFixedPrice": false,
+        "id": "7295404",
+        "state": "AUCTION",
+        "properties": {
+          "adHeader": "Passat GTE 218hk Executive Business Matrix Cockpit",
+          "electricType": "Plug-in hybrid",
+          "mustExport": false,
+          "package": "Executive Business Matrix Cockpit",
+          "brand": "Volkswagen",
+          "odometerReading": 146520,
+          "gearbox": "Automatic",
+          "registrationPlate": "HPE69E",
+          "ecoFriendly": true,
+          "exportable": true,
+          "title": "VW Passat 1.4 GTE Sportscombi (218hk)",
+          "hasUnpaidLoan": false,
+          "modelName": "Passat GTE SC 218hk",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "White",
+          "modelYear": 2021,
+          "body": "Wagon",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "Passat",
+          "numberOfPreviousOwners": 9,
+          "fuels": [
+            {
+              "enginePower": 156,
+              "fuelCode": "Petrol"
+            },
+            {
+              "rangeWltpDrive": 56,
+              "enginePower": 116,
+              "rangeCityWltpDrive": 60,
+              "fuelCode": "Electric"
+            }
+          ],
+          "battstatResult": {
+            "rankingRangeMin": 0,
+            "rankingRangeMax": 0,
+            "ranking": null,
+            "sohPercent": null
+          },
+          "heading1": "Volkswagen Passat",
+          "heading2": "GTE SC 218hk",
+          "heading3": "Executive Business Matrix Cockpit"
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "VW Passat 1.4 GTE Sportscombi (218hk)",
+        "brand": "Volkswagen",
+        "familyName": "Passat",
+        "modelName": "Passat GTE SC 218hk",
+        "package": "Executive Business Matrix Cockpit",
+        "heading1": "Volkswagen Passat",
+        "heading2": "GTE SC 218hk",
+        "heading3": "Executive Business Matrix Cockpit"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7295404",
+          "uri": "https://kvdbil-images.imgix.net/7295404/8d290834.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295404/8d290834.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7295404",
+          "uri": "https://kvdbil-images.imgix.net/7295404/fc3ce0a9.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295404/fc3ce0a9.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7295404/8d290834.jpg"
+    },
+    {
+      "id": "312444",
+      "auctionType": "BIDDING",
+      "biddingFee": "4425.00",
+      "biddingFeeCorporate": "5613.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-11-30T09:10:39.720503+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-03T19:50:30+00:00",
+      "createdAt": "2026-11-23T16:49:03.861266+00:00",
+      "readyForAuctionAt": "2026-11-29",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 40000,
+      "openedAt": "2026-11-30T15:04:15.547137+00:00",
+      "processObjectId": "7295524",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "vw-passat-alltrack-2-0-tdi-4motion-190hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/vw-passat-alltrack-2-0-tdi-4motion-190hk-312444",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-01T08:16:53.452861+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": null,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 140000,
+      "maxAllowedBid": 210000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 18,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "312444",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-03T19:54:00+00:00",
+        "createdAt": "2026-11-30T15:04:15.549477+00:00",
+        "updatedAt": "2026-11-30T15:04:16.607461+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": null,
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": 204840,
+          "brand": "Volkswagen",
+          "gearbox": "Automatic",
+          "registrationPlate": "KCY327",
+          "registrationCountry": "se",
+          "createdAt": "2026-11-14T12:53:44.657024+00:00",
+          "modelId": null,
+          "modelName": "Passat Alltrack 2.0 TDI 4MOTION (190hk)",
+          "year": "2017",
+          "fabricAndMake": "VOLKSWAGEN, VW",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "Dark Grey",
+          "body": "Wagon",
+          "salesFlow": "CONSUMER_CARS",
+          "id": "529612",
+          "familyName": "Passat",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 140,
+              "enginePowerHp": 190,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "PREPARING_SALES_AGREEMENT",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volkswagen",
+              "body": "Wagon",
+              "modelName": "Passat Alltrack 2.0 TDI 4MOTION (190hk)",
+              "familyName": "Passat"
+            },
+            "year": "2017"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BIDDING",
+        "objectType": "CAR",
+        "initialBuyNowAmount": null,
+        "createdAt": "2026-11-16 08:47:31.582571+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "529612",
+        "car360Spin": null,
+        "certified": false,
+        "leaseReturnProperties": {},
+        "statisticalValuation": {
+          "marketPrice": 138490,
+          "bpOrange": 138490,
+          "bpGreen": null,
+          "bpWhite": 138490
+        },
+        "buyNowAmount": null,
+        "conditionClassification": "TESTED",
+        "reducedPrice": false,
+        "isFixedPrice": false,
+        "id": "7295524",
+        "state": "AUCTION",
+        "properties": {
+          "mustExport": false,
+          "brand": "Volkswagen",
+          "odometerReading": 203900,
+          "gearbox": "Automatic",
+          "registrationPlate": "KCY327",
+          "ecoFriendly": false,
+          "exportable": true,
+          "title": "VW Passat Alltrack 2.0 TDI 4MOTION (190hk)",
+          "hasUnpaidLoan": false,
+          "modelName": "Passat Alltrack 2.0 TDI 4MOTION (190hk)",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "Dark Grey",
+          "modelYear": 2017,
+          "body": "Wagon",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "Passat",
+          "numberOfPreviousOwners": 3,
+          "fuels": [
+            {
+              "enginePower": 190,
+              "consumption": 5.1,
+              "fuelCode": "Diesel",
+              "co2": 135
+            }
+          ],
+          "heading1": "Volkswagen Passat",
+          "heading2": "Alltrack 2.0 TDI 4MOTION",
+          "heading3": null
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "VW Passat Alltrack 2.0 TDI 4MOTION (190hk)",
+        "brand": "Volkswagen",
+        "familyName": "Passat",
+        "modelName": "Passat Alltrack 2.0 TDI 4MOTION (190hk)",
+        "package": null,
+        "heading1": "Volkswagen Passat",
+        "heading2": "Alltrack 2.0 TDI 4MOTION",
+        "heading3": null
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7295524",
+          "uri": "https://kvdbil-images.imgix.net/7295524/db4c5821.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295524/db4c5821.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7295524",
+          "uri": "https://kvdbil-images.imgix.net/7295524/769558ef.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295524/769558ef.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7295524/db4c5821.jpg"
+    },
+    {
+      "id": "308641",
+      "auctionType": "BIDDING",
+      "biddingFee": "5775.00",
+      "biddingFeeCorporate": "7438.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-11-27T09:11:22.997811+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-02T09:52:30+00:00",
+      "createdAt": "2026-10-23T08:00:35.905818+00:00",
+      "readyForAuctionAt": "2026-11-29",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 100000,
+      "openedAt": "2026-11-27T14:50:38.834352+00:00",
+      "processObjectId": "7293335",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "vw-passat-1-4-gte-sportscombi-218hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/vw-passat-1-4-gte-sportscombi-218hk-308641",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-01T12:10:03.767561+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": null,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 215000,
+      "maxAllowedBid": 322500,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 22,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "308641",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-02T09:56:00+00:00",
+        "createdAt": "2026-11-27T14:50:38.836307+00:00",
+        "updatedAt": "2026-11-27T14:50:39.900203+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": null,
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": 123600,
+          "brand": "Volkswagen",
+          "gearbox": "Automatic",
+          "registrationPlate": "HNL07X",
+          "registrationCountry": "se",
+          "createdAt": "2026-10-18T19:36:32.865535+00:00",
+          "modelId": null,
+          "modelName": "Passat 1.4 GTE Sportscombi (218hk)",
+          "year": "2020",
+          "fabricAndMake": "VOLKSWAGEN, VW",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "Red",
+          "body": "Wagon",
+          "salesFlow": "CONSUMER_CARS",
+          "id": "523781",
+          "familyName": "Passat",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 115,
+              "enginePowerHp": 156,
+              "fuelTankVolume": ""
+            },
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "",
+              "enginePower": 85,
+              "enginePowerHp": 116,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "PREPARING_SALES_AGREEMENT",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volkswagen",
+              "body": "Wagon",
+              "modelName": "Passat 1.4 GTE Sportscombi (218hk)",
+              "familyName": "Passat"
+            },
+            "year": "2020"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BIDDING",
+        "objectType": "CAR",
+        "initialBuyNowAmount": null,
+        "createdAt": "2026-10-23 07:39:37.630913+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "523781",
+        "car360Spin": null,
+        "certified": false,
+        "leaseReturnProperties": {},
+        "statisticalValuation": {
+          "marketPrice": 219600,
+          "bpOrange": 219600,
+          "bpGreen": null,
+          "bpWhite": 219600
+        },
+        "buyNowAmount": null,
+        "conditionClassification": "TESTED",
+        "reducedPrice": false,
+        "isFixedPrice": false,
+        "id": "7293335",
+        "state": "AUCTION",
+        "properties": {
+          "electricType": "Plug-in hybrid",
+          "mustExport": false,
+          "brand": "Volkswagen",
+          "odometerReading": 125270,
+          "gearbox": "Automatic",
+          "registrationPlate": "HNL07X",
+          "ecoFriendly": true,
+          "exportable": true,
+          "title": "VW Passat 1.4 GTE Sportscombi (218hk)",
+          "hasUnpaidLoan": false,
+          "modelName": "Passat 1.4 GTE Sportscombi (218hk)",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "Red",
+          "modelYear": 2020,
+          "body": "Wagon",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "Passat",
+          "numberOfPreviousOwners": 2,
+          "fuels": [
+            {
+              "enginePower": 156,
+              "fuelCode": "Petrol"
+            },
+            {
+              "rangeWltpDrive": 57,
+              "enginePower": 116,
+              "rangeCityWltpDrive": 60,
+              "fuelCode": "Electric"
+            }
+          ],
+          "battstatResult": {
+            "rankingRangeMin": 1,
+            "rankingRangeMax": 3,
+            "ranking": 2,
+            "sohPercent": 82
+          },
+          "heading1": "Volkswagen Passat",
+          "heading2": "1.4 GTE Sportscombi",
+          "heading3": null
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "VW Passat 1.4 GTE Sportscombi (218hk)",
+        "brand": "Volkswagen",
+        "familyName": "Passat",
+        "modelName": "Passat 1.4 GTE Sportscombi (218hk)",
+        "package": null,
+        "heading1": "Volkswagen Passat",
+        "heading2": "1.4 GTE Sportscombi",
+        "heading3": null
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7293335",
+          "uri": "https://kvdbil-images.imgix.net/7293335/e2d68f38.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293335/e2d68f38.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7293335",
+          "uri": "https://kvdbil-images.imgix.net/7293335/752d591f.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293335/752d591f.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7293335/e2d68f38.jpg"
+    },
+    {
+      "id": "312748",
+      "auctionType": "BIDDING",
+      "biddingFee": "4425.00",
+      "biddingFeeCorporate": "5613.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-11-26T14:36:01.070881+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-01T18:50:30+00:00",
+      "createdAt": "2026-11-25T10:46:05.011209+00:00",
+      "readyForAuctionAt": "2026-11-29",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 30000,
+      "openedAt": "2026-11-26T15:53:22.369770+00:00",
+      "processObjectId": "7295349",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "vw-passat-1-4-plug-in-hybrid-sportscombi-218hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/vw-passat-1-4-plug-in-hybrid-sportscombi-218hk-312748",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-01T12:15:14.339560+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 264,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 125000,
+      "maxAllowedBid": 187500,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 28,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "312748",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-01T18:54:00+00:00",
+        "createdAt": "2026-11-26T15:53:22.371693+00:00",
+        "updatedAt": "2026-11-26T15:53:23.427891+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18840626,
+            "auctionId": 312748,
+            "bidderAlias": "1",
+            "amount": 31000,
+            "type": "NORMAL",
+            "maxBidId": 11008645,
+            "triggeredBy": 11008645,
+            "createdAt": "2026-11-30T03:46:17.629758+00:00",
+            "updatedAt": "2026-11-30T03:46:17.629766+00:00"
+          },
+          {
+            "id": 18840292,
+            "auctionId": 312748,
+            "bidderAlias": "2",
+            "amount": 30500,
+            "type": "NORMAL",
+            "maxBidId": 11008462,
+            "triggeredBy": 11008462,
+            "createdAt": "2026-11-29T22:41:13.351053+00:00",
+            "updatedAt": "2026-11-29T22:41:13.351060+00:00"
+          },
+          {
+            "id": 18840068,
+            "auctionId": 312748,
+            "bidderAlias": "1",
+            "amount": 30000,
+            "type": "NORMAL",
+            "maxBidId": 11008342,
+            "triggeredBy": 11008342,
+            "createdAt": "2026-11-29T21:22:00.447322+00:00",
+            "updatedAt": "2026-11-29T21:22:00.447330+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18840626,
+          "auctionId": 312748,
+          "bidderAlias": null,
+          "amount": 31000,
+          "type": "NORMAL",
+          "maxBidId": 11008645,
+          "triggeredBy": 11008645,
+          "createdAt": "2026-11-30T03:46:17.629758+00:00",
+          "updatedAt": "2026-11-30T03:46:17.629766+00:00",
+          "eurAmount": 2760
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": 170000,
+          "brand": "Volkswagen",
+          "gearbox": "Automatic",
+          "registrationPlate": "YDE567",
+          "registrationCountry": "se",
+          "createdAt": "2026-11-12T14:07:27.935562+00:00",
+          "modelId": null,
+          "modelName": "Passat 1.4 Plug-in-Hybrid Sportscombi (218hk)",
+          "year": "2016",
+          "fabricAndMake": "VOLKSWAGEN, VW",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "White",
+          "body": "Wagon",
+          "salesFlow": "CONSUMER_CARS",
+          "id": "529314",
+          "familyName": "Passat",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 115,
+              "enginePowerHp": 156,
+              "fuelTankVolume": ""
+            },
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 85,
+              "enginePowerHp": 116,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "PREPARING_SALES_AGREEMENT",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volkswagen",
+              "body": "Wagon",
+              "modelName": "Passat 1.4 Plug-in-Hybrid Sportscombi (218hk)",
+              "familyName": "Passat"
+            },
+            "year": "2016"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BIDDING",
+        "objectType": "CAR",
+        "initialBuyNowAmount": null,
+        "createdAt": "2026-11-12 14:08:45.391962+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "529314",
+        "car360Spin": null,
+        "certified": false,
+        "leaseReturnProperties": {},
+        "statisticalValuation": {
+          "marketPrice": 136900,
+          "bpOrange": 136900,
+          "bpGreen": null,
+          "bpWhite": 136900
+        },
+        "buyNowAmount": null,
+        "conditionClassification": "TESTED",
+        "reducedPrice": false,
+        "isFixedPrice": false,
+        "id": "7295349",
+        "state": "AUCTION",
+        "properties": {
+          "adHeader": "Passat 1.4 Plug-in-Hybrid Sportscombi (218hk) GTE",
+          "electricType": "Plug-in hybrid",
+          "mustExport": false,
+          "package": "GTE",
+          "brand": "Volkswagen",
+          "odometerReading": 172040,
+          "gearbox": "Automatic",
+          "registrationPlate": "YDE567",
+          "ecoFriendly": true,
+          "exportable": true,
+          "title": "VW Passat 1.4 Plug-in-Hybrid Sportscombi (218hk)",
+          "hasUnpaidLoan": false,
+          "modelName": "Passat 1.4 Plug-in-Hybrid Sportscombi (218hk)",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "White",
+          "modelYear": 2016,
+          "body": "Wagon",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "Passat",
+          "numberOfPreviousOwners": 5,
+          "fuels": [
+            {
+              "enginePower": 156,
+              "fuelCode": "Petrol",
+              "rangeNedcDrive": 50
+            },
+            {
+              "enginePower": 116,
+              "fuelCode": "Electric"
+            }
+          ],
+          "battstatResult": {
+            "rankingRangeMin": 1,
+            "rankingRangeMax": 3,
+            "ranking": 0,
+            "sohPercent": 68
+          },
+          "heading1": "Volkswagen Passat",
+          "heading2": "1.4 Plug-in-Hybrid Sportscombi",
+          "heading3": "GTE"
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "VW Passat 1.4 Plug-in-Hybrid Sportscombi (218hk)",
+        "brand": "Volkswagen",
+        "familyName": "Passat",
+        "modelName": "Passat 1.4 Plug-in-Hybrid Sportscombi (218hk)",
+        "package": "GTE",
+        "heading1": "Volkswagen Passat",
+        "heading2": "1.4 Plug-in-Hybrid Sportscombi",
+        "heading3": "GTE"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7295349",
+          "uri": "https://kvdbil-images.imgix.net/7295349/f1d8c181.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295349/f1d8c181.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7295349",
+          "uri": "https://kvdbil-images.imgix.net/7295349/21a3c13c.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295349/21a3c13c.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7295349/f1d8c181.jpg"
+    },
+    {
+      "id": "312767",
+      "auctionType": "BIDDING",
+      "biddingFee": "5238.00",
+      "biddingFeeCorporate": "6663.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-11-27T07:51:22.776159+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-02T19:27:30+00:00",
+      "createdAt": "2026-11-25T12:11:14.815247+00:00",
+      "readyForAuctionAt": "2026-11-29",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 55000,
+      "openedAt": "2026-11-27T14:49:40.059807+00:00",
+      "processObjectId": "7295655",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "vw-passat-1-4-gte-sportscombi-218hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/vw-passat-1-4-gte-sportscombi-218hk-312767",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-01T08:12:04.968747+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 558,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 140000,
+      "maxAllowedBid": 210000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 19,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "312767",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-02T19:31:00+00:00",
+        "createdAt": "2026-11-27T14:49:40.061705+00:00",
+        "updatedAt": "2026-11-27T14:49:41.112000+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18847218,
+            "auctionId": 312767,
+            "bidderAlias": "2",
+            "amount": 65500,
+            "type": "NORMAL",
+            "maxBidId": 11012388,
+            "triggeredBy": 11012388,
+            "createdAt": "2026-11-30T22:14:50.675588+00:00",
+            "updatedAt": "2026-11-30T22:14:50.675590+00:00"
+          },
+          {
+            "id": 18847217,
+            "auctionId": 312767,
+            "bidderAlias": "3",
+            "amount": 65000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11012009,
+            "triggeredBy": 11012388,
+            "createdAt": "2026-11-30T22:14:50.675579+00:00",
+            "updatedAt": "2026-11-30T22:14:50.675585+00:00"
+          },
+          {
+            "id": 18846538,
+            "auctionId": 312767,
+            "bidderAlias": "3",
+            "amount": 60500,
+            "type": "NORMAL",
+            "maxBidId": 11012009,
+            "triggeredBy": 11012009,
+            "createdAt": "2026-11-30T19:55:14.500266+00:00",
+            "updatedAt": "2026-11-30T19:55:14.500269+00:00"
+          },
+          {
+            "id": 18846537,
+            "auctionId": 312767,
+            "bidderAlias": "2",
+            "amount": 60000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11009629,
+            "triggeredBy": 11012009,
+            "createdAt": "2026-11-30T19:55:14.500253+00:00",
+            "updatedAt": "2026-11-30T19:55:14.500263+00:00"
+          },
+          {
+            "id": 18842383,
+            "auctionId": 312767,
+            "bidderAlias": "2",
+            "amount": 55500,
+            "type": "NORMAL",
+            "maxBidId": 11009629,
+            "triggeredBy": 11009629,
+            "createdAt": "2026-11-30T09:59:48.968920+00:00",
+            "updatedAt": "2026-11-30T09:59:48.968929+00:00"
+          },
+          {
+            "id": 18839089,
+            "auctionId": 312767,
+            "bidderAlias": "1",
+            "amount": 55000,
+            "type": "NORMAL",
+            "maxBidId": 11007755,
+            "triggeredBy": 11007755,
+            "createdAt": "2026-11-29T18:24:42.110476+00:00",
+            "updatedAt": "2026-11-29T18:24:42.110481+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18847218,
+          "auctionId": 312767,
+          "bidderAlias": null,
+          "amount": 65500,
+          "type": "NORMAL",
+          "maxBidId": 11012388,
+          "triggeredBy": 11012388,
+          "createdAt": "2026-11-30T22:14:50.675588+00:00",
+          "updatedAt": "2026-11-30T22:14:50.675590+00:00",
+          "eurAmount": 5840
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": 207170,
+          "brand": "Volkswagen",
+          "gearbox": "Automatic",
+          "registrationPlate": "UWF38Z",
+          "registrationCountry": "se",
+          "createdAt": "2026-11-16T15:26:26.524014+00:00",
+          "modelId": null,
+          "modelName": "Passat 1.4 GTE Sportscombi (218hk)",
+          "year": "2021",
+          "fabricAndMake": "VOLKSWAGEN, VW",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "Red",
+          "body": "Wagon",
+          "salesFlow": "CORPORATE_CARS_SMALL",
+          "id": "529953",
+          "familyName": "Passat",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 115,
+              "enginePowerHp": 156,
+              "fuelTankVolume": ""
+            },
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "",
+              "enginePower": 85,
+              "enginePowerHp": 116,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "PREPARING_SALES_AGREEMENT",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volkswagen",
+              "body": "Wagon",
+              "modelName": "Passat 1.4 GTE Sportscombi (218hk)",
+              "familyName": "Passat"
+            },
+            "year": "2021"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BIDDING",
+        "objectType": "CAR",
+        "initialBuyNowAmount": null,
+        "createdAt": "2026-11-16 15:41:21.977017+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "529953",
+        "car360Spin": null,
+        "certified": false,
+        "leaseReturnProperties": {},
+        "statisticalValuation": {
+          "marketPrice": 173258,
+          "bpOrange": 173258,
+          "bpGreen": null,
+          "bpWhite": 173258
+        },
+        "buyNowAmount": null,
+        "conditionClassification": "TESTED",
+        "reducedPrice": false,
+        "isFixedPrice": false,
+        "id": "7295655",
+        "state": "AUCTION",
+        "properties": {
+          "adHeader": "Passat 1.4 GTE Sportscombi (218hk) GPS Drag B-Kam",
+          "electricType": "Plug-in hybrid",
+          "mustExport": false,
+          "package": "GPS Drag B-Kam",
+          "brand": "Volkswagen",
+          "odometerReading": 214400,
+          "gearbox": "Automatic",
+          "registrationPlate": "UWF38Z",
+          "ecoFriendly": true,
+          "exportable": true,
+          "title": "VW Passat 1.4 GTE Sportscombi (218hk)",
+          "hasUnpaidLoan": false,
+          "modelName": "Passat 1.4 GTE Sportscombi (218hk)",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "Red",
+          "modelYear": 2021,
+          "body": "Wagon",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "Passat",
+          "numberOfPreviousOwners": 3,
+          "fuels": [
+            {
+              "enginePower": 156,
+              "fuelCode": "Petrol"
+            },
+            {
+              "rangeWltpDrive": 56,
+              "enginePower": 116,
+              "rangeCityWltpDrive": 60,
+              "fuelCode": "Electric"
+            }
+          ],
+          "battstatResult": {
+            "rankingRangeMin": 1,
+            "rankingRangeMax": 3,
+            "ranking": 3,
+            "sohPercent": 100
+          },
+          "heading1": "Volkswagen Passat",
+          "heading2": "1.4 GTE Sportscombi",
+          "heading3": "GPS Drag B-Kam"
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "VW Passat 1.4 GTE Sportscombi (218hk)",
+        "brand": "Volkswagen",
+        "familyName": "Passat",
+        "modelName": "Passat 1.4 GTE Sportscombi (218hk)",
+        "package": "GPS Drag B-Kam",
+        "heading1": "Volkswagen Passat",
+        "heading2": "1.4 GTE Sportscombi",
+        "heading3": "GPS Drag B-Kam"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7295655",
+          "uri": "https://kvdbil-images.imgix.net/7295655/f6f0c5f3.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295655/f6f0c5f3.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7295655",
+          "uri": "https://kvdbil-images.imgix.net/7295655/997acc07.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295655/997acc07.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7295655/f6f0c5f3.jpg"
+    },
+    {
+      "id": "313133",
+      "auctionType": "BIDDING",
+      "biddingFee": "5238.00",
+      "biddingFeeCorporate": "6663.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-11-27T14:50:05.464604+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-02T19:53:30+00:00",
+      "createdAt": "2026-11-27T13:49:40.026536+00:00",
+      "readyForAuctionAt": "2026-11-29",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 70000,
+      "openedAt": "2026-11-27T14:50:05.449028+00:00",
+      "processObjectId": "7292362",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "vw-passat-2-0-tdi-sportscombi-150hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/vw-passat-2-0-tdi-sportscombi-150hk-313133",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-01T10:27:19.468328+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 617,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 140000,
+      "maxAllowedBid": 210000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 25,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "313133",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-02T19:57:00+00:00",
+        "createdAt": "2026-11-27T14:50:05.450839+00:00",
+        "updatedAt": "2026-11-27T14:50:06.515687+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18845232,
+            "auctionId": 313133,
+            "bidderAlias": "2",
+            "amount": 72500,
+            "type": "NORMAL",
+            "maxBidId": 11011233,
+            "triggeredBy": 11011233,
+            "createdAt": "2026-11-30T16:49:41.692877+00:00",
+            "updatedAt": "2026-11-30T16:49:41.692880+00:00"
+          },
+          {
+            "id": 18845231,
+            "auctionId": 313133,
+            "bidderAlias": "1",
+            "amount": 72000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11011226,
+            "triggeredBy": 11011233,
+            "createdAt": "2026-11-30T16:49:41.692864+00:00",
+            "updatedAt": "2026-11-30T16:49:41.692874+00:00"
+          },
+          {
+            "id": 18845221,
+            "auctionId": 313133,
+            "bidderAlias": "1",
+            "amount": 71500,
+            "type": "NORMAL",
+            "maxBidId": 11011226,
+            "triggeredBy": 11011226,
+            "createdAt": "2026-11-30T16:48:11.817499+00:00",
+            "updatedAt": "2026-11-30T16:48:11.817504+00:00"
+          },
+          {
+            "id": 18840501,
+            "auctionId": 313133,
+            "bidderAlias": "2",
+            "amount": 71000,
+            "type": "NORMAL",
+            "maxBidId": 11008576,
+            "triggeredBy": 11008576,
+            "createdAt": "2026-11-30T01:12:40.807146+00:00",
+            "updatedAt": "2026-11-30T01:12:40.807148+00:00"
+          },
+          {
+            "id": 18840500,
+            "auctionId": 313133,
+            "bidderAlias": "1",
+            "amount": 70500,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11007978,
+            "triggeredBy": 11008576,
+            "createdAt": "2026-11-30T01:12:40.807137+00:00",
+            "updatedAt": "2026-11-30T01:12:40.807142+00:00"
+          },
+          {
+            "id": 18839453,
+            "auctionId": 313133,
+            "bidderAlias": "1",
+            "amount": 70000,
+            "type": "NORMAL",
+            "maxBidId": 11007978,
+            "triggeredBy": 11007978,
+            "createdAt": "2026-11-29T19:01:17.952237+00:00",
+            "updatedAt": "2026-11-29T19:01:17.952243+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18845232,
+          "auctionId": 313133,
+          "bidderAlias": null,
+          "amount": 72500,
+          "type": "NORMAL",
+          "maxBidId": 11011233,
+          "triggeredBy": 11011233,
+          "createdAt": "2026-11-30T16:49:41.692877+00:00",
+          "updatedAt": "2026-11-30T16:49:41.692880+00:00",
+          "eurAmount": 6460
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": true
+      },
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": 168006,
+          "brand": "Volkswagen",
+          "gearbox": "Automatic",
+          "registrationPlate": "YWW366",
+          "registrationCountry": "se",
+          "createdAt": "2026-09-12T06:43:13.269111+00:00",
+          "modelId": null,
+          "modelName": "Passat 2.0 TDI Sportscombi (150hk)",
+          "year": "2018",
+          "fabricAndMake": "VOLKSWAGEN, VW",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "Silver",
+          "body": "Wagon",
+          "salesFlow": "CONSUMER_CARS",
+          "id": "515762",
+          "familyName": "Passat",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 110,
+              "enginePowerHp": 150,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "PREPARING_SALES_AGREEMENT",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volkswagen",
+              "body": "Wagon",
+              "modelName": "Passat 2.0 TDI Sportscombi (150hk)",
+              "familyName": "Passat"
+            },
+            "year": "2018"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BIDDING",
+        "objectType": "CAR",
+        "initialBuyNowAmount": null,
+        "createdAt": "2026-10-14 16:11:44.133416+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "515762",
+        "car360Spin": null,
+        "certified": false,
+        "leaseReturnProperties": {},
+        "statisticalValuation": {
+          "marketPrice": 157100,
+          "bpOrange": 157100,
+          "bpGreen": null,
+          "bpWhite": 157100
+        },
+        "buyNowAmount": null,
+        "conditionClassification": "TESTED",
+        "reducedPrice": false,
+        "isFixedPrice": false,
+        "id": "7292362",
+        "state": "AUCTION",
+        "properties": {
+          "adHeader": "Passat 2.0 TDI Sportscombi 150hk Dragpkt S&V-hjul",
+          "mustExport": false,
+          "package": "Dragpaket S&V-hjul",
+          "brand": "Volkswagen",
+          "odometerReading": 184260,
+          "gearbox": "Automatic",
+          "registrationPlate": "YWW366",
+          "ecoFriendly": false,
+          "exportable": true,
+          "title": "VW Passat 2.0 TDI Sportscombi (150hk)",
+          "hasUnpaidLoan": true,
+          "modelName": "Passat 2.0 TDI Sportscombi (150hk)",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "Silver",
+          "modelYear": 2018,
+          "body": "Wagon",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "Passat",
+          "numberOfPreviousOwners": 4,
+          "fuels": [
+            {
+              "enginePower": 150,
+              "consumption": 4.6,
+              "fuelCode": "Diesel",
+              "co2": 121
+            }
+          ],
+          "heading1": "Volkswagen Passat",
+          "heading2": "2.0 TDI Sportscombi",
+          "heading3": "Dragpaket S&V-hjul"
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "VW Passat 2.0 TDI Sportscombi (150hk)",
+        "brand": "Volkswagen",
+        "familyName": "Passat",
+        "modelName": "Passat 2.0 TDI Sportscombi (150hk)",
+        "package": "Dragpaket S&V-hjul",
+        "heading1": "Volkswagen Passat",
+        "heading2": "2.0 TDI Sportscombi",
+        "heading3": "Dragpaket S&V-hjul"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7292362",
+          "uri": "https://kvdbil-images.imgix.net/7292362/45744bd7.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7292362/45744bd7.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7292362",
+          "uri": "https://kvdbil-images.imgix.net/7292362/f75488f5.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7292362/f75488f5.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7292362/45744bd7.jpg"
+    },
+    {
+      "id": "312718",
+      "auctionType": "BIDDING",
+      "biddingFee": "4425.00",
+      "biddingFeeCorporate": "5613.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-11-26T08:39:50.722339+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-01T19:24:30+00:00",
+      "createdAt": "2026-11-25T09:17:13.243078+00:00",
+      "readyForAuctionAt": "2026-11-22",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 13000,
+      "openedAt": "2026-11-26T15:53:19.014139+00:00",
+      "processObjectId": "7294966",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "vw-passat-1-4-tsi-multifuel-variant-160hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/vw-passat-1-4-tsi-multifuel-variant-160hk-312718",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-01T11:52:54.592146+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 281,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 90000,
+      "maxAllowedBid": 135000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 28,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "312718",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-01T19:28:00+00:00",
+        "createdAt": "2026-11-26T15:53:19.016018+00:00",
+        "updatedAt": "2026-11-26T15:53:20.064978+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18851560,
+            "auctionId": 312718,
+            "bidderAlias": "5",
+            "amount": 33000,
+            "type": "AUTO",
+            "maxBidId": 11010827,
+            "triggeredBy": 11014814,
+            "createdAt": "2026-12-01T11:10:20.404312+00:00",
+            "updatedAt": "2026-12-01T11:10:20.404315+00:00"
+          },
+          {
+            "id": 18851559,
+            "auctionId": 312718,
+            "bidderAlias": "7",
+            "amount": 32500,
+            "type": "NORMAL",
+            "maxBidId": 11014814,
+            "triggeredBy": 11014814,
+            "createdAt": "2026-12-01T11:10:20.404299+00:00",
+            "updatedAt": "2026-12-01T11:10:20.404307+00:00"
+          },
+          {
+            "id": 18846945,
+            "auctionId": 312718,
+            "bidderAlias": "5",
+            "amount": 31500,
+            "type": "AUTO",
+            "maxBidId": 11010827,
+            "triggeredBy": 11012241,
+            "createdAt": "2026-11-30T21:13:48.913035+00:00",
+            "updatedAt": "2026-11-30T21:13:48.913037+00:00"
+          },
+          {
+            "id": 18846944,
+            "auctionId": 312718,
+            "bidderAlias": "6",
+            "amount": 31000,
+            "type": "NORMAL",
+            "maxBidId": 11012241,
+            "triggeredBy": 11012241,
+            "createdAt": "2026-11-30T21:13:48.913026+00:00",
+            "updatedAt": "2026-11-30T21:13:48.913032+00:00"
+          },
+          {
+            "id": 18844766,
+            "auctionId": 312718,
+            "bidderAlias": "5",
+            "amount": 30500,
+            "type": "AUTO",
+            "maxBidId": 11010827,
+            "triggeredBy": 11010961,
+            "createdAt": "2026-11-30T13:52:41.241320+00:00",
+            "updatedAt": "2026-11-30T13:52:41.241323+00:00"
+          },
+          {
+            "id": 18844765,
+            "auctionId": 312718,
+            "bidderAlias": "1",
+            "amount": 30000,
+            "type": "NORMAL",
+            "maxBidId": 11010961,
+            "triggeredBy": 11010961,
+            "createdAt": "2026-11-30T13:52:41.241310+00:00",
+            "updatedAt": "2026-11-30T13:52:41.241317+00:00"
+          },
+          {
+            "id": 18844762,
+            "auctionId": 312718,
+            "bidderAlias": "5",
+            "amount": 28500,
+            "type": "AUTO",
+            "maxBidId": 11010827,
+            "triggeredBy": 11010959,
+            "createdAt": "2026-11-30T13:52:27.671492+00:00",
+            "updatedAt": "2026-11-30T13:52:27.671495+00:00"
+          },
+          {
+            "id": 18844761,
+            "auctionId": 312718,
+            "bidderAlias": "1",
+            "amount": 28000,
+            "type": "NORMAL",
+            "maxBidId": 11010959,
+            "triggeredBy": 11010959,
+            "createdAt": "2026-11-30T13:52:27.671482+00:00",
+            "updatedAt": "2026-11-30T13:52:27.671490+00:00"
+          },
+          {
+            "id": 18844760,
+            "auctionId": 312718,
+            "bidderAlias": "5",
+            "amount": 27500,
+            "type": "AUTO",
+            "maxBidId": 11010827,
+            "triggeredBy": 11010958,
+            "createdAt": "2026-11-30T13:51:49.173020+00:00",
+            "updatedAt": "2026-11-30T13:51:49.173024+00:00"
+          },
+          {
+            "id": 18844759,
+            "auctionId": 312718,
+            "bidderAlias": "1",
+            "amount": 27000,
+            "type": "NORMAL",
+            "maxBidId": 11010958,
+            "triggeredBy": 11010958,
+            "createdAt": "2026-11-30T13:51:49.173008+00:00",
+            "updatedAt": "2026-11-30T13:51:49.173016+00:00"
+          },
+          {
+            "id": 18844758,
+            "auctionId": 312718,
+            "bidderAlias": "5",
+            "amount": 26500,
+            "type": "AUTO",
+            "maxBidId": 11010827,
+            "triggeredBy": 11010957,
+            "createdAt": "2026-11-30T13:51:30.980141+00:00",
+            "updatedAt": "2026-11-30T13:51:30.980143+00:00"
+          },
+          {
+            "id": 18844757,
+            "auctionId": 312718,
+            "bidderAlias": "1",
+            "amount": 26000,
+            "type": "NORMAL",
+            "maxBidId": 11010957,
+            "triggeredBy": 11010957,
+            "createdAt": "2026-11-30T13:51:30.980133+00:00",
+            "updatedAt": "2026-11-30T13:51:30.980138+00:00"
+          },
+          {
+            "id": 18844523,
+            "auctionId": 312718,
+            "bidderAlias": "5",
+            "amount": 25500,
+            "type": "NORMAL",
+            "maxBidId": 11010827,
+            "triggeredBy": 11010827,
+            "createdAt": "2026-11-30T12:28:31.502756+00:00",
+            "updatedAt": "2026-11-30T12:28:31.502760+00:00"
+          },
+          {
+            "id": 18844522,
+            "auctionId": 312718,
+            "bidderAlias": "3",
+            "amount": 25000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11008753,
+            "triggeredBy": 11010827,
+            "createdAt": "2026-11-30T12:28:31.502742+00:00",
+            "updatedAt": "2026-11-30T12:28:31.502752+00:00"
+          },
+          {
+            "id": 18843894,
+            "auctionId": 312718,
+            "bidderAlias": "3",
+            "amount": 22500,
+            "type": "AUTO",
+            "maxBidId": 11008753,
+            "triggeredBy": 11010458,
+            "createdAt": "2026-11-30T11:24:20.139232+00:00",
+            "updatedAt": "2026-11-30T11:24:20.139235+00:00"
+          },
+          {
+            "id": 18843893,
+            "auctionId": 312718,
+            "bidderAlias": "4",
+            "amount": 22000,
+            "type": "NORMAL",
+            "maxBidId": 11010458,
+            "triggeredBy": 11010458,
+            "createdAt": "2026-11-30T11:24:20.139224+00:00",
+            "updatedAt": "2026-11-30T11:24:20.139230+00:00"
+          },
+          {
+            "id": 18840822,
+            "auctionId": 312718,
+            "bidderAlias": "3",
+            "amount": 21500,
+            "type": "NORMAL",
+            "maxBidId": 11008753,
+            "triggeredBy": 11008753,
+            "createdAt": "2026-11-30T06:56:26.128566+00:00",
+            "updatedAt": "2026-11-30T06:56:26.128570+00:00"
+          },
+          {
+            "id": 18840821,
+            "auctionId": 312718,
+            "bidderAlias": "1",
+            "amount": 21000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11008644,
+            "triggeredBy": 11008753,
+            "createdAt": "2026-11-30T06:56:26.128553+00:00",
+            "updatedAt": "2026-11-30T06:56:26.128562+00:00"
+          },
+          {
+            "id": 18840625,
+            "auctionId": 312718,
+            "bidderAlias": "1",
+            "amount": 20500,
+            "type": "NORMAL",
+            "maxBidId": 11008644,
+            "triggeredBy": 11008644,
+            "createdAt": "2026-11-30T03:36:30.039973+00:00",
+            "updatedAt": "2026-11-30T03:36:30.039975+00:00"
+          },
+          {
+            "id": 18840624,
+            "auctionId": 312718,
+            "bidderAlias": "3",
+            "amount": 20000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11008513,
+            "triggeredBy": 11008644,
+            "createdAt": "2026-11-30T03:36:30.039964+00:00",
+            "updatedAt": "2026-11-30T03:36:30.039970+00:00"
+          },
+          {
+            "id": 18840623,
+            "auctionId": 312718,
+            "bidderAlias": "3",
+            "amount": 18500,
+            "type": "AUTO",
+            "maxBidId": 11008513,
+            "triggeredBy": 11008643,
+            "createdAt": "2026-11-30T03:35:49.808306+00:00",
+            "updatedAt": "2026-11-30T03:35:49.808308+00:00"
+          },
+          {
+            "id": 18840622,
+            "auctionId": 312718,
+            "bidderAlias": "1",
+            "amount": 18000,
+            "type": "NORMAL",
+            "maxBidId": 11008643,
+            "triggeredBy": 11008643,
+            "createdAt": "2026-11-30T03:35:49.808296+00:00",
+            "updatedAt": "2026-11-30T03:35:49.808304+00:00"
+          },
+          {
+            "id": 18840621,
+            "auctionId": 312718,
+            "bidderAlias": "3",
+            "amount": 17500,
+            "type": "AUTO",
+            "maxBidId": 11008513,
+            "triggeredBy": 11008642,
+            "createdAt": "2026-11-30T03:35:25.329182+00:00",
+            "updatedAt": "2026-11-30T03:35:25.329184+00:00"
+          },
+          {
+            "id": 18840620,
+            "auctionId": 312718,
+            "bidderAlias": "1",
+            "amount": 17000,
+            "type": "NORMAL",
+            "maxBidId": 11008642,
+            "triggeredBy": 11008642,
+            "createdAt": "2026-11-30T03:35:25.329173+00:00",
+            "updatedAt": "2026-11-30T03:35:25.329179+00:00"
+          },
+          {
+            "id": 18840387,
+            "auctionId": 312718,
+            "bidderAlias": "3",
+            "amount": 16500,
+            "type": "NORMAL",
+            "maxBidId": 11008513,
+            "triggeredBy": 11008513,
+            "createdAt": "2026-11-29T23:22:18.864046+00:00",
+            "updatedAt": "2026-11-29T23:22:18.864048+00:00"
+          },
+          {
+            "id": 18840386,
+            "auctionId": 312718,
+            "bidderAlias": "2",
+            "amount": 16000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11008512,
+            "triggeredBy": 11008513,
+            "createdAt": "2026-11-29T23:22:18.864037+00:00",
+            "updatedAt": "2026-11-29T23:22:18.864043+00:00"
+          },
+          {
+            "id": 18840385,
+            "auctionId": 312718,
+            "bidderAlias": "2",
+            "amount": 15500,
+            "type": "NORMAL",
+            "maxBidId": 11008512,
+            "triggeredBy": 11008512,
+            "createdAt": "2026-11-29T23:22:14.348084+00:00",
+            "updatedAt": "2026-11-29T23:22:14.348086+00:00"
+          },
+          {
+            "id": 18840384,
+            "auctionId": 312718,
+            "bidderAlias": "3",
+            "amount": 15000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11008508,
+            "triggeredBy": 11008512,
+            "createdAt": "2026-11-29T23:22:14.348074+00:00",
+            "updatedAt": "2026-11-29T23:22:14.348080+00:00"
+          },
+          {
+            "id": 18840377,
+            "auctionId": 312718,
+            "bidderAlias": "3",
+            "amount": 14500,
+            "type": "NORMAL",
+            "maxBidId": 11008508,
+            "triggeredBy": 11008508,
+            "createdAt": "2026-11-29T23:21:14.694053+00:00",
+            "updatedAt": "2026-11-29T23:21:14.694056+00:00"
+          },
+          {
+            "id": 18840376,
+            "auctionId": 312718,
+            "bidderAlias": "2",
+            "amount": 14000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11008504,
+            "triggeredBy": 11008508,
+            "createdAt": "2026-11-29T23:21:14.694032+00:00",
+            "updatedAt": "2026-11-29T23:21:14.694051+00:00"
+          },
+          {
+            "id": 18840370,
+            "auctionId": 312718,
+            "bidderAlias": "2",
+            "amount": 13500,
+            "type": "NORMAL",
+            "maxBidId": 11008504,
+            "triggeredBy": 11008504,
+            "createdAt": "2026-11-29T23:17:30.704639+00:00",
+            "updatedAt": "2026-11-29T23:17:30.704646+00:00"
+          },
+          {
+            "id": 18837819,
+            "auctionId": 312718,
+            "bidderAlias": "1",
+            "amount": 13000,
+            "type": "NORMAL",
+            "maxBidId": 11007015,
+            "triggeredBy": 11007015,
+            "createdAt": "2026-11-29T13:35:20.591586+00:00",
+            "updatedAt": "2026-11-29T13:35:20.591592+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18851560,
+          "auctionId": 312718,
+          "bidderAlias": null,
+          "amount": 33000,
+          "type": "AUTO",
+          "maxBidId": 11010827,
+          "triggeredBy": 11014814,
+          "createdAt": "2026-12-01T11:10:20.404312+00:00",
+          "updatedAt": "2026-12-01T11:10:20.404315+00:00",
+          "eurAmount": 2940
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "displayCar360Spin": true,
+        "isReleasable": false,
+        "testDriveAllowed": true,
+        "baseObject": {
+          "baseObjectType": "CAR",
+          "odometerReading": 115737,
+          "brand": "Volkswagen",
+          "gearbox": "Manual",
+          "registrationPlate": "ORZ571",
+          "registrationCountry": "se",
+          "createdAt": "2026-11-02T16:38:15.839260+00:00",
+          "modelId": null,
+          "modelName": "Passat 1.4 TSI Multifuel Variant (160hk)",
+          "year": "2013",
+          "fabricAndMake": "VOLKSWAGEN, VW  3C",
+          "earliestAvailableAt": null,
+          "odometerUnit": "km",
+          "exteriorColor": "White",
+          "body": "Wagon",
+          "salesFlow": "CONSUMER_CARS",
+          "id": "527124",
+          "familyName": "Passat",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 118,
+              "enginePowerHp": 160,
+              "fuelTankVolume": ""
+            },
+            {
+              "fuelCode": "Ethanol",
+              "powerUnit": "EG",
+              "enginePower": 118,
+              "enginePowerHp": 160,
+              "fuelTankVolume": ""
+            }
+          ],
+          "state": "IMPORTING_INTO_PROCESS_OBJECT",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Volkswagen",
+              "body": "Wagon",
+              "modelName": "Passat 1.4 TSI Multifuel Variant (160hk)",
+              "familyName": "Passat"
+            },
+            "year": "2013"
+          }
+        },
+        "offsiteSalesContact": null,
+        "vehicleType": "CAR",
+        "presentationApproved": false,
+        "sellMethod": "BIDDING",
+        "objectType": "CAR",
+        "initialBuyNowAmount": null,
+        "createdAt": "2026-11-09 14:48:36.524754+00:00",
+        "proactiveBrokering": null,
+        "baseObjectId": "527124",
+        "car360Spin": null,
+        "certified": false,
+        "leaseReturnProperties": {},
+        "statisticalValuation": {
+          "marketPrice": 84287,
+          "bpOrange": 84287,
+          "bpGreen": null,
+          "bpWhite": 84287
+        },
+        "buyNowAmount": null,
+        "conditionClassification": "TESTED",
+        "reducedPrice": false,
+        "isFixedPrice": false,
+        "id": "7294966",
+        "state": "AUCTION",
+        "properties": {
+          "mustExport": false,
+          "brand": "Volkswagen",
+          "odometerReading": 115800,
+          "gearbox": "Manual",
+          "registrationPlate": "ORZ571",
+          "ecoFriendly": false,
+          "exportable": true,
+          "title": "VW Passat 1.4 TSI Multifuel Variant (160hk)",
+          "hasUnpaidLoan": false,
+          "modelName": "Passat 1.4 TSI Multifuel Variant (160hk)",
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "exteriorColor": "White",
+          "modelYear": 2013,
+          "body": "Wagon",
+          "saleLimitedToCorporate": false,
+          "deductibleVat": false,
+          "familyName": "Passat",
+          "numberOfPreviousOwners": 17,
+          "fuels": [
+            {
+              "enginePower": 160,
+              "consumption": 6.7,
+              "fuelCode": "Petrol",
+              "co2": 156
+            },
+            {
+              "enginePower": 160,
+              "consumption": 9,
+              "fuelCode": "Ethanol",
+              "co2": 148
+            }
+          ],
+          "heading1": "Volkswagen Passat",
+          "heading2": "1.4 TSI Multifuel Variant",
+          "heading3": null
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "VW Passat 1.4 TSI Multifuel Variant (160hk)",
+        "brand": "Volkswagen",
+        "familyName": "Passat",
+        "modelName": "Passat 1.4 TSI Multifuel Variant (160hk)",
+        "package": null,
+        "heading1": "Volkswagen Passat",
+        "heading2": "1.4 TSI Multifuel Variant",
+        "heading3": null
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7294966",
+          "uri": "https://kvdbil-images.imgix.net/7294966/a75e78dd.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294966/a75e78dd.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7294966",
+          "uri": "https://kvdbil-images.imgix.net/7294966/f31247b2.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294966/f31247b2.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7294966/a75e78dd.jpg"
+    }
+  ],
+  "activeAuction": {
+    "auctionId": "312579",
+    "closed": true,
+    "countdownInProgress": true,
+    "preliminaryCloseAt": "2026-12-01T12:13:54.663132+00:00",
+    "createdAt": "2026-11-26T15:57:11.269679+00:00",
+    "updatedAt": "2026-12-01T12:13:54.672604+00:00",
+    "vatExcludedBiddingAllowed": false,
+    "reservationPriceReached": true,
+    "bids": [
+      {
+        "id": 18852210,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 175500,
+        "type": "NORMAL",
+        "maxBidId": 11015188,
+        "triggeredBy": 11015188,
+        "createdAt": "2026-12-01T12:10:24.667689+00:00",
+        "updatedAt": "2026-12-01T12:10:24.667692+00:00"
+      },
+      {
+        "id": 18852209,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 175000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11015186,
+        "triggeredBy": 11015188,
+        "createdAt": "2026-12-01T12:10:24.667678+00:00",
+        "updatedAt": "2026-12-01T12:10:24.667685+00:00"
+      },
+      {
+        "id": 18852208,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 174500,
+        "type": "AUTO",
+        "maxBidId": 11015186,
+        "triggeredBy": 11015187,
+        "createdAt": "2026-12-01T12:10:01.936003+00:00",
+        "updatedAt": "2026-12-01T12:10:01.936005+00:00"
+      },
+      {
+        "id": 18852207,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 174000,
+        "type": "NORMAL",
+        "maxBidId": 11015187,
+        "triggeredBy": 11015187,
+        "createdAt": "2026-12-01T12:10:01.935993+00:00",
+        "updatedAt": "2026-12-01T12:10:01.935999+00:00"
+      },
+      {
+        "id": 18852206,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 173500,
+        "type": "NORMAL",
+        "maxBidId": 11015186,
+        "triggeredBy": 11015186,
+        "createdAt": "2026-12-01T12:09:54.218546+00:00",
+        "updatedAt": "2026-12-01T12:09:54.218555+00:00"
+      },
+      {
+        "id": 18852205,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 173000,
+        "type": "NORMAL",
+        "maxBidId": 11015185,
+        "triggeredBy": 11015185,
+        "createdAt": "2026-12-01T12:09:38.387740+00:00",
+        "updatedAt": "2026-12-01T12:09:38.387751+00:00"
+      },
+      {
+        "id": 18852204,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 172500,
+        "type": "AUTO",
+        "maxBidId": 11015182,
+        "triggeredBy": 11015184,
+        "createdAt": "2026-12-01T12:09:27.980666+00:00",
+        "updatedAt": "2026-12-01T12:09:27.980669+00:00"
+      },
+      {
+        "id": 18852203,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 172000,
+        "type": "NORMAL",
+        "maxBidId": 11015184,
+        "triggeredBy": 11015184,
+        "createdAt": "2026-12-01T12:09:27.980654+00:00",
+        "updatedAt": "2026-12-01T12:09:27.980661+00:00"
+      },
+      {
+        "id": 18852200,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 171500,
+        "type": "NORMAL",
+        "maxBidId": 11015182,
+        "triggeredBy": 11015182,
+        "createdAt": "2026-12-01T12:09:22.410298+00:00",
+        "updatedAt": "2026-12-01T12:09:22.410301+00:00"
+      },
+      {
+        "id": 18852199,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 171000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11015181,
+        "triggeredBy": 11015182,
+        "createdAt": "2026-12-01T12:09:22.410289+00:00",
+        "updatedAt": "2026-12-01T12:09:22.410295+00:00"
+      },
+      {
+        "id": 18852198,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 170500,
+        "type": "NORMAL",
+        "maxBidId": 11015181,
+        "triggeredBy": 11015181,
+        "createdAt": "2026-12-01T12:08:20.136708+00:00",
+        "updatedAt": "2026-12-01T12:08:20.136710+00:00"
+      },
+      {
+        "id": 18852197,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 170000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11015176,
+        "triggeredBy": 11015181,
+        "createdAt": "2026-12-01T12:08:20.136699+00:00",
+        "updatedAt": "2026-12-01T12:08:20.136705+00:00"
+      },
+      {
+        "id": 18852196,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 169500,
+        "type": "AUTO",
+        "maxBidId": 11015176,
+        "triggeredBy": 11015180,
+        "createdAt": "2026-12-01T12:08:08.981860+00:00",
+        "updatedAt": "2026-12-01T12:08:08.981865+00:00"
+      },
+      {
+        "id": 18852195,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 169000,
+        "type": "NORMAL",
+        "maxBidId": 11015180,
+        "triggeredBy": 11015180,
+        "createdAt": "2026-12-01T12:08:08.981840+00:00",
+        "updatedAt": "2026-12-01T12:08:08.981855+00:00"
+      },
+      {
+        "id": 18852194,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 168500,
+        "type": "AUTO",
+        "maxBidId": 11015176,
+        "triggeredBy": 11015179,
+        "createdAt": "2026-12-01T12:08:03.497142+00:00",
+        "updatedAt": "2026-12-01T12:08:03.497146+00:00"
+      },
+      {
+        "id": 18852193,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 168000,
+        "type": "NORMAL",
+        "maxBidId": 11015179,
+        "triggeredBy": 11015179,
+        "createdAt": "2026-12-01T12:08:03.497127+00:00",
+        "updatedAt": "2026-12-01T12:08:03.497138+00:00"
+      },
+      {
+        "id": 18852192,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 167500,
+        "type": "AUTO",
+        "maxBidId": 11015176,
+        "triggeredBy": 11015178,
+        "createdAt": "2026-12-01T12:07:57.111965+00:00",
+        "updatedAt": "2026-12-01T12:07:57.111968+00:00"
+      },
+      {
+        "id": 18852191,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 167000,
+        "type": "NORMAL",
+        "maxBidId": 11015178,
+        "triggeredBy": 11015178,
+        "createdAt": "2026-12-01T12:07:57.111954+00:00",
+        "updatedAt": "2026-12-01T12:07:57.111961+00:00"
+      },
+      {
+        "id": 18852188,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 166000,
+        "type": "NORMAL",
+        "maxBidId": 11015176,
+        "triggeredBy": 11015176,
+        "createdAt": "2026-12-01T12:07:41.500549+00:00",
+        "updatedAt": "2026-12-01T12:07:41.500558+00:00"
+      },
+      {
+        "id": 18852186,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 165500,
+        "type": "NORMAL",
+        "maxBidId": 11015174,
+        "triggeredBy": 11015174,
+        "createdAt": "2026-12-01T12:07:25.346019+00:00",
+        "updatedAt": "2026-12-01T12:07:25.346022+00:00"
+      },
+      {
+        "id": 18852185,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 165000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11015173,
+        "triggeredBy": 11015174,
+        "createdAt": "2026-12-01T12:07:25.346007+00:00",
+        "updatedAt": "2026-12-01T12:07:25.346014+00:00"
+      },
+      {
+        "id": 18852184,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 164000,
+        "type": "NORMAL",
+        "maxBidId": 11015173,
+        "triggeredBy": 11015173,
+        "createdAt": "2026-12-01T12:07:02.030246+00:00",
+        "updatedAt": "2026-12-01T12:07:02.030249+00:00"
+      },
+      {
+        "id": 18852183,
+        "auctionId": 312579,
+        "bidderAlias": "5",
+        "amount": 163500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11015171,
+        "triggeredBy": 11015173,
+        "createdAt": "2026-12-01T12:07:02.030235+00:00",
+        "updatedAt": "2026-12-01T12:07:02.030242+00:00"
+      },
+      {
+        "id": 18852180,
+        "auctionId": 312579,
+        "bidderAlias": "5",
+        "amount": 163000,
+        "type": "NORMAL",
+        "maxBidId": 11015171,
+        "triggeredBy": 11015171,
+        "createdAt": "2026-12-01T12:06:55.994798+00:00",
+        "updatedAt": "2026-12-01T12:06:55.994808+00:00"
+      },
+      {
+        "id": 18852179,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 162500,
+        "type": "NORMAL",
+        "maxBidId": 11015170,
+        "triggeredBy": 11015170,
+        "createdAt": "2026-12-01T12:06:55.771585+00:00",
+        "updatedAt": "2026-12-01T12:06:55.771587+00:00"
+      },
+      {
+        "id": 18852178,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 162000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11015169,
+        "triggeredBy": 11015170,
+        "createdAt": "2026-12-01T12:06:55.771576+00:00",
+        "updatedAt": "2026-12-01T12:06:55.771582+00:00"
+      },
+      {
+        "id": 18852177,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 161500,
+        "type": "NORMAL",
+        "maxBidId": 11015169,
+        "triggeredBy": 11015169,
+        "createdAt": "2026-12-01T12:06:41.071442+00:00",
+        "updatedAt": "2026-12-01T12:06:41.071446+00:00"
+      },
+      {
+        "id": 18852176,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 161000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11015162,
+        "triggeredBy": 11015169,
+        "createdAt": "2026-12-01T12:06:41.071428+00:00",
+        "updatedAt": "2026-12-01T12:06:41.071438+00:00"
+      },
+      {
+        "id": 18852165,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 160500,
+        "type": "NORMAL",
+        "maxBidId": 11015162,
+        "triggeredBy": 11015162,
+        "createdAt": "2026-12-01T12:05:18.221485+00:00",
+        "updatedAt": "2026-12-01T12:05:18.221489+00:00"
+      },
+      {
+        "id": 18852164,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 160000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11015159,
+        "triggeredBy": 11015162,
+        "createdAt": "2026-12-01T12:05:18.221472+00:00",
+        "updatedAt": "2026-12-01T12:05:18.221480+00:00"
+      },
+      {
+        "id": 18852162,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 159500,
+        "type": "AUTO",
+        "maxBidId": 11015159,
+        "triggeredBy": 11015160,
+        "createdAt": "2026-12-01T12:04:57.338222+00:00",
+        "updatedAt": "2026-12-01T12:04:57.338224+00:00"
+      },
+      {
+        "id": 18852161,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 159000,
+        "type": "NORMAL",
+        "maxBidId": 11015160,
+        "triggeredBy": 11015160,
+        "createdAt": "2026-12-01T12:04:57.338213+00:00",
+        "updatedAt": "2026-12-01T12:04:57.338219+00:00"
+      },
+      {
+        "id": 18852160,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 158000,
+        "type": "NORMAL",
+        "maxBidId": 11015159,
+        "triggeredBy": 11015159,
+        "createdAt": "2026-12-01T12:04:50.045716+00:00",
+        "updatedAt": "2026-12-01T12:04:50.045725+00:00"
+      },
+      {
+        "id": 18852159,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 157500,
+        "type": "NORMAL",
+        "maxBidId": 11015158,
+        "triggeredBy": 11015158,
+        "createdAt": "2026-12-01T12:04:36.246980+00:00",
+        "updatedAt": "2026-12-01T12:04:36.246983+00:00"
+      },
+      {
+        "id": 18852158,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 157000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11015154,
+        "triggeredBy": 11015158,
+        "createdAt": "2026-12-01T12:04:36.246972+00:00",
+        "updatedAt": "2026-12-01T12:04:36.246978+00:00"
+      },
+      {
+        "id": 18852155,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 156500,
+        "type": "AUTO",
+        "maxBidId": 11015154,
+        "triggeredBy": 11015156,
+        "createdAt": "2026-12-01T12:04:10.450502+00:00",
+        "updatedAt": "2026-12-01T12:04:10.450504+00:00"
+      },
+      {
+        "id": 18852154,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 156000,
+        "type": "NORMAL",
+        "maxBidId": 11015156,
+        "triggeredBy": 11015156,
+        "createdAt": "2026-12-01T12:04:10.450492+00:00",
+        "updatedAt": "2026-12-01T12:04:10.450499+00:00"
+      },
+      {
+        "id": 18852151,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 155500,
+        "type": "NORMAL",
+        "maxBidId": 11015154,
+        "triggeredBy": 11015154,
+        "createdAt": "2026-12-01T12:04:02.187195+00:00",
+        "updatedAt": "2026-12-01T12:04:02.187201+00:00"
+      },
+      {
+        "id": 18852149,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 155000,
+        "type": "NORMAL",
+        "maxBidId": 11015152,
+        "triggeredBy": 11015152,
+        "createdAt": "2026-12-01T12:03:17.460266+00:00",
+        "updatedAt": "2026-12-01T12:03:17.460272+00:00"
+      },
+      {
+        "id": 18852148,
+        "auctionId": 312579,
+        "bidderAlias": "7",
+        "amount": 154500,
+        "type": "NORMAL",
+        "maxBidId": 11015151,
+        "triggeredBy": 11015151,
+        "createdAt": "2026-12-01T12:03:08.993208+00:00",
+        "updatedAt": "2026-12-01T12:03:08.993214+00:00"
+      },
+      {
+        "id": 18852133,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 154000,
+        "type": "NORMAL",
+        "maxBidId": 11015141,
+        "triggeredBy": 11015141,
+        "createdAt": "2026-12-01T11:59:42.506651+00:00",
+        "updatedAt": "2026-12-01T11:59:42.506658+00:00"
+      },
+      {
+        "id": 18852130,
+        "auctionId": 312579,
+        "bidderAlias": "7",
+        "amount": 153500,
+        "type": "NORMAL",
+        "maxBidId": 11015139,
+        "triggeredBy": 11015139,
+        "createdAt": "2026-12-01T11:59:35.604602+00:00",
+        "updatedAt": "2026-12-01T11:59:35.604608+00:00"
+      },
+      {
+        "id": 18852129,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 153000,
+        "type": "NORMAL",
+        "maxBidId": 11015138,
+        "triggeredBy": 11015138,
+        "createdAt": "2026-12-01T11:59:15.222765+00:00",
+        "updatedAt": "2026-12-01T11:59:15.222772+00:00"
+      },
+      {
+        "id": 18852128,
+        "auctionId": 312579,
+        "bidderAlias": "6",
+        "amount": 152500,
+        "type": "AUTO",
+        "maxBidId": 11015125,
+        "triggeredBy": 11015137,
+        "createdAt": "2026-12-01T11:59:10.366413+00:00",
+        "updatedAt": "2026-12-01T11:59:10.366416+00:00"
+      },
+      {
+        "id": 18852127,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 152000,
+        "type": "NORMAL",
+        "maxBidId": 11015137,
+        "triggeredBy": 11015137,
+        "createdAt": "2026-12-01T11:59:10.366399+00:00",
+        "updatedAt": "2026-12-01T11:59:10.366409+00:00"
+      },
+      {
+        "id": 18852126,
+        "auctionId": 312579,
+        "bidderAlias": "6",
+        "amount": 151500,
+        "type": "AUTO",
+        "maxBidId": 11015125,
+        "triggeredBy": 11015136,
+        "createdAt": "2026-12-01T11:59:03.982457+00:00",
+        "updatedAt": "2026-12-01T11:59:03.982459+00:00"
+      },
+      {
+        "id": 18852125,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 151000,
+        "type": "NORMAL",
+        "maxBidId": 11015136,
+        "triggeredBy": 11015136,
+        "createdAt": "2026-12-01T11:59:03.982446+00:00",
+        "updatedAt": "2026-12-01T11:59:03.982453+00:00"
+      },
+      {
+        "id": 18852124,
+        "auctionId": 312579,
+        "bidderAlias": "6",
+        "amount": 150500,
+        "type": "AUTO",
+        "maxBidId": 11015125,
+        "triggeredBy": 11015135,
+        "createdAt": "2026-12-01T11:58:58.838929+00:00",
+        "updatedAt": "2026-12-01T11:58:58.838932+00:00"
+      },
+      {
+        "id": 18852123,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 150000,
+        "type": "NORMAL",
+        "maxBidId": 11015135,
+        "triggeredBy": 11015135,
+        "createdAt": "2026-12-01T11:58:58.838920+00:00",
+        "updatedAt": "2026-12-01T11:58:58.838926+00:00"
+      },
+      {
+        "id": 18852122,
+        "auctionId": 312579,
+        "bidderAlias": "6",
+        "amount": 149500,
+        "type": "AUTO",
+        "maxBidId": 11015125,
+        "triggeredBy": 11015134,
+        "createdAt": "2026-12-01T11:58:54.366142+00:00",
+        "updatedAt": "2026-12-01T11:58:54.366145+00:00"
+      },
+      {
+        "id": 18852121,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 149000,
+        "type": "NORMAL",
+        "maxBidId": 11015134,
+        "triggeredBy": 11015134,
+        "createdAt": "2026-12-01T11:58:54.366133+00:00",
+        "updatedAt": "2026-12-01T11:58:54.366139+00:00"
+      },
+      {
+        "id": 18852120,
+        "auctionId": 312579,
+        "bidderAlias": "6",
+        "amount": 148500,
+        "type": "AUTO",
+        "maxBidId": 11015125,
+        "triggeredBy": 11015133,
+        "createdAt": "2026-12-01T11:58:42.507426+00:00",
+        "updatedAt": "2026-12-01T11:58:42.507429+00:00"
+      },
+      {
+        "id": 18852119,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 148000,
+        "type": "NORMAL",
+        "maxBidId": 11015133,
+        "triggeredBy": 11015133,
+        "createdAt": "2026-12-01T11:58:42.507417+00:00",
+        "updatedAt": "2026-12-01T11:58:42.507424+00:00"
+      },
+      {
+        "id": 18852118,
+        "auctionId": 312579,
+        "bidderAlias": "6",
+        "amount": 147500,
+        "type": "AUTO",
+        "maxBidId": 11015125,
+        "triggeredBy": 11015132,
+        "createdAt": "2026-12-01T11:58:37.610014+00:00",
+        "updatedAt": "2026-12-01T11:58:37.610018+00:00"
+      },
+      {
+        "id": 18852117,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 147000,
+        "type": "NORMAL",
+        "maxBidId": 11015132,
+        "triggeredBy": 11015132,
+        "createdAt": "2026-12-01T11:58:37.609999+00:00",
+        "updatedAt": "2026-12-01T11:58:37.610009+00:00"
+      },
+      {
+        "id": 18852116,
+        "auctionId": 312579,
+        "bidderAlias": "6",
+        "amount": 146500,
+        "type": "AUTO",
+        "maxBidId": 11015125,
+        "triggeredBy": 11015131,
+        "createdAt": "2026-12-01T11:58:15.911667+00:00",
+        "updatedAt": "2026-12-01T11:58:15.911669+00:00"
+      },
+      {
+        "id": 18852115,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 146000,
+        "type": "NORMAL",
+        "maxBidId": 11015131,
+        "triggeredBy": 11015131,
+        "createdAt": "2026-12-01T11:58:15.911658+00:00",
+        "updatedAt": "2026-12-01T11:58:15.911664+00:00"
+      },
+      {
+        "id": 18852114,
+        "auctionId": 312579,
+        "bidderAlias": "6",
+        "amount": 145500,
+        "type": "AUTO",
+        "maxBidId": 11015125,
+        "triggeredBy": 11015130,
+        "createdAt": "2026-12-01T11:58:05.632205+00:00",
+        "updatedAt": "2026-12-01T11:58:05.632207+00:00"
+      },
+      {
+        "id": 18852113,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 145000,
+        "type": "NORMAL",
+        "maxBidId": 11015130,
+        "triggeredBy": 11015130,
+        "createdAt": "2026-12-01T11:58:05.632196+00:00",
+        "updatedAt": "2026-12-01T11:58:05.632202+00:00"
+      },
+      {
+        "id": 18852112,
+        "auctionId": 312579,
+        "bidderAlias": "6",
+        "amount": 144500,
+        "type": "AUTO",
+        "maxBidId": 11015125,
+        "triggeredBy": 11015129,
+        "createdAt": "2026-12-01T11:57:57.960113+00:00",
+        "updatedAt": "2026-12-01T11:57:57.960117+00:00"
+      },
+      {
+        "id": 18852111,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 144000,
+        "type": "NORMAL",
+        "maxBidId": 11015129,
+        "triggeredBy": 11015129,
+        "createdAt": "2026-12-01T11:57:57.960098+00:00",
+        "updatedAt": "2026-12-01T11:57:57.960107+00:00"
+      },
+      {
+        "id": 18852110,
+        "auctionId": 312579,
+        "bidderAlias": "6",
+        "amount": 143500,
+        "type": "AUTO",
+        "maxBidId": 11015125,
+        "triggeredBy": 11015128,
+        "createdAt": "2026-12-01T11:57:52.934352+00:00",
+        "updatedAt": "2026-12-01T11:57:52.934354+00:00"
+      },
+      {
+        "id": 18852109,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 143000,
+        "type": "NORMAL",
+        "maxBidId": 11015128,
+        "triggeredBy": 11015128,
+        "createdAt": "2026-12-01T11:57:52.934344+00:00",
+        "updatedAt": "2026-12-01T11:57:52.934349+00:00"
+      },
+      {
+        "id": 18852106,
+        "auctionId": 312579,
+        "bidderAlias": "6",
+        "amount": 142500,
+        "type": "NORMAL",
+        "maxBidId": 11015125,
+        "triggeredBy": 11015125,
+        "createdAt": "2026-12-01T11:57:40.145990+00:00",
+        "updatedAt": "2026-12-01T11:57:40.145996+00:00"
+      },
+      {
+        "id": 18851947,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 142000,
+        "type": "NORMAL",
+        "maxBidId": 11015034,
+        "triggeredBy": 11015034,
+        "createdAt": "2026-12-01T11:43:06.494486+00:00",
+        "updatedAt": "2026-12-01T11:43:06.494493+00:00"
+      },
+      {
+        "id": 18851944,
+        "auctionId": 312579,
+        "bidderAlias": "5",
+        "amount": 141500,
+        "type": "AUTO",
+        "maxBidId": 11014815,
+        "triggeredBy": 11015032,
+        "createdAt": "2026-12-01T11:42:57.919410+00:00",
+        "updatedAt": "2026-12-01T11:42:57.919413+00:00"
+      },
+      {
+        "id": 18851943,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 141000,
+        "type": "NORMAL",
+        "maxBidId": 11015032,
+        "triggeredBy": 11015032,
+        "createdAt": "2026-12-01T11:42:57.919399+00:00",
+        "updatedAt": "2026-12-01T11:42:57.919407+00:00"
+      },
+      {
+        "id": 18851796,
+        "auctionId": 312579,
+        "bidderAlias": "5",
+        "amount": 140500,
+        "type": "AUTO",
+        "maxBidId": 11014815,
+        "triggeredBy": 11014948,
+        "createdAt": "2026-12-01T11:28:41.629489+00:00",
+        "updatedAt": "2026-12-01T11:28:41.629491+00:00"
+      },
+      {
+        "id": 18851795,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 140000,
+        "type": "NORMAL",
+        "maxBidId": 11014948,
+        "triggeredBy": 11014948,
+        "createdAt": "2026-12-01T11:28:41.629481+00:00",
+        "updatedAt": "2026-12-01T11:28:41.629487+00:00"
+      },
+      {
+        "id": 18851794,
+        "auctionId": 312579,
+        "bidderAlias": "5",
+        "amount": 139500,
+        "type": "AUTO",
+        "maxBidId": 11014815,
+        "triggeredBy": 11014947,
+        "createdAt": "2026-12-01T11:28:36.725841+00:00",
+        "updatedAt": "2026-12-01T11:28:36.725843+00:00"
+      },
+      {
+        "id": 18851793,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 139000,
+        "type": "NORMAL",
+        "maxBidId": 11014947,
+        "triggeredBy": 11014947,
+        "createdAt": "2026-12-01T11:28:36.725832+00:00",
+        "updatedAt": "2026-12-01T11:28:36.725838+00:00"
+      },
+      {
+        "id": 18851792,
+        "auctionId": 312579,
+        "bidderAlias": "5",
+        "amount": 138500,
+        "type": "AUTO",
+        "maxBidId": 11014815,
+        "triggeredBy": 11014946,
+        "createdAt": "2026-12-01T11:28:30.509703+00:00",
+        "updatedAt": "2026-12-01T11:28:30.509706+00:00"
+      },
+      {
+        "id": 18851791,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 138000,
+        "type": "NORMAL",
+        "maxBidId": 11014946,
+        "triggeredBy": 11014946,
+        "createdAt": "2026-12-01T11:28:30.509690+00:00",
+        "updatedAt": "2026-12-01T11:28:30.509698+00:00"
+      },
+      {
+        "id": 18851790,
+        "auctionId": 312579,
+        "bidderAlias": "5",
+        "amount": 137500,
+        "type": "AUTO",
+        "maxBidId": 11014815,
+        "triggeredBy": 11014945,
+        "createdAt": "2026-12-01T11:28:13.694467+00:00",
+        "updatedAt": "2026-12-01T11:28:13.694469+00:00"
+      },
+      {
+        "id": 18851789,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 137000,
+        "type": "NORMAL",
+        "maxBidId": 11014945,
+        "triggeredBy": 11014945,
+        "createdAt": "2026-12-01T11:28:13.694458+00:00",
+        "updatedAt": "2026-12-01T11:28:13.694464+00:00"
+      },
+      {
+        "id": 18851679,
+        "auctionId": 312579,
+        "bidderAlias": "5",
+        "amount": 136500,
+        "type": "AUTO",
+        "maxBidId": 11014815,
+        "triggeredBy": 11014883,
+        "createdAt": "2026-12-01T11:19:55.808927+00:00",
+        "updatedAt": "2026-12-01T11:19:55.808929+00:00"
+      },
+      {
+        "id": 18851678,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 136000,
+        "type": "NORMAL",
+        "maxBidId": 11014883,
+        "triggeredBy": 11014883,
+        "createdAt": "2026-12-01T11:19:55.808917+00:00",
+        "updatedAt": "2026-12-01T11:19:55.808924+00:00"
+      },
+      {
+        "id": 18851562,
+        "auctionId": 312579,
+        "bidderAlias": "5",
+        "amount": 135500,
+        "type": "NORMAL",
+        "maxBidId": 11014815,
+        "triggeredBy": 11014815,
+        "createdAt": "2026-12-01T11:10:28.139236+00:00",
+        "updatedAt": "2026-12-01T11:10:28.139240+00:00"
+      },
+      {
+        "id": 18851561,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 135000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11014552,
+        "triggeredBy": 11014815,
+        "createdAt": "2026-12-01T11:10:28.139223+00:00",
+        "updatedAt": "2026-12-01T11:10:28.139232+00:00"
+      },
+      {
+        "id": 18851422,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 133500,
+        "type": "AUTO",
+        "maxBidId": 11014552,
+        "triggeredBy": 11014737,
+        "createdAt": "2026-12-01T11:02:33.452423+00:00",
+        "updatedAt": "2026-12-01T11:02:33.452426+00:00"
+      },
+      {
+        "id": 18851421,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 133000,
+        "type": "NORMAL",
+        "maxBidId": 11014737,
+        "triggeredBy": 11014737,
+        "createdAt": "2026-12-01T11:02:33.452411+00:00",
+        "updatedAt": "2026-12-01T11:02:33.452418+00:00"
+      },
+      {
+        "id": 18851256,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 132500,
+        "type": "AUTO",
+        "maxBidId": 11014552,
+        "triggeredBy": 11014650,
+        "createdAt": "2026-12-01T10:56:01.703894+00:00",
+        "updatedAt": "2026-12-01T10:56:01.703896+00:00"
+      },
+      {
+        "id": 18851255,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 132000,
+        "type": "NORMAL",
+        "maxBidId": 11014650,
+        "triggeredBy": 11014650,
+        "createdAt": "2026-12-01T10:56:01.703884+00:00",
+        "updatedAt": "2026-12-01T10:56:01.703891+00:00"
+      },
+      {
+        "id": 18851249,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 131500,
+        "type": "AUTO",
+        "maxBidId": 11014552,
+        "triggeredBy": 11014646,
+        "createdAt": "2026-12-01T10:55:26.156611+00:00",
+        "updatedAt": "2026-12-01T10:55:26.156614+00:00"
+      },
+      {
+        "id": 18851248,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 131000,
+        "type": "NORMAL",
+        "maxBidId": 11014646,
+        "triggeredBy": 11014646,
+        "createdAt": "2026-12-01T10:55:26.156598+00:00",
+        "updatedAt": "2026-12-01T10:55:26.156607+00:00"
+      },
+      {
+        "id": 18851247,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 130500,
+        "type": "AUTO",
+        "maxBidId": 11014552,
+        "triggeredBy": 11014645,
+        "createdAt": "2026-12-01T10:55:05.283145+00:00",
+        "updatedAt": "2026-12-01T10:55:05.283149+00:00"
+      },
+      {
+        "id": 18851246,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 130000,
+        "type": "NORMAL",
+        "maxBidId": 11014645,
+        "triggeredBy": 11014645,
+        "createdAt": "2026-12-01T10:55:05.283134+00:00",
+        "updatedAt": "2026-12-01T10:55:05.283141+00:00"
+      },
+      {
+        "id": 18851243,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 129500,
+        "type": "AUTO",
+        "maxBidId": 11014552,
+        "triggeredBy": 11014643,
+        "createdAt": "2026-12-01T10:54:58.708219+00:00",
+        "updatedAt": "2026-12-01T10:54:58.708222+00:00"
+      },
+      {
+        "id": 18851242,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 129000,
+        "type": "NORMAL",
+        "maxBidId": 11014643,
+        "triggeredBy": 11014643,
+        "createdAt": "2026-12-01T10:54:58.708210+00:00",
+        "updatedAt": "2026-12-01T10:54:58.708217+00:00"
+      },
+      {
+        "id": 18851076,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 128500,
+        "type": "NORMAL",
+        "maxBidId": 11014552,
+        "triggeredBy": 11014552,
+        "createdAt": "2026-12-01T10:39:50.340387+00:00",
+        "updatedAt": "2026-12-01T10:39:50.340390+00:00"
+      },
+      {
+        "id": 18851075,
+        "auctionId": 312579,
+        "bidderAlias": "1",
+        "amount": 128000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11012113,
+        "triggeredBy": 11014552,
+        "createdAt": "2026-12-01T10:39:50.340379+00:00",
+        "updatedAt": "2026-12-01T10:39:50.340384+00:00"
+      },
+      {
+        "id": 18851072,
+        "auctionId": 312579,
+        "bidderAlias": "1",
+        "amount": 125500,
+        "type": "AUTO",
+        "maxBidId": 11012113,
+        "triggeredBy": 11014550,
+        "createdAt": "2026-12-01T10:39:42.047332+00:00",
+        "updatedAt": "2026-12-01T10:39:42.047335+00:00"
+      },
+      {
+        "id": 18851071,
+        "auctionId": 312579,
+        "bidderAlias": "4",
+        "amount": 125000,
+        "type": "NORMAL",
+        "maxBidId": 11014550,
+        "triggeredBy": 11014550,
+        "createdAt": "2026-12-01T10:39:42.047318+00:00",
+        "updatedAt": "2026-12-01T10:39:42.047327+00:00"
+      },
+      {
+        "id": 18850040,
+        "auctionId": 312579,
+        "bidderAlias": "1",
+        "amount": 120500,
+        "type": "AUTO",
+        "maxBidId": 11012113,
+        "triggeredBy": 11013961,
+        "createdAt": "2026-12-01T09:52:47.757800+00:00",
+        "updatedAt": "2026-12-01T09:52:47.757801+00:00"
+      },
+      {
+        "id": 18850039,
+        "auctionId": 312579,
+        "bidderAlias": "3",
+        "amount": 120000,
+        "type": "NORMAL",
+        "maxBidId": 11013961,
+        "triggeredBy": 11013961,
+        "createdAt": "2026-12-01T09:52:47.757790+00:00",
+        "updatedAt": "2026-12-01T09:52:47.757797+00:00"
+      },
+      {
+        "id": 18850024,
+        "auctionId": 312579,
+        "bidderAlias": "1",
+        "amount": 116500,
+        "type": "AUTO",
+        "maxBidId": 11012113,
+        "triggeredBy": 11013952,
+        "createdAt": "2026-12-01T09:52:25.644483+00:00",
+        "updatedAt": "2026-12-01T09:52:25.644486+00:00"
+      },
+      {
+        "id": 18850023,
+        "auctionId": 312579,
+        "bidderAlias": "3",
+        "amount": 116000,
+        "type": "NORMAL",
+        "maxBidId": 11013952,
+        "triggeredBy": 11013952,
+        "createdAt": "2026-12-01T09:52:25.644474+00:00",
+        "updatedAt": "2026-12-01T09:52:25.644481+00:00"
+      },
+      {
+        "id": 18850017,
+        "auctionId": 312579,
+        "bidderAlias": "1",
+        "amount": 115500,
+        "type": "AUTO",
+        "maxBidId": 11012113,
+        "triggeredBy": 11013948,
+        "createdAt": "2026-12-01T09:52:01.603637+00:00",
+        "updatedAt": "2026-12-01T09:52:01.603639+00:00"
+      },
+      {
+        "id": 18850016,
+        "auctionId": 312579,
+        "bidderAlias": "3",
+        "amount": 115000,
+        "type": "NORMAL",
+        "maxBidId": 11013948,
+        "triggeredBy": 11013948,
+        "createdAt": "2026-12-01T09:52:01.603627+00:00",
+        "updatedAt": "2026-12-01T09:52:01.603634+00:00"
+      },
+      {
+        "id": 18848674,
+        "auctionId": 312579,
+        "bidderAlias": "1",
+        "amount": 114000,
+        "type": "AUTO",
+        "maxBidId": 11012113,
+        "triggeredBy": 11013176,
+        "createdAt": "2026-12-01T08:40:28.560432+00:00",
+        "updatedAt": "2026-12-01T08:40:28.560435+00:00"
+      },
+      {
+        "id": 18848673,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 113500,
+        "type": "NORMAL",
+        "maxBidId": 11013176,
+        "triggeredBy": 11013176,
+        "createdAt": "2026-12-01T08:40:28.560418+00:00",
+        "updatedAt": "2026-12-01T08:40:28.560427+00:00"
+      },
+      {
+        "id": 18848662,
+        "auctionId": 312579,
+        "bidderAlias": "1",
+        "amount": 113000,
+        "type": "AUTO",
+        "maxBidId": 11012113,
+        "triggeredBy": 11013169,
+        "createdAt": "2026-12-01T08:39:47.391680+00:00",
+        "updatedAt": "2026-12-01T08:39:47.391684+00:00"
+      },
+      {
+        "id": 18848661,
+        "auctionId": 312579,
+        "bidderAlias": "2",
+        "amount": 112500,
+        "type": "NORMAL",
+        "maxBidId": 11013169,
+        "triggeredBy": 11013169,
+        "createdAt": "2026-12-01T08:39:47.391664+00:00",
+        "updatedAt": "2026-12-01T08:39:47.391675+00:00"
+      },
+      {
+        "id": 18846711,
+        "auctionId": 312579,
+        "bidderAlias": "1",
+        "amount": 112000,
+        "type": "NORMAL",
+        "maxBidId": 11012113,
+        "triggeredBy": 11012113,
+        "createdAt": "2026-11-30T20:16:52.366728+00:00",
+        "updatedAt": "2026-11-30T20:16:52.366738+00:00"
+      }
+    ],
+    "myBidderAlias": null,
+    "myMaxBid": null,
+    "highestBid": {
+      "id": 18852210,
+      "auctionId": 312579,
+      "bidderAlias": null,
+      "amount": 175500,
+      "type": "NORMAL",
+      "maxBidId": 11015188,
+      "triggeredBy": 11015188,
+      "createdAt": "2026-12-01T12:10:24.667689+00:00",
+      "updatedAt": "2026-12-01T12:10:24.667692+00:00",
+      "eurAmount": 15630
+    },
+    "buyNowAvailable": false,
+    "releasing": null,
+    "isHighestBidLowerThanResidualLoanValue": false
+  },
+  "checkoutOrder": null,
+  "previewImage": "https://kvdbil-images.imgix.net/7294299/501bf3e3.jpg",
+  "_list_meta": {
+    "id": "312579",
+    "slug": "vw-passat-alltrack-2-0-tdi-4motion-190hk",
+    "auctionType": "BIDDING",
+    "closedAt": "2026-12-01T12:13:54.670318+00:00",
+    "updatedAt": "2026-12-01T12:13:54.742703+00:00"
+  },
+  "_scraped_at": "2026-12-01T12:33:11.009082+00:00",
+  "_url": "https://www.kvd.se/auktioner/vw-passat-alltrack-2-0-tdi-4motion-190hk-312579"
+}
