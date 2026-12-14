@@ -1,0 +1,4775 @@
+{
+  "id": "314150",
+  "auctionType": "BIDDING",
+  "biddingFee": "5775.00",
+  "biddingFeeCorporate": "7438.00",
+  "mediationFee": 0,
+  "mediationFeeCorporate": 0,
+  "buyNow": false,
+  "closedAt": "2026-12-14T17:24:55.712620+00:00",
+  "publishedAt": "2026-12-08T09:30:18.913026+00:00",
+  "countdownDuration": 210,
+  "countdownStartAt": "2026-12-14T17:20:30+00:00",
+  "createdAt": "2026-12-07T09:25:02.455278+00:00",
+  "readyForAuctionAt": "2026-12-06",
+  "currency": "SEK",
+  "maxBidRaise": 100000,
+  "minBidRaise": 500,
+  "startBid": 98000,
+  "openedAt": "2026-12-08T15:19:48.762843+00:00",
+  "processObjectId": "7295574",
+  "readyForCheckout": true,
+  "soldFor": 170500,
+  "sellMethod": "BIDDING",
+  "slug": "kia-e-niro-64kwh-204hk",
+  "auctionUrl": "https://www.kvd.se/auktioner/kia-e-niro-64kwh-204hk-314150",
+  "state": "WINNER_CHECKOUT_PENDING",
+  "targetedAuctionGroupId": null,
+  "updatedAt": "2026-12-14T17:24:55.787017+00:00",
+  "releasing": null,
+  "loan": {
+    "loanCost": 1453,
+    "loanCostBuyNow": null
+  },
+  "buyNowAmount": null,
+  "buyNowAvailable": false,
+  "buyNowUntil": null,
+  "eligibleForAdditionalServices": true,
+  "comingSoon": false,
+  "preliminaryPrice": 195000,
+  "maxAllowedBid": 292500,
+  "isReserved": false,
+  "isSoldByBuyNow": false,
+  "favouriteCount": 37,
+  "eurBuyNowAmount": null,
+  "winningBid": {
+    "id": 18916837,
+    "type": "NORMAL",
+    "amount": 170500,
+    "auctionId": 314150,
+    "createdAt": "2026-12-14T17:21:25.711858+00:00",
+    "maxBidId": 11052726,
+    "updatedAt": "2026-12-14T17:21:25.711860+00:00",
+    "bidderAlias": null,
+    "triggeredBy": 11052726,
+    "evaluationType": "AUTOMATIC"
+  },
+  "processObject": {
+    "id": "7295574",
+    "conditionClassification": "TESTED",
+    "baseObject": {
+      "id": "529857",
+      "familyName": "Niro",
+      "fabricAndMake": "KIA",
+      "brand": "KIA",
+      "registrationCountry": "se",
+      "authorityRegisterInformation": {
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": 0,
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Electric",
+              "hcThcNox": "",
+              "consumption": "",
+              "noiseLevel": 71,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": "455",
+              "consumptionUrban": "",
+              "rangeCityWltpDrive": "615",
+              "consumptionExtraUrban": "",
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": "159"
+            }
+          ],
+          "ecoFriendly": true,
+          "emissionClass": "EL",
+          "innovationCode": null,
+          "environmentalClass": "EL",
+          "environmentalClassEuro": null
+        },
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 135805,
+              "dateOfInspection": "2026-05-19"
+            },
+            {
+              "inspectionType": "5",
+              "odometerReading": 106829,
+              "dateOfInspection": "2025-04-03"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 135805,
+          "inspectionPeriod": "2026-05-19 - 2027-07-31",
+          "dateOfInspection": "2026-05-19",
+          "inspectionValidToDate": "2027-07-31",
+          "inspectionExemptionGroup": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "KTB89K",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "vehicleInformation": {
+          "vin": "KNACC81GFL5031287",
+          "body": "AC",
+          "type": "CAR",
+          "year": "2020",
+          "model": "NIRO",
+          "rawType": "PB",
+          "modelYear": null,
+          "categoryEu": "e4*2007/46*1139*09",
+          "groupNumber": "KG 210003",
+          "modelNumber": "KG 000000",
+          "chassisNumber": "KNACC81GFL5031287",
+          "exteriorColor": "White",
+          "fabricAndMake": "KIA",
+          "baseObjectType": "CAR",
+          "manufactureCode": null,
+          "manufactureMonth": "202001",
+          "registrationDate": "2020-02-14",
+          "initialTrafficDate": "2020-03-19",
+          "registrationPlateReused": null
+        },
+        "generalTechSpecification": {
+          "eeg": "e4*2007/46*1139*09",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 150,
+              "enginePowerHp": 204,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 1805,
+          "height": 1560,
+          "length": 4375,
+          "gearbox": "Automatic",
+          "variant": "C5E11",
+          "version": "E11DZ1",
+          "taxWeight": 1830,
+          "curbWeight": 1834,
+          "maxPayload": 396,
+          "totalWeight": 2230,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": null,
+          "numPassengers": "4",
+          "numberOfSeats": 5,
+          "fourWheelDrive": false,
+          "maxPullWeightB": "",
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": null,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2700,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 167,
+          "numAxleShafts": 2,
+          "passengerAirBag": true,
+          "tyreDimensionRear": "215/55R1794W",
+          "tyreDimensionFront": "215/55R1794W",
+          "dualSteeringControl": null
+        },
+        "vehicleStatus": {
+          "tax": 360
+        }
+      },
+      "baseObjectType": "CAR",
+      "body": "SUV",
+      "year": "2020",
+      "fuels": [
+        {
+          "fuelCode": "Electric",
+          "powerUnit": "EG",
+          "enginePower": 150,
+          "enginePowerHp": 204,
+          "fuelTankVolume": ""
+        }
+      ],
+      "registrationPlate": "KTB89K",
+      "salesFlow": "CONSUMER_CARS",
+      "odometerReading": 152000,
+      "createdAt": "2026-11-16T10:53:22.595051+00:00",
+      "state": "IMPORTING_INTO_PROCESS_OBJECT",
+      "gearbox": "Automatic",
+      "exteriorColor": "White",
+      "modelName": "e-Niro 64kWh (204hk)",
+      "earliestAvailableAt": null,
+      "modelId": null,
+      "odometerUnit": "km",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": "KIA",
+          "body": "SUV",
+          "modelName": "e-Niro 64kWh (204hk)",
+          "familyName": "Niro"
+        },
+        "year": "2020"
+      }
+    },
+    "leaseReturnProperties": {},
+    "offsiteSalesContact": null,
+    "car360Spin": null,
+    "vehicleType": "CAR",
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": true,
+      "insurance": true,
+      "finance": true,
+      "warranty": true,
+      "extraTires": false
+    },
+    "baseObjectId": "529857",
+    "proactiveBrokering": null,
+    "objectType": "CAR",
+    "isFixedPrice": false,
+    "certified": false,
+    "buyNowAmount": null,
+    "statisticalValuation": {
+      "bpGreen": null,
+      "bpOrange": 180915,
+      "marketPrice": 180915,
+      "bpWhite": 180915
+    },
+    "presentationApproved": false,
+    "displayCar360Spin": true,
+    "reducedPrice": false,
+    "createdAt": "2026-11-16 10:57:02.660929+00:00",
+    "testDriveAllowed": true,
+    "state": "AUCTION_RESOLUTION",
+    "isReleasable": false,
+    "sellMethod": "BIDDING",
+    "initialBuyNowAmount": null,
+    "properties": {
+      "familyName": "Niro",
+      "adHeader": "e-Niro 64kWh (204hk) Advance GPS B-Kam",
+      "drivingBan": false,
+      "inspectionValidToDate": "2027-07-31",
+      "ecoFriendly": true,
+      "body": "SUV",
+      "finishType": "Solid",
+      "chargingDc": 77,
+      "batterySizeNominal": 67.5,
+      "numberOfKeys": 2,
+      "remarks": {
+        "EXTERIOR": [
+          {
+            "id": "0",
+            "key": "Vänster fram och bakdörr vågig i plåten",
+            "category": "EXTERIOR"
+          }
+        ],
+        "INTERIOR": [
+          {
+            "id": "0",
+            "key": "Några lösa/skadade inredningsdetaljer",
+            "category": "INTERIOR"
+          }
+        ],
+        "ENGINE_AND_GEARBOX": [],
+        "TIRES": [],
+        "BRAKES": [],
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "id": "0",
+            "key": "Mediaskärm repig",
+            "category": "TECHNOLOGY_AND_EQUIPMENT"
+          }
+        ]
+      },
+      "height": 1560,
+      "odometerUnit": "km",
+      "electricType": "Electric",
+      "numberOfPreviousOwners": 1,
+      "initialTrafficDate": "2020-03-19",
+      "mediation": true,
+      "width": 1805,
+      "fuels": [
+        {
+          "fuelCode": "Electric",
+          "enginePower": 204,
+          "rangeWltpDrive": 455,
+          "energyConsumptionWltpDrive": 159,
+          "rangeCityWltpDrive": 615
+        }
+      ],
+      "deductibleVat": false,
+      "totalWeight": 2230,
+      "gearbox": "Automatic",
+      "registrationPlateCountry": "se",
+      "taxFee": 360,
+      "saleLimitedToCorporate": false,
+      "chargePort": "CCS",
+      "heatPump": "Ja",
+      "odometerReading": 153420,
+      "modelYear": 2020,
+      "maxPayload": 396,
+      "title": "KIA e-Niro 64kWh (204hk)",
+      "exteriorColor": "White",
+      "length": 4375,
+      "importedForPersonalUse": false,
+      "exportable": true,
+      "residualLoanValue": 0,
+      "equipment": [
+        "Adaptiv farthållare",
+        "Antisladdsystem",
+        "Auto hold",
+        "Autobroms",
+        "Backkamera",
+        "Bluetooth",
+        "Elhiss bak",
+        "Elhiss fram",
+        "Elinfällbara speglar",
+        "Elspeglar",
+        "Filbytesvarnare",
+        "Fjärrlås",
+        "GPS",
+        "Isofix bak",
+        "Klimatanläggning",
+        "Nyckellöst startsystem",
+        "Parkeringssensorer bak",
+        "Radio",
+        "Rattvärme",
+        "Regnsensor",
+        "Stolsvärme fram",
+        "USB-ingång"
+      ],
+      "taxWeight": 1830,
+      "batterySizeUsable": 64,
+      "package": "Advance GPS B-Kam",
+      "mustExport": false,
+      "brand": "KIA",
+      "registrationCountry": "se",
+      "curbWeight": 1834,
+      "inspectionPeriod": "2026-05-19 - 2027-07-31",
+      "heavyEquipment": false,
+      "registrationPlate": "KTB89K",
+      "isRepairObject": false,
+      "formattedEquipment": [
+        {
+          "key": "ADAPTIV_FARTHALLARE",
+          "title": "Adaptiv farthållare",
+          "description": "Farthållare som hjälper till att hålla ett givet avstånd till framförvarande fordon.",
+          "priority": 0
+        },
+        {
+          "key": "ANTISLADDSYSTEM",
+          "title": "Antisladdsystem",
+          "description": "Ett system som känner av om bilen håller på att sladda. Genom att bromsa enskilda hjul stabiliseras bilen och sladden förhindras, även kallat ESP.",
+          "priority": 1
+        },
+        {
+          "key": "AUTO_HOLD",
+          "title": "Auto hold",
+          "description": "Hindrar bilen tillfälligt från att rulla bakåt när du startar i motlut",
+          "priority": 2
+        },
+        {
+          "key": "AUTOBROMS",
+          "title": "Autobroms",
+          "description": "Automatisk inbromsning vid lägre hastigheter för mötande fordon och hinder framför bilen (City Safety)",
+          "priority": 3
+        },
+        {
+          "key": "BACKKAMERA",
+          "title": "Backkamera",
+          "description": "Kamera som underlättar vid backning",
+          "priority": 4
+        },
+        {
+          "key": "BLUETOOTH",
+          "title": "Bluetooth",
+          "description": "Trådlös uppkoppling mot mobila enheter",
+          "priority": 5
+        },
+        {
+          "key": "ELHISS_BAK",
+          "title": "Elhiss bak",
+          "description": "Elektroniska fönsterhissar bak",
+          "priority": 6
+        },
+        {
+          "key": "ELHISS_FRAM",
+          "title": "Elhiss fram",
+          "description": "Elektronisk fönsterhiss fram",
+          "priority": 7
+        },
+        {
+          "key": "ELINFALLBARA_SPEGLAR",
+          "title": "Elinfällbara backspeglar",
+          "description": "Speglar som fälls in automatiskt när bilen låses eller manuellt via knapp",
+          "priority": 8
+        },
+        {
+          "key": "ELSPEGLAR",
+          "title": "Elspeglar",
+          "description": "Elektroniskt ställbara sidospeglar",
+          "priority": 9
+        },
+        {
+          "key": "FILBYTESVARNARE",
+          "title": "Filbytesvarnare",
+          "description": "Elektroniskt säkerhetssystem som varnar vid oplanerade filbyten",
+          "priority": 10
+        },
+        {
+          "key": "FJARRLAS",
+          "title": "Fjärrlås",
+          "description": "Möjliggör att du på distans kan låsa och låsa upp bilen",
+          "priority": 11
+        },
+        {
+          "key": "GPS",
+          "title": "GPS",
+          "description": "Navigationssystem med vägbeskrivning",
+          "priority": 12
+        },
+        {
+          "key": "ISOFIX_BAK",
+          "title": "Isofix bak",
+          "description": "  Fästsystem för bilbarnstolar enligt internationell standard, även kallat Isofix",
+          "priority": 13
+        },
+        {
+          "key": "KLIMATANLAGGNING",
+          "title": "Klimatanläggning",
+          "description": "Luftkonditionering med möjlighet till automatisk temperaturinställning",
+          "priority": 14
+        },
+        {
+          "key": "NYCKELLOST_STARTSYSTEM",
+          "title": "Nyckellöst startsystem",
+          "description": "Startknapp i bilen utan tändningslås. Även kallat Keyless-go",
+          "priority": 15
+        },
+        {
+          "key": "PARKERINGSSENSORER_BAK",
+          "title": "Parkeringssensorer bak",
+          "description": "Sensorer på stötfångare baktill som varnar för hinder bakom bilen",
+          "priority": 16
+        },
+        {
+          "key": "RADIO",
+          "title": "Radio",
+          "description": "Radiospelare",
+          "priority": 17
+        },
+        {
+          "key": "RATTVARME",
+          "title": "Rattvärme",
+          "description": "Eluppvärmd ratt",
+          "priority": 18
+        },
+        {
+          "key": "REGNSENSOR",
+          "title": "Regnsensor",
+          "description": "Automatiska vindrutetorkare, sensorer som reagerar på vatten",
+          "priority": 19
+        },
+        {
+          "key": "STOLSVARME_FRAM",
+          "title": "Stolsvärme fram",
+          "description": "Olika nivåer av värme i stolarna fram som ställs in via en knapp",
+          "priority": 20
+        },
+        {
+          "key": "USB_INGANG",
+          "title": "USB-ingång",
+          "description": "Inkoppling av mobil enhet via USB-kontakt",
+          "priority": 21
+        }
+      ],
+      "towbar": false,
+      "remarksLocalized": {
+        "TIRES": null,
+        "BRAKES": null,
+        "EXTERIOR": "Vänster fram och bakdörr vågig i plåten",
+        "INTERIOR": "Några lösa/skadade inredningsdetaljer",
+        "ENGINE_AND_GEARBOX": null,
+        "TECHNOLOGY_AND_EQUIPMENT": "Mediaskärm repig"
+      },
+      "manufactureMonth": "202001",
+      "dateOfInspection": "2026-05-19",
+      "batteryType": "LIPB",
+      "grades": {
+        "EXTERIOR": {
+          "min": 1,
+          "value": 3,
+          "max": 5
+        },
+        "TOTAL": {
+          "min": 1,
+          "value": 3,
+          "max": 5
+        },
+        "INTERIOR": {
+          "min": 1,
+          "value": 3,
+          "max": 5
+        },
+        "ENGINE_AND_GEARBOX": {
+          "min": 1,
+          "value": 3,
+          "max": 3
+        },
+        "BRAKES": {
+          "min": 1,
+          "value": 3,
+          "max": 3
+        },
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "min": 1,
+          "value": 2,
+          "max": 3
+        }
+      },
+      "modelName": "e-Niro 64kWh (204hk)",
+      "hasUnpaidLoan": false,
+      "chassisNumber": "KNACC81GFL5031287",
+      "numberOfSeats": 5,
+      "textile": "Delläder",
+      "battstatResult": {
+        "rankingRangeMin": 1,
+        "sohPercent": 100,
+        "rankingRangeMax": 3,
+        "ranking": 3
+      },
+      "heading1": "KIA Niro",
+      "heading2": "e-Niro 64kWh",
+      "heading3": "Advance GPS B-Kam"
+    },
+    "exportable": true,
+    "deductibleVat": false,
+    "collisionWarranty": null,
+    "title": "KIA e-Niro 64kWh (204hk)",
+    "brand": "KIA",
+    "familyName": "Niro",
+    "modelName": "e-Niro 64kWh (204hk)",
+    "package": "Advance GPS B-Kam",
+    "heading1": "KIA Niro",
+    "heading2": "e-Niro 64kWh",
+    "heading3": "Advance GPS B-Kam",
+    "media": [
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/77312e7d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/77312e7d.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 1
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/26636dda.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/26636dda.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/5c450762.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/5c450762.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/49ecc7d9.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/49ecc7d9.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 3
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/df9749a8.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/df9749a8.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 4
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/5cb55973.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/5cb55973.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/4cd3ccc3.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/4cd3ccc3.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/1f448bd6.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/1f448bd6.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 6
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/5c705a8b.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/5c705a8b.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/d28905d4.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/d28905d4.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/754dea0c.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/754dea0c.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/dabbda72.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/dabbda72.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/e710e2f2.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/e710e2f2.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/d1d6ddbe.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/d1d6ddbe.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/02064e30.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/02064e30.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 11
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/a23f8f1f.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/a23f8f1f.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 12
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/46f0e00e.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/46f0e00e.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 13
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/37bfc58a.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/37bfc58a.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 14
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/ce801d38.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/ce801d38.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 15
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/87b5b352.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/87b5b352.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 16
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/7cc6c804.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/7cc6c804.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 17
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/2bf8f34f.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/2bf8f34f.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 18
+      },
+      {
+        "processObjectId": "7295574",
+        "uri": "https://kvdbil-images.imgix.net/7295574/f64ee923.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/f64ee923.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 19
+      }
+    ],
+    "locationInfo": {
+      "id": "560166",
+      "processObjectId": "7295574",
+      "locationType": "FACILITY",
+      "createdAt": "2026-12-01T14:00:27.270641+00:00",
+      "updatedAt": "2026-12-01T14:00:27.270644+00:00",
+      "facilityId": "00000001-0001-0001-0001-000000000001",
+      "parkingZone": "A",
+      "parkingNumber": null,
+      "outgoingTime": null,
+      "leftAt": null,
+      "outgoingType": null,
+      "publicFacilityId": "00000001-0001-0001-0001-000000000001",
+      "facility": {
+        "id": "00000001-0001-0001-0001-000000000001",
+        "name": "Kungälv (Ellesbo)",
+        "operator": "KVD",
+        "legacyIdentifiers": [
+          "GBG, Kungälv",
+          "Kungälv (Ellesbo)"
+        ],
+        "objectTypes": [
+          "CAR",
+          "LIGHT_TRANSPORT",
+          "RECREATIONAL_VEHICLE"
+        ],
+        "createdAt": "2018-03-04T13:18:23.295898+00:00",
+        "calendarOrganisationalUnitId": "3",
+        "parkingAreas": [
+          {
+            "id": 1,
+            "name": "A1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          },
+          {
+            "id": 2,
+            "name": "B1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          }
+        ],
+        "active": true,
+        "latitude": 57.8325714,
+        "longitude": 12.0013274,
+        "distance": null,
+        "address": "Ellesbovägen 150",
+        "postCode": "44290",
+        "city": "Kungälv",
+        "facilityType": "MAXI",
+        "facilityMapUrl": "https://www.google.com/maps/dir/57.8325714,12.0013274/@57.8325714,12.0013274,z13",
+        "contactPhone": "+46101673040",
+        "contactEmail": "leverans.kungalv@kvdbil.se",
+        "allowIncomingTransport": true,
+        "allowLeaseReturns": true,
+        "allowUnplannedDropOffFleetManager": true,
+        "parentFacilityId": null,
+        "publicFacilityId": "00000001-0001-0001-0001-000000000001"
+      }
+    },
+    "valuation": {
+      "id": 242207,
+      "processObjectId": "7295574",
+      "valuatorComment": {
+        "da": "Måske er denne KIA Niro el netop den smidige følgesvend, du søger med elektrisk drift, som giver en stille og afslappet kørsel. Adaptiv fartpilot, vognbaneassistent og nøglefri start gør hver rejse behagelig og sikker, mens bakkameraet hjælper dig ved parkering. Indvendigt mødes du af dellæderindtræk, som giver en hyggelig følelse, og bilen har haft én ejer siden ny. For nylig serviceret.",
+        "de": "Vielleicht ist dieser KIA Niro el genau der wendige Begleiter, den Sie suchen, mit elektrischer Antrieb, der leises und entspanntes Fahren ermöglicht. Adaptive Geschwindigkeitsregelung, Spurwechselwarnung und schlüsselloses Startsystem machen jede Fahrt komfortabel und sicher, während die Rückfahrkamera Ihnen beim Einparken hilft. Innen erwartet Sie eine Teillederausstattung, die ein behagliches Gefühl vermittelt, und das Fahrzeug hatte seit Neukauf einen Besitzer. Kürzlich gewartet.",
+        "en": "Perhaps this KIA Niro el is exactly the nimble companion you are looking for, with electric drive that provides quiet and relaxed driving. Adaptive cruise control, lane change warning, and keyless start system make every trip comfortable and safe, while the rearview camera assists you when parking. Inside, you are welcomed by partial leather upholstery that gives a cozy feeling, and the car has had one owner since new. Recently serviced.",
+        "et": "Võib-olla on see KIA Niro el just see vilgas kaaslane, keda otsite, elektrimootori abil, mis tagab vaikse ja lõõgastava sõidu. Adaptatiivne püsikiirusehoidja, sõidurajavahetuse hoiatus ja võtmeta käivitussüsteem muudavad iga sõidu mugavaks ja turvaliseks, samal ajal kui tagakaamera aitab parkimisel. Siseinterjööris on osaline nahkpolster, mis loob koduse tunde, ja autol on olnud üks omanik alates esmaregistreerimisest. Hiljuti hooldatud.",
+        "fi": "Ehkä tämä KIA Niro el on juuri se ketterä kumppani, jota etsit, sähköajolla, joka tarjoaa hiljaisen ja rentouttavan ajokokemuksen. Adaptiivinen vakionopeudensäädin, kaistanvaihtoavustin ja avaimeton käynnistysjärjestelmä tekevät jokaisesta matkasta mukavan ja turvallisen, kun taas peruutuskamera auttaa pysäköinnissä. Sisätiloissa sinua odottaa osittain nahkaverhoilu, joka luo kodikkaan tunnelman, ja autolla on ollut yksi omistaja uutena. Äskettäin huollettu.",
+        "pl": "Być może ten KIA Niro el to właśnie ten zwinny towarzysz, którego szukasz, z napędem elektrycznym zapewniającym cichą i relaksującą jazdę. Adaptacyjny tempomat, ostrzeganie o zmianie pasa ruchu oraz bezkluczykowy system startu sprawiają, że każda podróż jest komfortowa i bezpieczna, a kamera cofania pomaga podczas parkowania. Wnętrze wykończone jest częściową tapicerką skórzaną, która nadaje przytulne wrażenie, a samochód miał jednego właściciela od nowości. Ostatnio serwisowany.",
+        "sv": "Kanske är denna KIA Niro el precis den smidiga följeslagare du söker med eldrift som ger tyst och avslappnad körning. Adaptiv farthållare, filbytesvarnare och nyckellöst startsystem gör varje resa bekväm och trygg, medan backkamera hjälper dig vid parkering. Invändigt möts du av delläderinredning som ger en ombonad känsla, och bilen har haft en ägare sedan ny. Nyligen servad."
+      },
+      "generatedValuatorComment": {
+        "en": "",
+        "sv": "Kanske är denna KIA Niro el precis den smidiga följeslagare du söker med eldrift som ger tyst och avslappnad körning. Adaptiv farthållare, filbytesvarnare och nyckellöst startsystem gör varje resa bekväm och trygg, medan backkamera hjälper dig vid parkering. Invändigt möts du av delläderinredning som ger en ombonad känsla, och bilen har haft en ägare sedan ny. Nyligen servad."
+      },
+      "carDealerPrice": 195000,
+      "endUserTestProtocol": {
+        "tires": {
+          "extraTires": {
+            "other": {
+              "rimSize": "17",
+              "rimType": "Alu.fälg",
+              "tireType": "Sommardäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "SUMMER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 1,
+              "frontLeft": 2,
+              "rearRight": 1,
+              "frontRight": 2
+            },
+            "treadDepths": {
+              "rearLeft": 1,
+              "frontLeft": 4,
+              "rearRight": 1,
+              "frontRight": 4
+            }
+          },
+          "mountedTires": {
+            "other": {
+              "rimSize": "17",
+              "rimType": "Alu.fälg",
+              "tireType": "Odubbade vinterdäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "UNSTUDDED_WINTER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 3,
+              "frontLeft": 2,
+              "rearRight": 3,
+              "frontRight": 2
+            },
+            "treadDepths": {
+              "rearLeft": 7,
+              "frontLeft": 5,
+              "rearRight": 7,
+              "frontRight": 5
+            }
+          }
+        },
+        "grades": {
+          "TOTAL": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "BRAKES": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          },
+          "EXTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "INTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "ENGINE_AND_GEARBOX": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          },
+          "TECHNOLOGY_AND_EQUIPMENT": {
+            "max": 3,
+            "min": 1,
+            "value": 2
+          }
+        },
+        "towbar": false,
+        "remarks": {
+          "BRAKES": [],
+          "EXTERIOR": [
+            {
+              "id": "72955742",
+              "key": "Vänster fram och bakdörr vågig i plåten.",
+              "other": null,
+              "point": 0,
+              "category": "EXTERIOR",
+              "text": "Vänster fram och bakdörr vågig i plåten."
+            }
+          ],
+          "INTERIOR": [
+            {
+              "id": "72955741",
+              "key": "Några lösa/skadade inredningsdetaljer.",
+              "other": null,
+              "point": 0,
+              "category": "INTERIOR",
+              "text": "Några lösa/skadade inredningsdetaljer."
+            }
+          ],
+          "ENGINE_AND_GEARBOX": [],
+          "TECHNOLOGY_AND_EQUIPMENT": [
+            {
+              "id": "72955744",
+              "key": "Mediaskärm repig.",
+              "other": null,
+              "point": 0,
+              "category": "TECHNOLOGY_AND_EQUIPMENT",
+              "text": "Mediaskärm repig."
+            }
+          ]
+        },
+        "textile": "Delläder",
+        "boatType": null,
+        "equipment": [
+          "Backkamera",
+          "GPS",
+          "Adaptiv farthållare",
+          "Nyckellöst startsystem",
+          "Autobroms",
+          "Bluetooth",
+          "Filbytesvarnare",
+          "Klimatanläggning",
+          "Rattvärme",
+          "USB-ingång",
+          "Antisladdsystem",
+          "Auto hold",
+          "Elhiss bak",
+          "Elhiss fram",
+          "Elinfällbara speglar",
+          "Elspeglar",
+          "Fjärrlås",
+          "Isofix bak",
+          "Parkeringssensorer bak",
+          "Radio",
+          "Regnsensor",
+          "Stolsvärme fram"
+        ],
+        "boatWidth": null,
+        "createdAt": "2026-12-07T10:23:42",
+        "boatEngine": null,
+        "boatLength": null,
+        "boatWeight": null,
+        "finishType": "Solid",
+        "protocolId": "264878",
+        "stoveFlames": null,
+        "heatingSystem": null,
+        "numberOfKeys": 2,
+        "boatCeBranded": false,
+        "boatGearModel": null,
+        "numberOfBunks": null,
+        "numberOfSeats": 5,
+        "boatEngineFuel": null,
+        "boatSepticTank": false,
+        "isRepairObject": false,
+        "boatEnginePower": null,
+        "serviceBookType": "EXISTS",
+        "boatExteriorColor": null,
+        "serviceBookStatus": "Service utförd vid följande mil: 1402, 2415, 3895, 5106, 6284, 7251, 9231, 10676, 11169, 13465, 14855 mil, senast 2026-10-08",
+        "serviceBookStatusI18N": {
+          "da": "Service udført ved følgende km: 14020, 24150, 38950, 51060, 62840, 72510, 92310, 106760, 111690, 134650, 148550 km, senest 2026-10-08",
+          "de": "Service durchgeführt bei folgenden km: 14020, 24150, 38950, 51060, 62840, 72510, 92310, 106760, 111690, 134650, 148550 km, zuletzt am 2026-10-08",
+          "en": "Service performed at the following km: 14020, 24150, 38950, 51060, 62840, 72510, 92310, 106760, 111690, 134650, 148550 km, latest 2026-10-08",
+          "et": "Hooldus tehtud järgmistel km: 14020, 24150, 38950, 51060, 62840, 72510, 92310, 106760, 111690, 134650, 148550 km, viimati 2026-10-08",
+          "fi": "Huolto tehty seuraavilla km: 14020, 24150, 38950, 51060, 62840, 72510, 92310, 106760, 111690, 134650, 148550 km, viimeksi 2026-10-08",
+          "pl": "Serwis wykonany przy następujących km: 14020, 24150, 38950, 51060, 62840, 72510, 92310, 106760, 111690, 134650, 148550 km, ostatni 2026-10-08",
+          "sv": "Service utförd vid följande mil: 1402, 2415, 3895, 5106, 6284, 7251, 9231, 10676, 11169, 13465, 14855 mil, senast 2026-10-08"
+        },
+        "boatEngineSerialNumber": null,
+        "odometerReadingAfterTest": {
+          "unit": "Mil",
+          "value": 15342
+        },
+        "odometerReadingAfterTestInKm": 153420
+      },
+      "auctionPriceValuation": {
+        "currency": "SEK"
+      },
+      "finalised": true,
+      "includedImageIds": null,
+      "createdAt": "2026-12-07T09:25:03.042081+00:00",
+      "updatedAt": "2026-12-08T09:30:31.356276+00:00",
+      "generatingInProgress": false,
+      "valuatorCommentLocalized": "Kanske är denna KIA Niro el precis den smidiga följeslagare du söker med eldrift som ger tyst och avslappnad körning. Adaptiv farthållare, filbytesvarnare och nyckellöst startsystem gör varje resa bekväm och trygg, medan backkamera hjälper dig vid parkering. Invändigt möts du av delläderinredning som ger en ombonad känsla, och bilen har haft en ägare sedan ny. Nyligen servad."
+    },
+    "facts": {
+      "default": [
+        {
+          "key": "NUMBER_OF_PREVIOUS_OWNERS",
+          "text": "Antal tidigare ägare",
+          "value": 1,
+          "type": "string"
+        },
+        {
+          "key": "REGISTRATION_PLATE",
+          "text": "Registreringsnummer",
+          "value": "KTB89K",
+          "type": "string"
+        },
+        {
+          "key": "MODEL_YEAR",
+          "text": "Modellår",
+          "value": 2020,
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURE_MONTH",
+          "text": "Tillverkningsmånad",
+          "value": "202001",
+          "type": "manufacture_month"
+        },
+        {
+          "key": "ODOMETER_READING",
+          "text": "Mätarställning",
+          "value": 153420,
+          "type": "distance"
+        },
+        {
+          "key": "INITIAL_TRAFFIC_DATE",
+          "text": "Första datum i trafik i Sverige",
+          "value": "2020-03-19",
+          "type": "date"
+        },
+        {
+          "key": "SERVICE_BOOK",
+          "text": "Servicehistorik",
+          "value": "Service utförd vid följande mil: 1402, 2415, 3895, 5106, 6284, 7251, 9231, 10676, 11169, 13465, 14855 mil, senast 2026-10-08",
+          "type": "string"
+        },
+        {
+          "key": "SERVICE_BOOK_TYPE",
+          "text": "Servicebok",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "GEARBOX",
+          "text": "Växellåda",
+          "value": "Automat",
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_SEATS",
+          "text": "Antal säten",
+          "value": 5,
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_KEYS",
+          "text": "Antal nycklar",
+          "value": 2,
+          "type": "string"
+        },
+        {
+          "key": "EXTERIOR_COLOR",
+          "text": "Färg",
+          "value": "Vit",
+          "type": "string"
+        },
+        {
+          "key": "FINISH_TYPE",
+          "text": "Lack",
+          "value": "Solid",
+          "type": "string"
+        },
+        {
+          "key": "TEXTILE",
+          "text": "Klädsel",
+          "value": "Delläder",
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURER_WARRANTY",
+          "text": "Nybilsgaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "COLLISION_WARRANTY",
+          "text": "Vagnskadegaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "TAX_FEE",
+          "text": "Skatt årsavgift",
+          "value": "360 SEK",
+          "type": "string"
+        }
+      ],
+      "additional": [
+        {
+          "key": "CHASSIS_NUMBER",
+          "text": "Chassinummer",
+          "value": "KNACC81GFL5031287",
+          "type": "string"
+        },
+        {
+          "key": "ENGINE_EFFECT_ELECTRIC",
+          "text": "Motoreffekt (el)",
+          "value": 204,
+          "type": "engine_power"
+        },
+        {
+          "key": "TOWBAR",
+          "text": "Dragkrok",
+          "value": "Nej",
+          "type": "string"
+        },
+        {
+          "key": "MAX_PAYLOAD",
+          "text": "Maxlastvikt",
+          "value": 396,
+          "type": "weight"
+        },
+        {
+          "key": "RANGE_WLTP_DRIVE_ELECTRIC",
+          "text": "Räckvidd WLTP",
+          "value": 455,
+          "type": "distance"
+        },
+        {
+          "key": "RANGE_CITY_WLTP_DRIVE_ELECTRIC",
+          "text": "Räckvidd stad WLTP",
+          "value": 615,
+          "type": "distance"
+        },
+        {
+          "key": "ENERGY_CONSUMPTION_WLTP_DRIVE_ELECTRIC",
+          "text": "Förbrukning (batteri)",
+          "value": 159,
+          "type": "consumption_wh_km"
+        },
+        {
+          "key": "INSPECTION_VALID_TO_DATE",
+          "text": "Nästa besiktning senast",
+          "value": "2027-07-31",
+          "type": "string"
+        },
+        {
+          "key": "CURB_WEIGHT",
+          "text": "Tjänstevikt",
+          "value": 1834,
+          "type": "weight"
+        },
+        {
+          "key": "TAX_WEIGHT",
+          "text": "Skattevikt",
+          "value": 1830,
+          "type": "weight"
+        },
+        {
+          "key": "TOTAL_WEIGHT",
+          "text": "Fordonets totalvikt",
+          "value": 2230,
+          "type": "weight"
+        },
+        {
+          "key": "LENGTH",
+          "text": "Längd",
+          "value": 4375,
+          "type": "length"
+        },
+        {
+          "key": "WIDTH",
+          "text": "Bredd",
+          "value": 1805,
+          "type": "length"
+        },
+        {
+          "key": "HEIGHT",
+          "text": "Höjd",
+          "value": 1560,
+          "type": "length"
+        },
+        {
+          "key": "BATTERY_SIZE_USABLE",
+          "text": "Batteristorlek (netto)",
+          "value": 64,
+          "type": "kilowatt_hours"
+        },
+        {
+          "key": "BATTERY_SIZE_NOMINAL",
+          "text": "Batteristorlek (brutto)",
+          "value": 67.5,
+          "type": "kilowatt_hours"
+        },
+        {
+          "key": "CHARGE_PORT",
+          "text": "Laddport",
+          "value": "CCS",
+          "type": "string"
+        },
+        {
+          "key": "CHARGING_DC",
+          "text": "Laddning DC",
+          "value": 77,
+          "type": "kilowatts"
+        },
+        {
+          "key": "BATTERY_TYPE",
+          "text": "Batterityp",
+          "value": "LIPB",
+          "type": "string"
+        },
+        {
+          "key": "HEAT_PUMP",
+          "text": "Värmepump",
+          "value": "Ja",
+          "type": "string"
+        }
+      ],
+      "other": [
+        {
+          "key": "SOLD_IN_SWEDEN",
+          "text": "Svensksåld",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "EXPORTABLE",
+          "text": "Kan exporteras",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "DEDUCTIBLE_VAT",
+          "text": "Avlyftbar moms",
+          "value": "Nej",
+          "type": "string"
+        }
+      ]
+    },
+    "majorFeature": [
+      {
+        "key": "RANGE_WLTP_DRIVE_ELECTRIC",
+        "title": "Räckvidd WLTP",
+        "value": 455,
+        "equipment": null
+      },
+      {
+        "key": "HEAT_PUMP",
+        "title": "Värmepump",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": ""
+      },
+      {
+        "key": "ADAPTIV_FARTHALLARE",
+        "title": "Adaptiv farthållare",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Farthållare som hjälper till att hålla ett givet avstånd till framförvarande fordon."
+      },
+      {
+        "key": "BATTSTAT",
+        "title": "Kvdbils batteritest",
+        "value": 3,
+        "equipment": null
+      }
+    ],
+    "batteryTestCertificateAvailable": true
+  },
+  "previewImages": [
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/77312e7d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/77312e7d.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 1
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/26636dda.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/26636dda.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/5c450762.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/5c450762.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/49ecc7d9.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/49ecc7d9.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 3
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/df9749a8.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/df9749a8.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 4
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/5cb55973.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/5cb55973.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/4cd3ccc3.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/4cd3ccc3.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/1f448bd6.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/1f448bd6.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 6
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/5c705a8b.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/5c705a8b.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/d28905d4.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/d28905d4.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/754dea0c.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/754dea0c.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/dabbda72.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/dabbda72.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/e710e2f2.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/e710e2f2.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/d1d6ddbe.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/d1d6ddbe.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/02064e30.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/02064e30.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 11
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/a23f8f1f.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/a23f8f1f.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 12
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/46f0e00e.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/46f0e00e.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 13
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/37bfc58a.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/37bfc58a.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 14
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/ce801d38.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/ce801d38.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 15
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/87b5b352.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/87b5b352.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 16
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/7cc6c804.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/7cc6c804.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 17
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/2bf8f34f.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/2bf8f34f.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 18
+    },
+    {
+      "processObjectId": "7295574",
+      "uri": "https://kvdbil-images.imgix.net/7295574/f64ee923.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295574/f64ee923.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 19
+    }
+  ],
+  "similarAuctions": [
+    {
+      "id": "313494",
+      "auctionType": "BIDDING",
+      "biddingFee": "5238.00",
+      "biddingFeeCorporate": "6663.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-12-02T12:53:16.143993+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-17T08:56:30+00:00",
+      "createdAt": "2026-12-01T12:52:12.985066+00:00",
+      "readyForAuctionAt": "2026-11-29",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 55000,
+      "openedAt": "2026-12-02T12:53:26.711447+00:00",
+      "processObjectId": "7295664",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "kia-niro-hybrid-1-6-141hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/kia-niro-hybrid-1-6-141hk-313494",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-14T17:20:51.085727+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 558,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 140000,
+      "maxAllowedBid": 210000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 49,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "313494",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-17T09:00:00+00:00",
+        "createdAt": "2026-12-02T12:53:26.713227+00:00",
+        "updatedAt": "2026-12-02T12:53:27.767663+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18907520,
+            "auctionId": 313494,
+            "bidderAlias": "9",
+            "amount": 65500,
+            "type": "NORMAL",
+            "maxBidId": 11047387,
+            "triggeredBy": 11047387,
+            "createdAt": "2026-12-11T16:17:41.334451+00:00",
+            "updatedAt": "2026-12-11T16:17:41.334453+00:00"
+          },
+          {
+            "id": 18907519,
+            "auctionId": 313494,
+            "bidderAlias": "7",
+            "amount": 65000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11033246,
+            "triggeredBy": 11047387,
+            "createdAt": "2026-12-11T16:17:41.334441+00:00",
+            "updatedAt": "2026-12-11T16:17:41.334449+00:00"
+          },
+          {
+            "id": 18903776,
+            "auctionId": 313494,
+            "bidderAlias": "7",
+            "amount": 64500,
+            "type": "AUTO",
+            "maxBidId": 11033246,
+            "triggeredBy": 11045231,
+            "createdAt": "2026-12-10T23:59:32.111300+00:00",
+            "updatedAt": "2026-12-10T23:59:32.111302+00:00"
+          },
+          {
+            "id": 18903775,
+            "auctionId": 313494,
+            "bidderAlias": "8",
+            "amount": 64000,
+            "type": "NORMAL",
+            "maxBidId": 11045231,
+            "triggeredBy": 11045231,
+            "createdAt": "2026-12-10T23:59:32.111290+00:00",
+            "updatedAt": "2026-12-10T23:59:32.111297+00:00"
+          },
+          {
+            "id": 18903774,
+            "auctionId": 313494,
+            "bidderAlias": "7",
+            "amount": 63500,
+            "type": "AUTO",
+            "maxBidId": 11033246,
+            "triggeredBy": 11045230,
+            "createdAt": "2026-12-10T23:59:00.188378+00:00",
+            "updatedAt": "2026-12-10T23:59:00.188380+00:00"
+          },
+          {
+            "id": 18903773,
+            "auctionId": 313494,
+            "bidderAlias": "8",
+            "amount": 63000,
+            "type": "NORMAL",
+            "maxBidId": 11045230,
+            "triggeredBy": 11045230,
+            "createdAt": "2026-12-10T23:59:00.188368+00:00",
+            "updatedAt": "2026-12-10T23:59:00.188375+00:00"
+          },
+          {
+            "id": 18883277,
+            "auctionId": 313494,
+            "bidderAlias": "7",
+            "amount": 62500,
+            "type": "NORMAL",
+            "maxBidId": 11033246,
+            "triggeredBy": 11033246,
+            "createdAt": "2026-12-07T21:19:10.021960+00:00",
+            "updatedAt": "2026-12-07T21:19:10.021967+00:00"
+          },
+          {
+            "id": 18875198,
+            "auctionId": 313494,
+            "bidderAlias": "6",
+            "amount": 62000,
+            "type": "NORMAL",
+            "maxBidId": 11028560,
+            "triggeredBy": 11028560,
+            "createdAt": "2026-12-06T17:34:07.515294+00:00",
+            "updatedAt": "2026-12-06T17:34:07.515300+00:00"
+          },
+          {
+            "id": 18872647,
+            "auctionId": 313494,
+            "bidderAlias": "5",
+            "amount": 61500,
+            "type": "NORMAL",
+            "maxBidId": 11027119,
+            "triggeredBy": 11027119,
+            "createdAt": "2026-12-05T12:35:12.628257+00:00",
+            "updatedAt": "2026-12-05T12:35:12.628265+00:00"
+          },
+          {
+            "id": 18872512,
+            "auctionId": 313494,
+            "bidderAlias": "4",
+            "amount": 61000,
+            "type": "NORMAL",
+            "maxBidId": 11027040,
+            "triggeredBy": 11027040,
+            "createdAt": "2026-12-05T11:02:52.463686+00:00",
+            "updatedAt": "2026-12-05T11:02:52.463696+00:00"
+          },
+          {
+            "id": 18871689,
+            "auctionId": 313494,
+            "bidderAlias": "3",
+            "amount": 60500,
+            "type": "NORMAL",
+            "maxBidId": 11026562,
+            "triggeredBy": 11026562,
+            "createdAt": "2026-12-04T17:05:44.391200+00:00",
+            "updatedAt": "2026-12-04T17:05:44.391203+00:00"
+          },
+          {
+            "id": 18871688,
+            "auctionId": 313494,
+            "bidderAlias": "2",
+            "amount": 60000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11024043,
+            "triggeredBy": 11026562,
+            "createdAt": "2026-12-04T17:05:44.391191+00:00",
+            "updatedAt": "2026-12-04T17:05:44.391198+00:00"
+          },
+          {
+            "id": 18867339,
+            "auctionId": 313494,
+            "bidderAlias": "2",
+            "amount": 59500,
+            "type": "NORMAL",
+            "maxBidId": 11024043,
+            "triggeredBy": 11024043,
+            "createdAt": "2026-12-03T18:51:50.559293+00:00",
+            "updatedAt": "2026-12-03T18:51:50.559295+00:00"
+          },
+          {
+            "id": 18867338,
+            "auctionId": 313494,
+            "bidderAlias": "1",
+            "amount": 59000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11020998,
+            "triggeredBy": 11024043,
+            "createdAt": "2026-12-03T18:51:50.559282+00:00",
+            "updatedAt": "2026-12-03T18:51:50.559290+00:00"
+          },
+          {
+            "id": 18862107,
+            "auctionId": 313494,
+            "bidderAlias": "1",
+            "amount": 55000,
+            "type": "NORMAL",
+            "maxBidId": 11020998,
+            "triggeredBy": 11020998,
+            "createdAt": "2026-12-03T07:04:52.557726+00:00",
+            "updatedAt": "2026-12-03T07:04:52.557737+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18907520,
+          "auctionId": 313494,
+          "bidderAlias": null,
+          "amount": 65500,
+          "type": "NORMAL",
+          "maxBidId": 11047387,
+          "triggeredBy": 11047387,
+          "createdAt": "2026-12-11T16:17:41.334451+00:00",
+          "updatedAt": "2026-12-11T16:17:41.334453+00:00",
+          "eurAmount": 5810
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "isReleasable": false,
+        "vehicleType": "CAR",
+        "proactiveBrokering": null,
+        "leaseReturnProperties": {},
+        "displayCar360Spin": true,
+        "baseObject": {
+          "modelName": "Niro Hybrid 1.6 (141hk)",
+          "fabricAndMake": "KIA",
+          "registrationPlate": "BAF85E",
+          "year": "2019",
+          "odometerUnit": "km",
+          "createdAt": "2026-11-16T16:03:34.727380+00:00",
+          "id": "529966",
+          "gearbox": "Automatic",
+          "earliestAvailableAt": null,
+          "salesFlow": "CONSUMER_CARS",
+          "familyName": "Niro",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 77.2,
+              "enginePowerHp": 105,
+              "fuelTankVolume": ""
+            },
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 32,
+              "enginePowerHp": 44,
+              "fuelTankVolume": ""
+            }
+          ],
+          "odometerReading": null,
+          "baseObjectType": "CAR",
+          "exteriorColor": "White",
+          "modelId": null,
+          "brand": "KIA",
+          "registrationCountry": "se",
+          "state": "MANUAL_VALUATION_PENDING",
+          "body": "SUV",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "KIA",
+              "body": "SUV",
+              "modelName": "Niro Hybrid 1.6 (141hk)",
+              "familyName": "Niro"
+            },
+            "year": "2019"
+          }
+        },
+        "createdAt": "2026-11-16 16:03:35.050205+00:00",
+        "properties": {
+          "saleLimitedToCorporate": false,
+          "modelName": "Niro Hybrid 1.6 (141hk)",
+          "registrationPlate": "BAF85E",
+          "deductibleVat": false,
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "ecoFriendly": false,
+          "battstatResult": {
+            "rankingRangeMax": 0,
+            "ranking": null,
+            "rankingRangeMin": 0,
+            "sohPercent": null
+          },
+          "mustExport": false,
+          "gearbox": "Automatic",
+          "familyName": "Niro",
+          "modelYear": 2019,
+          "odometerReading": 150290,
+          "fuels": [
+            {
+              "co2": 86,
+              "enginePower": 105,
+              "consumption": 3.7,
+              "fuelCode": "Petrol"
+            },
+            {
+              "enginePower": 44,
+              "fuelCode": "Electric"
+            }
+          ],
+          "numberOfPreviousOwners": 5,
+          "electricType": "Electric hybrid",
+          "exteriorColor": "White",
+          "brand": "KIA",
+          "exportable": true,
+          "package": "Advance Plus 1",
+          "title": "KIA Niro Hybrid 1.6 (141hk)",
+          "hasUnpaidLoan": false,
+          "body": "SUV",
+          "adHeader": "Niro Hybrid (141hk) Advance Plus 1 GPS B-kam",
+          "heading1": "KIA Niro",
+          "heading2": "Hybrid 1.6",
+          "heading3": "Advance Plus 1"
+        },
+        "id": "7295664",
+        "isFixedPrice": false,
+        "baseObjectId": "529966",
+        "statisticalValuation": {
+          "bpOrange": 147100,
+          "bpWhite": 147100,
+          "marketPrice": 147100,
+          "bpGreen": null
+        },
+        "certified": false,
+        "conditionClassification": "TESTED",
+        "initialBuyNowAmount": null,
+        "presentationApproved": false,
+        "testDriveAllowed": true,
+        "sellMethod": "BIDDING",
+        "reducedPrice": false,
+        "offsiteSalesContact": null,
+        "state": "AUCTION",
+        "car360Spin": null,
+        "buyNowAmount": null,
+        "objectType": "CAR",
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "KIA Niro Hybrid 1.6 (141hk)",
+        "brand": "KIA",
+        "familyName": "Niro",
+        "modelName": "Niro Hybrid 1.6 (141hk)",
+        "package": "Advance Plus 1",
+        "heading1": "KIA Niro",
+        "heading2": "Hybrid 1.6",
+        "heading3": "Advance Plus 1"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7295664",
+          "uri": "https://kvdbil-images.imgix.net/7295664/329961d7.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295664/329961d7.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7295664",
+          "uri": "https://kvdbil-images.imgix.net/7295664/6b0ed7f7.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295664/6b0ed7f7.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7295664/329961d7.jpg"
+    },
+    {
+      "id": "313381",
+      "auctionType": "BIDDING",
+      "biddingFee": "6900.00",
+      "biddingFeeCorporate": "9875.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-12-01T12:40:25.256954+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-15T10:06:30+00:00",
+      "createdAt": "2026-11-30T15:17:30.177482+00:00",
+      "readyForAuctionAt": "2026-12-13",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 259000,
+      "openedAt": "2026-12-01T12:40:25.242790+00:00",
+      "processObjectId": "7295882",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "kia-niro-ev-65kwh-204hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/kia-niro-ev-65kwh-204hk-313381",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-14T17:09:52.866147+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 2646,
+        "loanCostBuyNow": 2964
+      },
+      "buyNowAmount": 347900,
+      "buyNowAvailable": false,
+      "buyNowUntil": "2026-12-13T10:06:30+00:00",
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": null,
+      "maxAllowedBid": null,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 59,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "313381",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-15T10:10:00+00:00",
+        "createdAt": "2026-12-01T12:40:25.244382+00:00",
+        "updatedAt": "2026-12-01T12:40:26.300732+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18916110,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 310500,
+            "type": "NORMAL",
+            "maxBidId": 11052296,
+            "triggeredBy": 11052296,
+            "createdAt": "2026-12-14T13:18:40.695919+00:00",
+            "updatedAt": "2026-12-14T13:18:40.695921+00:00"
+          },
+          {
+            "id": 18916109,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 310000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11052215,
+            "triggeredBy": 11052296,
+            "createdAt": "2026-12-14T13:18:40.695908+00:00",
+            "updatedAt": "2026-12-14T13:18:40.695916+00:00"
+          },
+          {
+            "id": 18916107,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 309500,
+            "type": "AUTO",
+            "maxBidId": 11052215,
+            "triggeredBy": 11052294,
+            "createdAt": "2026-12-14T13:17:48.640888+00:00",
+            "updatedAt": "2026-12-14T13:17:48.640889+00:00"
+          },
+          {
+            "id": 18916106,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 309000,
+            "type": "NORMAL",
+            "maxBidId": 11052294,
+            "triggeredBy": 11052294,
+            "createdAt": "2026-12-14T13:17:48.640878+00:00",
+            "updatedAt": "2026-12-14T13:17:48.640885+00:00"
+          },
+          {
+            "id": 18916105,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 308500,
+            "type": "AUTO",
+            "maxBidId": 11052215,
+            "triggeredBy": 11052293,
+            "createdAt": "2026-12-14T13:17:43.882405+00:00",
+            "updatedAt": "2026-12-14T13:17:43.882422+00:00"
+          },
+          {
+            "id": 18916104,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 308000,
+            "type": "NORMAL",
+            "maxBidId": 11052293,
+            "triggeredBy": 11052293,
+            "createdAt": "2026-12-14T13:17:43.882391+00:00",
+            "updatedAt": "2026-12-14T13:17:43.882400+00:00"
+          },
+          {
+            "id": 18916103,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 307500,
+            "type": "AUTO",
+            "maxBidId": 11052215,
+            "triggeredBy": 11052292,
+            "createdAt": "2026-12-14T13:17:38.299289+00:00",
+            "updatedAt": "2026-12-14T13:17:38.299292+00:00"
+          },
+          {
+            "id": 18916102,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 307000,
+            "type": "NORMAL",
+            "maxBidId": 11052292,
+            "triggeredBy": 11052292,
+            "createdAt": "2026-12-14T13:17:38.299277+00:00",
+            "updatedAt": "2026-12-14T13:17:38.299286+00:00"
+          },
+          {
+            "id": 18916101,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 306500,
+            "type": "AUTO",
+            "maxBidId": 11052215,
+            "triggeredBy": 11052291,
+            "createdAt": "2026-12-14T13:17:20.094404+00:00",
+            "updatedAt": "2026-12-14T13:17:20.094407+00:00"
+          },
+          {
+            "id": 18916100,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 306000,
+            "type": "NORMAL",
+            "maxBidId": 11052291,
+            "triggeredBy": 11052291,
+            "createdAt": "2026-12-14T13:17:20.094388+00:00",
+            "updatedAt": "2026-12-14T13:17:20.094401+00:00"
+          },
+          {
+            "id": 18916029,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 305000,
+            "type": "AUTO",
+            "maxBidId": 11052215,
+            "triggeredBy": 11052251,
+            "createdAt": "2026-12-14T12:19:31.991189+00:00",
+            "updatedAt": "2026-12-14T12:19:31.991191+00:00"
+          },
+          {
+            "id": 18916028,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 304500,
+            "type": "NORMAL",
+            "maxBidId": 11052251,
+            "triggeredBy": 11052251,
+            "createdAt": "2026-12-14T12:19:31.991176+00:00",
+            "updatedAt": "2026-12-14T12:19:31.991185+00:00"
+          },
+          {
+            "id": 18916027,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 304000,
+            "type": "AUTO",
+            "maxBidId": 11052215,
+            "triggeredBy": 11052250,
+            "createdAt": "2026-12-14T12:19:26.344035+00:00",
+            "updatedAt": "2026-12-14T12:19:26.344039+00:00"
+          },
+          {
+            "id": 18916026,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 303500,
+            "type": "NORMAL",
+            "maxBidId": 11052250,
+            "triggeredBy": 11052250,
+            "createdAt": "2026-12-14T12:19:26.344020+00:00",
+            "updatedAt": "2026-12-14T12:19:26.344030+00:00"
+          },
+          {
+            "id": 18916025,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 303000,
+            "type": "AUTO",
+            "maxBidId": 11052215,
+            "triggeredBy": 11052249,
+            "createdAt": "2026-12-14T12:19:19.470007+00:00",
+            "updatedAt": "2026-12-14T12:19:19.470011+00:00"
+          },
+          {
+            "id": 18916024,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 302500,
+            "type": "NORMAL",
+            "maxBidId": 11052249,
+            "triggeredBy": 11052249,
+            "createdAt": "2026-12-14T12:19:19.469992+00:00",
+            "updatedAt": "2026-12-14T12:19:19.470002+00:00"
+          },
+          {
+            "id": 18916023,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 302000,
+            "type": "AUTO",
+            "maxBidId": 11052215,
+            "triggeredBy": 11052248,
+            "createdAt": "2026-12-14T12:19:12.633378+00:00",
+            "updatedAt": "2026-12-14T12:19:12.633380+00:00"
+          },
+          {
+            "id": 18916022,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 301500,
+            "type": "NORMAL",
+            "maxBidId": 11052248,
+            "triggeredBy": 11052248,
+            "createdAt": "2026-12-14T12:19:12.633364+00:00",
+            "updatedAt": "2026-12-14T12:19:12.633375+00:00"
+          },
+          {
+            "id": 18915970,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 301000,
+            "type": "NORMAL",
+            "maxBidId": 11052215,
+            "triggeredBy": 11052215,
+            "createdAt": "2026-12-14T12:07:57.421933+00:00",
+            "updatedAt": "2026-12-14T12:07:57.421974+00:00"
+          },
+          {
+            "id": 18915967,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 300500,
+            "type": "NORMAL",
+            "maxBidId": 11052213,
+            "triggeredBy": 11052213,
+            "createdAt": "2026-12-14T12:07:05.340948+00:00",
+            "updatedAt": "2026-12-14T12:07:05.340951+00:00"
+          },
+          {
+            "id": 18915966,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 300000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11052148,
+            "triggeredBy": 11052213,
+            "createdAt": "2026-12-14T12:07:05.340940+00:00",
+            "updatedAt": "2026-12-14T12:07:05.340945+00:00"
+          },
+          {
+            "id": 18915961,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 296500,
+            "type": "AUTO",
+            "maxBidId": 11052148,
+            "triggeredBy": 11052209,
+            "createdAt": "2026-12-14T12:06:14.049880+00:00",
+            "updatedAt": "2026-12-14T12:06:14.049882+00:00"
+          },
+          {
+            "id": 18915960,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 296000,
+            "type": "NORMAL",
+            "maxBidId": 11052209,
+            "triggeredBy": 11052209,
+            "createdAt": "2026-12-14T12:06:14.049871+00:00",
+            "updatedAt": "2026-12-14T12:06:14.049877+00:00"
+          },
+          {
+            "id": 18915945,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 295500,
+            "type": "AUTO",
+            "maxBidId": 11052148,
+            "triggeredBy": 11052201,
+            "createdAt": "2026-12-14T12:04:49.758050+00:00",
+            "updatedAt": "2026-12-14T12:04:49.758052+00:00"
+          },
+          {
+            "id": 18915944,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 295000,
+            "type": "NORMAL",
+            "maxBidId": 11052201,
+            "triggeredBy": 11052201,
+            "createdAt": "2026-12-14T12:04:49.758041+00:00",
+            "updatedAt": "2026-12-14T12:04:49.758047+00:00"
+          },
+          {
+            "id": 18915940,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 291500,
+            "type": "AUTO",
+            "maxBidId": 11052148,
+            "triggeredBy": 11052198,
+            "createdAt": "2026-12-14T12:04:33.541321+00:00",
+            "updatedAt": "2026-12-14T12:04:33.541323+00:00"
+          },
+          {
+            "id": 18915939,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 291000,
+            "type": "NORMAL",
+            "maxBidId": 11052198,
+            "triggeredBy": 11052198,
+            "createdAt": "2026-12-14T12:04:33.541310+00:00",
+            "updatedAt": "2026-12-14T12:04:33.541318+00:00"
+          },
+          {
+            "id": 18915860,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 290500,
+            "type": "NORMAL",
+            "maxBidId": 11052148,
+            "triggeredBy": 11052148,
+            "createdAt": "2026-12-14T11:55:52.684179+00:00",
+            "updatedAt": "2026-12-14T11:55:52.684183+00:00"
+          },
+          {
+            "id": 18915859,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 290000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11051974,
+            "triggeredBy": 11052148,
+            "createdAt": "2026-12-14T11:55:52.684164+00:00",
+            "updatedAt": "2026-12-14T11:55:52.684175+00:00"
+          },
+          {
+            "id": 18915848,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 285500,
+            "type": "AUTO",
+            "maxBidId": 11051974,
+            "triggeredBy": 11052141,
+            "createdAt": "2026-12-14T11:55:03.574649+00:00",
+            "updatedAt": "2026-12-14T11:55:03.574651+00:00"
+          },
+          {
+            "id": 18915847,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 285000,
+            "type": "NORMAL",
+            "maxBidId": 11052141,
+            "triggeredBy": 11052141,
+            "createdAt": "2026-12-14T11:55:03.574641+00:00",
+            "updatedAt": "2026-12-14T11:55:03.574646+00:00"
+          },
+          {
+            "id": 18915564,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 281500,
+            "type": "NORMAL",
+            "maxBidId": 11051974,
+            "triggeredBy": 11051974,
+            "createdAt": "2026-12-14T11:27:02.741789+00:00",
+            "updatedAt": "2026-12-14T11:27:02.741793+00:00"
+          },
+          {
+            "id": 18915563,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 281000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11048833,
+            "triggeredBy": 11051974,
+            "createdAt": "2026-12-14T11:27:02.741762+00:00",
+            "updatedAt": "2026-12-14T11:27:02.741780+00:00"
+          },
+          {
+            "id": 18915562,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 280500,
+            "type": "AUTO",
+            "maxBidId": 11048833,
+            "triggeredBy": 11051973,
+            "createdAt": "2026-12-14T11:26:54.492206+00:00",
+            "updatedAt": "2026-12-14T11:26:54.492209+00:00"
+          },
+          {
+            "id": 18915561,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 280000,
+            "type": "NORMAL",
+            "maxBidId": 11051973,
+            "triggeredBy": 11051973,
+            "createdAt": "2026-12-14T11:26:54.492183+00:00",
+            "updatedAt": "2026-12-14T11:26:54.492202+00:00"
+          },
+          {
+            "id": 18915558,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 275500,
+            "type": "AUTO",
+            "maxBidId": 11048833,
+            "triggeredBy": 11051971,
+            "createdAt": "2026-12-14T11:26:46.913399+00:00",
+            "updatedAt": "2026-12-14T11:26:46.913403+00:00"
+          },
+          {
+            "id": 18915557,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 275000,
+            "type": "NORMAL",
+            "maxBidId": 11051971,
+            "triggeredBy": 11051971,
+            "createdAt": "2026-12-14T11:26:46.913388+00:00",
+            "updatedAt": "2026-12-14T11:26:46.913395+00:00"
+          },
+          {
+            "id": 18915556,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 272500,
+            "type": "AUTO",
+            "maxBidId": 11048833,
+            "triggeredBy": 11051970,
+            "createdAt": "2026-12-14T11:26:36.351834+00:00",
+            "updatedAt": "2026-12-14T11:26:36.351836+00:00"
+          },
+          {
+            "id": 18915555,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 272000,
+            "type": "NORMAL",
+            "maxBidId": 11051970,
+            "triggeredBy": 11051970,
+            "createdAt": "2026-12-14T11:26:36.351824+00:00",
+            "updatedAt": "2026-12-14T11:26:36.351831+00:00"
+          },
+          {
+            "id": 18915553,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 271500,
+            "type": "AUTO",
+            "maxBidId": 11048833,
+            "triggeredBy": 11051968,
+            "createdAt": "2026-12-14T11:26:25.665485+00:00",
+            "updatedAt": "2026-12-14T11:26:25.665488+00:00"
+          },
+          {
+            "id": 18915552,
+            "auctionId": 313381,
+            "bidderAlias": "5",
+            "amount": 271000,
+            "type": "NORMAL",
+            "maxBidId": 11051968,
+            "triggeredBy": 11051968,
+            "createdAt": "2026-12-14T11:26:25.665475+00:00",
+            "updatedAt": "2026-12-14T11:26:25.665481+00:00"
+          },
+          {
+            "id": 18910114,
+            "auctionId": 313381,
+            "bidderAlias": "4",
+            "amount": 270500,
+            "type": "NORMAL",
+            "maxBidId": 11048833,
+            "triggeredBy": 11048833,
+            "createdAt": "2026-12-13T12:38:30.196925+00:00",
+            "updatedAt": "2026-12-13T12:38:30.196927+00:00"
+          },
+          {
+            "id": 18910113,
+            "auctionId": 313381,
+            "bidderAlias": "3",
+            "amount": 270000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11020126,
+            "triggeredBy": 11048833,
+            "createdAt": "2026-12-13T12:38:30.196916+00:00",
+            "updatedAt": "2026-12-13T12:38:30.196922+00:00"
+          },
+          {
+            "id": 18860585,
+            "auctionId": 313381,
+            "bidderAlias": "3",
+            "amount": 265500,
+            "type": "NORMAL",
+            "maxBidId": 11020126,
+            "triggeredBy": 11020126,
+            "createdAt": "2026-12-02T19:02:24.637231+00:00",
+            "updatedAt": "2026-12-02T19:02:24.637234+00:00"
+          },
+          {
+            "id": 18860584,
+            "auctionId": 313381,
+            "bidderAlias": "2",
+            "amount": 265000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11017286,
+            "triggeredBy": 11020126,
+            "createdAt": "2026-12-02T19:02:24.637216+00:00",
+            "updatedAt": "2026-12-02T19:02:24.637226+00:00"
+          },
+          {
+            "id": 18855763,
+            "auctionId": 313381,
+            "bidderAlias": "2",
+            "amount": 260500,
+            "type": "NORMAL",
+            "maxBidId": 11017286,
+            "triggeredBy": 11017286,
+            "createdAt": "2026-12-02T08:30:21.394045+00:00",
+            "updatedAt": "2026-12-02T08:30:21.394047+00:00"
+          },
+          {
+            "id": 18855762,
+            "auctionId": 313381,
+            "bidderAlias": "1",
+            "amount": 260000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11016793,
+            "triggeredBy": 11017286,
+            "createdAt": "2026-12-02T08:30:21.394035+00:00",
+            "updatedAt": "2026-12-02T08:30:21.394041+00:00"
+          },
+          {
+            "id": 18854890,
+            "auctionId": 313381,
+            "bidderAlias": "1",
+            "amount": 259000,
+            "type": "NORMAL",
+            "maxBidId": 11016793,
+            "triggeredBy": 11016793,
+            "createdAt": "2026-12-01T22:30:17.030691+00:00",
+            "updatedAt": "2026-12-01T22:30:17.030696+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18916110,
+          "auctionId": 313381,
+          "bidderAlias": null,
+          "amount": 310500,
+          "type": "NORMAL",
+          "maxBidId": 11052296,
+          "triggeredBy": 11052296,
+          "createdAt": "2026-12-14T13:18:40.695919+00:00",
+          "updatedAt": "2026-12-14T13:18:40.695921+00:00",
+          "eurAmount": 27540
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "isReleasable": false,
+        "vehicleType": "CAR",
+        "proactiveBrokering": null,
+        "leaseReturnProperties": {},
+        "displayCar360Spin": true,
+        "baseObject": {
+          "modelName": "Niro EV 65kWh (204hk)",
+          "fabricAndMake": "KIA",
+          "registrationPlate": "ACJ01Z",
+          "year": "2023",
+          "odometerUnit": "km",
+          "createdAt": "2026-11-18T08:03:41.235373+00:00",
+          "id": "530367",
+          "gearbox": "Automatic",
+          "earliestAvailableAt": null,
+          "salesFlow": "CORPORATE_CARS",
+          "familyName": "Niro",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 150,
+              "enginePowerHp": 204,
+              "fuelTankVolume": ""
+            }
+          ],
+          "odometerReading": null,
+          "baseObjectType": "CAR",
+          "exteriorColor": "White",
+          "modelId": null,
+          "brand": "KIA",
+          "registrationCountry": "se",
+          "state": "MANUAL_VALUATION_PENDING",
+          "body": "SUV",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "KIA",
+              "body": "SUV",
+              "modelName": "Niro EV 65kWh (204hk)",
+              "familyName": "Niro"
+            },
+            "year": "2023"
+          }
+        },
+        "createdAt": "2026-11-18 08:03:41.599623+00:00",
+        "properties": {
+          "saleLimitedToCorporate": false,
+          "modelName": "Niro EV 65kWh (204hk)",
+          "heatPump": "Ja",
+          "registrationPlate": "ACJ01Z",
+          "chargingDc": 72,
+          "deductibleVat": true,
+          "manufacturerWarranty": {
+            "odometerReadingLimit": 150000,
+            "expirationDate": "2030-10-18"
+          },
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "biDirectionalCharging": "V2L",
+          "ecoFriendly": true,
+          "battstatResult": {
+            "rankingRangeMax": 3,
+            "ranking": 3,
+            "rankingRangeMin": 1,
+            "sohPercent": 100
+          },
+          "chargePort": "CCS",
+          "mustExport": false,
+          "gearbox": "Automatic",
+          "familyName": "Niro",
+          "batterySizeNominal": 68,
+          "modelYear": 2023,
+          "batterySizeUsable": 64.8,
+          "odometerReading": 21940,
+          "fuels": [
+            {
+              "rangeWltpDrive": 460,
+              "enginePower": 204,
+              "rangeCityWltpDrive": 604,
+              "fuelCode": "Electric",
+              "energyConsumptionWltpDrive": 162
+            }
+          ],
+          "numberOfPreviousOwners": 2,
+          "electricType": "Electric",
+          "exteriorColor": "White",
+          "brand": "KIA",
+          "exportable": true,
+          "package": "Advance Plus Helläder S&V-hjul",
+          "title": "KIA Niro EV 65kWh (204hk)",
+          "hasUnpaidLoan": false,
+          "batteryType": "LIPB",
+          "body": "SUV",
+          "adHeader": "Niro EV 65kWh (204hk) Advance Plus Helläder",
+          "heading1": "KIA Niro",
+          "heading2": "EV 65kWh",
+          "heading3": "Advance Plus Helläder S&V-hjul"
+        },
+        "id": "7295882",
+        "isFixedPrice": false,
+        "baseObjectId": "530367",
+        "statisticalValuation": {
+          "bpOrange": 326300,
+          "bpWhite": 326300,
+          "marketPrice": 326300,
+          "bpGreen": null
+        },
+        "certified": true,
+        "conditionClassification": "CERTIFIED_PLUS",
+        "initialBuyNowAmount": 349900,
+        "presentationApproved": false,
+        "testDriveAllowed": true,
+        "sellMethod": "BIDDING",
+        "reducedPrice": true,
+        "offsiteSalesContact": null,
+        "state": "AUCTION",
+        "car360Spin": null,
+        "buyNowAmount": 347900,
+        "objectType": "CAR",
+        "exportable": true,
+        "deductibleVat": true,
+        "collisionWarranty": null,
+        "title": "KIA Niro EV 65kWh (204hk)",
+        "brand": "KIA",
+        "familyName": "Niro",
+        "modelName": "Niro EV 65kWh (204hk)",
+        "package": "Advance Plus Helläder S&V-hjul",
+        "heading1": "KIA Niro",
+        "heading2": "EV 65kWh",
+        "heading3": "Advance Plus Helläder S&V-hjul"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7295882",
+          "uri": "https://kvdbil-images.imgix.net/7295882/f2ebf0d4.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295882/f2ebf0d4.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7295882",
+          "uri": "https://kvdbil-images.imgix.net/7295882/1da7ebb0.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295882/1da7ebb0.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7295882/f2ebf0d4.jpg"
+    },
+    {
+      "id": "314234",
+      "auctionType": "BIDDING",
+      "biddingFee": "4425.00",
+      "biddingFeeCorporate": "5613.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-12-11T12:43:02.436064+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-16T17:28:30+00:00",
+      "createdAt": "2026-12-07T13:48:13.921390+00:00",
+      "readyForAuctionAt": "2026-12-13",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 40000,
+      "openedAt": "2026-12-11T15:05:09.960770+00:00",
+      "processObjectId": "7296555",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "kia-niro-plug-in-hybrid-1-6-141hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/kia-niro-plug-in-hybrid-1-6-141hk-314234",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-14T10:30:43.390187+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 350,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 140000,
+      "maxAllowedBid": 210000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 22,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "314234",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-16T17:32:00+00:00",
+        "createdAt": "2026-12-11T15:05:09.962456+00:00",
+        "updatedAt": "2026-12-11T15:05:09.982216+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18911311,
+            "auctionId": 314234,
+            "bidderAlias": "2",
+            "amount": 41000,
+            "type": "NORMAL",
+            "maxBidId": 11049555,
+            "triggeredBy": 11049555,
+            "createdAt": "2026-12-13T18:46:12.922573+00:00",
+            "updatedAt": "2026-12-13T18:46:12.922575+00:00"
+          },
+          {
+            "id": 18911310,
+            "auctionId": 314234,
+            "bidderAlias": "1",
+            "amount": 40500,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11047384,
+            "triggeredBy": 11049555,
+            "createdAt": "2026-12-13T18:46:12.922563+00:00",
+            "updatedAt": "2026-12-13T18:46:12.922569+00:00"
+          },
+          {
+            "id": 18907516,
+            "auctionId": 314234,
+            "bidderAlias": "1",
+            "amount": 40000,
+            "type": "NORMAL",
+            "maxBidId": 11047384,
+            "triggeredBy": 11047384,
+            "createdAt": "2026-12-11T16:16:14.899864+00:00",
+            "updatedAt": "2026-12-11T16:16:14.899875+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18911311,
+          "auctionId": 314234,
+          "bidderAlias": null,
+          "amount": 41000,
+          "type": "NORMAL",
+          "maxBidId": 11049555,
+          "triggeredBy": 11049555,
+          "createdAt": "2026-12-13T18:46:12.922573+00:00",
+          "updatedAt": "2026-12-13T18:46:12.922575+00:00",
+          "eurAmount": 3640
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "isReleasable": false,
+        "vehicleType": "CAR",
+        "proactiveBrokering": null,
+        "leaseReturnProperties": {},
+        "displayCar360Spin": true,
+        "baseObject": {
+          "modelName": "Niro Plug-in Hybrid 1.6 (141hk)",
+          "fabricAndMake": "KIA NIRO 1.6 PLUG-IN DCT",
+          "registrationPlate": "PZU999",
+          "year": "2018",
+          "odometerUnit": "km",
+          "createdAt": "2026-11-24T18:46:03.344084+00:00",
+          "id": "531592",
+          "gearbox": "Automatic",
+          "earliestAvailableAt": null,
+          "salesFlow": "CONSUMER_CARS",
+          "familyName": "Niro",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 77.2,
+              "enginePowerHp": 105,
+              "fuelTankVolume": ""
+            },
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 44.5,
+              "enginePowerHp": 61,
+              "fuelTankVolume": ""
+            }
+          ],
+          "odometerReading": 144440,
+          "baseObjectType": "CAR",
+          "exteriorColor": "Grey",
+          "modelId": null,
+          "brand": "KIA",
+          "registrationCountry": "se",
+          "state": "WAITING_FOR_OWNER_SIGNATURE",
+          "body": "SUV",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "KIA",
+              "body": "SUV",
+              "modelName": "Niro Plug-in Hybrid 1.6 (141hk)",
+              "familyName": "Niro"
+            },
+            "year": "2018"
+          }
+        },
+        "createdAt": "2026-11-25 08:12:29.364569+00:00",
+        "properties": {
+          "saleLimitedToCorporate": false,
+          "modelName": "Niro Plug-in Hybrid 1.6 (141hk)",
+          "registrationPlate": "PZU999",
+          "deductibleVat": false,
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "ecoFriendly": true,
+          "battstatResult": {
+            "rankingRangeMax": 3,
+            "ranking": 3,
+            "rankingRangeMin": 1,
+            "sohPercent": 100
+          },
+          "mustExport": false,
+          "gearbox": "Automatic",
+          "familyName": "Niro",
+          "modelYear": 2018,
+          "odometerReading": 141780,
+          "fuels": [
+            {
+              "enginePower": 105,
+              "fuelCode": "Petrol",
+              "rangeNedcDrive": 58
+            },
+            {
+              "enginePower": 61,
+              "fuelCode": "Electric"
+            }
+          ],
+          "numberOfPreviousOwners": 2,
+          "electricType": "Plug-in hybrid",
+          "exteriorColor": "Grey",
+          "brand": "KIA",
+          "exportable": true,
+          "package": "Advance Plus 1 Drag",
+          "title": "KIA Niro Plug-in Hybrid 1.6 (141hk)",
+          "hasUnpaidLoan": false,
+          "body": "SUV",
+          "adHeader": "Niro Plug-in Hybrid 1.6 141hk Advance Plus 1 Drag",
+          "heading1": "KIA Niro",
+          "heading2": "Plug-in Hybrid 1.6",
+          "heading3": "Advance Plus 1 Drag"
+        },
+        "id": "7296555",
+        "isFixedPrice": false,
+        "baseObjectId": "531592",
+        "statisticalValuation": {
+          "bpOrange": 146800,
+          "bpWhite": 146800,
+          "marketPrice": 146800,
+          "bpGreen": null
+        },
+        "certified": false,
+        "conditionClassification": "TESTED",
+        "initialBuyNowAmount": null,
+        "presentationApproved": false,
+        "testDriveAllowed": true,
+        "sellMethod": "BIDDING",
+        "reducedPrice": false,
+        "offsiteSalesContact": null,
+        "state": "AUCTION",
+        "car360Spin": null,
+        "buyNowAmount": null,
+        "objectType": "CAR",
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "KIA Niro Plug-in Hybrid 1.6 (141hk)",
+        "brand": "KIA",
+        "familyName": "Niro",
+        "modelName": "Niro Plug-in Hybrid 1.6 (141hk)",
+        "package": "Advance Plus 1 Drag",
+        "heading1": "KIA Niro",
+        "heading2": "Plug-in Hybrid 1.6",
+        "heading3": "Advance Plus 1 Drag"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7296555",
+          "uri": "https://kvdbil-images.imgix.net/7296555/69cceb6d.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296555/69cceb6d.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7296555",
+          "uri": "https://kvdbil-images.imgix.net/7296555/916041a7.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296555/916041a7.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7296555/69cceb6d.jpg"
+    },
+    {
+      "id": "312236",
+      "auctionType": "BIDDING",
+      "biddingFee": "6900.00",
+      "biddingFeeCorporate": "9875.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-12-02T14:09:55.018971+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-16T09:56:30+00:00",
+      "createdAt": "2026-11-20T15:01:14.508299+00:00",
+      "readyForAuctionAt": "2026-12-13",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 224000,
+      "openedAt": "2026-12-02T14:11:40.814840+00:00",
+      "processObjectId": "7294826",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "kia-niro-ev-65kwh-204hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/kia-niro-ev-65kwh-204hk-312236",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-14T16:04:56.890539+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 1908,
+        "loanCostBuyNow": 2555
+      },
+      "buyNowAmount": 299900,
+      "buyNowAvailable": false,
+      "buyNowUntil": "2026-12-14T09:56:30+00:00",
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 320000,
+      "maxAllowedBid": 480000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 64,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "312236",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-16T10:00:00+00:00",
+        "createdAt": "2026-12-02T14:11:40.816677+00:00",
+        "updatedAt": "2026-12-02T14:11:41.863844+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18912114,
+            "auctionId": 312236,
+            "bidderAlias": "1",
+            "amount": 224000,
+            "type": "NORMAL",
+            "maxBidId": 11050037,
+            "triggeredBy": 11050037,
+            "createdAt": "2026-12-13T21:38:07.203451+00:00",
+            "updatedAt": "2026-12-13T21:38:07.203458+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18912114,
+          "auctionId": 312236,
+          "bidderAlias": null,
+          "amount": 224000,
+          "type": "NORMAL",
+          "maxBidId": 11050037,
+          "triggeredBy": 11050037,
+          "createdAt": "2026-12-13T21:38:07.203451+00:00",
+          "updatedAt": "2026-12-13T21:38:07.203458+00:00",
+          "eurAmount": 19870
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "isReleasable": false,
+        "vehicleType": "CAR",
+        "proactiveBrokering": null,
+        "leaseReturnProperties": {},
+        "displayCar360Spin": true,
+        "baseObject": {
+          "modelName": "Niro EV 65kWh (204hk)",
+          "fabricAndMake": "KIA",
+          "registrationPlate": "UAR25S",
+          "year": "2024",
+          "odometerUnit": "km",
+          "createdAt": "2026-10-30T12:57:02.312142+00:00",
+          "id": "526608",
+          "gearbox": "Automatic",
+          "earliestAvailableAt": null,
+          "salesFlow": "CORPORATE_CARS_SMALL",
+          "familyName": "Niro",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 150,
+              "enginePowerHp": 204,
+              "fuelTankVolume": ""
+            }
+          ],
+          "odometerReading": 84286,
+          "baseObjectType": "CAR",
+          "exteriorColor": "Blue",
+          "modelId": null,
+          "brand": "KIA",
+          "registrationCountry": "se",
+          "state": "PREPARING_SALES_AGREEMENT",
+          "body": "SUV",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "KIA",
+              "body": "SUV",
+              "modelName": "Niro EV 65kWh (204hk)",
+              "familyName": "Niro"
+            },
+            "year": "2024"
+          }
+        },
+        "createdAt": "2026-11-08 21:46:44.716204+00:00",
+        "properties": {
+          "saleLimitedToCorporate": false,
+          "modelName": "Niro EV 65kWh (204hk)",
+          "heatPump": "Ja",
+          "registrationPlate": "UAR25S",
+          "chargingDc": 72,
+          "deductibleVat": true,
+          "manufacturerWarranty": {
+            "odometerReadingLimit": 150000,
+            "expirationDate": "2030-10-01"
+          },
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "biDirectionalCharging": "V2L",
+          "ecoFriendly": true,
+          "battstatResult": {
+            "rankingRangeMax": 0,
+            "ranking": null,
+            "rankingRangeMin": 0,
+            "sohPercent": null
+          },
+          "chargePort": "CCS",
+          "mustExport": false,
+          "gearbox": "Automatic",
+          "familyName": "Niro",
+          "batterySizeNominal": 68,
+          "modelYear": 2024,
+          "batterySizeUsable": 64.8,
+          "odometerReading": 85410,
+          "fuels": [
+            {
+              "rangeWltpDrive": 460,
+              "enginePower": 204,
+              "rangeCityWltpDrive": 604,
+              "fuelCode": "Electric",
+              "energyConsumptionWltpDrive": 162
+            }
+          ],
+          "numberOfPreviousOwners": 1,
+          "electricType": "Electric",
+          "exteriorColor": "Blue",
+          "brand": "KIA",
+          "exportable": true,
+          "package": "Advance Dragkrok H/K",
+          "title": "KIA Niro EV 65kWh (204hk)",
+          "hasUnpaidLoan": true,
+          "batteryType": "LIPB",
+          "body": "SUV",
+          "adHeader": "Niro EV 65kWh (204hk) Advance Dragkrok H/K",
+          "heading1": "KIA Niro",
+          "heading2": "EV 65kWh",
+          "heading3": "Advance Dragkrok H/K"
+        },
+        "id": "7294826",
+        "isFixedPrice": false,
+        "baseObjectId": "526608",
+        "statisticalValuation": {
+          "bpOrange": 313200,
+          "bpWhite": 313200,
+          "marketPrice": 313200,
+          "bpGreen": null
+        },
+        "certified": true,
+        "conditionClassification": "CERTIFIED",
+        "initialBuyNowAmount": 304900,
+        "presentationApproved": false,
+        "testDriveAllowed": true,
+        "sellMethod": "BIDDING",
+        "reducedPrice": true,
+        "offsiteSalesContact": null,
+        "state": "AUCTION",
+        "car360Spin": null,
+        "buyNowAmount": 299900,
+        "objectType": "CAR",
+        "exportable": true,
+        "deductibleVat": true,
+        "collisionWarranty": null,
+        "title": "KIA Niro EV 65kWh (204hk)",
+        "brand": "KIA",
+        "familyName": "Niro",
+        "modelName": "Niro EV 65kWh (204hk)",
+        "package": "Advance Dragkrok H/K",
+        "heading1": "KIA Niro",
+        "heading2": "EV 65kWh",
+        "heading3": "Advance Dragkrok H/K"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7294826",
+          "uri": "https://kvdbil-images.imgix.net/7294826/e1af14cd.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294826/e1af14cd.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7294826",
+          "uri": "https://kvdbil-images.imgix.net/7294826/e60d0823.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294826/e60d0823.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7294826/e1af14cd.jpg"
+    },
+    {
+      "id": "314117",
+      "auctionType": "BIDDING",
+      "biddingFee": "5238.00",
+      "biddingFeeCorporate": "6663.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-12-07T08:10:23.937533+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-18T08:56:30+00:00",
+      "createdAt": "2026-12-07T07:57:34.607222+00:00",
+      "readyForAuctionAt": null,
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 72000,
+      "openedAt": "2026-12-07T08:10:23.921289+00:00",
+      "processObjectId": "7291617",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "kia-niro-hybrid-1-6-141hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/kia-niro-hybrid-1-6-141hk-314117",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-14T14:14:17.900501+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 1121,
+        "loanCostBuyNow": 1234
+      },
+      "buyNowAmount": 144800,
+      "buyNowAvailable": true,
+      "buyNowUntil": "2026-12-16T08:56:30+00:00",
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 165000,
+      "maxAllowedBid": 247500,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 103,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "314117",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-18T09:00:00+00:00",
+        "createdAt": "2026-12-07T08:10:23.923375+00:00",
+        "updatedAt": "2026-12-07T08:10:24.996685+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": true,
+        "bids": [
+          {
+            "id": 18916183,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 131500,
+            "type": "AUTO",
+            "maxBidId": 11034049,
+            "triggeredBy": 11052338,
+            "createdAt": "2026-12-14T14:14:17.782513+00:00",
+            "updatedAt": "2026-12-14T14:14:17.782517+00:00"
+          },
+          {
+            "id": 18916182,
+            "auctionId": 314117,
+            "bidderAlias": "8",
+            "amount": 131000,
+            "type": "NORMAL",
+            "maxBidId": 11052338,
+            "triggeredBy": 11052338,
+            "createdAt": "2026-12-14T14:14:17.782500+00:00",
+            "updatedAt": "2026-12-14T14:14:17.782509+00:00"
+          },
+          {
+            "id": 18909885,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 130500,
+            "type": "AUTO",
+            "maxBidId": 11034049,
+            "triggeredBy": 11048704,
+            "createdAt": "2026-12-13T09:54:41.203609+00:00",
+            "updatedAt": "2026-12-13T09:54:41.203612+00:00"
+          },
+          {
+            "id": 18909884,
+            "auctionId": 314117,
+            "bidderAlias": "8",
+            "amount": 130000,
+            "type": "NORMAL",
+            "maxBidId": 11048704,
+            "triggeredBy": 11048704,
+            "createdAt": "2026-12-13T09:54:41.203600+00:00",
+            "updatedAt": "2026-12-13T09:54:41.203606+00:00"
+          },
+          {
+            "id": 18909879,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 126500,
+            "type": "AUTO",
+            "maxBidId": 11034049,
+            "triggeredBy": 11048701,
+            "createdAt": "2026-12-13T09:51:51.036539+00:00",
+            "updatedAt": "2026-12-13T09:51:51.036541+00:00"
+          },
+          {
+            "id": 18909878,
+            "auctionId": 314117,
+            "bidderAlias": "8",
+            "amount": 126000,
+            "type": "NORMAL",
+            "maxBidId": 11048701,
+            "triggeredBy": 11048701,
+            "createdAt": "2026-12-13T09:51:51.036530+00:00",
+            "updatedAt": "2026-12-13T09:51:51.036536+00:00"
+          },
+          {
+            "id": 18909877,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 120500,
+            "type": "AUTO",
+            "maxBidId": 11034049,
+            "triggeredBy": 11048700,
+            "createdAt": "2026-12-13T09:51:15.796139+00:00",
+            "updatedAt": "2026-12-13T09:51:15.796141+00:00"
+          },
+          {
+            "id": 18909876,
+            "auctionId": 314117,
+            "bidderAlias": "8",
+            "amount": 120000,
+            "type": "NORMAL",
+            "maxBidId": 11048700,
+            "triggeredBy": 11048700,
+            "createdAt": "2026-12-13T09:51:15.796130+00:00",
+            "updatedAt": "2026-12-13T09:51:15.796136+00:00"
+          },
+          {
+            "id": 18909875,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 115500,
+            "type": "AUTO",
+            "maxBidId": 11034049,
+            "triggeredBy": 11048699,
+            "createdAt": "2026-12-13T09:51:01.433928+00:00",
+            "updatedAt": "2026-12-13T09:51:01.433931+00:00"
+          },
+          {
+            "id": 18909874,
+            "auctionId": 314117,
+            "bidderAlias": "8",
+            "amount": 115000,
+            "type": "NORMAL",
+            "maxBidId": 11048699,
+            "triggeredBy": 11048699,
+            "createdAt": "2026-12-13T09:51:01.433919+00:00",
+            "updatedAt": "2026-12-13T09:51:01.433925+00:00"
+          },
+          {
+            "id": 18909873,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 111500,
+            "type": "AUTO",
+            "maxBidId": 11034049,
+            "triggeredBy": 11048698,
+            "createdAt": "2026-12-13T09:49:11.062421+00:00",
+            "updatedAt": "2026-12-13T09:49:11.062424+00:00"
+          },
+          {
+            "id": 18909872,
+            "auctionId": 314117,
+            "bidderAlias": "8",
+            "amount": 111000,
+            "type": "NORMAL",
+            "maxBidId": 11048698,
+            "triggeredBy": 11048698,
+            "createdAt": "2026-12-13T09:49:11.062411+00:00",
+            "updatedAt": "2026-12-13T09:49:11.062419+00:00"
+          },
+          {
+            "id": 18909871,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 105500,
+            "type": "AUTO",
+            "maxBidId": 11034049,
+            "triggeredBy": 11048697,
+            "createdAt": "2026-12-13T09:48:49.299951+00:00",
+            "updatedAt": "2026-12-13T09:48:49.299953+00:00"
+          },
+          {
+            "id": 18909870,
+            "auctionId": 314117,
+            "bidderAlias": "8",
+            "amount": 105000,
+            "type": "NORMAL",
+            "maxBidId": 11048697,
+            "triggeredBy": 11048697,
+            "createdAt": "2026-12-13T09:48:49.299941+00:00",
+            "updatedAt": "2026-12-13T09:48:49.299949+00:00"
+          },
+          {
+            "id": 18909869,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 103000,
+            "type": "AUTO",
+            "maxBidId": 11034049,
+            "triggeredBy": 11048696,
+            "createdAt": "2026-12-13T09:48:20.353692+00:00",
+            "updatedAt": "2026-12-13T09:48:20.353695+00:00"
+          },
+          {
+            "id": 18909868,
+            "auctionId": 314117,
+            "bidderAlias": "8",
+            "amount": 102500,
+            "type": "NORMAL",
+            "maxBidId": 11048696,
+            "triggeredBy": 11048696,
+            "createdAt": "2026-12-13T09:48:20.353682+00:00",
+            "updatedAt": "2026-12-13T09:48:20.353690+00:00"
+          },
+          {
+            "id": 18909867,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 101500,
+            "type": "AUTO",
+            "maxBidId": 11034049,
+            "triggeredBy": 11048695,
+            "createdAt": "2026-12-13T09:47:54.078744+00:00",
+            "updatedAt": "2026-12-13T09:47:54.078746+00:00"
+          },
+          {
+            "id": 18909866,
+            "auctionId": 314117,
+            "bidderAlias": "8",
+            "amount": 101000,
+            "type": "NORMAL",
+            "maxBidId": 11048695,
+            "triggeredBy": 11048695,
+            "createdAt": "2026-12-13T09:47:54.078735+00:00",
+            "updatedAt": "2026-12-13T09:47:54.078741+00:00"
+          },
+          {
+            "id": 18896865,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 100500,
+            "type": "AUTO",
+            "maxBidId": 11034049,
+            "triggeredBy": 11041209,
+            "createdAt": "2026-12-10T01:58:10.344802+00:00",
+            "updatedAt": "2026-12-10T01:58:10.344804+00:00"
+          },
+          {
+            "id": 18896864,
+            "auctionId": 314117,
+            "bidderAlias": "7",
+            "amount": 100000,
+            "type": "NORMAL",
+            "maxBidId": 11041209,
+            "triggeredBy": 11041209,
+            "createdAt": "2026-12-10T01:58:10.344792+00:00",
+            "updatedAt": "2026-12-10T01:58:10.344799+00:00"
+          },
+          {
+            "id": 18892213,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 99500,
+            "type": "AUTO",
+            "maxBidId": 11034049,
+            "triggeredBy": 11038442,
+            "createdAt": "2026-12-09T10:13:16.883014+00:00",
+            "updatedAt": "2026-12-09T10:13:16.883018+00:00"
+          },
+          {
+            "id": 18892212,
+            "auctionId": 314117,
+            "bidderAlias": "6",
+            "amount": 99000,
+            "type": "NORMAL",
+            "maxBidId": 11038442,
+            "triggeredBy": 11038442,
+            "createdAt": "2026-12-09T10:13:16.883001+00:00",
+            "updatedAt": "2026-12-09T10:13:16.883010+00:00"
+          },
+          {
+            "id": 18892209,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 94500,
+            "type": "AUTO",
+            "maxBidId": 11034049,
+            "triggeredBy": 11038440,
+            "createdAt": "2026-12-09T10:13:04.843974+00:00",
+            "updatedAt": "2026-12-09T10:13:04.843978+00:00"
+          },
+          {
+            "id": 18892208,
+            "auctionId": 314117,
+            "bidderAlias": "6",
+            "amount": 94000,
+            "type": "NORMAL",
+            "maxBidId": 11038440,
+            "triggeredBy": 11038440,
+            "createdAt": "2026-12-09T10:13:04.843963+00:00",
+            "updatedAt": "2026-12-09T10:13:04.843970+00:00"
+          },
+          {
+            "id": 18892198,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 92500,
+            "type": "AUTO",
+            "maxBidId": 11034049,
+            "triggeredBy": 11038434,
+            "createdAt": "2026-12-09T10:12:47.812718+00:00",
+            "updatedAt": "2026-12-09T10:12:47.812721+00:00"
+          },
+          {
+            "id": 18892197,
+            "auctionId": 314117,
+            "bidderAlias": "6",
+            "amount": 92000,
+            "type": "NORMAL",
+            "maxBidId": 11038434,
+            "triggeredBy": 11038434,
+            "createdAt": "2026-12-09T10:12:47.812709+00:00",
+            "updatedAt": "2026-12-09T10:12:47.812716+00:00"
+          },
+          {
+            "id": 18884711,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 91500,
+            "type": "NORMAL",
+            "maxBidId": 11034049,
+            "triggeredBy": 11034049,
+            "createdAt": "2026-12-08T09:01:48.174007+00:00",
+            "updatedAt": "2026-12-08T09:01:48.174011+00:00"
+          },
+          {
+            "id": 18884710,
+            "auctionId": 314117,
+            "bidderAlias": "5",
+            "amount": 91000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11033477,
+            "triggeredBy": 11034049,
+            "createdAt": "2026-12-08T09:01:48.173995+00:00",
+            "updatedAt": "2026-12-08T09:01:48.174003+00:00"
+          },
+          {
+            "id": 18883680,
+            "auctionId": 314117,
+            "bidderAlias": "5",
+            "amount": 90500,
+            "type": "NORMAL",
+            "maxBidId": 11033477,
+            "triggeredBy": 11033477,
+            "createdAt": "2026-12-08T00:55:55.957045+00:00",
+            "updatedAt": "2026-12-08T00:55:55.957047+00:00"
+          },
+          {
+            "id": 18883679,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 90000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11033203,
+            "triggeredBy": 11033477,
+            "createdAt": "2026-12-08T00:55:55.957036+00:00",
+            "updatedAt": "2026-12-08T00:55:55.957042+00:00"
+          },
+          {
+            "id": 18883203,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 81000,
+            "type": "NORMAL",
+            "maxBidId": 11033203,
+            "triggeredBy": 11033203,
+            "createdAt": "2026-12-07T20:51:31.535697+00:00",
+            "updatedAt": "2026-12-07T20:51:31.535706+00:00"
+          },
+          {
+            "id": 18883191,
+            "auctionId": 314117,
+            "bidderAlias": "4",
+            "amount": 80500,
+            "type": "NORMAL",
+            "maxBidId": 11033195,
+            "triggeredBy": 11033195,
+            "createdAt": "2026-12-07T20:45:13.566973+00:00",
+            "updatedAt": "2026-12-07T20:45:13.566975+00:00"
+          },
+          {
+            "id": 18883190,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 80000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11033163,
+            "triggeredBy": 11033195,
+            "createdAt": "2026-12-07T20:45:13.566964+00:00",
+            "updatedAt": "2026-12-07T20:45:13.566970+00:00"
+          },
+          {
+            "id": 18883138,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 79500,
+            "type": "NORMAL",
+            "maxBidId": 11033163,
+            "triggeredBy": 11033163,
+            "createdAt": "2026-12-07T20:20:34.245226+00:00",
+            "updatedAt": "2026-12-07T20:20:34.245230+00:00"
+          },
+          {
+            "id": 18883137,
+            "auctionId": 314117,
+            "bidderAlias": "2",
+            "amount": 79000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11032424,
+            "triggeredBy": 11033163,
+            "createdAt": "2026-12-07T20:20:34.245213+00:00",
+            "updatedAt": "2026-12-07T20:20:34.245221+00:00"
+          },
+          {
+            "id": 18883136,
+            "auctionId": 314117,
+            "bidderAlias": "2",
+            "amount": 75500,
+            "type": "AUTO",
+            "maxBidId": 11032424,
+            "triggeredBy": 11033162,
+            "createdAt": "2026-12-07T20:20:14.917317+00:00",
+            "updatedAt": "2026-12-07T20:20:14.917319+00:00"
+          },
+          {
+            "id": 18883135,
+            "auctionId": 314117,
+            "bidderAlias": "3",
+            "amount": 75000,
+            "type": "NORMAL",
+            "maxBidId": 11033162,
+            "triggeredBy": 11033162,
+            "createdAt": "2026-12-07T20:20:14.917308+00:00",
+            "updatedAt": "2026-12-07T20:20:14.917314+00:00"
+          },
+          {
+            "id": 18881907,
+            "auctionId": 314117,
+            "bidderAlias": "2",
+            "amount": 73500,
+            "type": "NORMAL",
+            "maxBidId": 11032424,
+            "triggeredBy": 11032424,
+            "createdAt": "2026-12-07T17:52:30.192530+00:00",
+            "updatedAt": "2026-12-07T17:52:30.192532+00:00"
+          },
+          {
+            "id": 18881906,
+            "auctionId": 314117,
+            "bidderAlias": "1",
+            "amount": 73000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11030013,
+            "triggeredBy": 11032424,
+            "createdAt": "2026-12-07T17:52:30.192520+00:00",
+            "updatedAt": "2026-12-07T17:52:30.192527+00:00"
+          },
+          {
+            "id": 18877683,
+            "auctionId": 314117,
+            "bidderAlias": "1",
+            "amount": 72000,
+            "type": "NORMAL",
+            "maxBidId": 11030013,
+            "triggeredBy": 11030013,
+            "createdAt": "2026-12-07T08:15:07.409856+00:00",
+            "updatedAt": "2026-12-07T08:15:07.409873+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18916183,
+          "auctionId": 314117,
+          "bidderAlias": null,
+          "amount": 131500,
+          "type": "AUTO",
+          "maxBidId": 11034049,
+          "triggeredBy": 11052338,
+          "createdAt": "2026-12-14T14:14:17.782513+00:00",
+          "updatedAt": "2026-12-14T14:14:17.782517+00:00",
+          "eurAmount": 11660
+        },
+        "buyNowAvailable": true,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "isReleasable": false,
+        "vehicleType": "CAR",
+        "proactiveBrokering": null,
+        "leaseReturnProperties": {},
+        "displayCar360Spin": true,
+        "baseObject": {
+          "modelName": "Niro Hybrid 1.6 (141hk)",
+          "fabricAndMake": "KIA NIRO 1.6 HYBRID DCT6",
+          "registrationPlate": "MXA742",
+          "year": "2018",
+          "odometerUnit": "km",
+          "createdAt": "2026-10-09T06:08:38.143196+00:00",
+          "id": "521572",
+          "gearbox": "Automatic",
+          "earliestAvailableAt": null,
+          "salesFlow": "CONSUMER_CARS",
+          "familyName": "Niro",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 77.2,
+              "enginePowerHp": 105,
+              "fuelTankVolume": ""
+            },
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 32,
+              "enginePowerHp": 44,
+              "fuelTankVolume": ""
+            }
+          ],
+          "odometerReading": null,
+          "baseObjectType": "CAR",
+          "exteriorColor": "Blue",
+          "modelId": null,
+          "brand": "KIA",
+          "registrationCountry": "se",
+          "state": "MANUAL_VALUATION_PENDING",
+          "body": "SUV",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "KIA",
+              "body": "SUV",
+              "modelName": "Niro Hybrid 1.6 (141hk)",
+              "familyName": "Niro"
+            },
+            "year": "2018"
+          }
+        },
+        "createdAt": "2026-10-09 06:08:38.344980+00:00",
+        "properties": {
+          "saleLimitedToCorporate": false,
+          "modelName": "Niro Hybrid 1.6 (141hk)",
+          "registrationPlate": "MXA742",
+          "deductibleVat": false,
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "ecoFriendly": false,
+          "battstatResult": {
+            "rankingRangeMax": 0,
+            "ranking": null,
+            "rankingRangeMin": 0,
+            "sohPercent": null
+          },
+          "mustExport": false,
+          "gearbox": "Automatic",
+          "familyName": "Niro",
+          "modelYear": 2018,
+          "odometerReading": 101600,
+          "fuels": [
+            {
+              "co2": 88,
+              "enginePower": 105,
+              "consumption": 3.8,
+              "fuelCode": "Petrol"
+            },
+            {
+              "enginePower": 44,
+              "fuelCode": "Electric"
+            }
+          ],
+          "numberOfPreviousOwners": 4,
+          "electricType": "Electric hybrid",
+          "exteriorColor": "Blue",
+          "brand": "KIA",
+          "exportable": true,
+          "package": "Advance Plus 2 Läder B-Kam",
+          "title": "KIA Niro Hybrid 1.6 (141hk)",
+          "hasUnpaidLoan": false,
+          "body": "SUV",
+          "adHeader": "Niro Hybrid 1.6 (141hk) Advance Plus 2 Läder B-Kam",
+          "heading1": "KIA Niro",
+          "heading2": "Hybrid 1.6",
+          "heading3": "Advance Plus 2 Läder B-Kam"
+        },
+        "id": "7291617",
+        "isFixedPrice": false,
+        "baseObjectId": "521572",
+        "statisticalValuation": null,
+        "certified": false,
+        "conditionClassification": "TESTED",
+        "initialBuyNowAmount": 154800,
+        "presentationApproved": false,
+        "testDriveAllowed": true,
+        "sellMethod": "BIDDING",
+        "reducedPrice": true,
+        "offsiteSalesContact": null,
+        "state": "AUCTION",
+        "car360Spin": null,
+        "buyNowAmount": 144800,
+        "objectType": "CAR",
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "KIA Niro Hybrid 1.6 (141hk)",
+        "brand": "KIA",
+        "familyName": "Niro",
+        "modelName": "Niro Hybrid 1.6 (141hk)",
+        "package": "Advance Plus 2 Läder B-Kam",
+        "heading1": "KIA Niro",
+        "heading2": "Hybrid 1.6",
+        "heading3": "Advance Plus 2 Läder B-Kam"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7291617",
+          "uri": "https://kvdbil-images.imgix.net/7291617/8af34f2f.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7291617/8af34f2f.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7291617",
+          "uri": "https://kvdbil-images.imgix.net/7291617/b88c781a.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7291617/b88c781a.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7291617/8af34f2f.jpg"
+    },
+    {
+      "id": "312984",
+      "auctionType": "BIDDING",
+      "biddingFee": "6900.00",
+      "biddingFeeCorporate": "9875.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-12-01T10:28:58.335140+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-15T09:36:30+00:00",
+      "createdAt": "2026-11-26T14:57:04.706747+00:00",
+      "readyForAuctionAt": "2026-12-13",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 200000,
+      "openedAt": "2026-12-01T10:30:56.680284+00:00",
+      "processObjectId": "7296260",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "kia-niro-ev-65kwh-204hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/kia-niro-ev-65kwh-204hk-312984",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-14T17:05:40.800052+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 1725,
+        "loanCostBuyNow": 2257
+      },
+      "buyNowAmount": 264900,
+      "buyNowAvailable": false,
+      "buyNowUntil": "2026-12-13T09:36:30+00:00",
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 285000,
+      "maxAllowedBid": 427500,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 57,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "312984",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-15T09:40:00+00:00",
+        "createdAt": "2026-12-01T10:30:56.682295+00:00",
+        "updatedAt": "2026-12-01T10:30:57.730744+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18916046,
+            "auctionId": 312984,
+            "bidderAlias": "3",
+            "amount": 202500,
+            "type": "NORMAL",
+            "maxBidId": 11052260,
+            "triggeredBy": 11052260,
+            "createdAt": "2026-12-14T12:25:07.443856+00:00",
+            "updatedAt": "2026-12-14T12:25:07.443860+00:00"
+          },
+          {
+            "id": 18916045,
+            "auctionId": 312984,
+            "bidderAlias": "2",
+            "amount": 202000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11031690,
+            "triggeredBy": 11052260,
+            "createdAt": "2026-12-14T12:25:07.443841+00:00",
+            "updatedAt": "2026-12-14T12:25:07.443852+00:00"
+          },
+          {
+            "id": 18880683,
+            "auctionId": 312984,
+            "bidderAlias": "2",
+            "amount": 201500,
+            "type": "NORMAL",
+            "maxBidId": 11031690,
+            "triggeredBy": 11031690,
+            "createdAt": "2026-12-07T12:07:42.315751+00:00",
+            "updatedAt": "2026-12-07T12:07:42.315753+00:00"
+          },
+          {
+            "id": 18880682,
+            "auctionId": 312984,
+            "bidderAlias": "1",
+            "amount": 201000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11020590,
+            "triggeredBy": 11031690,
+            "createdAt": "2026-12-07T12:07:42.315740+00:00",
+            "updatedAt": "2026-12-07T12:07:42.315748+00:00"
+          },
+          {
+            "id": 18861364,
+            "auctionId": 312984,
+            "bidderAlias": "1",
+            "amount": 200000,
+            "type": "NORMAL",
+            "maxBidId": 11020590,
+            "triggeredBy": 11020590,
+            "createdAt": "2026-12-02T20:59:12.907321+00:00",
+            "updatedAt": "2026-12-02T20:59:12.907331+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18916046,
+          "auctionId": 312984,
+          "bidderAlias": null,
+          "amount": 202500,
+          "type": "NORMAL",
+          "maxBidId": 11052260,
+          "triggeredBy": 11052260,
+          "createdAt": "2026-12-14T12:25:07.443856+00:00",
+          "updatedAt": "2026-12-14T12:25:07.443860+00:00",
+          "eurAmount": 17960
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "isReleasable": false,
+        "vehicleType": "CAR",
+        "proactiveBrokering": null,
+        "leaseReturnProperties": {},
+        "displayCar360Spin": true,
+        "baseObject": {
+          "modelName": "Niro EV 65kWh (204hk)",
+          "fabricAndMake": "KIA",
+          "registrationPlate": "JAE06B",
+          "year": "2023",
+          "odometerUnit": "km",
+          "createdAt": "2026-11-20T15:31:36.418417+00:00",
+          "id": "530967",
+          "gearbox": "Automatic",
+          "earliestAvailableAt": null,
+          "salesFlow": "CORPORATE_CARS",
+          "familyName": "Niro",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 150,
+              "enginePowerHp": 204,
+              "fuelTankVolume": ""
+            }
+          ],
+          "odometerReading": 82689,
+          "baseObjectType": "CAR",
+          "exteriorColor": "Grey",
+          "modelId": null,
+          "brand": "KIA",
+          "registrationCountry": "se",
+          "state": "CREATED",
+          "body": "SUV",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "KIA",
+              "body": "SUV",
+              "modelName": "Niro EV 65kWh (204hk)",
+              "familyName": "Niro"
+            },
+            "year": "2023"
+          }
+        },
+        "createdAt": "2026-11-20 15:32:22.955618+00:00",
+        "properties": {
+          "saleLimitedToCorporate": false,
+          "modelName": "Niro EV 65kWh (204hk)",
+          "heatPump": "Ja",
+          "registrationPlate": "JAE06B",
+          "chargingDc": 72,
+          "deductibleVat": true,
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "biDirectionalCharging": "V2L",
+          "ecoFriendly": true,
+          "battstatResult": {
+            "rankingRangeMax": 3,
+            "ranking": 3,
+            "rankingRangeMin": 1,
+            "sohPercent": 100
+          },
+          "chargePort": "CCS",
+          "mustExport": false,
+          "gearbox": "Automatic",
+          "familyName": "Niro",
+          "batterySizeNominal": 68,
+          "modelYear": 2023,
+          "batterySizeUsable": 64.8,
+          "odometerReading": 100550,
+          "fuels": [
+            {
+              "rangeWltpDrive": 460,
+              "enginePower": 204,
+              "rangeCityWltpDrive": 604,
+              "fuelCode": "Electric",
+              "energyConsumptionWltpDrive": 162
+            }
+          ],
+          "numberOfPreviousOwners": 1,
+          "electricType": "Electric",
+          "exteriorColor": "Grey",
+          "brand": "KIA",
+          "exportable": true,
+          "package": "Action",
+          "title": "KIA Niro EV 65kWh (204hk)",
+          "hasUnpaidLoan": false,
+          "batteryType": "LIPB",
+          "body": "SUV",
+          "adHeader": "Niro EV 65kWh (204hk) Action",
+          "heading1": "KIA Niro",
+          "heading2": "EV 65kWh",
+          "heading3": "Action"
+        },
+        "id": "7296260",
+        "isFixedPrice": false,
+        "baseObjectId": "530967",
+        "statisticalValuation": null,
+        "certified": true,
+        "conditionClassification": "CERTIFIED",
+        "initialBuyNowAmount": 269900,
+        "presentationApproved": false,
+        "testDriveAllowed": true,
+        "sellMethod": "BIDDING",
+        "reducedPrice": true,
+        "offsiteSalesContact": null,
+        "state": "AUCTION",
+        "car360Spin": null,
+        "buyNowAmount": 264900,
+        "objectType": "CAR",
+        "exportable": true,
+        "deductibleVat": true,
+        "collisionWarranty": null,
+        "title": "KIA Niro EV 65kWh (204hk)",
+        "brand": "KIA",
+        "familyName": "Niro",
+        "modelName": "Niro EV 65kWh (204hk)",
+        "package": "Action",
+        "heading1": "KIA Niro",
+        "heading2": "EV 65kWh",
+        "heading3": "Action"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7296260",
+          "uri": "https://kvdbil-images.imgix.net/7296260/2487ef8d.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296260/2487ef8d.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7296260",
+          "uri": "https://kvdbil-images.imgix.net/7296260/66d7e9c3.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296260/66d7e9c3.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7296260/2487ef8d.jpg"
+    },
+    {
+      "id": "313428",
+      "auctionType": "BIDDING",
+      "biddingFee": "6900.00",
+      "biddingFeeCorporate": "9875.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-12-03T06:45:22.089754+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-17T09:26:30+00:00",
+      "createdAt": "2026-12-01T09:03:43.311072+00:00",
+      "readyForAuctionAt": "2026-12-13",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 228000,
+      "openedAt": "2026-12-03T06:45:22.070939+00:00",
+      "processObjectId": "7295883",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "kia-niro-ev-65kwh-204hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/kia-niro-ev-65kwh-204hk-313428",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-14T17:15:11.962225+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 2074,
+        "loanCostBuyNow": 2597
+      },
+      "buyNowAmount": 304900,
+      "buyNowAvailable": true,
+      "buyNowUntil": "2026-12-15T09:26:30+00:00",
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": null,
+      "maxAllowedBid": null,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 74,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "313428",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-17T09:30:00+00:00",
+        "createdAt": "2026-12-03T06:45:22.073485+00:00",
+        "updatedAt": "2026-12-03T06:45:23.131937+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18907213,
+            "auctionId": 313428,
+            "bidderAlias": "3",
+            "amount": 243500,
+            "type": "AUTO",
+            "maxBidId": 11033322,
+            "triggeredBy": 11047208,
+            "createdAt": "2026-12-11T12:06:15.589475+00:00",
+            "updatedAt": "2026-12-11T12:06:15.589477+00:00"
+          },
+          {
+            "id": 18907212,
+            "auctionId": 313428,
+            "bidderAlias": "4",
+            "amount": 243000,
+            "type": "NORMAL",
+            "maxBidId": 11047208,
+            "triggeredBy": 11047208,
+            "createdAt": "2026-12-11T12:06:15.589459+00:00",
+            "updatedAt": "2026-12-11T12:06:15.589471+00:00"
+          },
+          {
+            "id": 18883403,
+            "auctionId": 313428,
+            "bidderAlias": "3",
+            "amount": 242500,
+            "type": "NORMAL",
+            "maxBidId": 11033322,
+            "triggeredBy": 11033322,
+            "createdAt": "2026-12-07T22:08:25.088232+00:00",
+            "updatedAt": "2026-12-07T22:08:25.088234+00:00"
+          },
+          {
+            "id": 18883402,
+            "auctionId": 313428,
+            "bidderAlias": "1",
+            "amount": 242000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11022926,
+            "triggeredBy": 11033322,
+            "createdAt": "2026-12-07T22:08:25.088223+00:00",
+            "updatedAt": "2026-12-07T22:08:25.088229+00:00"
+          },
+          {
+            "id": 18883396,
+            "auctionId": 313428,
+            "bidderAlias": "1",
+            "amount": 240500,
+            "type": "AUTO",
+            "maxBidId": 11022926,
+            "triggeredBy": 11033318,
+            "createdAt": "2026-12-07T22:07:26.584181+00:00",
+            "updatedAt": "2026-12-07T22:07:26.584183+00:00"
+          },
+          {
+            "id": 18883395,
+            "auctionId": 313428,
+            "bidderAlias": "3",
+            "amount": 240000,
+            "type": "NORMAL",
+            "maxBidId": 11033318,
+            "triggeredBy": 11033318,
+            "createdAt": "2026-12-07T22:07:26.584171+00:00",
+            "updatedAt": "2026-12-07T22:07:26.584178+00:00"
+          },
+          {
+            "id": 18871618,
+            "auctionId": 313428,
+            "bidderAlias": "1",
+            "amount": 235500,
+            "type": "AUTO",
+            "maxBidId": 11022926,
+            "triggeredBy": 11026516,
+            "createdAt": "2026-12-04T16:20:20.490991+00:00",
+            "updatedAt": "2026-12-04T16:20:20.490993+00:00"
+          },
+          {
+            "id": 18871617,
+            "auctionId": 313428,
+            "bidderAlias": "2",
+            "amount": 235000,
+            "type": "NORMAL",
+            "maxBidId": 11026516,
+            "triggeredBy": 11026516,
+            "createdAt": "2026-12-04T16:20:20.490982+00:00",
+            "updatedAt": "2026-12-04T16:20:20.490988+00:00"
+          },
+          {
+            "id": 18868375,
+            "auctionId": 313428,
+            "bidderAlias": "1",
+            "amount": 230500,
+            "type": "AUTO",
+            "maxBidId": 11022926,
+            "triggeredBy": 11024627,
+            "createdAt": "2026-12-04T05:28:45.905917+00:00",
+            "updatedAt": "2026-12-04T05:28:45.905918+00:00"
+          },
+          {
+            "id": 18868374,
+            "auctionId": 313428,
+            "bidderAlias": "2",
+            "amount": 230000,
+            "type": "NORMAL",
+            "maxBidId": 11024627,
+            "triggeredBy": 11024627,
+            "createdAt": "2026-12-04T05:28:45.905908+00:00",
+            "updatedAt": "2026-12-04T05:28:45.905914+00:00"
+          },
+          {
+            "id": 18865478,
+            "auctionId": 313428,
+            "bidderAlias": "1",
+            "amount": 228000,
+            "type": "NORMAL",
+            "maxBidId": 11022926,
+            "triggeredBy": 11022926,
+            "createdAt": "2026-12-03T11:38:13.672177+00:00",
+            "updatedAt": "2026-12-03T11:38:13.672186+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18907213,
+          "auctionId": 313428,
+          "bidderAlias": null,
+          "amount": 243500,
+          "type": "AUTO",
+          "maxBidId": 11033322,
+          "triggeredBy": 11047208,
+          "createdAt": "2026-12-11T12:06:15.589475+00:00",
+          "updatedAt": "2026-12-11T12:06:15.589477+00:00",
+          "eurAmount": 21590
+        },
+        "buyNowAvailable": true,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "isReleasable": false,
+        "vehicleType": "CAR",
+        "proactiveBrokering": null,
+        "leaseReturnProperties": {},
+        "displayCar360Spin": true,
+        "baseObject": {
+          "modelName": "Niro EV 65kWh (204hk)",
+          "fabricAndMake": "KIA",
+          "registrationPlate": "JJA21T",
+          "year": "2023",
+          "odometerUnit": "km",
+          "createdAt": "2026-11-18T08:06:14.551466+00:00",
+          "id": "530368",
+          "gearbox": "Automatic",
+          "earliestAvailableAt": null,
+          "salesFlow": "CORPORATE_CARS",
+          "familyName": "Niro",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 150,
+              "enginePowerHp": 204,
+              "fuelTankVolume": ""
+            }
+          ],
+          "odometerReading": null,
+          "baseObjectType": "CAR",
+          "exteriorColor": "Grey",
+          "modelId": null,
+          "brand": "KIA",
+          "registrationCountry": "se",
+          "state": "MANUAL_VALUATION_PENDING",
+          "body": "SUV",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "KIA",
+              "body": "SUV",
+              "modelName": "Niro EV 65kWh (204hk)",
+              "familyName": "Niro"
+            },
+            "year": "2023"
+          }
+        },
+        "createdAt": "2026-11-18 08:06:14.781994+00:00",
+        "properties": {
+          "saleLimitedToCorporate": false,
+          "modelName": "Niro EV 65kWh (204hk)",
+          "heatPump": "Ja",
+          "registrationPlate": "JJA21T",
+          "chargingDc": 72,
+          "deductibleVat": true,
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "biDirectionalCharging": "V2L",
+          "ecoFriendly": true,
+          "battstatResult": {
+            "rankingRangeMax": 3,
+            "ranking": 3,
+            "rankingRangeMin": 1,
+            "sohPercent": 100
+          },
+          "chargePort": "CCS",
+          "mustExport": false,
+          "gearbox": "Automatic",
+          "familyName": "Niro",
+          "batterySizeNominal": 68,
+          "modelYear": 2023,
+          "batterySizeUsable": 64.8,
+          "odometerReading": 61160,
+          "fuels": [
+            {
+              "rangeWltpDrive": 460,
+              "enginePower": 204,
+              "rangeCityWltpDrive": 604,
+              "fuelCode": "Electric",
+              "energyConsumptionWltpDrive": 162
+            }
+          ],
+          "numberOfPreviousOwners": 3,
+          "electricType": "Electric",
+          "exteriorColor": "Grey",
+          "brand": "KIA",
+          "exportable": true,
+          "package": "Advance Helläder S&V-hjul",
+          "title": "KIA Niro EV 65kWh (204hk)",
+          "hasUnpaidLoan": false,
+          "batteryType": "LIPB",
+          "body": "SUV",
+          "adHeader": "Niro EV 65kWh (204hk) Advance Helläder S&V-hjul",
+          "heading1": "KIA Niro",
+          "heading2": "EV 65kWh",
+          "heading3": "Advance Helläder S&V-hjul"
+        },
+        "id": "7295883",
+        "isFixedPrice": false,
+        "baseObjectId": "530368",
+        "statisticalValuation": null,
+        "certified": true,
+        "conditionClassification": "CERTIFIED_PLUS",
+        "initialBuyNowAmount": 309900,
+        "presentationApproved": false,
+        "testDriveAllowed": true,
+        "sellMethod": "BIDDING",
+        "reducedPrice": true,
+        "offsiteSalesContact": null,
+        "state": "AUCTION",
+        "car360Spin": null,
+        "buyNowAmount": 304900,
+        "objectType": "CAR",
+        "exportable": true,
+        "deductibleVat": true,
+        "collisionWarranty": null,
+        "title": "KIA Niro EV 65kWh (204hk)",
+        "brand": "KIA",
+        "familyName": "Niro",
+        "modelName": "Niro EV 65kWh (204hk)",
+        "package": "Advance Helläder S&V-hjul",
+        "heading1": "KIA Niro",
+        "heading2": "EV 65kWh",
+        "heading3": "Advance Helläder S&V-hjul"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7295883",
+          "uri": "https://kvdbil-images.imgix.net/7295883/66c1eff3.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295883/66c1eff3.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7295883",
+          "uri": "https://kvdbil-images.imgix.net/7295883/fada2e1b.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295883/fada2e1b.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7295883/66c1eff3.jpg"
+    }
+  ],
+  "activeAuction": {
+    "auctionId": "314150",
+    "closed": true,
+    "countdownInProgress": true,
+    "preliminaryCloseAt": "2026-12-14T17:24:55.705578+00:00",
+    "createdAt": "2026-12-08T15:19:48.765394+00:00",
+    "updatedAt": "2026-12-14T17:24:55.718289+00:00",
+    "vatExcludedBiddingAllowed": false,
+    "reservationPriceReached": true,
+    "bids": [
+      {
+        "id": 18916837,
+        "auctionId": 314150,
+        "bidderAlias": "7",
+        "amount": 170500,
+        "type": "NORMAL",
+        "maxBidId": 11052726,
+        "triggeredBy": 11052726,
+        "createdAt": "2026-12-14T17:21:25.711858+00:00",
+        "updatedAt": "2026-12-14T17:21:25.711860+00:00"
+      },
+      {
+        "id": 18916836,
+        "auctionId": 314150,
+        "bidderAlias": "6",
+        "amount": 170000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11047970,
+        "triggeredBy": 11052726,
+        "createdAt": "2026-12-14T17:21:25.711844+00:00",
+        "updatedAt": "2026-12-14T17:21:25.711854+00:00"
+      },
+      {
+        "id": 18916830,
+        "auctionId": 314150,
+        "bidderAlias": "6",
+        "amount": 169500,
+        "type": "AUTO",
+        "maxBidId": 11047970,
+        "triggeredBy": 11052722,
+        "createdAt": "2026-12-14T17:20:52.891735+00:00",
+        "updatedAt": "2026-12-14T17:20:52.891738+00:00"
+      },
+      {
+        "id": 18916829,
+        "auctionId": 314150,
+        "bidderAlias": "7",
+        "amount": 169000,
+        "type": "NORMAL",
+        "maxBidId": 11052722,
+        "triggeredBy": 11052722,
+        "createdAt": "2026-12-14T17:20:52.891725+00:00",
+        "updatedAt": "2026-12-14T17:20:52.891732+00:00"
+      },
+      {
+        "id": 18916826,
+        "auctionId": 314150,
+        "bidderAlias": "6",
+        "amount": 168500,
+        "type": "AUTO",
+        "maxBidId": 11047970,
+        "triggeredBy": 11052720,
+        "createdAt": "2026-12-14T17:20:42.913577+00:00",
+        "updatedAt": "2026-12-14T17:20:42.913580+00:00"
+      },
+      {
+        "id": 18916825,
+        "auctionId": 314150,
+        "bidderAlias": "7",
+        "amount": 168000,
+        "type": "NORMAL",
+        "maxBidId": 11052720,
+        "triggeredBy": 11052720,
+        "createdAt": "2026-12-14T17:20:42.913568+00:00",
+        "updatedAt": "2026-12-14T17:20:42.913574+00:00"
+      },
+      {
+        "id": 18916824,
+        "auctionId": 314150,
+        "bidderAlias": "6",
+        "amount": 167500,
+        "type": "AUTO",
+        "maxBidId": 11047970,
+        "triggeredBy": 11052719,
+        "createdAt": "2026-12-14T17:20:24.726421+00:00",
+        "updatedAt": "2026-12-14T17:20:24.726423+00:00"
+      },
+      {
+        "id": 18916823,
+        "auctionId": 314150,
+        "bidderAlias": "7",
+        "amount": 167000,
+        "type": "NORMAL",
+        "maxBidId": 11052719,
+        "triggeredBy": 11052719,
+        "createdAt": "2026-12-14T17:20:24.726412+00:00",
+        "updatedAt": "2026-12-14T17:20:24.726418+00:00"
+      },
+      {
+        "id": 18908533,
+        "auctionId": 314150,
+        "bidderAlias": "6",
+        "amount": 166500,
+        "type": "NORMAL",
+        "maxBidId": 11047970,
+        "triggeredBy": 11047970,
+        "createdAt": "2026-12-12T11:27:21.664018+00:00",
+        "updatedAt": "2026-12-12T11:27:21.664020+00:00"
+      },
+      {
+        "id": 18908532,
+        "auctionId": 314150,
+        "bidderAlias": "2",
+        "amount": 166000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11042973,
+        "triggeredBy": 11047970,
+        "createdAt": "2026-12-12T11:27:21.664009+00:00",
+        "updatedAt": "2026-12-12T11:27:21.664015+00:00"
+      },
+      {
+        "id": 18899983,
+        "auctionId": 314150,
+        "bidderAlias": "2",
+        "amount": 165500,
+        "type": "NORMAL",
+        "maxBidId": 11042973,
+        "triggeredBy": 11042973,
+        "createdAt": "2026-12-10T11:08:18.957036+00:00",
+        "updatedAt": "2026-12-10T11:08:18.957038+00:00"
+      },
+      {
+        "id": 18899982,
+        "auctionId": 314150,
+        "bidderAlias": "5",
+        "amount": 165000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11042036,
+        "triggeredBy": 11042973,
+        "createdAt": "2026-12-10T11:08:18.957023+00:00",
+        "updatedAt": "2026-12-10T11:08:18.957032+00:00"
+      },
+      {
+        "id": 18899981,
+        "auctionId": 314150,
+        "bidderAlias": "5",
+        "amount": 162500,
+        "type": "AUTO",
+        "maxBidId": 11042036,
+        "triggeredBy": 11042972,
+        "createdAt": "2026-12-10T11:08:00.744499+00:00",
+        "updatedAt": "2026-12-10T11:08:00.744502+00:00"
+      },
+      {
+        "id": 18899980,
+        "auctionId": 314150,
+        "bidderAlias": "2",
+        "amount": 162000,
+        "type": "NORMAL",
+        "maxBidId": 11042972,
+        "triggeredBy": 11042972,
+        "createdAt": "2026-12-10T11:08:00.744486+00:00",
+        "updatedAt": "2026-12-10T11:08:00.744495+00:00"
+      },
+      {
+        "id": 18899977,
+        "auctionId": 314150,
+        "bidderAlias": "5",
+        "amount": 161500,
+        "type": "AUTO",
+        "maxBidId": 11042036,
+        "triggeredBy": 11042970,
+        "createdAt": "2026-12-10T11:07:43.242792+00:00",
+        "updatedAt": "2026-12-10T11:07:43.242795+00:00"
+      },
+      {
+        "id": 18899976,
+        "auctionId": 314150,
+        "bidderAlias": "2",
+        "amount": 161000,
+        "type": "NORMAL",
+        "maxBidId": 11042970,
+        "triggeredBy": 11042970,
+        "createdAt": "2026-12-10T11:07:43.242780+00:00",
+        "updatedAt": "2026-12-10T11:07:43.242789+00:00"
+      },
+      {
+        "id": 18898365,
+        "auctionId": 314150,
+        "bidderAlias": "5",
+        "amount": 158500,
+        "type": "NORMAL",
+        "maxBidId": 11042036,
+        "triggeredBy": 11042036,
+        "createdAt": "2026-12-10T09:49:47.254089+00:00",
+        "updatedAt": "2026-12-10T09:49:47.254091+00:00"
+      },
+      {
+        "id": 18898364,
+        "auctionId": 314150,
+        "bidderAlias": "4",
+        "amount": 158000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11042022,
+        "triggeredBy": 11042036,
+        "createdAt": "2026-12-10T09:49:47.254079+00:00",
+        "updatedAt": "2026-12-10T09:49:47.254086+00:00"
+      },
+      {
+        "id": 18898339,
+        "auctionId": 314150,
+        "bidderAlias": "4",
+        "amount": 155500,
+        "type": "NORMAL",
+        "maxBidId": 11042022,
+        "triggeredBy": 11042022,
+        "createdAt": "2026-12-10T09:47:37.396444+00:00",
+        "updatedAt": "2026-12-10T09:47:37.396446+00:00"
+      },
+      {
+        "id": 18898338,
+        "auctionId": 314150,
+        "bidderAlias": "5",
+        "amount": 155000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11040890,
+        "triggeredBy": 11042022,
+        "createdAt": "2026-12-10T09:47:37.396436+00:00",
+        "updatedAt": "2026-12-10T09:47:37.396442+00:00"
+      },
+      {
+        "id": 18896312,
+        "auctionId": 314150,
+        "bidderAlias": "5",
+        "amount": 146500,
+        "type": "NORMAL",
+        "maxBidId": 11040890,
+        "triggeredBy": 11040890,
+        "createdAt": "2026-12-09T20:29:29.287634+00:00",
+        "updatedAt": "2026-12-09T20:29:29.287637+00:00"
+      },
+      {
+        "id": 18896311,
+        "auctionId": 314150,
+        "bidderAlias": "4",
+        "amount": 146000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11039357,
+        "triggeredBy": 11040890,
+        "createdAt": "2026-12-09T20:29:29.287626+00:00",
+        "updatedAt": "2026-12-09T20:29:29.287631+00:00"
+      },
+      {
+        "id": 18896308,
+        "auctionId": 314150,
+        "bidderAlias": "4",
+        "amount": 145500,
+        "type": "AUTO",
+        "maxBidId": 11039357,
+        "triggeredBy": 11040888,
+        "createdAt": "2026-12-09T20:29:20.689680+00:00",
+        "updatedAt": "2026-12-09T20:29:20.689682+00:00"
+      },
+      {
+        "id": 18896307,
+        "auctionId": 314150,
+        "bidderAlias": "5",
+        "amount": 145000,
+        "type": "NORMAL",
+        "maxBidId": 11040888,
+        "triggeredBy": 11040888,
+        "createdAt": "2026-12-09T20:29:20.689671+00:00",
+        "updatedAt": "2026-12-09T20:29:20.689677+00:00"
+      },
+      {
+        "id": 18893794,
+        "auctionId": 314150,
+        "bidderAlias": "4",
+        "amount": 111500,
+        "type": "NORMAL",
+        "maxBidId": 11039357,
+        "triggeredBy": 11039357,
+        "createdAt": "2026-12-09T12:02:22.599547+00:00",
+        "updatedAt": "2026-12-09T12:02:22.599549+00:00"
+      },
+      {
+        "id": 18893793,
+        "auctionId": 314150,
+        "bidderAlias": "2",
+        "amount": 111000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11037569,
+        "triggeredBy": 11039357,
+        "createdAt": "2026-12-09T12:02:22.599539+00:00",
+        "updatedAt": "2026-12-09T12:02:22.599544+00:00"
+      },
+      {
+        "id": 18893723,
+        "auctionId": 314150,
+        "bidderAlias": "2",
+        "amount": 101500,
+        "type": "AUTO",
+        "maxBidId": 11037569,
+        "triggeredBy": 11039315,
+        "createdAt": "2026-12-09T11:56:35.270349+00:00",
+        "updatedAt": "2026-12-09T11:56:35.270352+00:00"
+      },
+      {
+        "id": 18893722,
+        "auctionId": 314150,
+        "bidderAlias": "3",
+        "amount": 101000,
+        "type": "NORMAL",
+        "maxBidId": 11039315,
+        "triggeredBy": 11039315,
+        "createdAt": "2026-12-09T11:56:35.270341+00:00",
+        "updatedAt": "2026-12-09T11:56:35.270347+00:00"
+      },
+      {
+        "id": 18890767,
+        "auctionId": 314150,
+        "bidderAlias": "2",
+        "amount": 98500,
+        "type": "NORMAL",
+        "maxBidId": 11037569,
+        "triggeredBy": 11037569,
+        "createdAt": "2026-12-09T08:30:35.051005+00:00",
+        "updatedAt": "2026-12-09T08:30:35.051012+00:00"
+      },
+      {
+        "id": 18888858,
+        "auctionId": 314150,
+        "bidderAlias": "1",
+        "amount": 98000,
+        "type": "NORMAL",
+        "maxBidId": 11036453,
+        "triggeredBy": 11036453,
+        "createdAt": "2026-12-08T18:35:05.860453+00:00",
+        "updatedAt": "2026-12-08T18:35:05.860458+00:00"
+      }
+    ],
+    "myBidderAlias": null,
+    "myMaxBid": null,
+    "highestBid": {
+      "id": 18916837,
+      "auctionId": 314150,
+      "bidderAlias": null,
+      "amount": 170500,
+      "type": "NORMAL",
+      "maxBidId": 11052726,
+      "triggeredBy": 11052726,
+      "createdAt": "2026-12-14T17:21:25.711858+00:00",
+      "updatedAt": "2026-12-14T17:21:25.711860+00:00",
+      "eurAmount": 15120
+    },
+    "buyNowAvailable": false,
+    "releasing": null,
+    "isHighestBidLowerThanResidualLoanValue": false
+  },
+  "checkoutOrder": null,
+  "previewImage": "https://kvdbil-images.imgix.net/7295574/77312e7d.jpg",
+  "_list_meta": {
+    "id": "314150",
+    "slug": "kia-e-niro-64kwh-204hk",
+    "auctionType": "BIDDING",
+    "closedAt": "2026-12-14T17:24:55.712620+00:00",
+    "updatedAt": "2026-12-14T17:24:55.787017+00:00"
+  },
+  "_scraped_at": "2026-12-14T17:33:58.719567+00:00",
+  "_url": "https://www.kvd.se/auktioner/kia-e-niro-64kwh-204hk-314150"
+}
