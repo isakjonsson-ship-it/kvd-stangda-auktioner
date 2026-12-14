@@ -18,14 +18,14 @@
   "startBid": 142000,
   "openedAt": "2026-12-01T14:46:13.838534+00:00",
   "processObjectId": "7294931",
-  "readyForCheckout": false,
-  "soldFor": null,
-  "sellMethod": null,
+  "readyForCheckout": true,
+  "soldFor": 150000,
+  "sellMethod": "BIDDING",
   "slug": "volvo-fe",
   "auctionUrl": "https://www.kvd.se/auktioner/volvo-fe-313008",
-  "state": "BROKERING",
+  "state": "WINNER_CHECKOUT_PENDING",
   "targetedAuctionGroupId": null,
-  "updatedAt": "2026-12-14T08:15:00.121005+00:00",
+  "updatedAt": "2026-12-14T09:55:51.399040+00:00",
   "releasing": null,
   "loan": {
     "loanCost": null,
@@ -42,67 +42,211 @@
   "isSoldByBuyNow": false,
   "favouriteCount": 2,
   "eurBuyNowAmount": null,
-  "winningBid": null,
+  "winningBid": {
+    "id": "125971",
+    "type": "BIDDER",
+    "state": "ACTIVE",
+    "amount": 150000,
+    "brokerId": "microservice",
+    "auctionId": "313008",
+    "createdAt": "2026-12-14T09:55:51.157104+00:00",
+    "updatedAt": "2026-12-14T09:55:51.372829+00:00",
+    "evaluationType": "BROKERING"
+  },
   "processObject": {
-    "isFixedPrice": false,
-    "car360Spin": null,
-    "certified": false,
-    "id": "7294931",
-    "buyNowAmount": null,
-    "properties": {
-      "mediation": true,
-      "remarks": {
-        "TECHNOLOGY_AND_EQUIPMENT": [],
-        "TIRES": [],
-        "ENGINE_AND_GEARBOX": [],
-        "EXTERIOR": [],
-        "INTERIOR": [],
-        "BRAKES": []
+    "isReleasable": false,
+    "vehicleType": "HEAVY_TRANSPORT",
+    "proactiveBrokering": null,
+    "leaseReturnProperties": {},
+    "displayCar360Spin": true,
+    "baseObject": {
+      "modelName": null,
+      "authorityRegisterInformation": {
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "6",
+              "odometerReading": null,
+              "dateOfInspection": "2026-07-06"
+            },
+            {
+              "inspectionType": "5",
+              "odometerReading": 84709,
+              "dateOfInspection": "2026-07-03"
+            }
+          ],
+          "inspectionGroup": "12/12/12",
+          "odometerReading": "",
+          "inspectionPeriod": "2026-07-06 - 2027-07-31",
+          "dateOfInspection": "2026-07-06",
+          "inspectionValidToDate": "2027-07-31",
+          "inspectionExemptionGroup": null
+        },
+        "vehicleOrigin": {
+          "originCode": "YTILLV",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "generalTechSpecification": {
+          "eeg": null,
+          "fuels": [
+            {
+              "fuelCode": "Methane",
+              "powerUnit": "EG",
+              "enginePower": 239,
+              "enginePowerHp": 325,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 2600,
+          "height": 3525,
+          "length": 9655,
+          "gearbox": "Automatic",
+          "variant": null,
+          "version": null,
+          "taxWeight": 26500,
+          "curbWeight": 16785,
+          "maxPayload": 9715,
+          "totalWeight": 26500,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "8880",
+          "numPassengers": "1",
+          "numberOfSeats": 2,
+          "fourWheelDrive": false,
+          "maxPullWeightB": "",
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": 3500,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": "",
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Methane",
+              "hcThcNox": "",
+              "consumption": "",
+              "noiseLevel": 75,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "",
+              "consumptionUrban": "",
+              "consumptionExtraUrban": "",
+              "electricEnergyConsumption": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": "EURO 6",
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": "VI"
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 3900,
+          "wheelbase2": 1350,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 90,
+          "numAxleShafts": 3,
+          "passengerAirBag": false,
+          "tyreDimensionRear": "315/70 R22,5 150L",
+          "tyreDimensionFront": "315/70 R22,5 156L",
+          "dualSteeringControl": null
+        },
+        "vehicleStatus": {
+          "tax": 984
+        },
+        "vehicleInformation": {
+          "vin": "YV2VCA0C1LZ129786",
+          "body": "BA",
+          "type": "HEAVY_TRUCK",
+          "year": "2020",
+          "model": "FE 6X2",
+          "rawType": "LB",
+          "modelYear": null,
+          "categoryEu": null,
+          "groupNumber": "VO 000000",
+          "modelNumber": "VO 000000",
+          "chassisNumber": "YV2VCA0C1LZ129786",
+          "exteriorColor": "Black",
+          "fabricAndMake": "VOLVO",
+          "baseObjectType": "HEAVY_TRUCK",
+          "manufactureCode": null,
+          "manufactureMonth": "202001",
+          "registrationDate": "2020-06-04",
+          "initialTrafficDate": "2020-07-01",
+          "registrationPlateReused": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "JTX88P",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        }
       },
-      "saleLimitedToCorporate": true,
-      "remarksLocalized": {
-        "TIRES": null,
-        "BRAKES": null,
-        "EXTERIOR": null,
-        "INTERIOR": null,
-        "ENGINE_AND_GEARBOX": null,
-        "TECHNOLOGY_AND_EQUIPMENT": null
-      },
-      "towbar": false,
-      "modelName": "FE320 - Gasdriven",
+      "fabricAndMake": "VOLVO",
+      "registrationPlate": "JTX88P",
+      "year": null,
       "odometerUnit": "km",
-      "maxPullWeightB": 0,
-      "residualLoanValue": 0,
-      "modelYear": 2020,
-      "registrationPlateCountry": "se",
-      "inspectionValidToDate": "2027-07-31",
-      "description": {
-        "pl": "Typ pojazdu: Śmieciarka, 2 komory\nProducent: Volvo\nModel: FE320 Low Entry\nRok produkcji: 2020\nPaliwo: GAZ\nCałkowita wysokość: 352 cm\n\nUruchamia się podczas dokumentacji: Tak, uruchamia się i toczy.\n\nDane techniczne i wyposażenie:\n\nZespół wywozu odpadów:\nProducent: Geesinknorba\nModel: MF300 22H25\nRok produkcji: 2020\nNumer seryjny: 21901259\nTyp załadunku: Załadunek tylny\nLiczba komór: 2\nPojemność: Brak informacji, tabliczka pojemności nie została odnaleziona.\n\nUdźwig zgodnie z tabliczką znamionową zespołu: 175 / 400 kg (max).\n\nCzasy pracy według wyświetlacza:\nPodwozie: 4 275 h\nZespół: 465 h\nKompaktor: 192 h\nPodnośnik: 239 h\n\nIdentyfikacja pojemników i ważenie:\nProducent: Botek\nSystem identyfikacji dla oznakowanych pojemników na śmieci\nSystem ważenia\n\nStan i uwagi:\nTekst na jednym z ekranów wyświetlany jest w lustrzanym odbiciu.\nUszkodzenie przedniej części kabiny.\nPęknięcie w przedniej szybie.\n\nHamulce: Hamulce tarczowe\nZawieszenie: Zawieszenie pneumatyczne przód i tył\n\nGłębokość bieżnika opon: Wszystkie opony mają ponad 5 mm głębokości bieżnika.\n\nWystępują rdzewienie, otarcia i zadrapania.\nZobacz zdjęcia w celu oceny stanu.",
-        "sv": "Typ av fordon: Sopbil, 2-fack\rFabrikat: Volvo\rModell: FE320 Low Entry\rTillverkningsår: 2020\rDrivmedel: GAS\rTotalhöjd: 352 cm\r\rStartar vid dokumentationstillfället: Ja, startar och rullar.\r\rTekniska uppgifter & utrustning:\r\rSopaggregat:\rFabrikat: Geesinknorba\rModell: MF300 22H25\rTillverkningsår: 2020\rSerienummer: 21901259\rTyp av lastning: Baklastare\rAntal fack: 2\rVolym: Ingen uppgift, volymskylt har inte kunnat hittas.\r\rLyftkapacitet enligt aggregatets typskylt: 175 / 400 kg (max).\r\rDrifttider enligt display:\rChassi: 4 275 h\rAggregat: 465 h\rKomprimator: 192 h\rLyft: 239 h\r\rKärlidentifiering och vägning:\rFabrikat: Botek\rID-system för taggade sopkärl\rVågsystem\r\rSkick & anmärkningar:\rTexten på en av skärmarna visas spegelvänd.\rSkada på hyttens främre del.\rSpricka i vindrutan.\r\rBromsar: Skivbromsar\rFjädring: Luftfjädring fram och bak\r\rMönsterdjup däck: Samtliga däck har över 5 mm mönsterdjup.\r\rRost, skav och repor förekommer.\rSe bilder för skickbedömning.",
-        "en": "Vehicle type: Garbage truck, 2-compartment Make: Volvo Model: FE320 Low Entry Year of manufacture: 2020 Fuel: GAS Total height: 352 cm Starts at the time of documentation: Yes, starts and rolls. Technical data &amp; equipment: Garbage collection unit: Make: Geesinknorba Model: MF300 22H25 Year of manufacture: 2020 Serial number: 21901259 Type of loading: Rear loader Number of compartments: 2 Volume: No information, volume plate could not be found. Lifting capacity according to the unit&#39;s type plate: 175 / 400 kg (max). Operating hours according to display: Chassis: 4,275 h Aggregate: 465 h Compactor: 192 h Lift: 239 h Container identification and weighing: Manufacturer: Botek ID system for tagged garbage containers Weighing system Condition &amp; comments: The text on one of the screens is displayed in reverse. Damage to the front part of the cab. Crack in the windshield. Brakes: Disc brakes Suspension: Air suspension front and rear Tire tread depth: All tires have over 5 mm tread depth. Rust, scuffs and scratches are present. See pictures for condition assessment.",
-        "da": "Type af køretøj: Fejeblad, 2 rum\nMærke: Volvo\nModel: FE320 Low Entry\nFremstillingsår: 2020\nBrændstof: GAS\nTotal højde: 352 cm\n\nStarter ved dokumentationstidspunktet: Ja, starter og kører.\n\nTekniske oplysninger & udstyr:\n\nFejeaggregat:\nMærke: Geesinknorba\nModel: MF300 22H25\nFremstillingsår: 2020\nSerie nummer: 21901259\nLastetype: Baglæssende\nAntal rum: 2\nVolumen: Ingen oplysning, volumeskilt kunne ikke findes.\n\nLøftekapacitet ifølge aggregatets typeskilt: 175 / 400 kg (maks).\n\nDriftstider ifølge display:\nChassis: 4 275 t\nAggregat: 465 t\nKompaktor: 192 t\nLøft: 239 t\n\nBeholderidentifikation og vejning:\nMærke: Botek\nID-system til taggede skraldespande\nVægtsystem\n\nStand & bemærkninger:\nTeksten på en af skærmene vises spejlvendt.\nSkade på kabinens forreste del.\nRevne i forruden.\n\nBremser: Skivebremser\nAffjedring: Luftaffjedring foran og bag\n\nDækmønsterdybde: Alle dæk har over 5 mm mønsterdybde.\n\nRust, skrammer og ridser forekommer.\nSe billeder for vurdering af stand.",
-        "et": "Sõiduki tüüp: Prügiauto, 2 lahtrit\nTootja: Volvo\nMudeli nimetus: FE320 Low Entry\nTootmisaasta: 2020\nKütus: GAAS\nKogu kõrgus: 352 cm\n\nDokumenteerimise ajal käivitub: Jah, käivitub ja liigub.\n\nTehnilised andmed ja varustus:\n\nPrügiahela:\nTootja: Geesinknorba\nMudeli nimetus: MF300 22H25\nTootmisaasta: 2020\nSeerianumber: 21901259\nLaadimistüüp: Tagakoguja\nLahtrite arv: 2\nMaht: Andmed puuduvad, mahtudekilt puudub.\n\nTõstevõime vastavalt seadetüübile: 175 / 400 kg (maksimaalselt).\n\nTööajad ekraani andmetel:\nŠassii: 4 275 t\nSeade: 465 t\nKompaktor: 192 t\nTõstuk: 239 t\n\nNõude tuvastus ja kaalumine:\nTootja: Botek\nIdentifitseerimissüsteem märgistatud prügiämbritele\nKaalusüsteem\n\nSeisund & märkused:\nTekst ühel ekraanil on peegelpildis.\nKabini esiosas on kahjustus.\nTuleklaasi pragunemine.\n\nPidurid: Ketaspidurid\nVedrustus: Õhknukk esisillal ja tagasillal\n\nRehvimustri sügavus: Kõigil rehvidel üle 5 mm mustri sügavus.\n\nRost, kriimustused ja triibud esinevad.\nOlukorra hindamiseks vaadake pilte.",
-        "de": "Fahrzeugtyp: Kehrfahrzeug, 2 Kammern\nMarke: Volvo\nModell: FE320 Low Entry\nBaujahr: 2020\nKraftstoff: GAS\nGesamthöhe: 352 cm\n\nStartet zum Zeitpunkt der Dokumentation: Ja, startet und fährt.\n\nTechnische Daten & Ausstattung:\n\nKehranlage:\nMarke: Geesinknorba\nModell: MF300 22H25\nBaujahr: 2020\nSeriennummer: 21901259\nLadungsart: Hecklader\nAnzahl der Kammern: 2\nVolumen: Keine Angabe, Volumenschild konnte nicht gefunden werden.\n\nHubkapazität gemäß Typenschild der Anlage: 175 / 400 kg (max).\n\nBetriebszeiten laut Display:\nFahrgestell: 4.275 h\nAnlage: 465 h\nVerdichter: 192 h\nHeben: 239 h\n\nBehälterkennung und Wiegen:\nMarke: Botek\nID-System für getaggte Müllbehälter\nWägesystem\n\nZustand & Anmerkungen:\nText auf einem der Bildschirme ist spiegelverkehrt angezeigt.\nSchaden an der vorderen Kabinenpartie.\nRiss in der Windschutzscheibe.\n\nBremsen: Scheibenbremsen\nFederung: Luftfederung vorne und hinten\n\nReifentiefe: Alle Reifen haben über 5 mm Profiltiefe.\n\nRost, Abschürfungen und Kratzer vorhanden.\nSiehe Bilder zur Zustandsbewertung.",
-        "fi": "Ajoneuvotyyppi: Jäteauto, 2 lokeroa\nMerkki: Volvo\nMalli: FE320 Low Entry\nValmistusvuosi: 2020\nPolttoaine: KAASU\nKokonaiskorkeus: 352 cm\n\nKäynnistyy dokumentointiajankohtana: Kyllä, käynnistyy ja rullaa.\n\nTekniset tiedot ja varusteet:\n\nJäteyksikkö:\nMerkki: Geesinknorba\nMalli: MF300 22H25\nValmistusvuosi: 2020\nSarjanumero: 21901259\nLastausmenetelmä: Takalastaaja\nLokeroiden lukumäärä: 2\nTilavuus: Ei tietoa, tilavuuskilpeä ei löydetty.\n\nNostokyky yksikön tyyppikilven mukaan: 175 / 400 kg (maksimi).\n\nKäyttötunnit näytön mukaan:\nAlusta: 4 275 h\nYksikkö: 465 h\nTiivistyspaine: 192 h\nNosto: 239 h\n\nAstioiden tunnistus ja punnitus:\nMerkki: Botek\nTunnistusjärjestelmä merkityille jäteastioille\nPunnitusjärjestelmä\n\nKunto & huomiot:\nYhdellä näytöllä teksti näkyy peilikuvana.\nVaurio ohjaamon etuosassa.\nTuulilasissa halkeama.\n\nJarrut: Levyjarrut\nJousitus: Ilmajousitus edessä ja takana\n\nRengasmallin syvyys: Kaikissa renkaissa yli 5 mm kuvio syvyys.\n\nRuoste, kulumat ja naarmut esiintyvät.\nKatso kuvat kunnon arvioimiseksi."
-      },
-      "inspectionPeriod": "2026-07-06 - 2027-07-31",
-      "heavyEquipment": true,
-      "width": 2600,
-      "dateOfInspection": "2026-07-06",
-      "registrationCountry": "se",
-      "isRepairObject": false,
-      "maxTrailerWeight": 3500,
+      "createdAt": "2026-11-09T12:58:24.574084+00:00",
+      "id": "528553",
+      "gearbox": "Automatic",
+      "earliestAvailableAt": null,
+      "salesFlow": "CORPORATE_CARS_SMALL",
+      "familyName": null,
+      "fuels": [
+        {
+          "fuelCode": "Methane",
+          "powerUnit": "EG",
+          "enginePower": 239,
+          "enginePowerHp": 325,
+          "fuelTankVolume": ""
+        }
+      ],
+      "odometerReading": null,
+      "baseObjectType": "HEAVY_TRUCK",
       "exteriorColor": "Black",
-      "importedForPersonalUse": false,
-      "taxFee": 984,
-      "chassisNumber": "YV2VCA0C1LZ129786",
-      "heading2": "Sopbil - 2 fack",
-      "numberOfSeats": 2,
-      "heading1": "Volvo FE320 - Low entry - Gasdriven",
-      "curbWeight": 16785,
-      "height": 3525,
-      "brand": "Volvo",
-      "exportable": true,
+      "modelId": null,
+      "brand": null,
+      "registrationCountry": "se",
+      "state": "MANUAL_VALUATION_PENDING",
+      "body": null,
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": null,
+          "body": null,
+          "modelName": null,
+          "familyName": null
+        },
+        "year": null
+      }
+    },
+    "createdAt": "2026-11-09 12:58:24.794735+00:00",
+    "properties": {
+      "towbar": false,
+      "drivingBan": false,
+      "inspectionPeriod": "2026-07-06 - 2027-07-31",
+      "odometerUnit": "km",
+      "heavyEquipment": true,
+      "maxPayload": 9715,
+      "gearbox": "Automatic",
       "formattedEquipment": [
         {
           "key": "ALKOLAS",
@@ -195,32 +339,33 @@
           "priority": 14
         }
       ],
-      "manufactureMonth": "202001",
-      "initialTrafficDate": "2020-07-01",
-      "familyName": "Sopbil - 2 fack",
-      "environmentalClassEuro": "VI",
-      "odometerReading": 86468,
-      "grades": {
-        "TECHNOLOGY_AND_EQUIPMENT": {
-          "value": 2,
-          "min": 1,
-          "max": 3
-        },
-        "TOTAL": {},
-        "ENGINE_AND_GEARBOX": {
-          "value": 2,
-          "min": 1,
-          "max": 3
-        },
-        "EXTERIOR": {},
-        "INTERIOR": {},
-        "BRAKES": {
-          "value": 2,
-          "min": 1,
-          "max": 3
-        }
+      "remarks": {
+        "EXTERIOR": [],
+        "BRAKES": [],
+        "ENGINE_AND_GEARBOX": [],
+        "TECHNOLOGY_AND_EQUIPMENT": [],
+        "TIRES": [],
+        "INTERIOR": []
       },
+      "maxPullWeightB": 0,
+      "curbWeight": 16785,
+      "remarksLocalized": {
+        "TIRES": null,
+        "BRAKES": null,
+        "EXTERIOR": null,
+        "INTERIOR": null,
+        "ENGINE_AND_GEARBOX": null,
+        "TECHNOLOGY_AND_EQUIPMENT": null
+      },
+      "manufactureMonth": "202001",
+      "residualLoanValue": 0,
       "hasUnpaidLoan": false,
+      "isRepairObject": false,
+      "modelName": "FE320 - Gasdriven",
+      "totalWeight": 26500,
+      "height": 3525,
+      "registrationPlate": "JTX88P",
+      "ecoFriendly": false,
       "equipment": [
         "Alkolås",
         "Backkamera",
@@ -238,213 +383,85 @@
         "Skivbroms",
         "Digital färdskrivare"
       ],
-      "totalWeight": 26500,
-      "ecoFriendly": false,
-      "length": 9655,
-      "mustExport": false,
-      "title": "Volvo FE320 - Gasdriven",
-      "drivingBan": false,
-      "deductibleVat": true,
+      "grades": {
+        "EXTERIOR": {},
+        "BRAKES": {
+          "min": 1,
+          "max": 3,
+          "value": 2
+        },
+        "ENGINE_AND_GEARBOX": {
+          "min": 1,
+          "max": 3,
+          "value": 2
+        },
+        "TOTAL": {},
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "min": 1,
+          "max": 3,
+          "value": 2
+        },
+        "INTERIOR": {}
+      },
+      "importedForPersonalUse": false,
+      "maxTrailerWeight": 3500,
+      "odometerReading": 86468,
+      "registrationCountry": "se",
       "body": "SUV",
-      "registrationPlate": "JTX88P",
-      "numberOfPreviousOwners": 1,
-      "gearbox": "Automatic",
+      "taxFee": 984,
+      "width": 2600,
+      "saleLimitedToCorporate": true,
+      "inspectionValidToDate": "2027-07-31",
+      "length": 9655,
+      "heading2": "Sopbil - 2 fack",
+      "dateOfInspection": "2026-07-06",
+      "heading1": "Volvo FE320 - Low entry - Gasdriven",
+      "initialTrafficDate": "2020-07-01",
+      "description": {
+        "et": "Sõiduki tüüp: Prügiauto, 2 lahtrit\nTootja: Volvo\nMudeli nimetus: FE320 Low Entry\nTootmisaasta: 2020\nKütus: GAAS\nKogu kõrgus: 352 cm\n\nDokumenteerimise ajal käivitub: Jah, käivitub ja liigub.\n\nTehnilised andmed ja varustus:\n\nPrügiahela:\nTootja: Geesinknorba\nMudeli nimetus: MF300 22H25\nTootmisaasta: 2020\nSeerianumber: 21901259\nLaadimistüüp: Tagakoguja\nLahtrite arv: 2\nMaht: Andmed puuduvad, mahtudekilt puudub.\n\nTõstevõime vastavalt seadetüübile: 175 / 400 kg (maksimaalselt).\n\nTööajad ekraani andmetel:\nŠassii: 4 275 t\nSeade: 465 t\nKompaktor: 192 t\nTõstuk: 239 t\n\nNõude tuvastus ja kaalumine:\nTootja: Botek\nIdentifitseerimissüsteem märgistatud prügiämbritele\nKaalusüsteem\n\nSeisund & märkused:\nTekst ühel ekraanil on peegelpildis.\nKabini esiosas on kahjustus.\nTuleklaasi pragunemine.\n\nPidurid: Ketaspidurid\nVedrustus: Õhknukk esisillal ja tagasillal\n\nRehvimustri sügavus: Kõigil rehvidel üle 5 mm mustri sügavus.\n\nRost, kriimustused ja triibud esinevad.\nOlukorra hindamiseks vaadake pilte.",
+        "sv": "Typ av fordon: Sopbil, 2-fack\rFabrikat: Volvo\rModell: FE320 Low Entry\rTillverkningsår: 2020\rDrivmedel: GAS\rTotalhöjd: 352 cm\r\rStartar vid dokumentationstillfället: Ja, startar och rullar.\r\rTekniska uppgifter & utrustning:\r\rSopaggregat:\rFabrikat: Geesinknorba\rModell: MF300 22H25\rTillverkningsår: 2020\rSerienummer: 21901259\rTyp av lastning: Baklastare\rAntal fack: 2\rVolym: Ingen uppgift, volymskylt har inte kunnat hittas.\r\rLyftkapacitet enligt aggregatets typskylt: 175 / 400 kg (max).\r\rDrifttider enligt display:\rChassi: 4 275 h\rAggregat: 465 h\rKomprimator: 192 h\rLyft: 239 h\r\rKärlidentifiering och vägning:\rFabrikat: Botek\rID-system för taggade sopkärl\rVågsystem\r\rSkick & anmärkningar:\rTexten på en av skärmarna visas spegelvänd.\rSkada på hyttens främre del.\rSpricka i vindrutan.\r\rBromsar: Skivbromsar\rFjädring: Luftfjädring fram och bak\r\rMönsterdjup däck: Samtliga däck har över 5 mm mönsterdjup.\r\rRost, skav och repor förekommer.\rSe bilder för skickbedömning.",
+        "da": "Type af køretøj: Fejeblad, 2 rum\nMærke: Volvo\nModel: FE320 Low Entry\nFremstillingsår: 2020\nBrændstof: GAS\nTotal højde: 352 cm\n\nStarter ved dokumentationstidspunktet: Ja, starter og kører.\n\nTekniske oplysninger & udstyr:\n\nFejeaggregat:\nMærke: Geesinknorba\nModel: MF300 22H25\nFremstillingsår: 2020\nSerie nummer: 21901259\nLastetype: Baglæssende\nAntal rum: 2\nVolumen: Ingen oplysning, volumeskilt kunne ikke findes.\n\nLøftekapacitet ifølge aggregatets typeskilt: 175 / 400 kg (maks).\n\nDriftstider ifølge display:\nChassis: 4 275 t\nAggregat: 465 t\nKompaktor: 192 t\nLøft: 239 t\n\nBeholderidentifikation og vejning:\nMærke: Botek\nID-system til taggede skraldespande\nVægtsystem\n\nStand & bemærkninger:\nTeksten på en af skærmene vises spejlvendt.\nSkade på kabinens forreste del.\nRevne i forruden.\n\nBremser: Skivebremser\nAffjedring: Luftaffjedring foran og bag\n\nDækmønsterdybde: Alle dæk har over 5 mm mønsterdybde.\n\nRust, skrammer og ridser forekommer.\nSe billeder for vurdering af stand.",
+        "fi": "Ajoneuvotyyppi: Jäteauto, 2 lokeroa\nMerkki: Volvo\nMalli: FE320 Low Entry\nValmistusvuosi: 2020\nPolttoaine: KAASU\nKokonaiskorkeus: 352 cm\n\nKäynnistyy dokumentointiajankohtana: Kyllä, käynnistyy ja rullaa.\n\nTekniset tiedot ja varusteet:\n\nJäteyksikkö:\nMerkki: Geesinknorba\nMalli: MF300 22H25\nValmistusvuosi: 2020\nSarjanumero: 21901259\nLastausmenetelmä: Takalastaaja\nLokeroiden lukumäärä: 2\nTilavuus: Ei tietoa, tilavuuskilpeä ei löydetty.\n\nNostokyky yksikön tyyppikilven mukaan: 175 / 400 kg (maksimi).\n\nKäyttötunnit näytön mukaan:\nAlusta: 4 275 h\nYksikkö: 465 h\nTiivistyspaine: 192 h\nNosto: 239 h\n\nAstioiden tunnistus ja punnitus:\nMerkki: Botek\nTunnistusjärjestelmä merkityille jäteastioille\nPunnitusjärjestelmä\n\nKunto & huomiot:\nYhdellä näytöllä teksti näkyy peilikuvana.\nVaurio ohjaamon etuosassa.\nTuulilasissa halkeama.\n\nJarrut: Levyjarrut\nJousitus: Ilmajousitus edessä ja takana\n\nRengasmallin syvyys: Kaikissa renkaissa yli 5 mm kuvio syvyys.\n\nRuoste, kulumat ja naarmut esiintyvät.\nKatso kuvat kunnon arvioimiseksi.",
+        "en": "Vehicle type: Garbage truck, 2-compartment Make: Volvo Model: FE320 Low Entry Year of manufacture: 2020 Fuel: GAS Total height: 352 cm Starts at the time of documentation: Yes, starts and rolls. Technical data &amp; equipment: Garbage collection unit: Make: Geesinknorba Model: MF300 22H25 Year of manufacture: 2020 Serial number: 21901259 Type of loading: Rear loader Number of compartments: 2 Volume: No information, volume plate could not be found. Lifting capacity according to the unit&#39;s type plate: 175 / 400 kg (max). Operating hours according to display: Chassis: 4,275 h Aggregate: 465 h Compactor: 192 h Lift: 239 h Container identification and weighing: Manufacturer: Botek ID system for tagged garbage containers Weighing system Condition &amp; comments: The text on one of the screens is displayed in reverse. Damage to the front part of the cab. Crack in the windshield. Brakes: Disc brakes Suspension: Air suspension front and rear Tire tread depth: All tires have over 5 mm tread depth. Rust, scuffs and scratches are present. See pictures for condition assessment.",
+        "pl": "Typ pojazdu: Śmieciarka, 2 komory\nProducent: Volvo\nModel: FE320 Low Entry\nRok produkcji: 2020\nPaliwo: GAZ\nCałkowita wysokość: 352 cm\n\nUruchamia się podczas dokumentacji: Tak, uruchamia się i toczy.\n\nDane techniczne i wyposażenie:\n\nZespół wywozu odpadów:\nProducent: Geesinknorba\nModel: MF300 22H25\nRok produkcji: 2020\nNumer seryjny: 21901259\nTyp załadunku: Załadunek tylny\nLiczba komór: 2\nPojemność: Brak informacji, tabliczka pojemności nie została odnaleziona.\n\nUdźwig zgodnie z tabliczką znamionową zespołu: 175 / 400 kg (max).\n\nCzasy pracy według wyświetlacza:\nPodwozie: 4 275 h\nZespół: 465 h\nKompaktor: 192 h\nPodnośnik: 239 h\n\nIdentyfikacja pojemników i ważenie:\nProducent: Botek\nSystem identyfikacji dla oznakowanych pojemników na śmieci\nSystem ważenia\n\nStan i uwagi:\nTekst na jednym z ekranów wyświetlany jest w lustrzanym odbiciu.\nUszkodzenie przedniej części kabiny.\nPęknięcie w przedniej szybie.\n\nHamulce: Hamulce tarczowe\nZawieszenie: Zawieszenie pneumatyczne przód i tył\n\nGłębokość bieżnika opon: Wszystkie opony mają ponad 5 mm głębokości bieżnika.\n\nWystępują rdzewienie, otarcia i zadrapania.\nZobacz zdjęcia w celu oceny stanu.",
+        "de": "Fahrzeugtyp: Kehrfahrzeug, 2 Kammern\nMarke: Volvo\nModell: FE320 Low Entry\nBaujahr: 2020\nKraftstoff: GAS\nGesamthöhe: 352 cm\n\nStartet zum Zeitpunkt der Dokumentation: Ja, startet und fährt.\n\nTechnische Daten & Ausstattung:\n\nKehranlage:\nMarke: Geesinknorba\nModell: MF300 22H25\nBaujahr: 2020\nSeriennummer: 21901259\nLadungsart: Hecklader\nAnzahl der Kammern: 2\nVolumen: Keine Angabe, Volumenschild konnte nicht gefunden werden.\n\nHubkapazität gemäß Typenschild der Anlage: 175 / 400 kg (max).\n\nBetriebszeiten laut Display:\nFahrgestell: 4.275 h\nAnlage: 465 h\nVerdichter: 192 h\nHeben: 239 h\n\nBehälterkennung und Wiegen:\nMarke: Botek\nID-System für getaggte Müllbehälter\nWägesystem\n\nZustand & Anmerkungen:\nText auf einem der Bildschirme ist spiegelverkehrt angezeigt.\nSchaden an der vorderen Kabinenpartie.\nRiss in der Windschutzscheibe.\n\nBremsen: Scheibenbremsen\nFederung: Luftfederung vorne und hinten\n\nReifentiefe: Alle Reifen haben über 5 mm Profiltiefe.\n\nRost, Abschürfungen und Kratzer vorhanden.\nSiehe Bilder zur Zustandsbewertung."
+      },
+      "numberOfSeats": 2,
+      "taxWeight": 26500,
+      "modelYear": 2020,
       "fuels": [
         {
-          "fuelCode": "Methane",
-          "enginePower": 325
+          "enginePower": 325,
+          "fuelCode": "Methane"
         }
       ],
-      "taxWeight": 26500,
-      "maxPayload": 9715,
+      "chassisNumber": "YV2VCA0C1LZ129786",
+      "brand": "Volvo",
+      "title": "Volvo FE320 - Gasdriven",
+      "environmentalClassEuro": "VI",
       "numberOfKeys": 2,
+      "mediation": true,
+      "deductibleVat": true,
+      "mustExport": false,
+      "familyName": "Sopbil - 2 fack",
+      "numberOfPreviousOwners": 1,
+      "exteriorColor": "Black",
+      "registrationPlateCountry": "se",
+      "exportable": true,
       "heading3": null
     },
-    "createdAt": "2026-11-09 12:58:24.794735+00:00",
-    "state": "AUCTION_RESOLUTION",
-    "vehicleType": "HEAVY_TRANSPORT",
+    "id": "7294931",
+    "isFixedPrice": false,
     "baseObjectId": "528553",
-    "baseObject": {
-      "body": null,
-      "registrationPlate": "JTX88P",
-      "earliestAvailableAt": null,
-      "year": null,
-      "id": "528553",
-      "familyName": null,
-      "fabricAndMake": "VOLVO",
-      "odometerReading": null,
-      "createdAt": "2026-11-09T12:58:24.574084+00:00",
-      "gearbox": "Automatic",
-      "registrationCountry": "se",
-      "state": "MANUAL_VALUATION_PENDING",
-      "authorityRegisterInformation": {
-        "vehicleInspectionInformation": {
-          "inspections": [
-            {
-              "inspectionType": "6",
-              "odometerReading": null,
-              "dateOfInspection": "2026-07-06"
-            },
-            {
-              "inspectionType": "5",
-              "odometerReading": 84709,
-              "dateOfInspection": "2026-07-03"
-            }
-          ],
-          "inspectionGroup": "12/12/12",
-          "odometerReading": "",
-          "inspectionPeriod": "2026-07-06 - 2027-07-31",
-          "dateOfInspection": "2026-07-06",
-          "inspectionValidToDate": "2027-07-31",
-          "inspectionExemptionGroup": null
-        },
-        "vehicleOrigin": {
-          "originCode": "YTILLV",
-          "originCodeReason": null,
-          "importerIdentifier": null,
-          "preRegistrationDate": null,
-          "importRegistrationDate": null,
-          "importedForPersonalUse": false,
-          "importedPreviouslyRegistered": false
-        },
-        "environmentalClassification": {
-          "fuels": [
-            {
-              "co2": "",
-              "nox": "",
-              "nox4": null,
-              "fuelCode": "Methane",
-              "hcThcNox": "",
-              "consumption": "",
-              "noiseLevel": 75,
-              "emissionUnit": "g/km",
-              "innovationCo2": null,
-              "particleValue": "",
-              "particleMass4": null,
-              "consumptionUnit": "",
-              "consumptionUrban": "",
-              "consumptionExtraUrban": "",
-              "electricEnergyConsumption": null
-            }
-          ],
-          "ecoFriendly": false,
-          "emissionClass": "EURO 6",
-          "innovationCode": null,
-          "environmentalClass": null,
-          "environmentalClassEuro": "VI"
-        },
-        "additionalTechSpecification": {
-          "raceCar": null,
-          "wheelbase1": 3900,
-          "wheelbase2": 1350,
-          "wheelbase3": null,
-          "wheelbase4": null,
-          "equipment1": null,
-          "equipment2": null,
-          "equipment3": null,
-          "maximumSpeed": 90,
-          "numAxleShafts": 3,
-          "passengerAirBag": false,
-          "tyreDimensionRear": "315/70 R22,5 150L",
-          "tyreDimensionFront": "315/70 R22,5 156L",
-          "dualSteeringControl": null
-        },
-        "generalTechSpecification": {
-          "eeg": null,
-          "fuels": [
-            {
-              "fuelCode": "Methane",
-              "powerUnit": "EG",
-              "enginePower": 239,
-              "enginePowerHp": 325,
-              "fuelTankVolume": ""
-            }
-          ],
-          "width": 2600,
-          "height": 3525,
-          "length": 9655,
-          "gearbox": "Automatic",
-          "variant": null,
-          "version": null,
-          "taxWeight": 26500,
-          "curbWeight": 16785,
-          "maxPayload": 9715,
-          "totalWeight": 26500,
-          "chassisCode1": null,
-          "chassisCode2": null,
-          "cubicCapacity": "8880",
-          "numPassengers": "1",
-          "numberOfSeats": 2,
-          "fourWheelDrive": false,
-          "maxPullWeightB": "",
-          "clutchMechanism1": null,
-          "clutchMechanism2": null,
-          "maxTrailerWeight": 3500,
-          "chassisCodeSupplement": null,
-          "maxPullWieghtNoBreaks": null,
-          "maxPullWeightBExtended": null,
-          "maxSingle Axle TrailerWeight": null
-        },
-        "registrationInformation": {
-          "registrationPlate": "JTX88P",
-          "deregistrationDate": null,
-          "deregistrationText": null,
-          "deregistrationReason": null
-        },
-        "vehicleStatus": {
-          "tax": 984
-        },
-        "vehicleInformation": {
-          "vin": "YV2VCA0C1LZ129786",
-          "body": "BA",
-          "type": "HEAVY_TRUCK",
-          "year": "2020",
-          "model": "FE 6X2",
-          "rawType": "LB",
-          "modelYear": null,
-          "categoryEu": null,
-          "groupNumber": "VO 000000",
-          "modelNumber": "VO 000000",
-          "chassisNumber": "YV2VCA0C1LZ129786",
-          "exteriorColor": "Black",
-          "fabricAndMake": "VOLVO",
-          "baseObjectType": "HEAVY_TRUCK",
-          "manufactureCode": null,
-          "manufactureMonth": "202001",
-          "registrationDate": "2020-06-04",
-          "initialTrafficDate": "2020-07-01",
-          "registrationPlateReused": null
-        }
-      },
-      "exteriorColor": "Black",
-      "modelName": null,
-      "fuels": [
-        {
-          "fuelCode": "Methane",
-          "powerUnit": "EG",
-          "enginePower": 239,
-          "enginePowerHp": 325,
-          "fuelTankVolume": ""
-        }
-      ],
-      "odometerUnit": "km",
-      "modelId": null,
-      "brand": null,
-      "baseObjectType": "HEAVY_TRUCK",
-      "salesFlow": "CORPORATE_CARS_SMALL",
-      "technicalSpecification": {
-        "modelId": null,
-        "vehicle": {
-          "brand": null,
-          "body": null,
-          "modelName": null,
-          "familyName": null
-        },
-        "year": null
-      }
-    },
-    "objectType": "HEAVY_TRUCK",
     "statisticalValuation": null,
+    "certified": false,
+    "conditionClassification": null,
+    "initialBuyNowAmount": null,
+    "presentationApproved": false,
+    "testDriveAllowed": true,
+    "sellMethod": "BIDDING",
+    "reducedPrice": false,
+    "offsiteSalesContact": null,
     "orderableAdditionalServices": {
       "tradein": false,
       "transport": false,
@@ -453,17 +470,10 @@
       "warranty": false,
       "extraTires": false
     },
-    "leaseReturnProperties": {},
-    "isReleasable": false,
-    "initialBuyNowAmount": null,
-    "presentationApproved": false,
-    "sellMethod": "BIDDING",
-    "offsiteSalesContact": null,
-    "proactiveBrokering": null,
-    "reducedPrice": false,
-    "conditionClassification": null,
-    "testDriveAllowed": true,
-    "displayCar360Spin": true,
+    "state": "AUCTION_RESOLUTION",
+    "car360Spin": null,
+    "buyNowAmount": null,
+    "objectType": "HEAVY_TRUCK",
     "exportable": true,
     "deductibleVat": true,
     "collisionWarranty": null,
@@ -2866,8 +2876,8 @@
     "slug": "volvo-fe",
     "auctionType": "BIDDING",
     "closedAt": "2026-12-14T08:15:00.007458+00:00",
-    "updatedAt": "2026-12-14T08:15:00.121005+00:00"
+    "updatedAt": "2026-12-14T09:55:51.399040+00:00"
   },
-  "_scraped_at": "2026-12-14T08:54:33.059243+00:00",
+  "_scraped_at": "2026-12-14T11:33:32.647034+00:00",
   "_url": "https://www.kvd.se/auktioner/volvo-fe-313008"
 }

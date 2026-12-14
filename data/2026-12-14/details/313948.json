@@ -18,14 +18,14 @@
   "startBid": 90000,
   "openedAt": "2026-12-09T15:20:16.167862+00:00",
   "processObjectId": "7296289",
-  "readyForCheckout": false,
-  "soldFor": null,
-  "sellMethod": null,
+  "readyForCheckout": true,
+  "soldFor": 100000,
+  "sellMethod": "BIDDING",
   "slug": "man-tge",
   "auctionUrl": "https://www.kvd.se/auktioner/man-tge-313948",
-  "state": "BROKERING",
+  "state": "WINNER_CHECKOUT_PENDING",
   "targetedAuctionGroupId": null,
-  "updatedAt": "2026-12-14T09:42:22.456774+00:00",
+  "updatedAt": "2026-12-14T10:36:59.115730+00:00",
   "releasing": null,
   "loan": {
     "loanCost": 796,
@@ -42,357 +42,127 @@
   "isSoldByBuyNow": false,
   "favouriteCount": 26,
   "eurBuyNowAmount": null,
-  "winningBid": null,
+  "winningBid": {
+    "id": "125981",
+    "type": "BIDDER",
+    "state": "ACTIVE",
+    "amount": 100000,
+    "brokerId": "microservice",
+    "auctionId": "313948",
+    "createdAt": "2026-12-14T10:36:58.849472+00:00",
+    "updatedAt": "2026-12-14T10:36:59.079678+00:00",
+    "evaluationType": "BROKERING"
+  },
   "processObject": {
-    "id": "7296289",
-    "conditionClassification": "TESTED",
-    "baseObject": {
-      "id": "531193",
-      "familyName": null,
-      "fabricAndMake": "MAN",
-      "brand": null,
-      "registrationCountry": "se",
-      "authorityRegisterInformation": {
-        "environmentalClassification": {
-          "fuels": [
-            {
-              "co2": 200,
-              "nox": "",
-              "nox4": null,
-              "fuelCode": "Diesel",
-              "hcThcNox": "",
-              "consumption": 7.7,
-              "noiseLevel": 72,
-              "emissionUnit": "g/km",
-              "innovationCo2": null,
-              "particleValue": "",
-              "particleMass4": null,
-              "consumptionUnit": "7,7",
-              "rangeNedcDrive": null,
-              "rangeWltpDrive": null,
-              "consumptionUrban": 8.1,
-              "rangeCityWltpDrive": null,
-              "consumptionExtraUrban": 7.4,
-              "electricEnergyConsumption": null,
-              "energyConsumptionWltpDrive": null
-            }
-          ],
-          "ecoFriendly": false,
-          "emissionClass": "EURO 6",
-          "innovationCode": null,
-          "environmentalClass": null,
-          "environmentalClassEuro": "6"
-        },
-        "vehicleInspectionInformation": {
-          "inspections": [
-            {
-              "inspectionType": "5",
-              "odometerReading": 168301,
-              "dateOfInspection": "2025-10-03"
-            },
-            {
-              "inspectionType": "6",
-              "odometerReading": 148768,
-              "dateOfInspection": "2024-10-02"
-            }
-          ],
-          "inspectionGroup": "36/24/14",
-          "odometerReading": 168301,
-          "inspectionPeriod": "2025-10-03 - 2026-12-31",
-          "dateOfInspection": "2025-10-03",
-          "inspectionValidToDate": "2026-12-31",
-          "inspectionExemptionGroup": null
-        },
-        "registrationInformation": {
-          "registrationPlate": "FTC837",
-          "deregistrationDate": null,
-          "deregistrationText": null,
-          "deregistrationReason": null
-        },
-        "vehicleOrigin": {
-          "originCode": "INFÖRT",
-          "originCodeReason": null,
-          "importerIdentifier": null,
-          "preRegistrationDate": null,
-          "importRegistrationDate": null,
-          "importedForPersonalUse": false,
-          "importedPreviouslyRegistered": false
-        },
-        "vehicleInformation": {
-          "vin": "WMA03VUY7J9006138",
-          "body": "BB",
-          "type": "LIGHT_TRUCK",
-          "year": "2018",
-          "model": "TGE",
-          "rawType": "LB",
-          "modelYear": "2018",
-          "categoryEu": null,
-          "groupNumber": "MA 900020",
-          "modelNumber": "MA 000000",
-          "chassisNumber": "WMA03VUY7J9006138",
-          "exteriorColor": "White",
-          "fabricAndMake": "MAN",
-          "baseObjectType": "LIGHT_TRUCK",
-          "manufactureCode": null,
-          "manufactureMonth": null,
-          "registrationDate": "2018-04-11",
-          "initialTrafficDate": "2018-06-28",
-          "registrationPlateReused": null
-        },
-        "generalTechSpecification": {
-          "eeg": null,
-          "fuels": [
-            {
-              "fuelCode": "Diesel",
-              "powerUnit": "EG",
-              "enginePower": 103,
-              "enginePowerHp": 140,
-              "fuelTankVolume": ""
-            }
-          ],
-          "width": 2040,
-          "height": 2590,
-          "length": 7391,
-          "gearbox": "Automatic",
-          "variant": null,
-          "version": null,
-          "taxWeight": 3500,
-          "curbWeight": 2655,
-          "maxPayload": 845,
-          "totalWeight": 3500,
-          "chassisCode1": null,
-          "chassisCode2": null,
-          "cubicCapacity": "1968",
-          "numPassengers": "1",
-          "numberOfSeats": 2,
-          "fourWheelDrive": false,
-          "maxPullWeightB": 750,
-          "clutchMechanism1": null,
-          "clutchMechanism2": null,
-          "maxTrailerWeight": 3000,
-          "chassisCodeSupplement": null,
-          "maxPullWieghtNoBreaks": null,
-          "maxPullWeightBExtended": null,
-          "maxSingle Axle TrailerWeight": null
-        },
-        "additionalTechSpecification": {
-          "raceCar": null,
-          "wheelbase1": 4490,
-          "wheelbase2": null,
-          "wheelbase3": null,
-          "wheelbase4": null,
-          "equipment1": "ALKOLÅS",
-          "equipment2": null,
-          "equipment3": null,
-          "maximumSpeed": 155,
-          "numAxleShafts": 2,
-          "passengerAirBag": false,
-          "tyreDimensionRear": "205/75 R16C 113R",
-          "tyreDimensionFront": "205/75 R16C 113R",
-          "dualSteeringControl": null
-        },
-        "vehicleStatus": {
-          "tax": 5743
-        }
-      },
-      "baseObjectType": "LIGHT_TRUCK",
-      "body": null,
-      "year": null,
-      "fuels": [
-        {
-          "fuelCode": "Diesel",
-          "powerUnit": "EG",
-          "enginePower": 103,
-          "enginePowerHp": 140,
-          "fuelTankVolume": ""
-        }
-      ],
-      "registrationPlate": "FTC837",
-      "salesFlow": "CORPORATE_CARS_SMALL",
-      "odometerReading": null,
-      "createdAt": "2026-11-23T08:08:35.671263+00:00",
-      "state": "MANUAL_VALUATION_PENDING",
-      "gearbox": "Automatic",
-      "exteriorColor": "White",
-      "modelName": null,
-      "earliestAvailableAt": null,
-      "modelId": null,
-      "odometerUnit": "km",
-      "technicalSpecification": {
-        "modelId": null,
-        "vehicle": {
-          "brand": null,
-          "body": null,
-          "modelName": null,
-          "familyName": null
-        },
-        "year": null
-      }
-    },
-    "leaseReturnProperties": {},
-    "offsiteSalesContact": null,
-    "car360Spin": null,
-    "vehicleType": "LIGHT_TRANSPORT",
-    "orderableAdditionalServices": {
-      "tradein": false,
-      "transport": true,
-      "insurance": true,
-      "finance": true,
-      "warranty": true,
-      "extraTires": false
-    },
-    "baseObjectId": "531193",
-    "proactiveBrokering": null,
-    "objectType": "LIGHT_TRUCK",
     "isFixedPrice": false,
+    "car360Spin": null,
     "certified": false,
+    "id": "7296289",
     "buyNowAmount": null,
-    "statisticalValuation": null,
-    "presentationApproved": false,
-    "displayCar360Spin": true,
-    "reducedPrice": false,
-    "createdAt": "2026-11-23 08:08:35.940035+00:00",
-    "testDriveAllowed": true,
-    "state": "AUCTION_RESOLUTION",
-    "isReleasable": false,
-    "sellMethod": "BIDDING",
-    "initialBuyNowAmount": null,
     "properties": {
-      "familyName": "TGE",
-      "maxTrailerWeight": 3000,
-      "adHeader": "TGE 2.0 TDI (140hk)",
-      "drivingBan": false,
-      "inspectionValidToDate": "2026-12-31",
-      "ecoFriendly": false,
-      "body": "Van",
-      "finishType": "Solid",
-      "numberOfKeys": 3,
+      "mediation": true,
       "remarks": {
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "key": "Servicelampa lyser",
+            "category": "TECHNOLOGY_AND_EQUIPMENT",
+            "id": "0"
+          },
+          {
+            "key": "Varnar för lampfel",
+            "category": "TECHNOLOGY_AND_EQUIPMENT",
+            "id": "1"
+          },
+          {
+            "key": "Alkolås indikerar för service",
+            "category": "TECHNOLOGY_AND_EQUIPMENT",
+            "id": "2"
+          },
+          {
+            "key": "Ena skyltbelysningen ur funktion",
+            "category": "TECHNOLOGY_AND_EQUIPMENT",
+            "id": "3"
+          }
+        ],
+        "TIRES": [],
+        "ENGINE_AND_GEARBOX": [
+          {
+            "key": "Klonkande ljud vid accelerationen från chassit",
+            "category": "ENGINE_AND_GEARBOX",
+            "id": "0"
+          },
+          {
+            "key": "Växlar hårt ibland",
+            "category": "ENGINE_AND_GEARBOX",
+            "id": "1"
+          }
+        ],
         "EXTERIOR": [
           {
-            "id": "0",
             "key": "Skada stötfångare fram",
-            "category": "EXTERIOR"
+            "category": "EXTERIOR",
+            "id": "0"
           },
           {
-            "id": "1",
             "key": "Få rostangrepp",
-            "category": "EXTERIOR"
+            "category": "EXTERIOR",
+            "id": "1"
           },
           {
-            "id": "2",
             "key": "Skada på stötfångaren bak",
-            "category": "EXTERIOR"
+            "category": "EXTERIOR",
+            "id": "2"
           },
           {
-            "id": "3",
             "key": "Karosskada höger bakskärm, Karosskada höger bakdörr, Karosskada höger tröskel, Bucklor baklucka",
-            "category": "EXTERIOR"
+            "category": "EXTERIOR",
+            "id": "3"
           }
         ],
         "INTERIOR": [
           {
-            "id": "0",
             "key": "Inredningsdetalj skadad, Klädsel skadad vänster",
-            "category": "INTERIOR"
+            "category": "INTERIOR",
+            "id": "0"
           }
         ],
-        "ENGINE_AND_GEARBOX": [
-          {
-            "id": "0",
-            "key": "Klonkande ljud vid accelerationen från chassit",
-            "category": "ENGINE_AND_GEARBOX"
-          },
-          {
-            "id": "1",
-            "key": "Växlar hårt ibland",
-            "category": "ENGINE_AND_GEARBOX"
-          }
-        ],
-        "TIRES": [],
-        "BRAKES": [],
-        "TECHNOLOGY_AND_EQUIPMENT": [
-          {
-            "id": "0",
-            "key": "Servicelampa lyser",
-            "category": "TECHNOLOGY_AND_EQUIPMENT"
-          },
-          {
-            "id": "1",
-            "key": "Varnar för lampfel",
-            "category": "TECHNOLOGY_AND_EQUIPMENT"
-          },
-          {
-            "id": "2",
-            "key": "Alkolås indikerar för service",
-            "category": "TECHNOLOGY_AND_EQUIPMENT"
-          },
-          {
-            "id": "3",
-            "key": "Ena skyltbelysningen ur funktion",
-            "category": "TECHNOLOGY_AND_EQUIPMENT"
-          }
-        ]
+        "BRAKES": []
       },
-      "height": 2590,
-      "odometerUnit": "km",
-      "numberOfPreviousOwners": 3,
-      "environmentalClassEuro": "6",
-      "initialTrafficDate": "2018-06-28",
-      "mediation": true,
-      "width": 2040,
-      "fuels": [
-        {
-          "fuelCode": "Diesel",
-          "consumption": 7.7,
-          "enginePower": 140,
-          "co2": 200
-        }
-      ],
-      "deductibleVat": false,
-      "totalWeight": 3500,
-      "gearbox": "Automatic",
-      "registrationPlateCountry": "se",
-      "taxFee": 5743,
       "saleLimitedToCorporate": false,
-      "odometerReading": 181300,
-      "modelYear": 2018,
-      "maxPayload": 845,
-      "title": "MAN TGE 2.0 TDI (140hk)",
-      "exteriorColor": "White",
-      "length": 7391,
-      "importedForPersonalUse": false,
-      "exportable": true,
+      "textile": "Delläder",
+      "remarksLocalized": {
+        "TIRES": null,
+        "BRAKES": null,
+        "EXTERIOR": "Skada stötfångare fram. Få rostangrepp. Skada på stötfångaren bak. Karosskada höger bakskärm, Karosskada höger bakdörr, Karosskada höger tröskel, Bucklor baklucka",
+        "INTERIOR": "Inredningsdetalj skadad, Klädsel skadad vänster",
+        "ENGINE_AND_GEARBOX": "Klonkande ljud vid accelerationen från chassit. Växlar hårt ibland",
+        "TECHNOLOGY_AND_EQUIPMENT": "Servicelampa lyser. Varnar för lampfel. Alkolås indikerar för service. Ena skyltbelysningen ur funktion"
+      },
+      "towbar": false,
+      "modelName": "TGE 2.0 TDI (140hk)",
+      "odometerUnit": "km",
+      "maxPullWeightB": 750,
       "residualLoanValue": 0,
-      "equipment": [
-        "AC",
-        "Alkolås",
-        "Antisladdsystem",
-        "Antispinn",
-        "AUX-ingång",
-        "Backkamera",
-        "Bluetooth",
-        "Elhiss fram",
-        "Elspeglar",
-        "Farthållare",
-        "Fjärrlås",
-        "Motorvärmare",
-        "Parkeringssensorer bak",
-        "Parkeringssensorer fram",
-        "Radio",
-        "Start/Stop-funktion",
-        "Stolsvärme fram",
-        "Urkopplingsbar passagerarairbag"
-      ],
-      "taxWeight": 3500,
-      "mustExport": false,
-      "brand": "MAN",
-      "registrationCountry": "se",
-      "curbWeight": 2655,
+      "modelYear": 2018,
+      "registrationPlateCountry": "se",
+      "inspectionValidToDate": "2026-12-31",
       "inspectionPeriod": "2025-10-03 - 2026-12-31",
       "heavyEquipment": false,
-      "registrationPlate": "FTC837",
+      "width": 2040,
+      "dateOfInspection": "2025-10-03",
+      "registrationCountry": "se",
       "isRepairObject": false,
+      "maxTrailerWeight": 3000,
+      "exteriorColor": "White",
+      "importedForPersonalUse": false,
+      "taxFee": 5743,
+      "chassisNumber": "WMA03VUY7J9006138",
+      "finishType": "Solid",
+      "numberOfSeats": 2,
+      "curbWeight": 2655,
+      "height": 2590,
+      "brand": "MAN",
+      "exportable": true,
       "formattedEquipment": [
         {
           "key": "AC",
@@ -503,58 +273,298 @@
           "priority": 17
         }
       ],
-      "towbar": false,
-      "remarksLocalized": {
-        "TIRES": null,
-        "BRAKES": null,
-        "EXTERIOR": "Skada stötfångare fram. Få rostangrepp. Skada på stötfångaren bak. Karosskada höger bakskärm, Karosskada höger bakdörr, Karosskada höger tröskel, Bucklor baklucka",
-        "INTERIOR": "Inredningsdetalj skadad, Klädsel skadad vänster",
-        "ENGINE_AND_GEARBOX": "Klonkande ljud vid accelerationen från chassit. Växlar hårt ibland",
-        "TECHNOLOGY_AND_EQUIPMENT": "Servicelampa lyser. Varnar för lampfel. Alkolås indikerar för service. Ena skyltbelysningen ur funktion"
-      },
-      "dateOfInspection": "2025-10-03",
+      "initialTrafficDate": "2018-06-28",
+      "familyName": "TGE",
+      "environmentalClassEuro": "6",
+      "odometerReading": 181300,
+      "adHeader": "TGE 2.0 TDI (140hk)",
       "grades": {
-        "EXTERIOR": {
-          "min": 1,
+        "TECHNOLOGY_AND_EQUIPMENT": {
           "value": 2,
-          "max": 5
+          "min": 1,
+          "max": 3
         },
         "TOTAL": {
-          "min": 1,
           "value": 3,
-          "max": 5
-        },
-        "INTERIOR": {
           "min": 1,
-          "value": 2,
           "max": 5
         },
         "ENGINE_AND_GEARBOX": {
-          "min": 1,
           "value": 2,
+          "min": 1,
           "max": 3
+        },
+        "EXTERIOR": {
+          "value": 2,
+          "min": 1,
+          "max": 5
+        },
+        "INTERIOR": {
+          "value": 2,
+          "min": 1,
+          "max": 5
         },
         "BRAKES": {
-          "min": 1,
           "value": 3,
-          "max": 3
-        },
-        "TECHNOLOGY_AND_EQUIPMENT": {
           "min": 1,
-          "value": 2,
           "max": 3
         }
       },
-      "maxPullWeightB": 750,
-      "modelName": "TGE 2.0 TDI (140hk)",
       "hasUnpaidLoan": false,
-      "chassisNumber": "WMA03VUY7J9006138",
-      "numberOfSeats": 2,
-      "textile": "Delläder",
+      "equipment": [
+        "AC",
+        "Alkolås",
+        "Antisladdsystem",
+        "Antispinn",
+        "AUX-ingång",
+        "Backkamera",
+        "Bluetooth",
+        "Elhiss fram",
+        "Elspeglar",
+        "Farthållare",
+        "Fjärrlås",
+        "Motorvärmare",
+        "Parkeringssensorer bak",
+        "Parkeringssensorer fram",
+        "Radio",
+        "Start/Stop-funktion",
+        "Stolsvärme fram",
+        "Urkopplingsbar passagerarairbag"
+      ],
+      "totalWeight": 3500,
+      "ecoFriendly": false,
+      "length": 7391,
+      "mustExport": false,
+      "title": "MAN TGE 2.0 TDI (140hk)",
+      "drivingBan": false,
+      "deductibleVat": false,
+      "body": "Van",
+      "registrationPlate": "FTC837",
+      "numberOfPreviousOwners": 3,
+      "gearbox": "Automatic",
+      "fuels": [
+        {
+          "co2": 200,
+          "fuelCode": "Diesel",
+          "consumption": 7.7,
+          "enginePower": 140
+        }
+      ],
+      "taxWeight": 3500,
+      "maxPayload": 845,
+      "numberOfKeys": 3,
       "heading1": "MAN TGE",
       "heading2": "2.0 TDI",
       "heading3": null
     },
+    "createdAt": "2026-11-23 08:08:35.940035+00:00",
+    "state": "AUCTION_RESOLUTION",
+    "vehicleType": "LIGHT_TRANSPORT",
+    "baseObjectId": "531193",
+    "baseObject": {
+      "body": null,
+      "registrationPlate": "FTC837",
+      "earliestAvailableAt": null,
+      "year": null,
+      "id": "531193",
+      "familyName": null,
+      "fabricAndMake": "MAN",
+      "odometerReading": null,
+      "createdAt": "2026-11-23T08:08:35.671263+00:00",
+      "gearbox": "Automatic",
+      "registrationCountry": "se",
+      "state": "MANUAL_VALUATION_PENDING",
+      "authorityRegisterInformation": {
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 168301,
+              "dateOfInspection": "2025-10-03"
+            },
+            {
+              "inspectionType": "6",
+              "odometerReading": 148768,
+              "dateOfInspection": "2024-10-02"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 168301,
+          "inspectionPeriod": "2025-10-03 - 2026-12-31",
+          "dateOfInspection": "2025-10-03",
+          "inspectionValidToDate": "2026-12-31",
+          "inspectionExemptionGroup": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": 200,
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Diesel",
+              "hcThcNox": "",
+              "consumption": 7.7,
+              "noiseLevel": 72,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "7,7",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": 8.1,
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": 7.4,
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": "EURO 6",
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": "6"
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 4490,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": "ALKOLÅS",
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 155,
+          "numAxleShafts": 2,
+          "passengerAirBag": false,
+          "tyreDimensionRear": "205/75 R16C 113R",
+          "tyreDimensionFront": "205/75 R16C 113R",
+          "dualSteeringControl": null
+        },
+        "generalTechSpecification": {
+          "eeg": null,
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 103,
+              "enginePowerHp": 140,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 2040,
+          "height": 2590,
+          "length": 7391,
+          "gearbox": "Automatic",
+          "variant": null,
+          "version": null,
+          "taxWeight": 3500,
+          "curbWeight": 2655,
+          "maxPayload": 845,
+          "totalWeight": 3500,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "1968",
+          "numPassengers": "1",
+          "numberOfSeats": 2,
+          "fourWheelDrive": false,
+          "maxPullWeightB": 750,
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": 3000,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "FTC837",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        },
+        "vehicleStatus": {
+          "tax": 5743
+        },
+        "vehicleInformation": {
+          "vin": "WMA03VUY7J9006138",
+          "body": "BB",
+          "type": "LIGHT_TRUCK",
+          "year": "2018",
+          "model": "TGE",
+          "rawType": "LB",
+          "modelYear": "2018",
+          "categoryEu": null,
+          "groupNumber": "MA 900020",
+          "modelNumber": "MA 000000",
+          "chassisNumber": "WMA03VUY7J9006138",
+          "exteriorColor": "White",
+          "fabricAndMake": "MAN",
+          "baseObjectType": "LIGHT_TRUCK",
+          "manufactureCode": null,
+          "manufactureMonth": null,
+          "registrationDate": "2018-04-11",
+          "initialTrafficDate": "2018-06-28",
+          "registrationPlateReused": null
+        }
+      },
+      "exteriorColor": "White",
+      "modelName": null,
+      "fuels": [
+        {
+          "fuelCode": "Diesel",
+          "powerUnit": "EG",
+          "enginePower": 103,
+          "enginePowerHp": 140,
+          "fuelTankVolume": ""
+        }
+      ],
+      "odometerUnit": "km",
+      "modelId": null,
+      "brand": null,
+      "baseObjectType": "LIGHT_TRUCK",
+      "salesFlow": "CORPORATE_CARS_SMALL",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": null,
+          "body": null,
+          "modelName": null,
+          "familyName": null
+        },
+        "year": null
+      }
+    },
+    "objectType": "LIGHT_TRUCK",
+    "statisticalValuation": null,
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": true,
+      "insurance": true,
+      "finance": true,
+      "warranty": true,
+      "extraTires": false
+    },
+    "leaseReturnProperties": {},
+    "isReleasable": false,
+    "initialBuyNowAmount": null,
+    "presentationApproved": false,
+    "sellMethod": "BIDDING",
+    "offsiteSalesContact": null,
+    "proactiveBrokering": null,
+    "reducedPrice": false,
+    "conditionClassification": "TESTED",
+    "testDriveAllowed": true,
+    "displayCar360Spin": true,
     "exportable": true,
     "deductibleVat": false,
     "collisionWarranty": null,
@@ -1792,8 +1802,8 @@
     "slug": "man-tge",
     "auctionType": "BIDDING",
     "closedAt": "2026-12-14T09:42:22.357890+00:00",
-    "updatedAt": "2026-12-14T09:42:22.456774+00:00"
+    "updatedAt": "2026-12-14T10:36:59.115730+00:00"
   },
-  "_scraped_at": "2026-12-14T09:55:04.186850+00:00",
+  "_scraped_at": "2026-12-14T11:34:18.256057+00:00",
   "_url": "https://www.kvd.se/auktioner/man-tge-313948"
 }

@@ -44,110 +44,349 @@
   "eurBuyNowAmount": null,
   "winningBid": null,
   "processObject": {
-    "isFixedPrice": false,
-    "car360Spin": null,
-    "certified": false,
     "id": "7294243",
+    "conditionClassification": "TESTED",
+    "baseObject": {
+      "id": "527021",
+      "familyName": "Master",
+      "fabricAndMake": "RENAULT",
+      "brand": "Renault",
+      "registrationCountry": "se",
+      "authorityRegisterInformation": {
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": "",
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Diesel",
+              "hcThcNox": "",
+              "consumption": "",
+              "noiseLevel": 70,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": "",
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": "",
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": "EURO 6",
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": "6"
+        },
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 117966,
+              "dateOfInspection": "2025-12-23"
+            },
+            {
+              "inspectionType": "13",
+              "odometerReading": null,
+              "dateOfInspection": "2022-11-07"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 117966,
+          "inspectionPeriod": "2025-12-23 - 2027-12-31",
+          "dateOfInspection": "2025-12-23",
+          "inspectionValidToDate": "2027-12-31",
+          "inspectionExemptionGroup": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "HZR57W",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "vehicleInformation": {
+          "vin": "VF1MA000869419473",
+          "body": "BB",
+          "type": "LIGHT_TRUCK",
+          "year": "2022",
+          "model": "MASTER",
+          "rawType": "LB",
+          "modelYear": null,
+          "categoryEu": "e2*2007/46*0016*50",
+          "groupNumber": "RN 920199",
+          "modelNumber": "RN 000000",
+          "chassisNumber": "VF1MA000869419473",
+          "exteriorColor": "White",
+          "fabricAndMake": "RENAULT",
+          "baseObjectType": "LIGHT_TRUCK",
+          "manufactureCode": null,
+          "manufactureMonth": "202209",
+          "registrationDate": "2022-09-21",
+          "initialTrafficDate": "2023-01-09",
+          "registrationPlateReused": null
+        },
+        "generalTechSpecification": {
+          "eeg": "e2*2007/46*0016*50",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 110,
+              "enginePowerHp": 150,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 2070,
+          "height": 2482,
+          "length": 5548,
+          "gearbox": "Manual",
+          "variant": "FM",
+          "version": "00M96UZ113D3T0",
+          "taxWeight": 3500,
+          "curbWeight": 2166,
+          "maxPayload": 1334,
+          "totalWeight": 3500,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "2299",
+          "numPassengers": "2",
+          "numberOfSeats": 3,
+          "fourWheelDrive": false,
+          "maxPullWeightB": 750,
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": null,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 3682,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 155,
+          "numAxleShafts": 2,
+          "passengerAirBag": true,
+          "tyreDimensionRear": "225/65 R16 C 112 T",
+          "tyreDimensionFront": "225/65 R16 C 112 T",
+          "dualSteeringControl": null
+        },
+        "vehicleStatus": {
+          "tax": 6914
+        }
+      },
+      "baseObjectType": "LIGHT_TRUCK",
+      "body": "Van",
+      "year": "2023",
+      "fuels": [
+        {
+          "fuelCode": "Diesel",
+          "powerUnit": "EG",
+          "enginePower": 110,
+          "enginePowerHp": 150,
+          "fuelTankVolume": ""
+        }
+      ],
+      "registrationPlate": "HZR57W",
+      "salesFlow": "CORPORATE_CARS",
+      "odometerReading": null,
+      "createdAt": "2026-11-02T11:47:44.952273+00:00",
+      "state": "MANUAL_VALUATION_PENDING",
+      "gearbox": "Manual",
+      "exteriorColor": "White",
+      "modelName": "Master 2.3 dCi FAP FWD (150hk)",
+      "earliestAvailableAt": null,
+      "modelId": null,
+      "odometerUnit": "km",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": "Renault",
+          "body": "Van",
+          "modelName": "Master 2.3 dCi FAP FWD (150hk)",
+          "familyName": "Master"
+        },
+        "year": "2023"
+      }
+    },
+    "leaseReturnProperties": {},
+    "offsiteSalesContact": null,
+    "car360Spin": null,
+    "vehicleType": "LIGHT_TRANSPORT",
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": true,
+      "insurance": true,
+      "finance": true,
+      "warranty": true,
+      "extraTires": false
+    },
+    "baseObjectId": "527021",
+    "proactiveBrokering": null,
+    "objectType": "LIGHT_TRUCK",
+    "isFixedPrice": false,
+    "certified": false,
     "buyNowAmount": null,
+    "statisticalValuation": null,
+    "presentationApproved": false,
+    "displayCar360Spin": true,
+    "reducedPrice": false,
+    "createdAt": "2026-11-02 11:47:45.598300+00:00",
+    "testDriveAllowed": true,
+    "state": "AUCTION_RESOLUTION",
+    "isReleasable": false,
+    "sellMethod": "BIDDING",
+    "initialBuyNowAmount": null,
     "properties": {
-      "mediation": true,
+      "familyName": "Master",
+      "drivingBan": false,
+      "inspectionValidToDate": "2027-12-31",
+      "ecoFriendly": false,
+      "body": "Van",
+      "finishType": "Solid",
+      "numberOfKeys": 2,
       "remarks": {
-        "TECHNOLOGY_AND_EQUIPMENT": [
-          {
-            "key": "Plastkåpa över motor lös",
-            "category": "TECHNOLOGY_AND_EQUIPMENT",
-            "id": "0"
-          }
-        ],
-        "TIRES": [
-          {
-            "key": "Olika fabrikat på extradäck",
-            "category": "TIRES",
-            "id": "0"
-          }
-        ],
-        "ENGINE_AND_GEARBOX": [
-          {
-            "key": "Oljeläckage",
-            "category": "ENGINE_AND_GEARBOX",
-            "id": "0"
-          }
-        ],
         "EXTERIOR": [
           {
+            "id": "0",
             "key": "Dålig linjepassning stötfångare fram",
-            "category": "EXTERIOR",
-            "id": "0"
+            "category": "EXTERIOR"
           },
           {
+            "id": "1",
             "key": "Skada på stötfångaren bak",
-            "category": "EXTERIOR",
-            "id": "1"
+            "category": "EXTERIOR"
           },
           {
+            "id": "2",
             "key": "Flertal lackskador",
-            "category": "EXTERIOR",
-            "id": "2"
+            "category": "EXTERIOR"
           },
           {
+            "id": "3",
             "key": "Spår efter tidigare dekor",
-            "category": "EXTERIOR",
-            "id": "3"
+            "category": "EXTERIOR"
           },
           {
+            "id": "4",
             "key": "Skramlande plastljud i kupén",
-            "category": "EXTERIOR",
-            "id": "4"
+            "category": "EXTERIOR"
           }
         ],
         "INTERIOR": [
           {
+            "id": "0",
             "key": "Lastutrymme, flertal skav, fläckar och bucklor",
-            "category": "INTERIOR",
-            "id": "0"
+            "category": "INTERIOR"
           },
           {
+            "id": "1",
             "key": "Golvmattor saknas",
-            "category": "INTERIOR",
-            "id": "1"
+            "category": "INTERIOR"
           }
         ],
-        "BRAKES": []
+        "ENGINE_AND_GEARBOX": [
+          {
+            "id": "0",
+            "key": "Oljeläckage",
+            "category": "ENGINE_AND_GEARBOX"
+          }
+        ],
+        "TIRES": [
+          {
+            "id": "0",
+            "key": "Olika fabrikat på extradäck",
+            "category": "TIRES"
+          }
+        ],
+        "BRAKES": [],
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "id": "0",
+            "key": "Plastkåpa över motor lös",
+            "category": "TECHNOLOGY_AND_EQUIPMENT"
+          }
+        ]
       },
-      "saleLimitedToCorporate": false,
-      "textile": "Textil",
-      "remarksLocalized": {
-        "TIRES": "Olika fabrikat på extradäck",
-        "BRAKES": null,
-        "EXTERIOR": "Dålig linjepassning stötfångare fram. Skada på stötfångaren bak. Flertal lackskador. Spår efter tidigare dekor. Skramlande plastljud i kupén",
-        "INTERIOR": "Lastutrymme, flertal skav, fläckar och bucklor. Golvmattor saknas",
-        "ENGINE_AND_GEARBOX": "Oljeläckage",
-        "TECHNOLOGY_AND_EQUIPMENT": "Plastkåpa över motor lös"
-      },
-      "towbar": false,
-      "modelName": "Master 2.3 dCi FAP FWD (150hk)",
+      "height": 2482,
       "odometerUnit": "km",
-      "maxPullWeightB": 750,
-      "residualLoanValue": 0,
-      "modelYear": 2023,
+      "numberOfPreviousOwners": 4,
+      "environmentalClassEuro": "6",
+      "initialTrafficDate": "2023-01-09",
+      "mediation": true,
+      "width": 2070,
+      "fuels": [
+        {
+          "fuelCode": "Diesel",
+          "enginePower": 150
+        }
+      ],
+      "deductibleVat": true,
+      "totalWeight": 3500,
+      "gearbox": "Manual",
       "registrationPlateCountry": "se",
-      "inspectionValidToDate": "2027-12-31",
+      "taxFee": 6914,
+      "saleLimitedToCorporate": false,
+      "odometerReading": 150070,
+      "modelYear": 2023,
+      "maxPayload": 1334,
+      "title": "Renault Master 2.3 dCi FAP 2WD (150hk)",
+      "exteriorColor": "White",
+      "length": 5548,
+      "importedForPersonalUse": false,
+      "exportable": true,
+      "residualLoanValue": 0,
+      "equipment": [
+        "Antisladdsystem",
+        "Antispinn",
+        "AUX-ingång",
+        "Backkamera",
+        "Bluetooth",
+        "Elhiss fram",
+        "Elspeglar",
+        "Farthållare",
+        "Fjärrlås",
+        "GPS",
+        "Klimatanläggning",
+        "Parkeringssensorer bak",
+        "Parkeringsvärmare med fjärrstyrning",
+        "Parkeringsvärmare med tidur",
+        "Radio",
+        "Regnsensor",
+        "Start/Stop-funktion",
+        "Stolsvärme fram",
+        "Urkopplingsbar passagerarairbag",
+        "USB-ingång"
+      ],
+      "taxWeight": 3500,
+      "mustExport": false,
+      "brand": "Renault",
+      "registrationCountry": "se",
+      "curbWeight": 2166,
       "inspectionPeriod": "2025-12-23 - 2027-12-31",
       "heavyEquipment": false,
-      "width": 2070,
-      "dateOfInspection": "2025-12-23",
-      "registrationCountry": "se",
+      "registrationPlate": "HZR57W",
       "isRepairObject": false,
-      "exteriorColor": "White",
-      "importedForPersonalUse": false,
-      "taxFee": 6914,
-      "chassisNumber": "VF1MA000869419473",
-      "finishType": "Solid",
-      "numberOfSeats": 3,
-      "curbWeight": 2166,
-      "height": 2482,
-      "brand": "Renault",
-      "exportable": true,
       "formattedEquipment": [
         {
           "key": "ANTISLADDSYSTEM",
@@ -270,298 +509,59 @@
           "priority": 19
         }
       ],
+      "towbar": false,
+      "remarksLocalized": {
+        "TIRES": "Olika fabrikat på extradäck",
+        "BRAKES": null,
+        "EXTERIOR": "Dålig linjepassning stötfångare fram. Skada på stötfångaren bak. Flertal lackskador. Spår efter tidigare dekor. Skramlande plastljud i kupén",
+        "INTERIOR": "Lastutrymme, flertal skav, fläckar och bucklor. Golvmattor saknas",
+        "ENGINE_AND_GEARBOX": "Oljeläckage",
+        "TECHNOLOGY_AND_EQUIPMENT": "Plastkåpa över motor lös"
+      },
       "manufactureMonth": "202209",
-      "initialTrafficDate": "2023-01-09",
-      "familyName": "Master",
-      "environmentalClassEuro": "6",
-      "odometerReading": 150070,
+      "dateOfInspection": "2025-12-23",
       "grades": {
-        "TECHNOLOGY_AND_EQUIPMENT": {
-          "value": 2,
+        "EXTERIOR": {
           "min": 1,
-          "max": 3
-        },
-        "TOTAL": {
           "value": 3,
-          "min": 1,
           "max": 5
         },
-        "ENGINE_AND_GEARBOX": {
-          "value": 2,
+        "TOTAL": {
           "min": 1,
-          "max": 3
-        },
-        "EXTERIOR": {
           "value": 3,
-          "min": 1,
           "max": 5
         },
         "INTERIOR": {
-          "value": 3,
           "min": 1,
+          "value": 3,
           "max": 5
         },
-        "BRAKES": {
-          "value": 3,
+        "ENGINE_AND_GEARBOX": {
           "min": 1,
+          "value": 2,
+          "max": 3
+        },
+        "BRAKES": {
+          "min": 1,
+          "value": 3,
+          "max": 3
+        },
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "min": 1,
+          "value": 2,
           "max": 3
         }
       },
+      "maxPullWeightB": 750,
+      "modelName": "Master 2.3 dCi FAP FWD (150hk)",
       "hasUnpaidLoan": false,
-      "equipment": [
-        "Antisladdsystem",
-        "Antispinn",
-        "AUX-ingång",
-        "Backkamera",
-        "Bluetooth",
-        "Elhiss fram",
-        "Elspeglar",
-        "Farthållare",
-        "Fjärrlås",
-        "GPS",
-        "Klimatanläggning",
-        "Parkeringssensorer bak",
-        "Parkeringsvärmare med fjärrstyrning",
-        "Parkeringsvärmare med tidur",
-        "Radio",
-        "Regnsensor",
-        "Start/Stop-funktion",
-        "Stolsvärme fram",
-        "Urkopplingsbar passagerarairbag",
-        "USB-ingång"
-      ],
-      "totalWeight": 3500,
-      "ecoFriendly": false,
-      "length": 5548,
-      "mustExport": false,
-      "title": "Renault Master 2.3 dCi FAP 2WD (150hk)",
-      "drivingBan": false,
-      "deductibleVat": true,
-      "body": "Van",
-      "registrationPlate": "HZR57W",
-      "numberOfPreviousOwners": 4,
-      "gearbox": "Manual",
-      "fuels": [
-        {
-          "fuelCode": "Diesel",
-          "enginePower": 150
-        }
-      ],
-      "taxWeight": 3500,
-      "maxPayload": 1334,
-      "numberOfKeys": 2,
+      "chassisNumber": "VF1MA000869419473",
+      "numberOfSeats": 3,
+      "textile": "Textil",
       "heading1": "Renault Master",
       "heading2": "2.3 dCi FAP FWD",
       "heading3": null
     },
-    "createdAt": "2026-11-02 11:47:45.598300+00:00",
-    "state": "AUCTION_RESOLUTION",
-    "vehicleType": "LIGHT_TRANSPORT",
-    "baseObjectId": "527021",
-    "baseObject": {
-      "body": "Van",
-      "registrationPlate": "HZR57W",
-      "earliestAvailableAt": null,
-      "year": "2023",
-      "id": "527021",
-      "familyName": "Master",
-      "fabricAndMake": "RENAULT",
-      "odometerReading": null,
-      "createdAt": "2026-11-02T11:47:44.952273+00:00",
-      "gearbox": "Manual",
-      "registrationCountry": "se",
-      "state": "MANUAL_VALUATION_PENDING",
-      "authorityRegisterInformation": {
-        "vehicleInspectionInformation": {
-          "inspections": [
-            {
-              "inspectionType": "5",
-              "odometerReading": 117966,
-              "dateOfInspection": "2025-12-23"
-            },
-            {
-              "inspectionType": "13",
-              "odometerReading": null,
-              "dateOfInspection": "2022-11-07"
-            }
-          ],
-          "inspectionGroup": "36/24/14",
-          "odometerReading": 117966,
-          "inspectionPeriod": "2025-12-23 - 2027-12-31",
-          "dateOfInspection": "2025-12-23",
-          "inspectionValidToDate": "2027-12-31",
-          "inspectionExemptionGroup": null
-        },
-        "vehicleOrigin": {
-          "originCode": "INFÖRT",
-          "originCodeReason": null,
-          "importerIdentifier": null,
-          "preRegistrationDate": null,
-          "importRegistrationDate": null,
-          "importedForPersonalUse": false,
-          "importedPreviouslyRegistered": false
-        },
-        "environmentalClassification": {
-          "fuels": [
-            {
-              "co2": "",
-              "nox": "",
-              "nox4": null,
-              "fuelCode": "Diesel",
-              "hcThcNox": "",
-              "consumption": "",
-              "noiseLevel": 70,
-              "emissionUnit": "g/km",
-              "innovationCo2": null,
-              "particleValue": "",
-              "particleMass4": null,
-              "consumptionUnit": "",
-              "rangeNedcDrive": null,
-              "rangeWltpDrive": null,
-              "consumptionUrban": "",
-              "rangeCityWltpDrive": null,
-              "consumptionExtraUrban": "",
-              "electricEnergyConsumption": null,
-              "energyConsumptionWltpDrive": null
-            }
-          ],
-          "ecoFriendly": false,
-          "emissionClass": "EURO 6",
-          "innovationCode": null,
-          "environmentalClass": null,
-          "environmentalClassEuro": "6"
-        },
-        "additionalTechSpecification": {
-          "raceCar": null,
-          "wheelbase1": 3682,
-          "wheelbase2": null,
-          "wheelbase3": null,
-          "wheelbase4": null,
-          "equipment1": null,
-          "equipment2": null,
-          "equipment3": null,
-          "maximumSpeed": 155,
-          "numAxleShafts": 2,
-          "passengerAirBag": true,
-          "tyreDimensionRear": "225/65 R16 C 112 T",
-          "tyreDimensionFront": "225/65 R16 C 112 T",
-          "dualSteeringControl": null
-        },
-        "generalTechSpecification": {
-          "eeg": "e2*2007/46*0016*50",
-          "fuels": [
-            {
-              "fuelCode": "Diesel",
-              "powerUnit": "EG",
-              "enginePower": 110,
-              "enginePowerHp": 150,
-              "fuelTankVolume": ""
-            }
-          ],
-          "width": 2070,
-          "height": 2482,
-          "length": 5548,
-          "gearbox": "Manual",
-          "variant": "FM",
-          "version": "00M96UZ113D3T0",
-          "taxWeight": 3500,
-          "curbWeight": 2166,
-          "maxPayload": 1334,
-          "totalWeight": 3500,
-          "chassisCode1": null,
-          "chassisCode2": null,
-          "cubicCapacity": "2299",
-          "numPassengers": "2",
-          "numberOfSeats": 3,
-          "fourWheelDrive": false,
-          "maxPullWeightB": 750,
-          "clutchMechanism1": null,
-          "clutchMechanism2": null,
-          "maxTrailerWeight": null,
-          "chassisCodeSupplement": null,
-          "maxPullWieghtNoBreaks": null,
-          "maxPullWeightBExtended": null,
-          "maxSingle Axle TrailerWeight": null
-        },
-        "registrationInformation": {
-          "registrationPlate": "HZR57W",
-          "deregistrationDate": null,
-          "deregistrationText": null,
-          "deregistrationReason": null
-        },
-        "vehicleStatus": {
-          "tax": 6914
-        },
-        "vehicleInformation": {
-          "vin": "VF1MA000869419473",
-          "body": "BB",
-          "type": "LIGHT_TRUCK",
-          "year": "2022",
-          "model": "MASTER",
-          "rawType": "LB",
-          "modelYear": null,
-          "categoryEu": "e2*2007/46*0016*50",
-          "groupNumber": "RN 920199",
-          "modelNumber": "RN 000000",
-          "chassisNumber": "VF1MA000869419473",
-          "exteriorColor": "White",
-          "fabricAndMake": "RENAULT",
-          "baseObjectType": "LIGHT_TRUCK",
-          "manufactureCode": null,
-          "manufactureMonth": "202209",
-          "registrationDate": "2022-09-21",
-          "initialTrafficDate": "2023-01-09",
-          "registrationPlateReused": null
-        }
-      },
-      "exteriorColor": "White",
-      "modelName": "Master 2.3 dCi FAP FWD (150hk)",
-      "fuels": [
-        {
-          "fuelCode": "Diesel",
-          "powerUnit": "EG",
-          "enginePower": 110,
-          "enginePowerHp": 150,
-          "fuelTankVolume": ""
-        }
-      ],
-      "odometerUnit": "km",
-      "modelId": null,
-      "brand": "Renault",
-      "baseObjectType": "LIGHT_TRUCK",
-      "salesFlow": "CORPORATE_CARS",
-      "technicalSpecification": {
-        "modelId": null,
-        "vehicle": {
-          "brand": "Renault",
-          "body": "Van",
-          "modelName": "Master 2.3 dCi FAP FWD (150hk)",
-          "familyName": "Master"
-        },
-        "year": "2023"
-      }
-    },
-    "objectType": "LIGHT_TRUCK",
-    "statisticalValuation": null,
-    "orderableAdditionalServices": {
-      "tradein": false,
-      "transport": true,
-      "insurance": true,
-      "finance": true,
-      "warranty": true,
-      "extraTires": false
-    },
-    "leaseReturnProperties": {},
-    "isReleasable": false,
-    "initialBuyNowAmount": null,
-    "presentationApproved": false,
-    "sellMethod": "BIDDING",
-    "offsiteSalesContact": null,
-    "proactiveBrokering": null,
-    "reducedPrice": false,
-    "conditionClassification": "TESTED",
-    "testDriveAllowed": true,
-    "displayCar360Spin": true,
     "exportable": true,
     "deductibleVat": true,
     "collisionWarranty": null,
@@ -1588,673 +1588,7 @@
       "order": 46
     }
   ],
-  "similarAuctions": [
-    {
-      "id": "314706",
-      "auctionType": "BIDDING",
-      "biddingFee": "4425.00",
-      "biddingFeeCorporate": "5613.00",
-      "mediationFee": 0,
-      "mediationFeeCorporate": 0,
-      "buyNow": false,
-      "closedAt": null,
-      "publishedAt": "2026-12-11T08:42:56.344548+00:00",
-      "countdownDuration": 210,
-      "countdownStartAt": "2026-12-16T09:56:30+00:00",
-      "createdAt": "2026-12-10T12:04:11.930298+00:00",
-      "readyForAuctionAt": "2026-12-14",
-      "currency": "SEK",
-      "maxBidRaise": 100000,
-      "minBidRaise": 500,
-      "startBid": 3000,
-      "openedAt": "2026-12-11T15:02:08.107740+00:00",
-      "processObjectId": "7295889",
-      "readyForCheckout": false,
-      "soldFor": null,
-      "sellMethod": null,
-      "slug": "renault-master-2-3-dci-fap-2wd-170hk",
-      "auctionUrl": "https://www.kvd.se/auktioner/renault-master-2-3-dci-fap-2wd-170hk-314706",
-      "state": "OPEN",
-      "targetedAuctionGroupId": null,
-      "updatedAt": "2026-12-14T09:35:42.778749+00:00",
-      "releasing": null,
-      "loan": {
-        "loanCost": 25,
-        "loanCostBuyNow": null
-      },
-      "buyNowAmount": null,
-      "buyNowAvailable": false,
-      "buyNowUntil": null,
-      "eligibleForAdditionalServices": true,
-      "comingSoon": false,
-      "preliminaryPrice": 105000,
-      "maxAllowedBid": 157500,
-      "isReserved": false,
-      "isSoldByBuyNow": false,
-      "favouriteCount": 6,
-      "winningBid": null,
-      "activeAuction": {
-        "auctionId": "314706",
-        "closed": false,
-        "countdownInProgress": false,
-        "preliminaryCloseAt": "2026-12-16T10:00:00+00:00",
-        "createdAt": "2026-12-11T15:02:08.109577+00:00",
-        "updatedAt": "2026-12-11T15:02:08.133851+00:00",
-        "vatExcludedBiddingAllowed": false,
-        "reservationPriceReached": false,
-        "bids": [
-          {
-            "id": 18908121,
-            "auctionId": 314706,
-            "bidderAlias": "1",
-            "amount": 3000,
-            "type": "NORMAL",
-            "maxBidId": 11047738,
-            "triggeredBy": 11047738,
-            "createdAt": "2026-12-12T00:34:17.189063+00:00",
-            "updatedAt": "2026-12-12T00:34:17.189069+00:00"
-          }
-        ],
-        "myBidderAlias": null,
-        "myMaxBid": null,
-        "highestBid": {
-          "id": 18908121,
-          "auctionId": 314706,
-          "bidderAlias": null,
-          "amount": 3000,
-          "type": "NORMAL",
-          "maxBidId": 11047738,
-          "triggeredBy": 11047738,
-          "createdAt": "2026-12-12T00:34:17.189063+00:00",
-          "updatedAt": "2026-12-12T00:34:17.189069+00:00",
-          "eurAmount": 270
-        },
-        "buyNowAvailable": false,
-        "releasing": null,
-        "isHighestBidLowerThanResidualLoanValue": false
-      },
-      "processObject": {
-        "id": "7295889",
-        "conditionClassification": "TESTED",
-        "baseObject": {
-          "id": "530374",
-          "familyName": "Master",
-          "fabricAndMake": "RENAULT",
-          "brand": "Renault",
-          "registrationCountry": "se",
-          "baseObjectType": "LIGHT_TRUCK",
-          "body": "Van",
-          "year": "2018",
-          "fuels": [
-            {
-              "fuelCode": "Diesel",
-              "powerUnit": "EG",
-              "enginePower": 125,
-              "enginePowerHp": 170,
-              "fuelTankVolume": ""
-            }
-          ],
-          "registrationPlate": "NKL266",
-          "salesFlow": "CORPORATE_CARS",
-          "odometerReading": null,
-          "createdAt": "2026-11-18T08:29:22.441697+00:00",
-          "state": "MANUAL_VALUATION_PENDING",
-          "gearbox": "Manual",
-          "exteriorColor": "Grey",
-          "modelName": "Master 2.3 dCi FAP FWD (170hk)",
-          "earliestAvailableAt": null,
-          "modelId": null,
-          "odometerUnit": "km",
-          "technicalSpecification": {
-            "modelId": null,
-            "vehicle": {
-              "brand": "Renault",
-              "body": "Van",
-              "modelName": "Master 2.3 dCi FAP FWD (170hk)",
-              "familyName": "Master"
-            },
-            "year": "2018"
-          }
-        },
-        "leaseReturnProperties": {},
-        "offsiteSalesContact": null,
-        "car360Spin": null,
-        "vehicleType": "LIGHT_TRANSPORT",
-        "baseObjectId": "530374",
-        "proactiveBrokering": null,
-        "objectType": "LIGHT_TRUCK",
-        "isFixedPrice": false,
-        "certified": false,
-        "buyNowAmount": null,
-        "statisticalValuation": {
-          "bpGreen": null,
-          "bpOrange": 102200,
-          "marketPrice": 102200,
-          "bpWhite": 102200
-        },
-        "presentationApproved": false,
-        "displayCar360Spin": true,
-        "reducedPrice": false,
-        "createdAt": "2026-11-18 08:29:22.684093+00:00",
-        "testDriveAllowed": true,
-        "state": "AUCTION",
-        "isReleasable": false,
-        "sellMethod": "BIDDING",
-        "initialBuyNowAmount": null,
-        "properties": {
-          "familyName": "Master",
-          "mustExport": false,
-          "brand": "Renault",
-          "saleLimitedToCorporate": false,
-          "ecoFriendly": false,
-          "body": "Van",
-          "heavyEquipment": false,
-          "registrationPlate": "NKL266",
-          "fuels": [
-            {
-              "fuelCode": "Diesel",
-              "consumption": 7.2,
-              "enginePower": 170,
-              "co2": 186
-            }
-          ],
-          "deductibleVat": false,
-          "odometerReading": 268640,
-          "modelYear": 2018,
-          "gearbox": "Manual",
-          "title": "Renault Master 2.3 dCi FAP 2WD (170hk)",
-          "exteriorColor": "Grey",
-          "modelName": "Master 2.3 dCi FAP FWD (170hk)",
-          "hasUnpaidLoan": false,
-          "odometerUnit": "km",
-          "numberOfPreviousOwners": 3,
-          "exportable": true,
-          "heading1": "Renault Master",
-          "heading2": "2.3 dCi FAP FWD",
-          "heading3": null
-        },
-        "exportable": true,
-        "deductibleVat": false,
-        "collisionWarranty": null,
-        "title": "Renault Master 2.3 dCi FAP 2WD (170hk)",
-        "brand": "Renault",
-        "familyName": "Master",
-        "modelName": "Master 2.3 dCi FAP FWD (170hk)",
-        "package": null,
-        "heading1": "Renault Master",
-        "heading2": "2.3 dCi FAP FWD",
-        "heading3": null
-      },
-      "previewImages": [
-        {
-          "processObjectId": "7295889",
-          "uri": "https://kvdbil-images.imgix.net/7295889/6f7ff169.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295889/6f7ff169.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 1
-        },
-        {
-          "processObjectId": "7295889",
-          "uri": "https://kvdbil-images.imgix.net/7295889/d36fb32c.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295889/d36fb32c.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 2
-        }
-      ],
-      "previewImage": "https://kvdbil-images.imgix.net/7295889/6f7ff169.jpg"
-    },
-    {
-      "id": "314265",
-      "auctionType": "BIDDING",
-      "biddingFee": "5238.00",
-      "biddingFeeCorporate": "6663.00",
-      "mediationFee": 0,
-      "mediationFeeCorporate": 0,
-      "buyNow": false,
-      "closedAt": null,
-      "publishedAt": "2026-12-09T12:03:49.377492+00:00",
-      "countdownDuration": 210,
-      "countdownStartAt": "2026-12-14T10:37:30+00:00",
-      "createdAt": "2026-12-07T14:51:02.994414+00:00",
-      "readyForAuctionAt": "2026-12-07",
-      "currency": "SEK",
-      "maxBidRaise": 100000,
-      "minBidRaise": 500,
-      "startBid": 69000,
-      "openedAt": "2026-12-09T15:20:16.747768+00:00",
-      "processObjectId": "7296113",
-      "readyForCheckout": false,
-      "soldFor": null,
-      "sellMethod": null,
-      "slug": "renault-master-2-3-dci-pickup-chassi-fap-2wd-130hk",
-      "auctionUrl": "https://www.kvd.se/auktioner/renault-master-2-3-dci-pickup-chassi-fap-2wd-130hk-314265",
-      "state": "OPEN",
-      "targetedAuctionGroupId": null,
-      "updatedAt": "2026-12-14T09:45:45.356899+00:00",
-      "releasing": null,
-      "loan": {
-        "loanCost": 869,
-        "loanCostBuyNow": null
-      },
-      "buyNowAmount": null,
-      "buyNowAvailable": false,
-      "buyNowUntil": null,
-      "eligibleForAdditionalServices": true,
-      "comingSoon": false,
-      "preliminaryPrice": 250000,
-      "maxAllowedBid": 375000,
-      "isReserved": false,
-      "isSoldByBuyNow": false,
-      "favouriteCount": 10,
-      "winningBid": null,
-      "activeAuction": {
-        "auctionId": "314265",
-        "closed": false,
-        "countdownInProgress": false,
-        "preliminaryCloseAt": "2026-12-14T10:41:00+00:00",
-        "createdAt": "2026-12-09T15:20:16.749984+00:00",
-        "updatedAt": "2026-12-09T15:20:16.768257+00:00",
-        "vatExcludedBiddingAllowed": false,
-        "reservationPriceReached": false,
-        "bids": [
-          {
-            "id": 18913409,
-            "auctionId": 314265,
-            "bidderAlias": "7",
-            "amount": 102000,
-            "type": "NORMAL",
-            "maxBidId": 11050733,
-            "triggeredBy": 11050733,
-            "createdAt": "2026-12-14T09:00:33.740901+00:00",
-            "updatedAt": "2026-12-14T09:00:33.740906+00:00"
-          },
-          {
-            "id": 18913408,
-            "auctionId": 314265,
-            "bidderAlias": "2",
-            "amount": 101500,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11049015,
-            "triggeredBy": 11050733,
-            "createdAt": "2026-12-14T09:00:33.740881+00:00",
-            "updatedAt": "2026-12-14T09:00:33.740894+00:00"
-          },
-          {
-            "id": 18910439,
-            "auctionId": 314265,
-            "bidderAlias": "2",
-            "amount": 101000,
-            "type": "NORMAL",
-            "maxBidId": 11049015,
-            "triggeredBy": 11049015,
-            "createdAt": "2026-12-13T16:05:33.665733+00:00",
-            "updatedAt": "2026-12-13T16:05:33.665735+00:00"
-          },
-          {
-            "id": 18910438,
-            "auctionId": 314265,
-            "bidderAlias": "1",
-            "amount": 100500,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11049011,
-            "triggeredBy": 11049015,
-            "createdAt": "2026-12-13T16:05:33.665725+00:00",
-            "updatedAt": "2026-12-13T16:05:33.665730+00:00"
-          },
-          {
-            "id": 18910437,
-            "auctionId": 314265,
-            "bidderAlias": "1",
-            "amount": 99000,
-            "type": "AUTO",
-            "maxBidId": 11049011,
-            "triggeredBy": 11049014,
-            "createdAt": "2026-12-13T16:05:10.484827+00:00",
-            "updatedAt": "2026-12-13T16:05:10.484829+00:00"
-          },
-          {
-            "id": 18910436,
-            "auctionId": 314265,
-            "bidderAlias": "2",
-            "amount": 98500,
-            "type": "NORMAL",
-            "maxBidId": 11049014,
-            "triggeredBy": 11049014,
-            "createdAt": "2026-12-13T16:05:10.484817+00:00",
-            "updatedAt": "2026-12-13T16:05:10.484824+00:00"
-          },
-          {
-            "id": 18910431,
-            "auctionId": 314265,
-            "bidderAlias": "1",
-            "amount": 92500,
-            "type": "NORMAL",
-            "maxBidId": 11049011,
-            "triggeredBy": 11049011,
-            "createdAt": "2026-12-13T16:03:20.162072+00:00",
-            "updatedAt": "2026-12-13T16:03:20.162074+00:00"
-          },
-          {
-            "id": 18910430,
-            "auctionId": 314265,
-            "bidderAlias": "6",
-            "amount": 92000,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11047965,
-            "triggeredBy": 11049011,
-            "createdAt": "2026-12-13T16:03:20.162063+00:00",
-            "updatedAt": "2026-12-13T16:03:20.162069+00:00"
-          },
-          {
-            "id": 18910429,
-            "auctionId": 314265,
-            "bidderAlias": "6",
-            "amount": 91000,
-            "type": "AUTO",
-            "maxBidId": 11047965,
-            "triggeredBy": 11049010,
-            "createdAt": "2026-12-13T16:03:10.800438+00:00",
-            "updatedAt": "2026-12-13T16:03:10.800440+00:00"
-          },
-          {
-            "id": 18910428,
-            "auctionId": 314265,
-            "bidderAlias": "1",
-            "amount": 90500,
-            "type": "NORMAL",
-            "maxBidId": 11049010,
-            "triggeredBy": 11049010,
-            "createdAt": "2026-12-13T16:03:10.800427+00:00",
-            "updatedAt": "2026-12-13T16:03:10.800435+00:00"
-          },
-          {
-            "id": 18910425,
-            "auctionId": 314265,
-            "bidderAlias": "6",
-            "amount": 86000,
-            "type": "AUTO",
-            "maxBidId": 11047965,
-            "triggeredBy": 11049008,
-            "createdAt": "2026-12-13T16:03:01.411554+00:00",
-            "updatedAt": "2026-12-13T16:03:01.411557+00:00"
-          },
-          {
-            "id": 18910424,
-            "auctionId": 314265,
-            "bidderAlias": "1",
-            "amount": 85500,
-            "type": "NORMAL",
-            "maxBidId": 11049008,
-            "triggeredBy": 11049008,
-            "createdAt": "2026-12-13T16:03:01.411541+00:00",
-            "updatedAt": "2026-12-13T16:03:01.411549+00:00"
-          },
-          {
-            "id": 18908526,
-            "auctionId": 314265,
-            "bidderAlias": "6",
-            "amount": 82000,
-            "type": "NORMAL",
-            "maxBidId": 11047965,
-            "triggeredBy": 11047965,
-            "createdAt": "2026-12-12T11:15:00.008150+00:00",
-            "updatedAt": "2026-12-12T11:15:00.008154+00:00"
-          },
-          {
-            "id": 18908525,
-            "auctionId": 314265,
-            "bidderAlias": "5",
-            "amount": 81500,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11046806,
-            "triggeredBy": 11047965,
-            "createdAt": "2026-12-12T11:15:00.008135+00:00",
-            "updatedAt": "2026-12-12T11:15:00.008144+00:00"
-          },
-          {
-            "id": 18906533,
-            "auctionId": 314265,
-            "bidderAlias": "5",
-            "amount": 76000,
-            "type": "NORMAL",
-            "maxBidId": 11046806,
-            "triggeredBy": 11046806,
-            "createdAt": "2026-12-11T11:15:02.656973+00:00",
-            "updatedAt": "2026-12-11T11:15:02.656981+00:00"
-          },
-          {
-            "id": 18903906,
-            "auctionId": 314265,
-            "bidderAlias": "4",
-            "amount": 75500,
-            "type": "NORMAL",
-            "maxBidId": 11045303,
-            "triggeredBy": 11045303,
-            "createdAt": "2026-12-11T05:17:30.245406+00:00",
-            "updatedAt": "2026-12-11T05:17:30.245425+00:00"
-          },
-          {
-            "id": 18903905,
-            "auctionId": 314265,
-            "bidderAlias": "2",
-            "amount": 75000,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11043686,
-            "triggeredBy": 11045303,
-            "createdAt": "2026-12-11T05:17:30.245389+00:00",
-            "updatedAt": "2026-12-11T05:17:30.245402+00:00"
-          },
-          {
-            "id": 18903432,
-            "auctionId": 314265,
-            "bidderAlias": "2",
-            "amount": 71000,
-            "type": "AUTO",
-            "maxBidId": 11043686,
-            "triggeredBy": 11045036,
-            "createdAt": "2026-12-10T20:35:34.540347+00:00",
-            "updatedAt": "2026-12-10T20:35:34.540349+00:00"
-          },
-          {
-            "id": 18903431,
-            "auctionId": 314265,
-            "bidderAlias": "3",
-            "amount": 70500,
-            "type": "NORMAL",
-            "maxBidId": 11045036,
-            "triggeredBy": 11045036,
-            "createdAt": "2026-12-10T20:35:34.540337+00:00",
-            "updatedAt": "2026-12-10T20:35:34.540344+00:00"
-          },
-          {
-            "id": 18901219,
-            "auctionId": 314265,
-            "bidderAlias": "2",
-            "amount": 70000,
-            "type": "NORMAL",
-            "maxBidId": 11043686,
-            "triggeredBy": 11043686,
-            "createdAt": "2026-12-10T14:39:01.513277+00:00",
-            "updatedAt": "2026-12-10T14:39:01.513281+00:00"
-          },
-          {
-            "id": 18901218,
-            "auctionId": 314265,
-            "bidderAlias": "1",
-            "amount": 69500,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11040686,
-            "triggeredBy": 11043686,
-            "createdAt": "2026-12-10T14:39:01.513263+00:00",
-            "updatedAt": "2026-12-10T14:39:01.513272+00:00"
-          },
-          {
-            "id": 18895982,
-            "auctionId": 314265,
-            "bidderAlias": "1",
-            "amount": 69000,
-            "type": "NORMAL",
-            "maxBidId": 11040686,
-            "triggeredBy": 11040686,
-            "createdAt": "2026-12-09T19:34:17.581265+00:00",
-            "updatedAt": "2026-12-09T19:34:17.581288+00:00"
-          }
-        ],
-        "myBidderAlias": null,
-        "myMaxBid": null,
-        "highestBid": {
-          "id": 18913409,
-          "auctionId": 314265,
-          "bidderAlias": null,
-          "amount": 102000,
-          "type": "NORMAL",
-          "maxBidId": 11050733,
-          "triggeredBy": 11050733,
-          "createdAt": "2026-12-14T09:00:33.740901+00:00",
-          "updatedAt": "2026-12-14T09:00:33.740906+00:00",
-          "eurAmount": 9050
-        },
-        "buyNowAvailable": false,
-        "releasing": null,
-        "isHighestBidLowerThanResidualLoanValue": false
-      },
-      "processObject": {
-        "id": "7296113",
-        "conditionClassification": "TESTED",
-        "baseObject": {
-          "id": "530727",
-          "familyName": "Master",
-          "fabricAndMake": "RENAULT VB",
-          "brand": "Renault",
-          "registrationCountry": "se",
-          "baseObjectType": "LIGHT_TRUCK",
-          "body": "Van",
-          "year": "2017",
-          "fuels": [
-            {
-              "fuelCode": "Diesel",
-              "powerUnit": "EG",
-              "enginePower": 96,
-              "enginePowerHp": 131,
-              "fuelTankVolume": ""
-            }
-          ],
-          "registrationPlate": "PFF124",
-          "salesFlow": "CORPORATE_CARS",
-          "odometerReading": null,
-          "createdAt": "2026-11-19T15:43:44.166036+00:00",
-          "state": "MANUAL_VALUATION_PENDING",
-          "gearbox": "Manual",
-          "exteriorColor": "White",
-          "modelName": "Master 2.3 dCi Pickup/Chassi FAP FWD (130hk)",
-          "earliestAvailableAt": null,
-          "modelId": null,
-          "odometerUnit": "km",
-          "technicalSpecification": {
-            "modelId": null,
-            "vehicle": {
-              "brand": "Renault",
-              "body": "Van",
-              "modelName": "Master 2.3 dCi Pickup/Chassi FAP FWD (130hk)",
-              "familyName": "Master"
-            },
-            "year": "2017"
-          }
-        },
-        "leaseReturnProperties": {},
-        "offsiteSalesContact": null,
-        "car360Spin": null,
-        "vehicleType": "LIGHT_TRANSPORT",
-        "baseObjectId": "530727",
-        "proactiveBrokering": null,
-        "objectType": "LIGHT_TRUCK",
-        "isFixedPrice": false,
-        "certified": false,
-        "buyNowAmount": null,
-        "statisticalValuation": {
-          "bpGreen": null,
-          "bpOrange": 125700,
-          "marketPrice": 125700,
-          "bpWhite": 125700
-        },
-        "presentationApproved": false,
-        "displayCar360Spin": true,
-        "reducedPrice": false,
-        "createdAt": "2026-11-19 15:43:44.736870+00:00",
-        "testDriveAllowed": true,
-        "state": "AUCTION",
-        "isReleasable": false,
-        "sellMethod": "BIDDING",
-        "initialBuyNowAmount": null,
-        "properties": {
-          "familyName": "Master",
-          "package": "Dubbelhytt",
-          "mustExport": false,
-          "brand": "Renault",
-          "saleLimitedToCorporate": false,
-          "adHeader": "Master 2.3 dCi Pickup/Chassi (130hk) Dubbelhytt",
-          "ecoFriendly": false,
-          "body": "Van",
-          "heavyEquipment": false,
-          "registrationPlate": "PFF124",
-          "fuels": [
-            {
-              "fuelCode": "Diesel",
-              "consumption": 8.2,
-              "enginePower": 131,
-              "co2": 212
-            }
-          ],
-          "deductibleVat": true,
-          "odometerReading": 39960,
-          "modelYear": 2017,
-          "gearbox": "Manual",
-          "title": "Renault Master 2.3 dCi Pickup/Chassi FAP 2WD (130hk)",
-          "exteriorColor": "White",
-          "modelName": "Master 2.3 dCi Pickup/Chassi FAP FWD (130hk)",
-          "hasUnpaidLoan": false,
-          "odometerUnit": "km",
-          "numberOfPreviousOwners": 2,
-          "exportable": true,
-          "heading1": "Renault Master",
-          "heading2": "2.3 dCi Pickup/Chassi FAP FWD",
-          "heading3": "Dubbelhytt"
-        },
-        "exportable": true,
-        "deductibleVat": true,
-        "collisionWarranty": null,
-        "title": "Renault Master 2.3 dCi Pickup/Chassi FAP 2WD (130hk)",
-        "brand": "Renault",
-        "familyName": "Master",
-        "modelName": "Master 2.3 dCi Pickup/Chassi FAP FWD (130hk)",
-        "package": "Dubbelhytt",
-        "heading1": "Renault Master",
-        "heading2": "2.3 dCi Pickup/Chassi FAP FWD",
-        "heading3": "Dubbelhytt"
-      },
-      "previewImages": [
-        {
-          "processObjectId": "7296113",
-          "uri": "https://kvdbil-images.imgix.net/7296113/4c05b3dd.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296113/4c05b3dd.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 1
-        },
-        {
-          "processObjectId": "7296113",
-          "uri": "https://kvdbil-images.imgix.net/7296113/edd2eb21.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296113/edd2eb21.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 2
-        }
-      ],
-      "previewImage": "https://kvdbil-images.imgix.net/7296113/4c05b3dd.jpg"
-    }
-  ],
+  "similarAuctions": [],
   "activeAuction": {
     "auctionId": "314531",
     "closed": true,
@@ -2425,6 +1759,6 @@
     "closedAt": "2026-12-14T09:48:41.985496+00:00",
     "updatedAt": "2026-12-14T09:48:42.115851+00:00"
   },
-  "_scraped_at": "2026-12-14T09:55:08.362365+00:00",
+  "_scraped_at": "2026-12-14T11:34:22.036395+00:00",
   "_url": "https://www.kvd.se/auktioner/renault-master-2-3-dci-fap-2wd-150hk-314531"
 }

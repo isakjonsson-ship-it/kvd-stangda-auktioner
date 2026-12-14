@@ -44,23 +44,14 @@
   "eurBuyNowAmount": null,
   "winningBid": null,
   "processObject": {
-    "id": "7294346",
-    "conditionClassification": null,
+    "isReleasable": false,
+    "vehicleType": "MACHINES",
+    "proactiveBrokering": null,
+    "leaseReturnProperties": {},
+    "displayCar360Spin": true,
     "baseObject": {
-      "id": "527236",
-      "familyName": null,
-      "fabricAndMake": "AGADOS ADAM B2",
-      "brand": null,
-      "registrationCountry": "se",
+      "modelName": null,
       "authorityRegisterInformation": {
-        "environmentalClassification": {
-          "fuels": [],
-          "ecoFriendly": false,
-          "emissionClass": null,
-          "innovationCode": null,
-          "environmentalClass": null,
-          "environmentalClassEuro": null
-        },
         "vehicleInspectionInformation": {
           "inspections": [
             {
@@ -81,12 +72,6 @@
           "inspectionValidToDate": "2028-03-31",
           "inspectionExemptionGroup": null
         },
-        "registrationInformation": {
-          "registrationPlate": "DGZ307",
-          "deregistrationDate": null,
-          "deregistrationText": null,
-          "deregistrationReason": null
-        },
         "vehicleOrigin": {
           "originCode": "INFÖRT",
           "originCodeReason": null,
@@ -95,27 +80,6 @@
           "importRegistrationDate": null,
           "importedForPersonalUse": false,
           "importedPreviouslyRegistered": false
-        },
-        "vehicleInformation": {
-          "vin": "TKXA12235BCBA7094",
-          "body": "DC",
-          "type": "LIGHT_TRAILER",
-          "year": "2012",
-          "model": "MULTITRANSPORT ADAM B2",
-          "rawType": "SLÄP",
-          "modelYear": "2012",
-          "categoryEu": null,
-          "groupNumber": "ÖV 000000",
-          "modelNumber": "ÖV 000000",
-          "chassisNumber": "TKXA12235BCBA7094",
-          "exteriorColor": "Grey",
-          "fabricAndMake": "AGADOS ADAM B2",
-          "baseObjectType": "LIGHT_TRAILER",
-          "manufactureCode": null,
-          "manufactureMonth": null,
-          "registrationDate": "2012-01-16",
-          "initialTrafficDate": "2012-02-02",
-          "registrationPlateReused": null
         },
         "generalTechSpecification": {
           "eeg": null,
@@ -145,6 +109,14 @@
           "maxPullWeightBExtended": null,
           "maxSingle Axle TrailerWeight": null
         },
+        "environmentalClassification": {
+          "fuels": [],
+          "ecoFriendly": false,
+          "emissionClass": null,
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": null
+        },
         "additionalTechSpecification": {
           "raceCar": null,
           "wheelbase1": 600,
@@ -163,23 +135,54 @@
         },
         "vehicleStatus": {
           "tax": 402
+        },
+        "vehicleInformation": {
+          "vin": "TKXA12235BCBA7094",
+          "body": "DC",
+          "type": "LIGHT_TRAILER",
+          "year": "2012",
+          "model": "MULTITRANSPORT ADAM B2",
+          "rawType": "SLÄP",
+          "modelYear": "2012",
+          "categoryEu": null,
+          "groupNumber": "ÖV 000000",
+          "modelNumber": "ÖV 000000",
+          "chassisNumber": "TKXA12235BCBA7094",
+          "exteriorColor": "Grey",
+          "fabricAndMake": "AGADOS ADAM B2",
+          "baseObjectType": "LIGHT_TRAILER",
+          "manufactureCode": null,
+          "manufactureMonth": null,
+          "registrationDate": "2012-01-16",
+          "initialTrafficDate": "2012-02-02",
+          "registrationPlateReused": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "DGZ307",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
         }
       },
-      "baseObjectType": "LIGHT_TRAILER",
-      "body": null,
-      "year": null,
-      "fuels": [],
+      "fabricAndMake": "AGADOS ADAM B2",
       "registrationPlate": "DGZ307",
-      "salesFlow": "CORPORATE_CARS",
-      "odometerReading": null,
-      "createdAt": "2026-11-03T09:07:23.374859+00:00",
-      "state": "MANUAL_VALUATION_PENDING",
-      "gearbox": null,
-      "exteriorColor": "Grey",
-      "modelName": null,
-      "earliestAvailableAt": null,
-      "modelId": null,
+      "year": null,
       "odometerUnit": "km",
+      "createdAt": "2026-11-03T09:07:23.374859+00:00",
+      "id": "527236",
+      "gearbox": null,
+      "earliestAvailableAt": null,
+      "salesFlow": "CORPORATE_CARS",
+      "familyName": null,
+      "fuels": [],
+      "odometerReading": null,
+      "baseObjectType": "LIGHT_TRAILER",
+      "exteriorColor": "Grey",
+      "modelId": null,
+      "brand": null,
+      "registrationCountry": "se",
+      "state": "MANUAL_VALUATION_PENDING",
+      "body": null,
       "technicalSpecification": {
         "modelId": null,
         "vehicle": {
@@ -191,97 +194,24 @@
         "year": null
       }
     },
-    "leaseReturnProperties": {},
-    "offsiteSalesContact": {
-      "cityLongitude": 16.192421,
-      "cityLatitude": 58.587745,
-      "city": "Norrköping",
-      "country": "se"
-    },
-    "car360Spin": null,
-    "vehicleType": "MACHINES",
-    "orderableAdditionalServices": {
-      "tradein": false,
-      "transport": false,
-      "insurance": false,
-      "finance": false,
-      "warranty": false,
-      "extraTires": false
-    },
-    "baseObjectId": "527236",
-    "proactiveBrokering": null,
-    "objectType": "MACHINE_OTHER",
-    "isFixedPrice": false,
-    "certified": false,
-    "buyNowAmount": null,
-    "statisticalValuation": null,
-    "presentationApproved": false,
-    "displayCar360Spin": true,
-    "reducedPrice": false,
     "createdAt": "2026-11-03 09:07:23.645523+00:00",
-    "testDriveAllowed": true,
-    "state": "AUCTION_RESOLUTION",
-    "isReleasable": false,
-    "sellMethod": "BIDDING",
-    "initialBuyNowAmount": null,
     "properties": {
-      "familyName": "Släp med kåpa och elektrisk tipp",
+      "towbar": false,
       "drivingBan": false,
-      "inspectionValidToDate": "2028-03-31",
-      "ecoFriendly": false,
+      "inspectionPeriod": "2026-03-26 - 2028-03-31",
+      "odometerUnit": "km",
+      "heavyEquipment": true,
+      "maxPayload": 2642,
+      "formattedEquipment": [],
       "remarks": {
         "EXTERIOR": [],
-        "INTERIOR": [],
-        "ENGINE_AND_GEARBOX": [],
-        "TIRES": [],
         "BRAKES": [],
-        "TECHNOLOGY_AND_EQUIPMENT": []
+        "ENGINE_AND_GEARBOX": [],
+        "TECHNOLOGY_AND_EQUIPMENT": [],
+        "TIRES": [],
+        "INTERIOR": []
       },
-      "height": 2700,
-      "odometerUnit": "km",
-      "numberOfPreviousOwners": 4,
-      "heading2": "Släp med kåpa och elektrisk tipp",
-      "initialTrafficDate": "2012-02-02",
-      "mediation": true,
-      "width": 2170,
-      "fuels": [],
-      "deductibleVat": true,
-      "totalWeight": 3500,
-      "heading1": "AGADOS ADAM B2",
-      "registrationPlateCountry": "se",
-      "taxFee": 402,
-      "saleLimitedToCorporate": true,
-      "description": {
-        "sv": "Tekniska uppgifter & utrustning:\rAluminiumkåpa\rElektrisk tippfunktion\rLaddare\r13-polig elkontakt\r\rFlakmått:\rLängd: 415 cm\rBredd: 210 cm\rInvändig höjd: Ca 160 cm\rTotalhöjd: 270 cm\r\rMedföljande utrustning:\rSommarhjul med aluminiumfälgar\rDubbade vinterhjul\rTvå extra vinterhjul\r\rRost, skav och repor förekommer.\rSe bilder egen skickbedömning.",
-        "en": "Technical data &amp; equipment: Aluminum cover Electric tilt function Charger 13-pin electrical connector Platform dimensions: Length: 415 cm Width: 210 cm Internal height: Approx. 160 cm Total height: 270 cm Included equipment: Summer wheels with aluminum rims Studded winter wheels Two extra winter wheels Rust, scuffs and scratches are present. See pictures for your own condition assessment.",
-        "fi": "Tekniset tiedot ja varusteet:\nAlumiinikate\nSähköinen kallistustoiminto\nLaturi\n13-napainen sähköliitin\n\nLavakoot:\nPituus: 415 cm\nLeveys: 210 cm\nSisäkorkeus: Noin 160 cm\nKokonaiskorkeus: 270 cm\n\nMukana varusteet:\nKesärenkaat alumiinivanteilla\nNastarenkaat talveen\nKaksi ylimääräistä talvirengasta\n\nRuostetta, kulumia ja naarmuja esiintyy.\nKatso kuvat oman kunnon arviointia varten.",
-        "et": "Tehnilised andmed ja varustus:\nAlumiiniumkate\nElektriline kallutusfunktsioon\nLaadija\n13-kontaktiline elektripistik\n\nLaotpikkus:\nPikkus: 415 cm\nLaius: 210 cm\nSisemine kõrgus: U 160 cm\nKokku kõrgus: 270 cm\n\nKaasasolev varustus:\nSuverehvid alumiinvelgedega\nNaelrehvid talveks\nKaks lisatalverehvi\n\nEsineb roostet, kulumist ja kriime.\nSeadme enda seisundi hindamiseks vaadake pilte.",
-        "pl": "Dane techniczne i wyposażenie:\nAluminiowa osłona\nElektryczna funkcja przechyłu\nŁadowarka\n13-pinowe złącze elektryczne\n\nWymiary skrzyni:\nDługość: 415 cm\nSzerokość: 210 cm\nWysokość wewnętrzna: ok. 160 cm\nWysokość całkowita: 270 cm\n\nZałączone wyposażenie:\nOpony letnie z aluminiowymi felgami\nOpony zimowe z kolcami\nDwa dodatkowe opony zimowe\n\nWystępuje rdza, otarcia i rysy.\nZobacz zdjęcia dla własnej oceny stanu.",
-        "de": "Technische Daten & Ausstattung:\nAluminiumabdeckung\nElektrische Kippfunktion\nLadegerät\n13-poliger Stecker\n\nLadeflächenmaße:\nLänge: 415 cm\nBreite: 210 cm\nInnere Höhe: Ca. 160 cm\nGesamthöhe: 270 cm\n\nMitgeliefertes Zubehör:\nSommerreifen mit Aluminiumfelgen\nGepunktete Winterreifen\nZwei zusätzliche Winterreifen\n\nRost, Abschürfungen und Kratzer vorhanden.\nSiehe Bilder für eigene Zustandsbewertung.",
-        "da": "Tekniske data & udstyr:\nAluminiumskærm\nElektrisk tipfunktion\nOplader\n13-polet elstik\n\nKassemål:\nLængde: 415 cm\nBredde: 210 cm\nIndvendig højde: Ca. 160 cm\nTotalhøjde: 270 cm\n\nMedfølgende udstyr:\nSommerdæk med aluminiumsfælge\nPigdæk til vinter\nTo ekstra vinterdæk\n\nRust, slid og ridser forekommer.\nSe billeder for egen vurdering af stand."
-      },
-      "modelYear": 2012,
-      "maxPayload": 2642,
-      "title": "AGADOS ADAM B2",
-      "exteriorColor": "Grey",
-      "length": 5670,
-      "importedForPersonalUse": false,
-      "exportable": true,
-      "residualLoanValue": 0,
-      "equipment": [
-        ""
-      ],
-      "taxWeight": 3500,
-      "mustExport": false,
-      "brand": "AGADOS",
-      "registrationCountry": "se",
       "curbWeight": 858,
-      "inspectionPeriod": "2026-03-26 - 2028-03-31",
-      "heavyEquipment": true,
-      "registrationPlate": "DGZ307",
-      "isRepairObject": false,
-      "formattedEquipment": [],
-      "towbar": false,
       "remarksLocalized": {
         "TIRES": null,
         "BRAKES": null,
@@ -290,33 +220,103 @@
         "ENGINE_AND_GEARBOX": null,
         "TECHNOLOGY_AND_EQUIPMENT": null
       },
-      "dateOfInspection": "2026-03-26",
+      "residualLoanValue": 0,
+      "hasUnpaidLoan": false,
+      "isRepairObject": false,
+      "modelName": "ADAM B2",
+      "totalWeight": 3500,
+      "height": 2700,
+      "registrationPlate": "DGZ307",
+      "ecoFriendly": false,
+      "equipment": [
+        ""
+      ],
       "grades": {
         "EXTERIOR": {},
-        "TOTAL": {},
-        "INTERIOR": {},
-        "ENGINE_AND_GEARBOX": {
-          "min": 1,
-          "value": 2,
-          "max": 3
-        },
         "BRAKES": {
           "min": 1,
-          "value": 2,
-          "max": 3
+          "max": 3,
+          "value": 2
         },
+        "ENGINE_AND_GEARBOX": {
+          "min": 1,
+          "max": 3,
+          "value": 2
+        },
+        "TOTAL": {},
         "TECHNOLOGY_AND_EQUIPMENT": {
           "min": 1,
-          "value": 2,
-          "max": 3
-        }
+          "max": 3,
+          "value": 2
+        },
+        "INTERIOR": {}
       },
-      "modelName": "ADAM B2",
-      "hasUnpaidLoan": false,
-      "chassisNumber": "TKXA12235BCBA7094",
+      "importedForPersonalUse": false,
+      "registrationCountry": "se",
+      "taxFee": 402,
+      "width": 2170,
+      "saleLimitedToCorporate": true,
+      "inspectionValidToDate": "2028-03-31",
+      "length": 5670,
+      "heading2": "Släp med kåpa och elektrisk tipp",
+      "dateOfInspection": "2026-03-26",
+      "heading1": "AGADOS ADAM B2",
+      "initialTrafficDate": "2012-02-02",
+      "description": {
+        "et": "Tehnilised andmed ja varustus:\nAlumiiniumkate\nElektriline kallutusfunktsioon\nLaadija\n13-kontaktiline elektripistik\n\nLaotpikkus:\nPikkus: 415 cm\nLaius: 210 cm\nSisemine kõrgus: U 160 cm\nKokku kõrgus: 270 cm\n\nKaasasolev varustus:\nSuverehvid alumiinvelgedega\nNaelrehvid talveks\nKaks lisatalverehvi\n\nEsineb roostet, kulumist ja kriime.\nSeadme enda seisundi hindamiseks vaadake pilte.",
+        "sv": "Tekniska uppgifter & utrustning:\rAluminiumkåpa\rElektrisk tippfunktion\rLaddare\r13-polig elkontakt\r\rFlakmått:\rLängd: 415 cm\rBredd: 210 cm\rInvändig höjd: Ca 160 cm\rTotalhöjd: 270 cm\r\rMedföljande utrustning:\rSommarhjul med aluminiumfälgar\rDubbade vinterhjul\rTvå extra vinterhjul\r\rRost, skav och repor förekommer.\rSe bilder egen skickbedömning.",
+        "da": "Tekniske data & udstyr:\nAluminiumskærm\nElektrisk tipfunktion\nOplader\n13-polet elstik\n\nKassemål:\nLængde: 415 cm\nBredde: 210 cm\nIndvendig højde: Ca. 160 cm\nTotalhøjde: 270 cm\n\nMedfølgende udstyr:\nSommerdæk med aluminiumsfælge\nPigdæk til vinter\nTo ekstra vinterdæk\n\nRust, slid og ridser forekommer.\nSe billeder for egen vurdering af stand.",
+        "fi": "Tekniset tiedot ja varusteet:\nAlumiinikate\nSähköinen kallistustoiminto\nLaturi\n13-napainen sähköliitin\n\nLavakoot:\nPituus: 415 cm\nLeveys: 210 cm\nSisäkorkeus: Noin 160 cm\nKokonaiskorkeus: 270 cm\n\nMukana varusteet:\nKesärenkaat alumiinivanteilla\nNastarenkaat talveen\nKaksi ylimääräistä talvirengasta\n\nRuostetta, kulumia ja naarmuja esiintyy.\nKatso kuvat oman kunnon arviointia varten.",
+        "en": "Technical data &amp; equipment: Aluminum cover Electric tilt function Charger 13-pin electrical connector Platform dimensions: Length: 415 cm Width: 210 cm Internal height: Approx. 160 cm Total height: 270 cm Included equipment: Summer wheels with aluminum rims Studded winter wheels Two extra winter wheels Rust, scuffs and scratches are present. See pictures for your own condition assessment.",
+        "pl": "Dane techniczne i wyposażenie:\nAluminiowa osłona\nElektryczna funkcja przechyłu\nŁadowarka\n13-pinowe złącze elektryczne\n\nWymiary skrzyni:\nDługość: 415 cm\nSzerokość: 210 cm\nWysokość wewnętrzna: ok. 160 cm\nWysokość całkowita: 270 cm\n\nZałączone wyposażenie:\nOpony letnie z aluminiowymi felgami\nOpony zimowe z kolcami\nDwa dodatkowe opony zimowe\n\nWystępuje rdza, otarcia i rysy.\nZobacz zdjęcia dla własnej oceny stanu.",
+        "de": "Technische Daten & Ausstattung:\nAluminiumabdeckung\nElektrische Kippfunktion\nLadegerät\n13-poliger Stecker\n\nLadeflächenmaße:\nLänge: 415 cm\nBreite: 210 cm\nInnere Höhe: Ca. 160 cm\nGesamthöhe: 270 cm\n\nMitgeliefertes Zubehör:\nSommerreifen mit Aluminiumfelgen\nGepunktete Winterreifen\nZwei zusätzliche Winterreifen\n\nRost, Abschürfungen und Kratzer vorhanden.\nSiehe Bilder für eigene Zustandsbewertung."
+      },
       "numberOfSeats": 1,
+      "taxWeight": 3500,
+      "modelYear": 2012,
+      "fuels": [],
+      "chassisNumber": "TKXA12235BCBA7094",
+      "brand": "AGADOS",
+      "title": "AGADOS ADAM B2",
+      "mediation": true,
+      "deductibleVat": true,
+      "mustExport": false,
+      "familyName": "Släp med kåpa och elektrisk tipp",
+      "numberOfPreviousOwners": 4,
+      "exteriorColor": "Grey",
+      "registrationPlateCountry": "se",
+      "exportable": true,
       "heading3": null
     },
+    "id": "7294346",
+    "isFixedPrice": false,
+    "baseObjectId": "527236",
+    "statisticalValuation": null,
+    "certified": false,
+    "conditionClassification": null,
+    "initialBuyNowAmount": null,
+    "presentationApproved": false,
+    "testDriveAllowed": true,
+    "sellMethod": "BIDDING",
+    "reducedPrice": false,
+    "offsiteSalesContact": {
+      "city": "Norrköping",
+      "cityLatitude": 58.587745,
+      "country": "se",
+      "cityLongitude": 16.192421
+    },
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": false,
+      "insurance": false,
+      "finance": false,
+      "warranty": false,
+      "extraTires": false
+    },
+    "state": "AUCTION_RESOLUTION",
+    "car360Spin": null,
+    "buyNowAmount": null,
+    "objectType": "MACHINE_OTHER",
     "exportable": true,
     "deductibleVat": true,
     "collisionWarranty": null,
@@ -1245,6 +1245,6 @@
     "closedAt": "2026-12-14T08:15:00.007524+00:00",
     "updatedAt": "2026-12-14T08:15:00.082171+00:00"
   },
-  "_scraped_at": "2026-12-14T08:54:34.262726+00:00",
+  "_scraped_at": "2026-12-14T11:33:33.936051+00:00",
   "_url": "https://www.kvd.se/auktioner/agados-adam-b2-310948"
 }

@@ -44,239 +44,93 @@
   "eurBuyNowAmount": null,
   "winningBid": null,
   "processObject": {
-    "isReleasable": false,
-    "vehicleType": "CAR",
-    "proactiveBrokering": null,
-    "leaseReturnProperties": {},
-    "displayCar360Spin": true,
-    "baseObject": {
-      "modelName": null,
-      "authorityRegisterInformation": {
-        "vehicleInspectionInformation": {
-          "inspections": [
-            {
-              "inspectionType": "5",
-              "odometerReading": 914830,
-              "dateOfInspection": "2026-04-25"
-            },
-            {
-              "inspectionType": "7",
-              "odometerReading": null,
-              "dateOfInspection": "2025-07-17"
-            }
-          ],
-          "inspectionGroup": "36/24/14",
-          "odometerReading": 91483,
-          "inspectionPeriod": "2026-04-25 - 2027-06-30",
-          "dateOfInspection": "2026-04-25",
-          "inspectionValidToDate": "2027-06-30",
-          "inspectionExemptionGroup": null
-        },
-        "vehicleOrigin": {
-          "originCode": "TULL",
-          "originCodeReason": "FLYTT",
-          "importerIdentifier": null,
-          "preRegistrationDate": null,
-          "importRegistrationDate": "2021-11-26",
-          "importedForPersonalUse": true,
-          "importedPreviouslyRegistered": true
-        },
-        "generalTechSpecification": {
-          "eeg": null,
-          "fuels": [
-            {
-              "fuelCode": "Petrol",
-              "powerUnit": "SAE",
-              "enginePower": 213,
-              "enginePowerHp": 290,
-              "fuelTankVolume": 70
-            },
-            {
-              "fuelCode": "Ethanol",
-              "powerUnit": "SAE",
-              "enginePower": 213,
-              "enginePowerHp": 290,
-              "fuelTankVolume": ""
-            }
-          ],
-          "width": 1990,
-          "height": null,
-          "length": 5050,
-          "gearbox": "Automatic",
-          "variant": null,
-          "version": null,
-          "taxWeight": 2210,
-          "curbWeight": 2210,
-          "maxPayload": 593,
-          "totalWeight": 2803,
-          "chassisCode1": null,
-          "chassisCode2": null,
-          "cubicCapacity": null,
-          "numPassengers": "6",
-          "numberOfSeats": 7,
-          "fourWheelDrive": true,
-          "maxPullWeightB": "",
-          "clutchMechanism1": null,
-          "clutchMechanism2": null,
-          "maxTrailerWeight": null,
-          "chassisCodeSupplement": null,
-          "maxPullWieghtNoBreaks": null,
-          "maxPullWeightBExtended": null,
-          "maxSingle Axle TrailerWeight": null
-        },
-        "environmentalClassification": {
-          "fuels": [
-            {
-              "co2": "",
-              "nox": "",
-              "nox4": null,
-              "fuelCode": "Petrol",
-              "hcThcNox": "",
-              "consumption": "",
-              "noiseLevel": "",
-              "emissionUnit": "g/km",
-              "innovationCo2": null,
-              "particleValue": "",
-              "particleMass4": null,
-              "consumptionUnit": "",
-              "rangeNedcDrive": null,
-              "rangeWltpDrive": null,
-              "consumptionUrban": "",
-              "rangeCityWltpDrive": null,
-              "consumptionExtraUrban": "",
-              "electricEnergyConsumption": null,
-              "energyConsumptionWltpDrive": null
-            },
-            {
-              "co2": "",
-              "nox": "",
-              "nox4": null,
-              "fuelCode": "Ethanol",
-              "hcThcNox": "",
-              "consumption": "",
-              "noiseLevel": "",
-              "emissionUnit": "g/km",
-              "innovationCo2": null,
-              "particleValue": "",
-              "particleMass4": null,
-              "consumptionUnit": "",
-              "rangeNedcDrive": null,
-              "rangeWltpDrive": null,
-              "consumptionUrban": "",
-              "rangeCityWltpDrive": null,
-              "consumptionExtraUrban": "",
-              "electricEnergyConsumption": null,
-              "energyConsumptionWltpDrive": null
-            }
-          ],
-          "ecoFriendly": false,
-          "emissionClass": null,
-          "innovationCode": null,
-          "environmentalClass": null,
-          "environmentalClassEuro": null
-        },
-        "additionalTechSpecification": {
-          "raceCar": null,
-          "wheelbase1": 2860,
-          "wheelbase2": null,
-          "wheelbase3": null,
-          "wheelbase4": null,
-          "equipment1": null,
-          "equipment2": null,
-          "equipment3": null,
-          "maximumSpeed": null,
-          "numAxleShafts": 2,
-          "passengerAirBag": true,
-          "tyreDimensionRear": "P245/60R18",
-          "tyreDimensionFront": "P245/60R18",
-          "dualSteeringControl": null
-        },
-        "vehicleStatus": {
-          "tax": 1548
-        },
-        "vehicleInformation": {
-          "vin": "1FM5K8D87HGC90086",
-          "body": "AC",
-          "type": "CAR",
-          "year": "2017",
-          "model": "EXPLORER XLT",
-          "rawType": "PB",
-          "modelYear": "2017",
-          "categoryEu": null,
-          "groupNumber": "FO 000000",
-          "modelNumber": "FO 000000",
-          "chassisNumber": "1FM5K8D87HGC90086",
-          "exteriorColor": "Silver",
-          "fabricAndMake": "FORD",
-          "baseObjectType": "CAR",
-          "manufactureCode": null,
-          "manufactureMonth": null,
-          "registrationDate": "2021-11-26",
-          "initialTrafficDate": "2022-08-09",
-          "registrationPlateReused": null
-        },
-        "registrationInformation": {
-          "registrationPlate": "KZG89X",
-          "deregistrationDate": null,
-          "deregistrationText": null,
-          "deregistrationReason": null
-        }
-      },
-      "fabricAndMake": "FORD",
-      "registrationPlate": "KZG89X",
-      "year": null,
-      "odometerUnit": "km",
-      "createdAt": "2026-11-17T07:31:00.765741+00:00",
-      "id": "530056",
-      "gearbox": "Automatic",
-      "earliestAvailableAt": null,
-      "salesFlow": "CONSUMER_CARS",
-      "familyName": null,
-      "fuels": [
-        {
-          "fuelCode": "Petrol",
-          "powerUnit": "SAE",
-          "enginePower": 213,
-          "enginePowerHp": 290,
-          "fuelTankVolume": 70
-        },
-        {
-          "fuelCode": "Ethanol",
-          "powerUnit": "SAE",
-          "enginePower": 213,
-          "enginePowerHp": 290,
-          "fuelTankVolume": ""
-        }
-      ],
-      "odometerReading": 97000,
-      "baseObjectType": "CAR",
-      "exteriorColor": "Silver",
-      "modelId": null,
-      "brand": null,
-      "registrationCountry": "se",
-      "state": "PREPARING_SALES_AGREEMENT",
-      "body": null,
-      "technicalSpecification": {
-        "modelId": null,
-        "vehicle": {
-          "brand": null,
-          "body": null,
-          "modelName": null,
-          "familyName": null
-        },
-        "year": null
-      }
-    },
-    "createdAt": "2026-11-18 10:12:45.032154+00:00",
+    "isFixedPrice": false,
+    "car360Spin": null,
+    "certified": false,
+    "id": "7295916",
+    "buyNowAmount": null,
     "properties": {
-      "towbar": false,
-      "drivingBan": false,
-      "inspectionPeriod": "2026-04-25 - 2027-06-30",
-      "odometerUnit": "km",
+      "mediation": true,
+      "remarks": {
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "key": "Bilen är USA-importerad, saknar dimljus bak",
+            "category": "TECHNOLOGY_AND_EQUIPMENT",
+            "id": "0"
+          }
+        ],
+        "TIRES": [
+          {
+            "key": "Torrsprickor i 4 lösa sommardäck",
+            "category": "TIRES",
+            "id": "0"
+          }
+        ],
+        "ENGINE_AND_GEARBOX": [
+          {
+            "key": "Mindre oljeläckage",
+            "category": "ENGINE_AND_GEARBOX",
+            "id": "0"
+          }
+        ],
+        "EXTERIOR": [
+          {
+            "key": "Ytrost motorhuv",
+            "category": "EXTERIOR",
+            "id": "0"
+          },
+          {
+            "key": "Mindre buckla tak, Flertal rostangrepp,Flertal stenskott, dörruppslag och repor",
+            "category": "EXTERIOR",
+            "id": "1"
+          },
+          {
+            "key": "Regplåtar sitter löst",
+            "category": "EXTERIOR",
+            "id": "2"
+          }
+        ],
+        "INTERIOR": [],
+        "BRAKES": [
+          {
+            "key": "Bromsvibrationer vid inbromsning",
+            "category": "BRAKES",
+            "id": "0"
+          }
+        ]
+      },
+      "saleLimitedToCorporate": false,
       "textile": "Textil",
+      "remarksLocalized": {
+        "TIRES": "Torrsprickor i 4 lösa sommardäck",
+        "BRAKES": "Bromsvibrationer vid inbromsning",
+        "EXTERIOR": "Ytrost motorhuv. Mindre buckla tak, Flertal rostangrepp,Flertal stenskott, dörruppslag och repor. Regplåtar sitter löst",
+        "INTERIOR": null,
+        "ENGINE_AND_GEARBOX": "Mindre oljeläckage",
+        "TECHNOLOGY_AND_EQUIPMENT": "Bilen är USA-importerad, saknar dimljus bak"
+      },
+      "towbar": false,
+      "modelName": "Explorer 3.5 V6 FFV 4WD (294hk)",
+      "odometerUnit": "km",
+      "residualLoanValue": 0,
+      "modelYear": 2017,
+      "registrationPlateCountry": "se",
+      "inspectionValidToDate": "2027-06-30",
+      "inspectionPeriod": "2026-04-25 - 2027-06-30",
       "heavyEquipment": false,
-      "maxPayload": 593,
-      "gearbox": "Automatic",
+      "width": 1990,
+      "dateOfInspection": "2026-04-25",
+      "registrationCountry": "se",
+      "isRepairObject": false,
+      "exteriorColor": "Silver",
+      "importedForPersonalUse": true,
+      "taxFee": 1548,
+      "chassisNumber": "1FM5K8D87HGC90086",
+      "finishType": "Metallic",
+      "numberOfSeats": 7,
+      "curbWeight": 2210,
+      "brand": "Ford",
+      "exportable": true,
       "formattedEquipment": [
         {
           "key": "4WD",
@@ -411,70 +265,43 @@
           "priority": 21
         }
       ],
-      "remarks": {
-        "EXTERIOR": [
-          {
-            "id": "0",
-            "category": "EXTERIOR",
-            "key": "Ytrost motorhuv"
-          },
-          {
-            "id": "1",
-            "category": "EXTERIOR",
-            "key": "Mindre buckla tak, Flertal rostangrepp,Flertal stenskott, dörruppslag och repor"
-          },
-          {
-            "id": "2",
-            "category": "EXTERIOR",
-            "key": "Regplåtar sitter löst"
-          }
-        ],
-        "BRAKES": [
-          {
-            "id": "0",
-            "category": "BRAKES",
-            "key": "Bromsvibrationer vid inbromsning"
-          }
-        ],
-        "ENGINE_AND_GEARBOX": [
-          {
-            "id": "0",
-            "category": "ENGINE_AND_GEARBOX",
-            "key": "Mindre oljeläckage"
-          }
-        ],
-        "TECHNOLOGY_AND_EQUIPMENT": [
-          {
-            "id": "0",
-            "category": "TECHNOLOGY_AND_EQUIPMENT",
-            "key": "Bilen är USA-importerad, saknar dimljus bak"
-          }
-        ],
-        "TIRES": [
-          {
-            "id": "0",
-            "category": "TIRES",
-            "key": "Torrsprickor i 4 lösa sommardäck"
-          }
-        ],
-        "INTERIOR": []
+      "initialTrafficDate": "2022-08-09",
+      "familyName": "Explorer",
+      "odometerReading": 97980,
+      "adHeader": "Explorer 3.5 V6 FFV 4WD (294hk)",
+      "grades": {
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "value": 2,
+          "min": 1,
+          "max": 3
+        },
+        "TOTAL": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "ENGINE_AND_GEARBOX": {
+          "value": 2,
+          "min": 1,
+          "max": 3
+        },
+        "EXTERIOR": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "INTERIOR": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "BRAKES": {
+          "value": 2,
+          "min": 1,
+          "max": 3
+        }
       },
-      "curbWeight": 2210,
-      "remarksLocalized": {
-        "TIRES": "Torrsprickor i 4 lösa sommardäck",
-        "BRAKES": "Bromsvibrationer vid inbromsning",
-        "EXTERIOR": "Ytrost motorhuv. Mindre buckla tak, Flertal rostangrepp,Flertal stenskott, dörruppslag och repor. Regplåtar sitter löst",
-        "INTERIOR": null,
-        "ENGINE_AND_GEARBOX": "Mindre oljeläckage",
-        "TECHNOLOGY_AND_EQUIPMENT": "Bilen är USA-importerad, saknar dimljus bak"
-      },
-      "residualLoanValue": 0,
       "hasUnpaidLoan": false,
-      "isRepairObject": false,
-      "modelName": "Explorer 3.5 V6 FFV 4WD (294hk)",
-      "totalWeight": 2803,
-      "registrationPlate": "KZG89X",
-      "ecoFriendly": false,
       "equipment": [
         "4WD",
         "Antisladdsystem",
@@ -499,92 +326,258 @@
         "Urkopplingsbar passagerarairbag",
         "USB-ingång"
       ],
-      "grades": {
-        "EXTERIOR": {
-          "min": 1,
-          "max": 5,
-          "value": 3
-        },
-        "BRAKES": {
-          "min": 1,
-          "max": 3,
-          "value": 2
-        },
-        "ENGINE_AND_GEARBOX": {
-          "min": 1,
-          "max": 3,
-          "value": 2
-        },
-        "TOTAL": {
-          "min": 1,
-          "max": 5,
-          "value": 3
-        },
-        "TECHNOLOGY_AND_EQUIPMENT": {
-          "min": 1,
-          "max": 3,
-          "value": 2
-        },
-        "INTERIOR": {
-          "min": 1,
-          "max": 5,
-          "value": 3
-        }
-      },
-      "importedForPersonalUse": true,
-      "odometerReading": 97980,
-      "registrationCountry": "se",
-      "body": "SUV",
-      "taxFee": 1548,
-      "adHeader": "Explorer 3.5 V6 FFV 4WD (294hk)",
-      "width": 1990,
-      "saleLimitedToCorporate": false,
-      "inspectionValidToDate": "2027-06-30",
+      "totalWeight": 2803,
+      "ecoFriendly": false,
       "length": 5050,
-      "dateOfInspection": "2026-04-25",
-      "finishType": "Metallic",
-      "initialTrafficDate": "2022-08-09",
-      "numberOfSeats": 7,
-      "taxWeight": 2210,
-      "modelYear": 2017,
+      "mustExport": false,
+      "title": "Ford Explorer 3.5 V6 FFV 4WD (294hk)",
+      "drivingBan": false,
+      "deductibleVat": false,
+      "body": "SUV",
+      "registrationPlate": "KZG89X",
+      "numberOfPreviousOwners": 1,
+      "gearbox": "Automatic",
       "fuels": [
         {
-          "enginePower": 290,
-          "fuelCode": "Petrol"
+          "fuelCode": "Petrol",
+          "enginePower": 290
         },
         {
-          "enginePower": 290,
-          "fuelCode": "Ethanol"
+          "fuelCode": "Ethanol",
+          "enginePower": 290
         }
       ],
-      "chassisNumber": "1FM5K8D87HGC90086",
-      "brand": "Ford",
-      "title": "Ford Explorer 3.5 V6 FFV 4WD (294hk)",
+      "taxWeight": 2210,
+      "maxPayload": 593,
       "numberOfKeys": 2,
-      "mediation": true,
-      "deductibleVat": false,
-      "mustExport": false,
-      "familyName": "Explorer",
-      "numberOfPreviousOwners": 1,
-      "exteriorColor": "Silver",
-      "registrationPlateCountry": "se",
-      "exportable": true,
       "heading1": "Ford Explorer",
       "heading2": "3.5 V6 FFV 4WD",
       "heading3": null
     },
-    "id": "7295916",
-    "isFixedPrice": false,
+    "createdAt": "2026-11-18 10:12:45.032154+00:00",
+    "state": "AUCTION_RESOLUTION",
+    "vehicleType": "CAR",
     "baseObjectId": "530056",
+    "baseObject": {
+      "body": null,
+      "registrationPlate": "KZG89X",
+      "earliestAvailableAt": null,
+      "year": null,
+      "id": "530056",
+      "familyName": null,
+      "fabricAndMake": "FORD",
+      "odometerReading": 97000,
+      "createdAt": "2026-11-17T07:31:00.765741+00:00",
+      "gearbox": "Automatic",
+      "registrationCountry": "se",
+      "state": "PREPARING_SALES_AGREEMENT",
+      "authorityRegisterInformation": {
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 914830,
+              "dateOfInspection": "2026-04-25"
+            },
+            {
+              "inspectionType": "7",
+              "odometerReading": null,
+              "dateOfInspection": "2025-07-17"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 91483,
+          "inspectionPeriod": "2026-04-25 - 2027-06-30",
+          "dateOfInspection": "2026-04-25",
+          "inspectionValidToDate": "2027-06-30",
+          "inspectionExemptionGroup": null
+        },
+        "vehicleOrigin": {
+          "originCode": "TULL",
+          "originCodeReason": "FLYTT",
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": "2021-11-26",
+          "importedForPersonalUse": true,
+          "importedPreviouslyRegistered": true
+        },
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": "",
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Petrol",
+              "hcThcNox": "",
+              "consumption": "",
+              "noiseLevel": "",
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": "",
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": "",
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            },
+            {
+              "co2": "",
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Ethanol",
+              "hcThcNox": "",
+              "consumption": "",
+              "noiseLevel": "",
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": "",
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": "",
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": null,
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": null
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2860,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": null,
+          "numAxleShafts": 2,
+          "passengerAirBag": true,
+          "tyreDimensionRear": "P245/60R18",
+          "tyreDimensionFront": "P245/60R18",
+          "dualSteeringControl": null
+        },
+        "generalTechSpecification": {
+          "eeg": null,
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "SAE",
+              "enginePower": 213,
+              "enginePowerHp": 290,
+              "fuelTankVolume": 70
+            },
+            {
+              "fuelCode": "Ethanol",
+              "powerUnit": "SAE",
+              "enginePower": 213,
+              "enginePowerHp": 290,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 1990,
+          "height": null,
+          "length": 5050,
+          "gearbox": "Automatic",
+          "variant": null,
+          "version": null,
+          "taxWeight": 2210,
+          "curbWeight": 2210,
+          "maxPayload": 593,
+          "totalWeight": 2803,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": null,
+          "numPassengers": "6",
+          "numberOfSeats": 7,
+          "fourWheelDrive": true,
+          "maxPullWeightB": "",
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": null,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "KZG89X",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        },
+        "vehicleStatus": {
+          "tax": 1548
+        },
+        "vehicleInformation": {
+          "vin": "1FM5K8D87HGC90086",
+          "body": "AC",
+          "type": "CAR",
+          "year": "2017",
+          "model": "EXPLORER XLT",
+          "rawType": "PB",
+          "modelYear": "2017",
+          "categoryEu": null,
+          "groupNumber": "FO 000000",
+          "modelNumber": "FO 000000",
+          "chassisNumber": "1FM5K8D87HGC90086",
+          "exteriorColor": "Silver",
+          "fabricAndMake": "FORD",
+          "baseObjectType": "CAR",
+          "manufactureCode": null,
+          "manufactureMonth": null,
+          "registrationDate": "2021-11-26",
+          "initialTrafficDate": "2022-08-09",
+          "registrationPlateReused": null
+        }
+      },
+      "exteriorColor": "Silver",
+      "modelName": null,
+      "fuels": [
+        {
+          "fuelCode": "Petrol",
+          "powerUnit": "SAE",
+          "enginePower": 213,
+          "enginePowerHp": 290,
+          "fuelTankVolume": 70
+        },
+        {
+          "fuelCode": "Ethanol",
+          "powerUnit": "SAE",
+          "enginePower": 213,
+          "enginePowerHp": 290,
+          "fuelTankVolume": ""
+        }
+      ],
+      "odometerUnit": "km",
+      "modelId": null,
+      "brand": null,
+      "baseObjectType": "CAR",
+      "salesFlow": "CONSUMER_CARS",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": null,
+          "body": null,
+          "modelName": null,
+          "familyName": null
+        },
+        "year": null
+      }
+    },
+    "objectType": "CAR",
     "statisticalValuation": null,
-    "certified": false,
-    "conditionClassification": "TESTED",
-    "initialBuyNowAmount": null,
-    "presentationApproved": false,
-    "testDriveAllowed": true,
-    "sellMethod": "BIDDING",
-    "reducedPrice": false,
-    "offsiteSalesContact": null,
     "orderableAdditionalServices": {
       "tradein": false,
       "transport": true,
@@ -593,10 +586,17 @@
       "warranty": true,
       "extraTires": false
     },
-    "state": "AUCTION_RESOLUTION",
-    "car360Spin": null,
-    "buyNowAmount": null,
-    "objectType": "CAR",
+    "leaseReturnProperties": {},
+    "isReleasable": false,
+    "initialBuyNowAmount": null,
+    "presentationApproved": false,
+    "sellMethod": "BIDDING",
+    "offsiteSalesContact": null,
+    "proactiveBrokering": null,
+    "reducedPrice": false,
+    "conditionClassification": "TESTED",
+    "testDriveAllowed": true,
+    "displayCar360Spin": true,
     "exportable": true,
     "deductibleVat": false,
     "collisionWarranty": null,
@@ -1593,540 +1593,7 @@
       "order": 20
     }
   ],
-  "similarAuctions": [
-    {
-      "id": "314115",
-      "auctionType": "BIDDING",
-      "biddingFee": "6900.00",
-      "biddingFeeCorporate": "9875.00",
-      "mediationFee": 0,
-      "mediationFeeCorporate": 0,
-      "buyNow": true,
-      "closedAt": null,
-      "publishedAt": "2026-12-07T08:10:10.897018+00:00",
-      "countdownDuration": 210,
-      "countdownStartAt": "2026-12-18T08:56:30+00:00",
-      "createdAt": "2026-12-07T07:57:06.778607+00:00",
-      "readyForAuctionAt": null,
-      "currency": "SEK",
-      "maxBidRaise": 100000,
-      "minBidRaise": 500,
-      "startBid": 195000,
-      "openedAt": "2026-12-07T08:10:10.878354+00:00",
-      "processObjectId": "7291564",
-      "readyForCheckout": false,
-      "soldFor": null,
-      "sellMethod": null,
-      "slug": "ford-explorer-3-0t-ecoboost-457hk",
-      "auctionUrl": "https://www.kvd.se/auktioner/ford-explorer-3-0t-ecoboost-457hk-314115",
-      "state": "OPEN",
-      "targetedAuctionGroupId": null,
-      "updatedAt": "2026-12-13T22:03:19.438588+00:00",
-      "releasing": null,
-      "loan": {
-        "loanCost": 1708,
-        "loanCostBuyNow": 3108
-      },
-      "buyNowAmount": 364800,
-      "buyNowAvailable": true,
-      "buyNowUntil": "2026-12-16T08:56:30+00:00",
-      "eligibleForAdditionalServices": true,
-      "comingSoon": false,
-      "preliminaryPrice": 390000,
-      "maxAllowedBid": 585000,
-      "isReserved": false,
-      "isSoldByBuyNow": false,
-      "favouriteCount": 25,
-      "winningBid": null,
-      "activeAuction": {
-        "auctionId": "314115",
-        "closed": false,
-        "countdownInProgress": false,
-        "preliminaryCloseAt": "2026-12-18T09:00:00+00:00",
-        "createdAt": "2026-12-07T08:10:10.880873+00:00",
-        "updatedAt": "2026-12-07T08:10:11.953234+00:00",
-        "vatExcludedBiddingAllowed": false,
-        "reservationPriceReached": false,
-        "bids": [
-          {
-            "id": 18909007,
-            "auctionId": 314115,
-            "bidderAlias": "2",
-            "amount": 200500,
-            "type": "NORMAL",
-            "maxBidId": 11048235,
-            "triggeredBy": 11048235,
-            "createdAt": "2026-12-12T18:36:26.920399+00:00",
-            "updatedAt": "2026-12-12T18:36:26.920401+00:00"
-          },
-          {
-            "id": 18909006,
-            "auctionId": 314115,
-            "bidderAlias": "1",
-            "amount": 200000,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11042666,
-            "triggeredBy": 11048235,
-            "createdAt": "2026-12-12T18:36:26.920388+00:00",
-            "updatedAt": "2026-12-12T18:36:26.920396+00:00"
-          },
-          {
-            "id": 18899440,
-            "auctionId": 314115,
-            "bidderAlias": "1",
-            "amount": 195000,
-            "type": "NORMAL",
-            "maxBidId": 11042666,
-            "triggeredBy": 11042666,
-            "createdAt": "2026-12-10T10:38:19.868466+00:00",
-            "updatedAt": "2026-12-10T10:38:19.868476+00:00"
-          }
-        ],
-        "myBidderAlias": null,
-        "myMaxBid": null,
-        "highestBid": {
-          "id": 18909007,
-          "auctionId": 314115,
-          "bidderAlias": null,
-          "amount": 200500,
-          "type": "NORMAL",
-          "maxBidId": 11048235,
-          "triggeredBy": 11048235,
-          "createdAt": "2026-12-12T18:36:26.920399+00:00",
-          "updatedAt": "2026-12-12T18:36:26.920401+00:00",
-          "eurAmount": 17780
-        },
-        "buyNowAvailable": true,
-        "releasing": null,
-        "isHighestBidLowerThanResidualLoanValue": false
-      },
-      "processObject": {
-        "isFixedPrice": false,
-        "car360Spin": null,
-        "certified": false,
-        "id": "7291564",
-        "buyNowAmount": 364800,
-        "properties": {
-          "electricType": "Plug-in hybrid",
-          "saleLimitedToCorporate": false,
-          "body": "SUV",
-          "registrationPlate": "CPA43Y",
-          "numberOfPreviousOwners": 1,
-          "familyName": "Explorer",
-          "heavyEquipment": false,
-          "odometerReading": 105800,
-          "gearbox": "Automatic",
-          "adHeader": "Explorer 3.0T EcoBoost (457hk) ST Läder 360 Pano",
-          "exteriorColor": "Black",
-          "battstatResult": {
-            "sohPercent": 88,
-            "rankingRangeMax": 3,
-            "rankingRangeMin": 1,
-            "ranking": 2
-          },
-          "modelName": "Explorer 3.0T EcoBoost (457hk)",
-          "fuels": [
-            {
-              "fuelCode": "Petrol",
-              "enginePower": 363
-            },
-            {
-              "rangeCityWltpDrive": 44,
-              "rangeWltpDrive": 42,
-              "fuelCode": "Electric",
-              "enginePower": 123
-            }
-          ],
-          "hasUnpaidLoan": false,
-          "odometerUnit": "km",
-          "modelYear": 2021,
-          "ecoFriendly": true,
-          "mustExport": false,
-          "brand": "Ford",
-          "title": "Ford Explorer 3.0T EcoBoost (457hk)",
-          "exportable": true,
-          "package": "ST Läder 360 Pano",
-          "deductibleVat": false,
-          "heading1": "Ford Explorer",
-          "heading2": "3.0T EcoBoost",
-          "heading3": "ST Läder 360 Pano"
-        },
-        "createdAt": "2026-10-08 11:37:37.187238+00:00",
-        "state": "AUCTION",
-        "vehicleType": "CAR",
-        "baseObjectId": "521425",
-        "baseObject": {
-          "body": "SUV",
-          "registrationPlate": "CPA43Y",
-          "earliestAvailableAt": null,
-          "year": "2021",
-          "id": "521425",
-          "familyName": "Explorer",
-          "fabricAndMake": "FORD",
-          "odometerReading": null,
-          "createdAt": "2026-10-08T11:37:36.938803+00:00",
-          "gearbox": "Automatic",
-          "registrationCountry": "se",
-          "state": "MANUAL_VALUATION_PENDING",
-          "exteriorColor": "Black",
-          "modelName": "Explorer 3.0T EcoBoost (457hk)",
-          "fuels": [
-            {
-              "fuelCode": "Petrol",
-              "powerUnit": "EG",
-              "enginePower": 267,
-              "enginePowerHp": 363,
-              "fuelTankVolume": ""
-            },
-            {
-              "fuelCode": "Electric",
-              "powerUnit": "",
-              "enginePower": 90.8,
-              "enginePowerHp": 123,
-              "fuelTankVolume": ""
-            }
-          ],
-          "odometerUnit": "km",
-          "modelId": null,
-          "brand": "Ford",
-          "baseObjectType": "CAR",
-          "salesFlow": "CORPORATE_CARS_SMALL",
-          "technicalSpecification": {
-            "modelId": null,
-            "vehicle": {
-              "brand": "Ford",
-              "body": "SUV",
-              "modelName": "Explorer 3.0T EcoBoost (457hk)",
-              "familyName": "Explorer"
-            },
-            "year": "2021"
-          }
-        },
-        "objectType": "CAR",
-        "statisticalValuation": null,
-        "leaseReturnProperties": {},
-        "isReleasable": false,
-        "initialBuyNowAmount": 369800,
-        "presentationApproved": false,
-        "sellMethod": "BIDDING",
-        "offsiteSalesContact": null,
-        "proactiveBrokering": null,
-        "reducedPrice": true,
-        "conditionClassification": "TESTED",
-        "testDriveAllowed": true,
-        "displayCar360Spin": true,
-        "exportable": true,
-        "deductibleVat": false,
-        "collisionWarranty": null,
-        "title": "Ford Explorer 3.0T EcoBoost (457hk)",
-        "brand": "Ford",
-        "familyName": "Explorer",
-        "modelName": "Explorer 3.0T EcoBoost (457hk)",
-        "package": "ST Läder 360 Pano",
-        "heading1": "Ford Explorer",
-        "heading2": "3.0T EcoBoost",
-        "heading3": "ST Läder 360 Pano"
-      },
-      "previewImages": [
-        {
-          "processObjectId": "7291564",
-          "uri": "https://kvdbil-images.imgix.net/7291564/1f51c803.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7291564/1f51c803.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 1
-        },
-        {
-          "processObjectId": "7291564",
-          "uri": "https://kvdbil-images.imgix.net/7291564/ccd3b214.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7291564/ccd3b214.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 2
-        }
-      ],
-      "previewImage": "https://kvdbil-images.imgix.net/7291564/1f51c803.jpg"
-    },
-    {
-      "id": "314555",
-      "auctionType": "BIDDING",
-      "biddingFee": "6900.00",
-      "biddingFeeCorporate": "9875.00",
-      "mediationFee": 0,
-      "mediationFeeCorporate": 0,
-      "buyNow": false,
-      "closedAt": null,
-      "publishedAt": "2026-12-09T15:25:24.693736+00:00",
-      "countdownDuration": 210,
-      "countdownStartAt": "2026-12-14T10:39:30+00:00",
-      "createdAt": "2026-12-09T12:51:24.149859+00:00",
-      "readyForAuctionAt": "2026-12-06",
-      "currency": "SEK",
-      "maxBidRaise": 100000,
-      "minBidRaise": 500,
-      "startBid": 215000,
-      "openedAt": "2026-12-09T15:25:24.681556+00:00",
-      "processObjectId": "7295445",
-      "readyForCheckout": false,
-      "soldFor": null,
-      "sellMethod": null,
-      "slug": "ford-explorer-3-0t-ecoboost-457hk",
-      "auctionUrl": "https://www.kvd.se/auktioner/ford-explorer-3-0t-ecoboost-457hk-314555",
-      "state": "OPEN",
-      "targetedAuctionGroupId": null,
-      "updatedAt": "2026-12-14T08:00:57.562256+00:00",
-      "releasing": null,
-      "loan": {
-        "loanCost": 1973,
-        "loanCostBuyNow": null
-      },
-      "buyNowAmount": null,
-      "buyNowAvailable": false,
-      "buyNowUntil": null,
-      "eligibleForAdditionalServices": true,
-      "comingSoon": false,
-      "preliminaryPrice": 430000,
-      "maxAllowedBid": 645000,
-      "isReserved": false,
-      "isSoldByBuyNow": false,
-      "favouriteCount": 42,
-      "winningBid": null,
-      "activeAuction": {
-        "auctionId": "314555",
-        "closed": false,
-        "countdownInProgress": false,
-        "preliminaryCloseAt": "2026-12-14T10:43:00+00:00",
-        "createdAt": "2026-12-09T15:25:24.683231+00:00",
-        "updatedAt": "2026-12-09T15:25:24.708904+00:00",
-        "vatExcludedBiddingAllowed": false,
-        "reservationPriceReached": false,
-        "bids": [
-          {
-            "id": 18912866,
-            "auctionId": 314555,
-            "bidderAlias": "2",
-            "amount": 231500,
-            "type": "AUTO",
-            "maxBidId": 11043588,
-            "triggeredBy": 11050439,
-            "createdAt": "2026-12-14T08:00:57.458895+00:00",
-            "updatedAt": "2026-12-14T08:00:57.458898+00:00"
-          },
-          {
-            "id": 18912865,
-            "auctionId": 314555,
-            "bidderAlias": "3",
-            "amount": 231000,
-            "type": "NORMAL",
-            "maxBidId": 11050439,
-            "triggeredBy": 11050439,
-            "createdAt": "2026-12-14T08:00:57.458858+00:00",
-            "updatedAt": "2026-12-14T08:00:57.458890+00:00"
-          },
-          {
-            "id": 18901044,
-            "auctionId": 314555,
-            "bidderAlias": "2",
-            "amount": 230500,
-            "type": "NORMAL",
-            "maxBidId": 11043588,
-            "triggeredBy": 11043588,
-            "createdAt": "2026-12-10T13:08:35.195777+00:00",
-            "updatedAt": "2026-12-10T13:08:35.195779+00:00"
-          },
-          {
-            "id": 18901043,
-            "auctionId": 314555,
-            "bidderAlias": "1",
-            "amount": 230000,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11042515,
-            "triggeredBy": 11043588,
-            "createdAt": "2026-12-10T13:08:35.195769+00:00",
-            "updatedAt": "2026-12-10T13:08:35.195775+00:00"
-          },
-          {
-            "id": 18899187,
-            "auctionId": 314555,
-            "bidderAlias": "1",
-            "amount": 215000,
-            "type": "NORMAL",
-            "maxBidId": 11042515,
-            "triggeredBy": 11042515,
-            "createdAt": "2026-12-10T10:24:10.085617+00:00",
-            "updatedAt": "2026-12-10T10:24:10.085631+00:00"
-          }
-        ],
-        "myBidderAlias": null,
-        "myMaxBid": null,
-        "highestBid": {
-          "id": 18912866,
-          "auctionId": 314555,
-          "bidderAlias": null,
-          "amount": 231500,
-          "type": "AUTO",
-          "maxBidId": 11043588,
-          "triggeredBy": 11050439,
-          "createdAt": "2026-12-14T08:00:57.458895+00:00",
-          "updatedAt": "2026-12-14T08:00:57.458898+00:00",
-          "eurAmount": 20530
-        },
-        "buyNowAvailable": false,
-        "releasing": null,
-        "isHighestBidLowerThanResidualLoanValue": false
-      },
-      "processObject": {
-        "isFixedPrice": false,
-        "car360Spin": null,
-        "certified": false,
-        "id": "7295445",
-        "buyNowAmount": null,
-        "properties": {
-          "electricType": "Plug-in hybrid",
-          "saleLimitedToCorporate": false,
-          "body": "SUV",
-          "registrationPlate": "BHS34H",
-          "numberOfPreviousOwners": 2,
-          "familyName": "Explorer",
-          "heavyEquipment": false,
-          "odometerReading": 76130,
-          "gearbox": "Automatic",
-          "adHeader": "Explorer 3.0T EcoBoost (457hk) ST 360 Panorama",
-          "exteriorColor": "Grey",
-          "battstatResult": {
-            "sohPercent": 92,
-            "rankingRangeMax": 3,
-            "rankingRangeMin": 1,
-            "ranking": 3
-          },
-          "modelName": "Explorer 3.0T EcoBoost (457hk)",
-          "fuels": [
-            {
-              "fuelCode": "Petrol",
-              "enginePower": 363
-            },
-            {
-              "rangeCityWltpDrive": 44,
-              "rangeWltpDrive": 42,
-              "fuelCode": "Electric",
-              "enginePower": 123
-            }
-          ],
-          "hasUnpaidLoan": true,
-          "odometerUnit": "km",
-          "modelYear": 2021,
-          "ecoFriendly": true,
-          "mustExport": false,
-          "manufacturerWarranty": {
-            "odometerReadingLimit": 100000,
-            "expirationDate": "2026-12-15"
-          },
-          "brand": "Ford",
-          "title": "Ford Explorer 3.0T EcoBoost (457hk)",
-          "exportable": true,
-          "package": "ST 360 Panorama",
-          "deductibleVat": true,
-          "heading1": "Ford Explorer",
-          "heading2": "3.0T EcoBoost",
-          "heading3": "ST 360 Panorama"
-        },
-        "createdAt": "2026-11-13 14:06:30.461875+00:00",
-        "state": "AUCTION",
-        "vehicleType": "CAR",
-        "baseObjectId": "529503",
-        "baseObject": {
-          "body": "SUV",
-          "registrationPlate": "BHS34H",
-          "earliestAvailableAt": null,
-          "year": "2021",
-          "id": "529503",
-          "familyName": "Explorer",
-          "fabricAndMake": "FORD",
-          "odometerReading": 73937,
-          "createdAt": "2026-11-13T14:06:07.142682+00:00",
-          "gearbox": "Automatic",
-          "registrationCountry": "se",
-          "state": "CREATED",
-          "exteriorColor": "Grey",
-          "modelName": "Explorer 3.0T EcoBoost (457hk)",
-          "fuels": [
-            {
-              "fuelCode": "Petrol",
-              "powerUnit": "EG",
-              "enginePower": 267,
-              "enginePowerHp": 363,
-              "fuelTankVolume": ""
-            },
-            {
-              "fuelCode": "Electric",
-              "powerUnit": "",
-              "enginePower": 90.8,
-              "enginePowerHp": 123,
-              "fuelTankVolume": ""
-            }
-          ],
-          "odometerUnit": "km",
-          "modelId": null,
-          "brand": "Ford",
-          "baseObjectType": "CAR",
-          "salesFlow": "CORPORATE_CARS_SMALL",
-          "technicalSpecification": {
-            "modelId": null,
-            "vehicle": {
-              "brand": "Ford",
-              "body": "SUV",
-              "modelName": "Explorer 3.0T EcoBoost (457hk)",
-              "familyName": "Explorer"
-            },
-            "year": "2021"
-          }
-        },
-        "objectType": "CAR",
-        "statisticalValuation": null,
-        "leaseReturnProperties": {},
-        "isReleasable": false,
-        "initialBuyNowAmount": null,
-        "presentationApproved": false,
-        "sellMethod": "BIDDING",
-        "offsiteSalesContact": null,
-        "proactiveBrokering": null,
-        "reducedPrice": false,
-        "conditionClassification": "TESTED",
-        "testDriveAllowed": true,
-        "displayCar360Spin": true,
-        "exportable": true,
-        "deductibleVat": true,
-        "collisionWarranty": null,
-        "title": "Ford Explorer 3.0T EcoBoost (457hk)",
-        "brand": "Ford",
-        "familyName": "Explorer",
-        "modelName": "Explorer 3.0T EcoBoost (457hk)",
-        "package": "ST 360 Panorama",
-        "heading1": "Ford Explorer",
-        "heading2": "3.0T EcoBoost",
-        "heading3": "ST 360 Panorama"
-      },
-      "previewImages": [
-        {
-          "processObjectId": "7295445",
-          "uri": "https://kvdbil-images.imgix.net/7295445/0c2731b3.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295445/0c2731b3.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 1
-        },
-        {
-          "processObjectId": "7295445",
-          "uri": "https://kvdbil-images.imgix.net/7295445/3942c7b3.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295445/3942c7b3.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 2
-        }
-      ],
-      "previewImage": "https://kvdbil-images.imgix.net/7295445/0c2731b3.jpg"
-    }
-  ],
+  "similarAuctions": [],
   "activeAuction": {
     "auctionId": "314572",
     "closed": true,
@@ -2198,6 +1665,6 @@
     "closedAt": "2026-12-14T09:41:29.532891+00:00",
     "updatedAt": "2026-12-14T09:41:29.615441+00:00"
   },
-  "_scraped_at": "2026-12-14T09:55:01.475059+00:00",
+  "_scraped_at": "2026-12-14T11:34:15.651174+00:00",
   "_url": "https://www.kvd.se/auktioner/ford-explorer-3-5-v6-ffv-4wd-294hk-314572"
 }

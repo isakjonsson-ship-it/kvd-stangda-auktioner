@@ -44,14 +44,45 @@
   "eurBuyNowAmount": null,
   "winningBid": null,
   "processObject": {
-    "isReleasable": false,
-    "vehicleType": "HEAVY_TRANSPORT",
-    "proactiveBrokering": null,
-    "leaseReturnProperties": {},
-    "displayCar360Spin": true,
+    "id": "7293654",
+    "conditionClassification": null,
     "baseObject": {
-      "modelName": null,
+      "id": "525709",
+      "familyName": null,
+      "fabricAndMake": "SCANIA",
+      "brand": null,
+      "registrationCountry": "se",
       "authorityRegisterInformation": {
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": "",
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Diesel",
+              "hcThcNox": "",
+              "consumption": "",
+              "noiseLevel": 82,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": "",
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": "",
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": "EURO 6",
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": "VI"
+        },
         "vehicleInspectionInformation": {
           "inspections": [
             {
@@ -72,6 +103,12 @@
           "inspectionValidToDate": "2027-10-31",
           "inspectionExemptionGroup": null
         },
+        "registrationInformation": {
+          "registrationPlate": "EHA24A",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        },
         "vehicleOrigin": {
           "originCode": "YTILLV",
           "originCodeReason": null,
@@ -80,6 +117,27 @@
           "importRegistrationDate": null,
           "importedForPersonalUse": false,
           "importedPreviouslyRegistered": false
+        },
+        "vehicleInformation": {
+          "vin": "YS2S4X20002167551",
+          "body": "BC",
+          "type": "HEAVY_TRUCK",
+          "year": "2019",
+          "model": "S520A4X2LB",
+          "rawType": "LB",
+          "modelYear": null,
+          "categoryEu": null,
+          "groupNumber": "SC 900066",
+          "modelNumber": "SC 000000",
+          "chassisNumber": "YS2S4X20002167551",
+          "exteriorColor": "Light Blue",
+          "fabricAndMake": "SCANIA",
+          "baseObjectType": "HEAVY_TRUCK",
+          "manufactureCode": null,
+          "manufactureMonth": "201909",
+          "registrationDate": "2019-10-16",
+          "initialTrafficDate": "2019-10-30",
+          "registrationPlateReused": null
         },
         "generalTechSpecification": {
           "eeg": null,
@@ -117,36 +175,6 @@
           "maxPullWeightBExtended": null,
           "maxSingle Axle TrailerWeight": null
         },
-        "environmentalClassification": {
-          "fuels": [
-            {
-              "co2": "",
-              "nox": "",
-              "nox4": null,
-              "fuelCode": "Diesel",
-              "hcThcNox": "",
-              "consumption": "",
-              "noiseLevel": 82,
-              "emissionUnit": "g/km",
-              "innovationCo2": null,
-              "particleValue": "",
-              "particleMass4": null,
-              "consumptionUnit": "",
-              "rangeNedcDrive": null,
-              "rangeWltpDrive": null,
-              "consumptionUrban": "",
-              "rangeCityWltpDrive": null,
-              "consumptionExtraUrban": "",
-              "electricEnergyConsumption": null,
-              "energyConsumptionWltpDrive": null
-            }
-          ],
-          "ecoFriendly": false,
-          "emissionClass": "EURO 6",
-          "innovationCode": null,
-          "environmentalClass": null,
-          "environmentalClassEuro": "VI"
-        },
         "additionalTechSpecification": {
           "raceCar": null,
           "wheelbase1": 3750,
@@ -165,45 +193,11 @@
         },
         "vehicleStatus": {
           "tax": 7213
-        },
-        "vehicleInformation": {
-          "vin": "YS2S4X20002167551",
-          "body": "BC",
-          "type": "HEAVY_TRUCK",
-          "year": "2019",
-          "model": "S520A4X2LB",
-          "rawType": "LB",
-          "modelYear": null,
-          "categoryEu": null,
-          "groupNumber": "SC 900066",
-          "modelNumber": "SC 000000",
-          "chassisNumber": "YS2S4X20002167551",
-          "exteriorColor": "Light Blue",
-          "fabricAndMake": "SCANIA",
-          "baseObjectType": "HEAVY_TRUCK",
-          "manufactureCode": null,
-          "manufactureMonth": "201909",
-          "registrationDate": "2019-10-16",
-          "initialTrafficDate": "2019-10-30",
-          "registrationPlateReused": null
-        },
-        "registrationInformation": {
-          "registrationPlate": "EHA24A",
-          "deregistrationDate": null,
-          "deregistrationText": null,
-          "deregistrationReason": null
         }
       },
-      "fabricAndMake": "SCANIA",
-      "registrationPlate": "EHA24A",
+      "baseObjectType": "HEAVY_TRUCK",
+      "body": null,
       "year": null,
-      "odometerUnit": "km",
-      "createdAt": "2026-10-27T09:08:42.676479+00:00",
-      "id": "525709",
-      "gearbox": "Automatic",
-      "earliestAvailableAt": null,
-      "salesFlow": "CORPORATE_CARS_SMALL",
-      "familyName": null,
       "fuels": [
         {
           "fuelCode": "Diesel",
@@ -213,14 +207,17 @@
           "fuelTankVolume": ""
         }
       ],
+      "registrationPlate": "EHA24A",
+      "salesFlow": "CORPORATE_CARS_SMALL",
       "odometerReading": null,
-      "baseObjectType": "HEAVY_TRUCK",
-      "exteriorColor": "Light Blue",
-      "modelId": null,
-      "brand": null,
-      "registrationCountry": "se",
+      "createdAt": "2026-10-27T09:08:42.676479+00:00",
       "state": "MANUAL_VALUATION_PENDING",
-      "body": null,
+      "gearbox": "Automatic",
+      "exteriorColor": "Light Blue",
+      "modelName": null,
+      "earliestAvailableAt": null,
+      "modelId": null,
+      "odometerUnit": "km",
       "technicalSpecification": {
         "modelId": null,
         "vehicle": {
@@ -232,15 +229,111 @@
         "year": null
       }
     },
+    "leaseReturnProperties": {},
+    "offsiteSalesContact": null,
+    "car360Spin": null,
+    "vehicleType": "HEAVY_TRANSPORT",
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": false,
+      "insurance": false,
+      "finance": false,
+      "warranty": false,
+      "extraTires": false
+    },
+    "baseObjectId": "525709",
+    "proactiveBrokering": null,
+    "objectType": "HEAVY_TRUCK",
+    "isFixedPrice": false,
+    "certified": false,
+    "buyNowAmount": null,
+    "statisticalValuation": null,
+    "presentationApproved": false,
+    "displayCar360Spin": true,
+    "reducedPrice": false,
     "createdAt": "2026-10-27 09:08:42.896060+00:00",
+    "testDriveAllowed": true,
+    "state": "AUCTION_RESOLUTION",
+    "isReleasable": false,
+    "sellMethod": "BIDDING",
+    "initialBuyNowAmount": null,
     "properties": {
-      "towbar": false,
+      "familyName": "Dragbil",
       "drivingBan": false,
-      "inspectionPeriod": "2026-10-21 - 2027-10-31",
+      "inspectionValidToDate": "2027-10-31",
+      "ecoFriendly": false,
+      "numberOfKeys": 2,
+      "remarks": {
+        "EXTERIOR": [],
+        "INTERIOR": [],
+        "ENGINE_AND_GEARBOX": [],
+        "TIRES": [],
+        "BRAKES": [],
+        "TECHNOLOGY_AND_EQUIPMENT": []
+      },
+      "height": 4000,
       "odometerUnit": "km",
-      "heavyEquipment": true,
-      "maxPayload": 10490,
+      "numberOfPreviousOwners": 5,
+      "environmentalClassEuro": "VI",
+      "heading2": "Dragbil",
+      "initialTrafficDate": "2019-10-30",
+      "mediation": true,
+      "width": 2530,
+      "fuels": [
+        {
+          "fuelCode": "Diesel",
+          "enginePower": 520
+        }
+      ],
+      "deductibleVat": true,
+      "totalWeight": 19500,
       "gearbox": "Automatic",
+      "heading1": "SCANIA S520A",
+      "registrationPlateCountry": "se",
+      "taxFee": 7213,
+      "saleLimitedToCorporate": true,
+      "description": {
+        "sv": "Typ av fordon: Dragbil\rFabrikat: Scania\rModell: S520 A\rTillverkningsår: 2019\r\rStartar vid dokumentationstillfället: Ja och rullar.\rBrukats fram till försäljning: Ja\r\rTekniska uppgifter & utrustning:\rLuftfjädring fram och bak\rSkivbromsar\r\rSkick & anmärkningar:\rInga särskilda skador eller funktionsbrister har angetts.\r\rBromsar: Skivbromsar\rFjädring: Luftfjädring fram och bak\rDäckdimension: Ej angiven\rMönsterdjup däck: Samtliga 6 däck har över 5 mm mönsterdjup.\r\rRost, skav och repor förekommer.\rSe bilder för skickbedömning.",
+        "en": "Type of vehicle: Tractor Make: Scania Model: S520 A Year of manufacture: 2019 Starts at the time of documentation: Yes and rolls. Used until sale: Yes Technical data &amp; equipment: Air suspension front and rear Disc brakes Condition &amp; remarks: No specific damage or malfunctions have been reported. Brakes: Disc brakes Suspension: Air suspension front and rear Tire size: Not specified Tire tread depth: All 6 tires have over 5 mm tread depth. Rust, scuffs and scratches are present. See pictures for condition assessment.",
+        "fi": "Ajoneuvotyyppi: Veturi yksikkö\nMerkki: Scania\nMalli: S520 A\nValmistusvuosi: 2019\n\nKäynnistyy dokumentointiajankohtana: Kyllä ja liikkuu.\nKäytetty myyntiin asti: Kyllä\n\nTekniset tiedot ja varusteet:\nIlmajousitus edessä ja takana\nLevyjarrut\n\nKunto ja merkinnät:\nErityisiä vaurioita tai toimintahäiriöitä ei ole ilmoitettu.\n\nJarrut: Levyjarrut\nJousitus: Ilmajousitus edessä ja takana\nRenkaiden koko: Ei ilmoitettu\nUrasyvyys: Kaikissa 6 renkaassa yli 5 mm urasyvyys.\n\nRuostetta, kulumaa ja naarmuja esiintyy.\nKatso kuvat kunnon arvioimiseksi.",
+        "et": "Sõiduki tüüp: Veoki veduk\nMärk: Scania\nMudelinumber: S520 A\nTootmisaasta: 2019\n\nKäivitatav dokumentatsiooni ajal: Jah ja sõidab.\nKasutas müügini: Jah\n\nTehnilised andmed ja varustus:\nÕhkvedrustus ees ja taga\nKetaspidurid\n\nSeisukord ja märkused:\nEi ole märgitud erilisi kahjustusi ega funktsionaalseid puudusi.\n\nPidurid: Ketaspidurid\nVedrustus: Õhkvedrustus ees ja taga\nRehvimõõt: Ei ole märgitud\nTurvisesügavus: Kõigil 6 rehvil on üle 5 mm mustrisügavust.\n\nRoostet, kulumust ja kriime esineb.\nVaata pilte seisukorra hindamiseks.",
+        "pl": "Typ pojazdu: Ciągnik siodłowy\nMarka: Scania\nModel: S520 A\nRok produkcji: 2019\n\nStartuje podczas dokumentacji: Tak i jeździ.\nUżywany do momentu sprzedaży: Tak\n\nDane techniczne i wyposażenie:\nZawieszenie pneumatyczne przód i tył\nHamulec tarczowy\n\nStan i uwagi:\nNie zgłoszono żadnych szczególnych uszkodzeń ani usterek.\n\nHamulce: Hamulec tarczowy\nZawieszenie: Zawieszenie pneumatyczne przód i tył\nWymiary opon: Nie podano\nGłębokość bieżnika opon: Wszystkie 6 opon ma ponad 5 mm głębokości bieżnika.\n\nWystępują rdzewienia, otarcia i zadrapania.\nZobacz zdjęcia do oceny stanu.",
+        "de": "Fahrzeugtyp: Zugmaschine\nMarke: Scania\nModell: S520 A\nBaujahr: 2019\n\nStartet zum Dokumentationszeitpunkt: Ja und fährt.\nBis zum Verkauf genutzt: Ja\n\nTechnische Daten & Ausstattung:\nLuftfederung vorne und hinten\nScheibenbremsen\n\nZustand & Bemerkungen:\nKeine besonderen Schäden oder Funktionsmängel angegeben.\n\nBremsen: Scheibenbremsen\nFederung: Luftfederung vorne und hinten\nReifengröße: Nicht angegeben\nReifenprofiltiefe: Alle 6 Reifen haben über 5 mm Profiltiefe.\n\nRost, Kratzer und Schrammen vorhanden.\nSiehe Bilder zur Zustandsbewertung.",
+        "da": "Køretøjstype: Trækker\nMærke: Scania\nModel: S520 A\nProduktionsår: 2019\n\nStarter ved dokumentation: Ja og kører.\nBrugt frem til salg: Ja\n\nTekniske oplysninger & udstyr:\nLuftaffjedring foran og bag\nSkivebremser\n\nStand & bemærkninger:\nDer er ikke angivet særlige skader eller funktionsfejl.\n\nBremser: Skivebremser\nAffjedring: Luftaffjedring foran og bag\nDækdimension: Ikke oplyst\nDækmønsterdybde: Alle 6 dæk har over 5 mm mønsterdybde.\n\nRust, slid og ridser forekommer.\nSe billeder for vurdering af stand."
+      },
+      "odometerReading": 790377,
+      "modelYear": 2019,
+      "maxPayload": 10490,
+      "title": "SCANIA S520A",
+      "exteriorColor": "Light Blue",
+      "length": 6000,
+      "importedForPersonalUse": false,
+      "exportable": true,
+      "residualLoanValue": 417308,
+      "equipment": [
+        "Fjärrlås",
+        "GPS",
+        "Klimatanläggning",
+        "Automat",
+        "ABS",
+        "Dieselvärmare",
+        "Elhissar",
+        "Elspeglar",
+        "Farthållare",
+        "Vändskiva",
+        "Luftfjädring",
+        "Skivbroms",
+        "Digital färdskrivare"
+      ],
+      "taxWeight": 18000,
+      "mustExport": false,
+      "brand": "SCANIA",
+      "registrationCountry": "se",
+      "curbWeight": 9010,
+      "inspectionPeriod": "2026-10-21 - 2027-10-31",
+      "heavyEquipment": true,
+      "registrationPlate": "EHA24A",
+      "isRepairObject": false,
       "formattedEquipment": [
         {
           "key": "FJARRLAS",
@@ -321,15 +414,7 @@
           "priority": 12
         }
       ],
-      "remarks": {
-        "EXTERIOR": [],
-        "BRAKES": [],
-        "ENGINE_AND_GEARBOX": [],
-        "TECHNOLOGY_AND_EQUIPMENT": [],
-        "TIRES": [],
-        "INTERIOR": []
-      },
-      "curbWeight": 9010,
+      "towbar": false,
       "remarksLocalized": {
         "TIRES": null,
         "BRAKES": null,
@@ -339,118 +424,33 @@
         "TECHNOLOGY_AND_EQUIPMENT": null
       },
       "manufactureMonth": "201909",
-      "residualLoanValue": 417308,
-      "hasUnpaidLoan": true,
-      "isRepairObject": false,
-      "modelName": "S520A ",
-      "totalWeight": 19500,
-      "height": 4000,
-      "registrationPlate": "EHA24A",
-      "ecoFriendly": false,
-      "equipment": [
-        "Fjärrlås",
-        "GPS",
-        "Klimatanläggning",
-        "Automat",
-        "ABS",
-        "Dieselvärmare",
-        "Elhissar",
-        "Elspeglar",
-        "Farthållare",
-        "Vändskiva",
-        "Luftfjädring",
-        "Skivbroms",
-        "Digital färdskrivare"
-      ],
+      "dateOfInspection": "2026-10-21",
       "grades": {
         "EXTERIOR": {},
-        "BRAKES": {
-          "min": 1,
-          "max": 3,
-          "value": 2
-        },
+        "TOTAL": {},
+        "INTERIOR": {},
         "ENGINE_AND_GEARBOX": {
           "min": 1,
-          "max": 3,
-          "value": 2
+          "value": 2,
+          "max": 3
         },
-        "TOTAL": {},
+        "BRAKES": {
+          "min": 1,
+          "value": 2,
+          "max": 3
+        },
         "TECHNOLOGY_AND_EQUIPMENT": {
           "min": 1,
-          "max": 3,
-          "value": 2
-        },
-        "INTERIOR": {}
-      },
-      "importedForPersonalUse": false,
-      "odometerReading": 790377,
-      "registrationCountry": "se",
-      "taxFee": 7213,
-      "width": 2530,
-      "saleLimitedToCorporate": true,
-      "inspectionValidToDate": "2027-10-31",
-      "length": 6000,
-      "heading2": "Dragbil",
-      "dateOfInspection": "2026-10-21",
-      "heading1": "SCANIA S520A",
-      "initialTrafficDate": "2019-10-30",
-      "description": {
-        "et": "Sõiduki tüüp: Veoki veduk\nMärk: Scania\nMudelinumber: S520 A\nTootmisaasta: 2019\n\nKäivitatav dokumentatsiooni ajal: Jah ja sõidab.\nKasutas müügini: Jah\n\nTehnilised andmed ja varustus:\nÕhkvedrustus ees ja taga\nKetaspidurid\n\nSeisukord ja märkused:\nEi ole märgitud erilisi kahjustusi ega funktsionaalseid puudusi.\n\nPidurid: Ketaspidurid\nVedrustus: Õhkvedrustus ees ja taga\nRehvimõõt: Ei ole märgitud\nTurvisesügavus: Kõigil 6 rehvil on üle 5 mm mustrisügavust.\n\nRoostet, kulumust ja kriime esineb.\nVaata pilte seisukorra hindamiseks.",
-        "sv": "Typ av fordon: Dragbil\rFabrikat: Scania\rModell: S520 A\rTillverkningsår: 2019\r\rStartar vid dokumentationstillfället: Ja och rullar.\rBrukats fram till försäljning: Ja\r\rTekniska uppgifter & utrustning:\rLuftfjädring fram och bak\rSkivbromsar\r\rSkick & anmärkningar:\rInga särskilda skador eller funktionsbrister har angetts.\r\rBromsar: Skivbromsar\rFjädring: Luftfjädring fram och bak\rDäckdimension: Ej angiven\rMönsterdjup däck: Samtliga 6 däck har över 5 mm mönsterdjup.\r\rRost, skav och repor förekommer.\rSe bilder för skickbedömning.",
-        "da": "Køretøjstype: Trækker\nMærke: Scania\nModel: S520 A\nProduktionsår: 2019\n\nStarter ved dokumentation: Ja og kører.\nBrugt frem til salg: Ja\n\nTekniske oplysninger & udstyr:\nLuftaffjedring foran og bag\nSkivebremser\n\nStand & bemærkninger:\nDer er ikke angivet særlige skader eller funktionsfejl.\n\nBremser: Skivebremser\nAffjedring: Luftaffjedring foran og bag\nDækdimension: Ikke oplyst\nDækmønsterdybde: Alle 6 dæk har over 5 mm mønsterdybde.\n\nRust, slid og ridser forekommer.\nSe billeder for vurdering af stand.",
-        "fi": "Ajoneuvotyyppi: Veturi yksikkö\nMerkki: Scania\nMalli: S520 A\nValmistusvuosi: 2019\n\nKäynnistyy dokumentointiajankohtana: Kyllä ja liikkuu.\nKäytetty myyntiin asti: Kyllä\n\nTekniset tiedot ja varusteet:\nIlmajousitus edessä ja takana\nLevyjarrut\n\nKunto ja merkinnät:\nErityisiä vaurioita tai toimintahäiriöitä ei ole ilmoitettu.\n\nJarrut: Levyjarrut\nJousitus: Ilmajousitus edessä ja takana\nRenkaiden koko: Ei ilmoitettu\nUrasyvyys: Kaikissa 6 renkaassa yli 5 mm urasyvyys.\n\nRuostetta, kulumaa ja naarmuja esiintyy.\nKatso kuvat kunnon arvioimiseksi.",
-        "en": "Type of vehicle: Tractor Make: Scania Model: S520 A Year of manufacture: 2019 Starts at the time of documentation: Yes and rolls. Used until sale: Yes Technical data &amp; equipment: Air suspension front and rear Disc brakes Condition &amp; remarks: No specific damage or malfunctions have been reported. Brakes: Disc brakes Suspension: Air suspension front and rear Tire size: Not specified Tire tread depth: All 6 tires have over 5 mm tread depth. Rust, scuffs and scratches are present. See pictures for condition assessment.",
-        "pl": "Typ pojazdu: Ciągnik siodłowy\nMarka: Scania\nModel: S520 A\nRok produkcji: 2019\n\nStartuje podczas dokumentacji: Tak i jeździ.\nUżywany do momentu sprzedaży: Tak\n\nDane techniczne i wyposażenie:\nZawieszenie pneumatyczne przód i tył\nHamulec tarczowy\n\nStan i uwagi:\nNie zgłoszono żadnych szczególnych uszkodzeń ani usterek.\n\nHamulce: Hamulec tarczowy\nZawieszenie: Zawieszenie pneumatyczne przód i tył\nWymiary opon: Nie podano\nGłębokość bieżnika opon: Wszystkie 6 opon ma ponad 5 mm głębokości bieżnika.\n\nWystępują rdzewienia, otarcia i zadrapania.\nZobacz zdjęcia do oceny stanu.",
-        "de": "Fahrzeugtyp: Zugmaschine\nMarke: Scania\nModell: S520 A\nBaujahr: 2019\n\nStartet zum Dokumentationszeitpunkt: Ja und fährt.\nBis zum Verkauf genutzt: Ja\n\nTechnische Daten & Ausstattung:\nLuftfederung vorne und hinten\nScheibenbremsen\n\nZustand & Bemerkungen:\nKeine besonderen Schäden oder Funktionsmängel angegeben.\n\nBremsen: Scheibenbremsen\nFederung: Luftfederung vorne und hinten\nReifengröße: Nicht angegeben\nReifenprofiltiefe: Alle 6 Reifen haben über 5 mm Profiltiefe.\n\nRost, Kratzer und Schrammen vorhanden.\nSiehe Bilder zur Zustandsbewertung."
-      },
-      "numberOfSeats": 2,
-      "taxWeight": 18000,
-      "modelYear": 2019,
-      "fuels": [
-        {
-          "enginePower": 520,
-          "fuelCode": "Diesel"
+          "value": 2,
+          "max": 3
         }
-      ],
+      },
+      "modelName": "S520A ",
+      "hasUnpaidLoan": true,
       "chassisNumber": "YS2S4X20002167551",
-      "brand": "SCANIA",
-      "title": "SCANIA S520A",
-      "environmentalClassEuro": "VI",
-      "numberOfKeys": 2,
-      "mediation": true,
-      "deductibleVat": true,
-      "mustExport": false,
-      "familyName": "Dragbil",
-      "numberOfPreviousOwners": 5,
-      "exteriorColor": "Light Blue",
-      "registrationPlateCountry": "se",
-      "exportable": true,
+      "numberOfSeats": 2,
       "heading3": null
     },
-    "id": "7293654",
-    "isFixedPrice": false,
-    "baseObjectId": "525709",
-    "statisticalValuation": null,
-    "certified": false,
-    "conditionClassification": null,
-    "initialBuyNowAmount": null,
-    "presentationApproved": false,
-    "testDriveAllowed": true,
-    "sellMethod": "BIDDING",
-    "reducedPrice": false,
-    "offsiteSalesContact": null,
-    "orderableAdditionalServices": {
-      "tradein": false,
-      "transport": false,
-      "insurance": false,
-      "finance": false,
-      "warranty": false,
-      "extraTires": false
-    },
-    "state": "AUCTION_RESOLUTION",
-    "car360Spin": null,
-    "buyNowAmount": null,
-    "objectType": "HEAVY_TRUCK",
     "exportable": true,
     "deductibleVat": true,
     "collisionWarranty": null,
@@ -1962,6 +1962,6 @@
     "closedAt": "2026-12-14T08:25:00.007925+00:00",
     "updatedAt": "2026-12-14T08:25:00.146482+00:00"
   },
-  "_scraped_at": "2026-12-14T08:54:38.335392+00:00",
+  "_scraped_at": "2026-12-14T11:33:38.033672+00:00",
   "_url": "https://www.kvd.se/auktioner/scania-s520a-313529"
 }

@@ -44,212 +44,123 @@
   "eurBuyNowAmount": null,
   "winningBid": null,
   "processObject": {
-    "isReleasable": false,
-    "vehicleType": "CAR",
-    "proactiveBrokering": null,
-    "leaseReturnProperties": {},
-    "displayCar360Spin": true,
-    "baseObject": {
-      "modelName": "LEAF 5dr 24kWh (109hk)",
-      "authorityRegisterInformation": {
-        "vehicleInspectionInformation": {
-          "inspections": [
-            {
-              "inspectionType": "5",
-              "odometerReading": 90523,
-              "dateOfInspection": "2026-07-21"
-            },
-            {
-              "inspectionType": "6",
-              "odometerReading": 90330,
-              "dateOfInspection": "2026-07-03"
-            }
-          ],
-          "inspectionGroup": "36/24/14",
-          "odometerReading": 90523,
-          "inspectionPeriod": "2026-07-21 - 2027-09-30",
-          "dateOfInspection": "2026-07-21",
-          "inspectionValidToDate": "2027-09-30",
-          "inspectionExemptionGroup": null
-        },
-        "vehicleOrigin": {
-          "originCode": "INFÖRT",
-          "originCodeReason": null,
-          "importerIdentifier": null,
-          "preRegistrationDate": null,
-          "importRegistrationDate": null,
-          "importedForPersonalUse": false,
-          "importedPreviouslyRegistered": false
-        },
-        "generalTechSpecification": {
-          "eeg": "e11*2007/46*0230*03",
-          "fuels": [
-            {
-              "fuelCode": "Electric",
-              "powerUnit": "EG",
-              "enginePower": 80,
-              "enginePowerHp": 109,
-              "fuelTankVolume": ""
-            }
-          ],
-          "width": 1770,
-          "height": 1545,
-          "length": 4445,
-          "gearbox": null,
-          "variant": "A",
-          "version": "A01",
-          "taxWeight": 1610,
-          "curbWeight": 1613,
-          "maxPayload": 352,
-          "totalWeight": 1965,
-          "chassisCode1": null,
-          "chassisCode2": null,
-          "cubicCapacity": null,
-          "numPassengers": "4",
-          "numberOfSeats": 5,
-          "fourWheelDrive": false,
-          "maxPullWeightB": "",
-          "clutchMechanism1": null,
-          "clutchMechanism2": null,
-          "maxTrailerWeight": null,
-          "chassisCodeSupplement": null,
-          "maxPullWieghtNoBreaks": null,
-          "maxPullWeightBExtended": null,
-          "maxSingle Axle TrailerWeight": null
-        },
-        "environmentalClassification": {
-          "fuels": [
-            {
-              "co2": 0,
-              "nox": "",
-              "nox4": null,
-              "fuelCode": "Electric",
-              "hcThcNox": "",
-              "consumption": "",
-              "noiseLevel": 68,
-              "emissionUnit": "g/km",
-              "innovationCo2": null,
-              "particleValue": "",
-              "particleMass4": null,
-              "consumptionUnit": "",
-              "rangeNedcDrive": "175",
-              "rangeWltpDrive": null,
-              "consumptionUrban": "",
-              "rangeCityWltpDrive": null,
-              "consumptionExtraUrban": "",
-              "electricEnergyConsumption": null,
-              "energyConsumptionWltpDrive": null
-            }
-          ],
-          "ecoFriendly": true,
-          "emissionClass": "EL",
-          "innovationCode": null,
-          "environmentalClass": "EL",
-          "environmentalClassEuro": "5"
-        },
-        "additionalTechSpecification": {
-          "raceCar": null,
-          "wheelbase1": 2690,
-          "wheelbase2": null,
-          "wheelbase3": null,
-          "wheelbase4": null,
-          "equipment1": null,
-          "equipment2": null,
-          "equipment3": null,
-          "maximumSpeed": 145,
-          "numAxleShafts": "",
-          "passengerAirBag": true,
-          "tyreDimensionRear": "205/55R16 91V",
-          "tyreDimensionFront": "205/55R16 91V",
-          "dualSteeringControl": null
-        },
-        "vehicleStatus": {
-          "tax": 360
-        },
-        "vehicleInformation": {
-          "vin": "JN1FAAZE0U0014867",
-          "body": "AF",
-          "type": "CAR",
-          "year": "2012",
-          "model": "NISSAN LEAF",
-          "rawType": "PB",
-          "modelYear": null,
-          "categoryEu": "e11*2007/46*0230*03",
-          "groupNumber": "NA 011002",
-          "modelNumber": "NA 000000",
-          "chassisNumber": "JN1FAAZE0U0014867",
-          "exteriorColor": "Light Blue",
-          "fabricAndMake": "NISSAN ZE0",
-          "baseObjectType": "CAR",
-          "manufactureCode": null,
-          "manufactureMonth": "201209",
-          "registrationDate": "2013-05-15",
-          "initialTrafficDate": "2013-10-30",
-          "registrationPlateReused": null
-        },
-        "registrationInformation": {
-          "registrationPlate": "NGO440",
-          "deregistrationDate": null,
-          "deregistrationText": null,
-          "deregistrationReason": null
-        }
-      },
-      "fabricAndMake": "NISSAN ZE0",
-      "registrationPlate": "NGO440",
-      "year": "2013",
-      "odometerUnit": "km",
-      "createdAt": "2026-11-24T08:29:01.217956+00:00",
-      "id": "531436",
-      "gearbox": null,
-      "earliestAvailableAt": null,
-      "salesFlow": "CORPORATE_CARS_SMALL",
-      "familyName": "LEAF",
-      "fuels": [
-        {
-          "fuelCode": "Electric",
-          "powerUnit": "EG",
-          "enginePower": 80,
-          "enginePowerHp": 109,
-          "fuelTankVolume": ""
-        }
-      ],
-      "odometerReading": 90523,
-      "baseObjectType": "CAR",
-      "exteriorColor": "Light Blue",
-      "modelId": null,
-      "brand": "Nissan",
-      "registrationCountry": "se",
-      "state": "CREATED",
-      "body": "Hatchback",
-      "technicalSpecification": {
-        "modelId": null,
-        "vehicle": {
-          "brand": "Nissan",
-          "body": "Hatchback",
-          "modelName": "LEAF 5dr 24kWh (109hk)",
-          "familyName": "LEAF"
-        },
-        "year": "2013"
-      }
-    },
-    "createdAt": "2026-11-24 08:29:27.476718+00:00",
+    "isFixedPrice": false,
+    "car360Spin": null,
+    "certified": false,
+    "id": "7296436",
+    "buyNowAmount": null,
     "properties": {
-      "towbar": false,
-      "heatPump": "Ja, efter 2013",
-      "drivingBan": false,
-      "inspectionPeriod": "2026-07-21 - 2027-09-30",
-      "odometerUnit": "km",
-      "textile": "Textil",
-      "heavyEquipment": false,
-      "battstatResult": {
-        "rankingRangeMax": 3,
-        "ranking": 1,
-        "rankingRangeMin": 1,
-        "sohPercent": 70
+      "mediation": true,
+      "remarks": {
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "key": "Krängningshämmarstag fram höger glapp",
+            "category": "TECHNOLOGY_AND_EQUIPMENT",
+            "id": "0"
+          },
+          {
+            "key": "Inre styrled vänster glapp",
+            "category": "TECHNOLOGY_AND_EQUIPMENT",
+            "id": "1"
+          },
+          {
+            "key": "Dimljus vänster fram spricka",
+            "category": "TECHNOLOGY_AND_EQUIPMENT",
+            "id": "2"
+          },
+          {
+            "key": "Elhiss höger fram kantrar/kärvar",
+            "category": "TECHNOLOGY_AND_EQUIPMENT",
+            "id": "3"
+          }
+        ],
+        "TIRES": [
+          {
+            "key": "Fälgar på bilen kantstötta",
+            "category": "TIRES",
+            "id": "0"
+          },
+          {
+            "key": "Skrapade fälgar till extradäck",
+            "category": "TIRES",
+            "id": "1"
+          }
+        ],
+        "ENGINE_AND_GEARBOX": [
+          {
+            "key": "Högvoltsbatteri reducerad kapacitet (<80%)",
+            "category": "ENGINE_AND_GEARBOX",
+            "id": "0"
+          }
+        ],
+        "EXTERIOR": [
+          {
+            "key": "Stenskott i vindruta",
+            "category": "EXTERIOR",
+            "id": "0"
+          },
+          {
+            "key": "Flertal repor och bucklor/dörruppslag",
+            "category": "EXTERIOR",
+            "id": "1"
+          },
+          {
+            "key": "Nyansskillnad i lack förekommer",
+            "category": "EXTERIOR",
+            "id": "2"
+          },
+          {
+            "key": "Höger bakdörr dåligt omlackerad, knottrig och vågig i lacken",
+            "category": "EXTERIOR",
+            "id": "3"
+          }
+        ],
+        "INTERIOR": [],
+        "BRAKES": [
+          {
+            "key": "Bromsskivor fram rostskadade, bör bytas",
+            "category": "BRAKES",
+            "id": "0"
+          }
+        ]
       },
-      "maxPayload": 352,
-      "chargePort": "Chademo",
-      "gearbox": "Automatic",
+      "saleLimitedToCorporate": false,
+      "textile": "Textil",
+      "remarksLocalized": {
+        "TIRES": "Fälgar på bilen kantstötta. Skrapade fälgar till extradäck",
+        "BRAKES": "Bromsskivor fram rostskadade, bör bytas",
+        "EXTERIOR": "Stenskott i vindruta. Flertal repor och bucklor/dörruppslag. Nyansskillnad i lack förekommer. Höger bakdörr dåligt omlackerad, knottrig och vågig i lacken",
+        "INTERIOR": null,
+        "ENGINE_AND_GEARBOX": "Högvoltsbatteri reducerad kapacitet (<80%)",
+        "TECHNOLOGY_AND_EQUIPMENT": "Krängningshämmarstag fram höger glapp. Inre styrled vänster glapp. Dimljus vänster fram spricka. Elhiss höger fram kantrar/kärvar"
+      },
+      "towbar": false,
+      "modelName": "LEAF 5dr 24kWh (109hk)",
+      "odometerUnit": "km",
+      "residualLoanValue": 0,
+      "modelYear": 2013,
+      "registrationPlateCountry": "se",
+      "inspectionValidToDate": "2027-09-30",
+      "inspectionPeriod": "2026-07-21 - 2027-09-30",
+      "batteryType": "NMC",
+      "heavyEquipment": false,
+      "width": 1770,
+      "dateOfInspection": "2026-07-21",
+      "chargingDc": 46,
+      "registrationCountry": "se",
+      "isRepairObject": false,
+      "exteriorColor": "Light Blue",
+      "importedForPersonalUse": false,
+      "batterySizeNominal": 24,
+      "taxFee": 360,
+      "chassisNumber": "JN1FAAZE0U0014867",
+      "finishType": "Metallic",
+      "numberOfSeats": 5,
+      "curbWeight": 1613,
+      "height": 1545,
+      "brand": "Nissan",
+      "heatPump": "Ja, efter 2013",
+      "exportable": true,
       "formattedEquipment": [
         {
           "key": "ANTISLADDSYSTEM",
@@ -396,98 +307,45 @@
           "priority": 23
         }
       ],
-      "remarks": {
-        "EXTERIOR": [
-          {
-            "id": "0",
-            "category": "EXTERIOR",
-            "key": "Stenskott i vindruta"
-          },
-          {
-            "id": "1",
-            "category": "EXTERIOR",
-            "key": "Flertal repor och bucklor/dörruppslag"
-          },
-          {
-            "id": "2",
-            "category": "EXTERIOR",
-            "key": "Nyansskillnad i lack förekommer"
-          },
-          {
-            "id": "3",
-            "category": "EXTERIOR",
-            "key": "Höger bakdörr dåligt omlackerad, knottrig och vågig i lacken"
-          }
-        ],
-        "BRAKES": [
-          {
-            "id": "0",
-            "category": "BRAKES",
-            "key": "Bromsskivor fram rostskadade, bör bytas"
-          }
-        ],
-        "ENGINE_AND_GEARBOX": [
-          {
-            "id": "0",
-            "category": "ENGINE_AND_GEARBOX",
-            "key": "Högvoltsbatteri reducerad kapacitet (<80%)"
-          }
-        ],
-        "TECHNOLOGY_AND_EQUIPMENT": [
-          {
-            "id": "0",
-            "category": "TECHNOLOGY_AND_EQUIPMENT",
-            "key": "Krängningshämmarstag fram höger glapp"
-          },
-          {
-            "id": "1",
-            "category": "TECHNOLOGY_AND_EQUIPMENT",
-            "key": "Inre styrled vänster glapp"
-          },
-          {
-            "id": "2",
-            "category": "TECHNOLOGY_AND_EQUIPMENT",
-            "key": "Dimljus vänster fram spricka"
-          },
-          {
-            "id": "3",
-            "category": "TECHNOLOGY_AND_EQUIPMENT",
-            "key": "Elhiss höger fram kantrar/kärvar"
-          }
-        ],
-        "TIRES": [
-          {
-            "id": "0",
-            "category": "TIRES",
-            "key": "Fälgar på bilen kantstötta"
-          },
-          {
-            "id": "1",
-            "category": "TIRES",
-            "key": "Skrapade fälgar till extradäck"
-          }
-        ],
-        "INTERIOR": []
-      },
-      "curbWeight": 1613,
-      "remarksLocalized": {
-        "TIRES": "Fälgar på bilen kantstötta. Skrapade fälgar till extradäck",
-        "BRAKES": "Bromsskivor fram rostskadade, bör bytas",
-        "EXTERIOR": "Stenskott i vindruta. Flertal repor och bucklor/dörruppslag. Nyansskillnad i lack förekommer. Höger bakdörr dåligt omlackerad, knottrig och vågig i lacken",
-        "INTERIOR": null,
-        "ENGINE_AND_GEARBOX": "Högvoltsbatteri reducerad kapacitet (<80%)",
-        "TECHNOLOGY_AND_EQUIPMENT": "Krängningshämmarstag fram höger glapp. Inre styrled vänster glapp. Dimljus vänster fram spricka. Elhiss höger fram kantrar/kärvar"
-      },
+      "electricType": "Electric",
       "manufactureMonth": "201209",
-      "residualLoanValue": 0,
+      "initialTrafficDate": "2013-10-30",
+      "familyName": "LEAF",
+      "environmentalClassEuro": "5",
+      "odometerReading": 94350,
+      "grades": {
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "value": 2,
+          "min": 1,
+          "max": 3
+        },
+        "TOTAL": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "ENGINE_AND_GEARBOX": {
+          "value": 2,
+          "min": 1,
+          "max": 3
+        },
+        "EXTERIOR": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "INTERIOR": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "BRAKES": {
+          "value": 2,
+          "min": 1,
+          "max": 3
+        }
+      },
       "hasUnpaidLoan": false,
-      "isRepairObject": false,
-      "modelName": "LEAF 5dr 24kWh (109hk)",
-      "totalWeight": 1965,
-      "height": 1545,
-      "registrationPlate": "NGO440",
-      "chargingDc": 46,
-      "ecoFriendly": true,
       "equipment": [
         "Antisladdsystem",
         "Antispinn",
@@ -514,92 +372,227 @@
         "Urkopplingsbar passagerarairbag",
         "USB-ingång"
       ],
-      "grades": {
-        "EXTERIOR": {
-          "min": 1,
-          "max": 5,
-          "value": 3
-        },
-        "BRAKES": {
-          "min": 1,
-          "max": 3,
-          "value": 2
-        },
-        "ENGINE_AND_GEARBOX": {
-          "min": 1,
-          "max": 3,
-          "value": 2
-        },
-        "TOTAL": {
-          "min": 1,
-          "max": 5,
-          "value": 3
-        },
-        "TECHNOLOGY_AND_EQUIPMENT": {
-          "min": 1,
-          "max": 3,
-          "value": 2
-        },
-        "INTERIOR": {
-          "min": 1,
-          "max": 5,
-          "value": 3
-        }
-      },
-      "importedForPersonalUse": false,
-      "odometerReading": 94350,
-      "registrationCountry": "se",
-      "body": "Hatchback",
-      "taxFee": 360,
-      "width": 1770,
-      "saleLimitedToCorporate": false,
-      "inspectionValidToDate": "2027-09-30",
+      "totalWeight": 1965,
+      "ecoFriendly": true,
+      "chargePort": "Chademo",
       "length": 4445,
-      "dateOfInspection": "2026-07-21",
-      "finishType": "Metallic",
-      "initialTrafficDate": "2013-10-30",
-      "numberOfSeats": 5,
-      "taxWeight": 1610,
-      "modelYear": 2013,
+      "mustExport": false,
+      "title": "Nissan LEAF 5dr 24kWh (109hk)",
+      "drivingBan": false,
+      "deductibleVat": false,
+      "body": "Hatchback",
+      "registrationPlate": "NGO440",
+      "numberOfPreviousOwners": 12,
+      "gearbox": "Automatic",
+      "battstatResult": {
+        "sohPercent": 70,
+        "rankingRangeMax": 3,
+        "rankingRangeMin": 1,
+        "ranking": 1
+      },
       "fuels": [
         {
-          "enginePower": 109,
+          "rangeNedcDrive": 175,
           "fuelCode": "Electric",
-          "rangeNedcDrive": 175
+          "enginePower": 109
         }
       ],
-      "chassisNumber": "JN1FAAZE0U0014867",
-      "electricType": "Electric",
-      "brand": "Nissan",
-      "title": "Nissan LEAF 5dr 24kWh (109hk)",
-      "environmentalClassEuro": "5",
-      "batteryType": "NMC",
+      "taxWeight": 1610,
+      "maxPayload": 352,
       "numberOfKeys": 2,
-      "mediation": true,
-      "deductibleVat": false,
-      "mustExport": false,
-      "familyName": "LEAF",
-      "batterySizeNominal": 24,
-      "numberOfPreviousOwners": 12,
-      "exteriorColor": "Light Blue",
-      "registrationPlateCountry": "se",
-      "exportable": true,
       "heading1": "Nissan LEAF",
       "heading2": "5dr 24kWh",
       "heading3": null
     },
-    "id": "7296436",
-    "isFixedPrice": false,
+    "createdAt": "2026-11-24 08:29:27.476718+00:00",
+    "state": "AUCTION_RESOLUTION",
+    "vehicleType": "CAR",
     "baseObjectId": "531436",
+    "baseObject": {
+      "body": "Hatchback",
+      "registrationPlate": "NGO440",
+      "earliestAvailableAt": null,
+      "year": "2013",
+      "id": "531436",
+      "familyName": "LEAF",
+      "fabricAndMake": "NISSAN ZE0",
+      "odometerReading": 90523,
+      "createdAt": "2026-11-24T08:29:01.217956+00:00",
+      "gearbox": null,
+      "registrationCountry": "se",
+      "state": "CREATED",
+      "authorityRegisterInformation": {
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 90523,
+              "dateOfInspection": "2026-07-21"
+            },
+            {
+              "inspectionType": "6",
+              "odometerReading": 90330,
+              "dateOfInspection": "2026-07-03"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 90523,
+          "inspectionPeriod": "2026-07-21 - 2027-09-30",
+          "dateOfInspection": "2026-07-21",
+          "inspectionValidToDate": "2027-09-30",
+          "inspectionExemptionGroup": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": 0,
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Electric",
+              "hcThcNox": "",
+              "consumption": "",
+              "noiseLevel": 68,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "",
+              "rangeNedcDrive": "175",
+              "rangeWltpDrive": null,
+              "consumptionUrban": "",
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": "",
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": true,
+          "emissionClass": "EL",
+          "innovationCode": null,
+          "environmentalClass": "EL",
+          "environmentalClassEuro": "5"
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2690,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 145,
+          "numAxleShafts": "",
+          "passengerAirBag": true,
+          "tyreDimensionRear": "205/55R16 91V",
+          "tyreDimensionFront": "205/55R16 91V",
+          "dualSteeringControl": null
+        },
+        "generalTechSpecification": {
+          "eeg": "e11*2007/46*0230*03",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 80,
+              "enginePowerHp": 109,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 1770,
+          "height": 1545,
+          "length": 4445,
+          "gearbox": null,
+          "variant": "A",
+          "version": "A01",
+          "taxWeight": 1610,
+          "curbWeight": 1613,
+          "maxPayload": 352,
+          "totalWeight": 1965,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": null,
+          "numPassengers": "4",
+          "numberOfSeats": 5,
+          "fourWheelDrive": false,
+          "maxPullWeightB": "",
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": null,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "NGO440",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        },
+        "vehicleStatus": {
+          "tax": 360
+        },
+        "vehicleInformation": {
+          "vin": "JN1FAAZE0U0014867",
+          "body": "AF",
+          "type": "CAR",
+          "year": "2012",
+          "model": "NISSAN LEAF",
+          "rawType": "PB",
+          "modelYear": null,
+          "categoryEu": "e11*2007/46*0230*03",
+          "groupNumber": "NA 011002",
+          "modelNumber": "NA 000000",
+          "chassisNumber": "JN1FAAZE0U0014867",
+          "exteriorColor": "Light Blue",
+          "fabricAndMake": "NISSAN ZE0",
+          "baseObjectType": "CAR",
+          "manufactureCode": null,
+          "manufactureMonth": "201209",
+          "registrationDate": "2013-05-15",
+          "initialTrafficDate": "2013-10-30",
+          "registrationPlateReused": null
+        }
+      },
+      "exteriorColor": "Light Blue",
+      "modelName": "LEAF 5dr 24kWh (109hk)",
+      "fuels": [
+        {
+          "fuelCode": "Electric",
+          "powerUnit": "EG",
+          "enginePower": 80,
+          "enginePowerHp": 109,
+          "fuelTankVolume": ""
+        }
+      ],
+      "odometerUnit": "km",
+      "modelId": null,
+      "brand": "Nissan",
+      "baseObjectType": "CAR",
+      "salesFlow": "CORPORATE_CARS_SMALL",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": "Nissan",
+          "body": "Hatchback",
+          "modelName": "LEAF 5dr 24kWh (109hk)",
+          "familyName": "LEAF"
+        },
+        "year": "2013"
+      }
+    },
+    "objectType": "CAR",
     "statisticalValuation": null,
-    "certified": false,
-    "conditionClassification": "TESTED",
-    "initialBuyNowAmount": null,
-    "presentationApproved": false,
-    "testDriveAllowed": true,
-    "sellMethod": "BIDDING",
-    "reducedPrice": false,
-    "offsiteSalesContact": null,
     "orderableAdditionalServices": {
       "tradein": false,
       "transport": true,
@@ -608,10 +601,17 @@
       "warranty": true,
       "extraTires": false
     },
-    "state": "AUCTION_RESOLUTION",
-    "car360Spin": null,
-    "buyNowAmount": null,
-    "objectType": "CAR",
+    "leaseReturnProperties": {},
+    "isReleasable": false,
+    "initialBuyNowAmount": null,
+    "presentationApproved": false,
+    "sellMethod": "BIDDING",
+    "offsiteSalesContact": null,
+    "proactiveBrokering": null,
+    "reducedPrice": false,
+    "conditionClassification": "TESTED",
+    "testDriveAllowed": true,
+    "displayCar360Spin": true,
     "exportable": true,
     "deductibleVat": false,
     "collisionWarranty": null,
@@ -2170,6 +2170,6 @@
     "closedAt": "2026-12-14T09:00:04.408731+00:00",
     "updatedAt": "2026-12-14T09:00:04.592604+00:00"
   },
-  "_scraped_at": "2026-12-14T09:54:28.153410+00:00",
+  "_scraped_at": "2026-12-14T11:33:44.294033+00:00",
   "_url": "https://www.kvd.se/auktioner/nissan-leaf-5dr-24kwh-109hk-314328"
 }

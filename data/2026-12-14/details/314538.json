@@ -44,75 +44,379 @@
   "eurBuyNowAmount": null,
   "winningBid": null,
   "processObject": {
-    "isFixedPrice": false,
-    "car360Spin": null,
-    "certified": false,
     "id": "7296803",
+    "conditionClassification": "TESTED",
+    "baseObject": {
+      "id": "532030",
+      "familyName": "A6",
+      "fabricAndMake": "AUDI",
+      "brand": "Audi",
+      "registrationCountry": "se",
+      "authorityRegisterInformation": {
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": "",
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Petrol",
+              "hcThcNox": "",
+              "consumption": "",
+              "noiseLevel": 69,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": "",
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": "",
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            },
+            {
+              "co2": 0,
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Electric",
+              "hcThcNox": "",
+              "consumption": "",
+              "noiseLevel": 69,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": "50",
+              "consumptionUrban": "",
+              "rangeCityWltpDrive": "51",
+              "consumptionExtraUrban": "",
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": true,
+          "emissionClass": "LADDHYBRID",
+          "innovationCode": null,
+          "environmentalClass": "HYBRID",
+          "environmentalClassEuro": "6"
+        },
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 107393,
+              "dateOfInspection": "2026-10-20"
+            },
+            {
+              "inspectionType": "5",
+              "odometerReading": 97185,
+              "dateOfInspection": "2025-09-02"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 107393,
+          "inspectionPeriod": "2026-10-20 - 2027-12-31",
+          "dateOfInspection": "2026-10-20",
+          "inspectionValidToDate": "2027-12-31",
+          "inspectionExemptionGroup": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "CKK53G",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "vehicleInformation": {
+          "vin": "WAUZZZF2XMN033698",
+          "body": "AC",
+          "type": "CAR",
+          "year": "2020",
+          "model": "A6 AVANT 55 TFSI E",
+          "rawType": "PB",
+          "modelYear": null,
+          "categoryEu": "e1*2007/46*1801*25",
+          "groupNumber": "AU 626010",
+          "modelNumber": "AU 000000",
+          "chassisNumber": "WAUZZZF2XMN033698",
+          "exteriorColor": "Grey",
+          "fabricAndMake": "AUDI",
+          "baseObjectType": "CAR",
+          "manufactureCode": null,
+          "manufactureMonth": "202011",
+          "registrationDate": "2020-11-11",
+          "initialTrafficDate": "2020-12-08",
+          "registrationPlateReused": null
+        },
+        "generalTechSpecification": {
+          "eeg": "e1*2007/46*1801*25",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 185,
+              "enginePowerHp": 252,
+              "fuelTankVolume": ""
+            },
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "",
+              "enginePower": 105,
+              "enginePowerHp": 143,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 1886,
+          "height": 1432,
+          "length": 4939,
+          "gearbox": "Automatic",
+          "variant": "ADLGAQ1",
+          "version": "QD7AD7DK001RT101B19S54BFBEM9H660FS0",
+          "taxWeight": 2200,
+          "curbWeight": 2209,
+          "maxPayload": 466,
+          "totalWeight": 2675,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "1984",
+          "numPassengers": "4",
+          "numberOfSeats": 5,
+          "fourWheelDrive": true,
+          "maxPullWeightB": 825,
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": 2000,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2932,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 250,
+          "numAxleShafts": 2,
+          "passengerAirBag": false,
+          "tyreDimensionRear": "245/45 R19 102Y",
+          "tyreDimensionFront": "245/45 R19 102Y",
+          "dualSteeringControl": null
+        },
+        "vehicleStatus": {
+          "tax": 360
+        }
+      },
+      "baseObjectType": "CAR",
+      "body": "Wagon",
+      "year": "2021",
+      "fuels": [
+        {
+          "fuelCode": "Petrol",
+          "powerUnit": "EG",
+          "enginePower": 185,
+          "enginePowerHp": 252,
+          "fuelTankVolume": ""
+        },
+        {
+          "fuelCode": "Electric",
+          "powerUnit": "",
+          "enginePower": 105,
+          "enginePowerHp": 143,
+          "fuelTankVolume": ""
+        }
+      ],
+      "registrationPlate": "CKK53G",
+      "salesFlow": "CONSUMER_CARS",
+      "odometerReading": 108000,
+      "createdAt": "2026-11-27T09:42:16.436034+00:00",
+      "state": "PREPARING_SALES_AGREEMENT",
+      "gearbox": "Automatic",
+      "exteriorColor": "Grey",
+      "modelName": "A6 Avant 55 TFSI e quattro (367hk)",
+      "earliestAvailableAt": null,
+      "modelId": null,
+      "odometerUnit": "km",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": "Audi",
+          "body": "Wagon",
+          "modelName": "A6 Avant 55 TFSI e quattro (367hk)",
+          "familyName": "A6"
+        },
+        "year": "2021"
+      }
+    },
+    "leaseReturnProperties": {},
+    "offsiteSalesContact": null,
+    "car360Spin": null,
+    "vehicleType": "CAR",
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": true,
+      "insurance": true,
+      "finance": true,
+      "warranty": true,
+      "extraTires": false
+    },
+    "baseObjectId": "532030",
+    "proactiveBrokering": null,
+    "objectType": "CAR",
+    "isFixedPrice": false,
+    "certified": false,
     "buyNowAmount": null,
+    "statisticalValuation": {
+      "bpGreen": null,
+      "bpOrange": 340584,
+      "marketPrice": 340584,
+      "bpWhite": 340584
+    },
+    "presentationApproved": false,
+    "displayCar360Spin": true,
+    "reducedPrice": false,
+    "createdAt": "2026-11-27 10:14:14.865837+00:00",
+    "testDriveAllowed": true,
+    "state": "AUCTION_RESOLUTION",
+    "isReleasable": false,
+    "sellMethod": "BIDDING",
+    "initialBuyNowAmount": null,
     "properties": {
-      "mediation": true,
+      "familyName": "A6",
+      "maxTrailerWeight": 2000,
+      "adHeader": "A6 Avant 55 TFSI e quattro (367hk) S-line",
+      "drivingBan": false,
+      "inspectionValidToDate": "2027-12-31",
+      "ecoFriendly": true,
+      "body": "Wagon",
+      "finishType": "Metallic",
+      "numberOfKeys": 2,
       "remarks": {
-        "TECHNOLOGY_AND_EQUIPMENT": [],
-        "TIRES": [],
-        "ENGINE_AND_GEARBOX": [
-          {
-            "key": "Bilen varnar för Audi pre sense systemfel ",
-            "category": "ENGINE_AND_GEARBOX",
-            "id": "0"
-          }
-        ],
         "EXTERIOR": [],
         "INTERIOR": [
           {
+            "id": "0",
             "key": "Klädsel ytligt slitage fram höger",
-            "category": "INTERIOR",
-            "id": "0"
+            "category": "INTERIOR"
           }
         ],
+        "ENGINE_AND_GEARBOX": [
+          {
+            "id": "0",
+            "key": "Bilen varnar för Audi pre sense systemfel ",
+            "category": "ENGINE_AND_GEARBOX"
+          }
+        ],
+        "TIRES": [],
         "BRAKES": [
           {
+            "id": "0",
             "key": "Autobroms varningslampa lyser, Vibrerar vid inbromsning",
-            "category": "BRAKES",
-            "id": "0"
+            "category": "BRAKES"
           }
-        ]
+        ],
+        "TECHNOLOGY_AND_EQUIPMENT": []
       },
-      "saleLimitedToCorporate": false,
-      "textile": "Helläder",
-      "remarksLocalized": {
-        "TIRES": null,
-        "BRAKES": "Autobroms varningslampa lyser, Vibrerar vid inbromsning",
-        "EXTERIOR": null,
-        "INTERIOR": "Klädsel ytligt slitage fram höger",
-        "ENGINE_AND_GEARBOX": "Bilen varnar för Audi pre sense systemfel ",
-        "TECHNOLOGY_AND_EQUIPMENT": null
-      },
-      "towbar": false,
-      "modelName": "A6 Avant 55 TFSI e quattro (367hk)",
+      "height": 1432,
       "odometerUnit": "km",
-      "maxPullWeightB": 825,
-      "residualLoanValue": 0,
-      "modelYear": 2021,
+      "electricType": "Plug-in hybrid",
+      "numberOfPreviousOwners": 2,
+      "environmentalClassEuro": "6",
+      "initialTrafficDate": "2020-12-08",
+      "mediation": true,
+      "width": 1886,
+      "fuels": [
+        {
+          "fuelCode": "Petrol",
+          "enginePower": 252
+        },
+        {
+          "fuelCode": "Electric",
+          "enginePower": 143,
+          "rangeWltpDrive": 50,
+          "rangeCityWltpDrive": 51
+        }
+      ],
+      "deductibleVat": false,
+      "totalWeight": 2675,
+      "gearbox": "Automatic",
       "registrationPlateCountry": "se",
-      "inspectionValidToDate": "2027-12-31",
+      "taxFee": 360,
+      "saleLimitedToCorporate": false,
+      "odometerReading": 108690,
+      "modelYear": 2021,
+      "maxPayload": 466,
+      "title": "Audi A6 Avant 55 TFSI e quattro (367hk)",
+      "exteriorColor": "Grey",
+      "length": 4939,
+      "importedForPersonalUse": false,
+      "exportable": true,
+      "residualLoanValue": 0,
+      "equipment": [
+        "4WD",
+        "Antispinn",
+        "Autobroms",
+        "Backkamera",
+        "Bluetooth",
+        "Elspeglar",
+        "Fjärrlås",
+        "GPS",
+        "Radio",
+        "Regnsensor",
+        "Stolsvärme fram",
+        "Adaptiv farthållare",
+        "Antisladdsystem",
+        "Assistanssystem",
+        "Auto hold",
+        "Eldriven baklucka",
+        "Elhiss bak",
+        "Elhiss fram",
+        "Elinfällbara speglar",
+        "Filbytesvarnare",
+        "Infällbar dragkrok",
+        "Isofix bak",
+        "Klimatanläggning",
+        "Lastskydd/lastnät",
+        "LED-strålkastare",
+        "Nyckellöst startsystem",
+        "Parkeringssensorer bak",
+        "Parkeringssensorer fram",
+        "Parkeringsvärmare med tidur",
+        "Rattvärme",
+        "Smartphone integration",
+        "Urkopplingsbar passagerarairbag",
+        "USB-ingång",
+        "Filhållningsassistent plus Emergency Assist och köassistent",
+        "Ambition",
+        "Komfortnyckel",
+        "Sportsäten fram"
+      ],
+      "taxWeight": 2200,
+      "package": "S-line",
+      "mustExport": false,
+      "brand": "Audi",
+      "registrationCountry": "se",
+      "curbWeight": 2209,
       "inspectionPeriod": "2026-10-20 - 2027-12-31",
       "heavyEquipment": false,
-      "width": 1886,
-      "dateOfInspection": "2026-10-20",
-      "registrationCountry": "se",
+      "registrationPlate": "CKK53G",
       "isRepairObject": false,
-      "maxTrailerWeight": 2000,
-      "exteriorColor": "Grey",
-      "importedForPersonalUse": false,
-      "taxFee": 360,
-      "chassisNumber": "WAUZZZF2XMN033698",
-      "finishType": "Metallic",
-      "numberOfSeats": 5,
-      "curbWeight": 2209,
-      "height": 1432,
-      "brand": "Audi",
-      "exportable": true,
-      "package": "S-line",
       "formattedEquipment": [
         {
           "key": "4WD",
@@ -337,369 +641,65 @@
           "priority": 36
         }
       ],
-      "electricType": "Plug-in hybrid",
+      "towbar": false,
+      "remarksLocalized": {
+        "TIRES": null,
+        "BRAKES": "Autobroms varningslampa lyser, Vibrerar vid inbromsning",
+        "EXTERIOR": null,
+        "INTERIOR": "Klädsel ytligt slitage fram höger",
+        "ENGINE_AND_GEARBOX": "Bilen varnar för Audi pre sense systemfel ",
+        "TECHNOLOGY_AND_EQUIPMENT": null
+      },
       "manufactureMonth": "202011",
-      "initialTrafficDate": "2020-12-08",
-      "familyName": "A6",
-      "environmentalClassEuro": "6",
-      "odometerReading": 108690,
-      "adHeader": "A6 Avant 55 TFSI e quattro (367hk) S-line",
+      "dateOfInspection": "2026-10-20",
       "grades": {
-        "TECHNOLOGY_AND_EQUIPMENT": {
-          "value": 3,
+        "EXTERIOR": {
           "min": 1,
-          "max": 3
-        },
-        "TOTAL": {
           "value": 3,
-          "min": 1,
           "max": 5
         },
-        "ENGINE_AND_GEARBOX": {
-          "value": 3,
+        "TOTAL": {
           "min": 1,
-          "max": 3
-        },
-        "EXTERIOR": {
           "value": 3,
-          "min": 1,
           "max": 5
         },
         "INTERIOR": {
-          "value": 3,
           "min": 1,
+          "value": 3,
           "max": 5
         },
-        "BRAKES": {
-          "value": 2,
+        "ENGINE_AND_GEARBOX": {
           "min": 1,
+          "value": 3,
+          "max": 3
+        },
+        "BRAKES": {
+          "min": 1,
+          "value": 2,
+          "max": 3
+        },
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "min": 1,
+          "value": 3,
           "max": 3
         }
       },
+      "maxPullWeightB": 825,
+      "modelName": "A6 Avant 55 TFSI e quattro (367hk)",
       "hasUnpaidLoan": false,
-      "equipment": [
-        "4WD",
-        "Antispinn",
-        "Autobroms",
-        "Backkamera",
-        "Bluetooth",
-        "Elspeglar",
-        "Fjärrlås",
-        "GPS",
-        "Radio",
-        "Regnsensor",
-        "Stolsvärme fram",
-        "Adaptiv farthållare",
-        "Antisladdsystem",
-        "Assistanssystem",
-        "Auto hold",
-        "Eldriven baklucka",
-        "Elhiss bak",
-        "Elhiss fram",
-        "Elinfällbara speglar",
-        "Filbytesvarnare",
-        "Infällbar dragkrok",
-        "Isofix bak",
-        "Klimatanläggning",
-        "Lastskydd/lastnät",
-        "LED-strålkastare",
-        "Nyckellöst startsystem",
-        "Parkeringssensorer bak",
-        "Parkeringssensorer fram",
-        "Parkeringsvärmare med tidur",
-        "Rattvärme",
-        "Smartphone integration",
-        "Urkopplingsbar passagerarairbag",
-        "USB-ingång",
-        "Filhållningsassistent plus Emergency Assist och köassistent",
-        "Ambition",
-        "Komfortnyckel",
-        "Sportsäten fram"
-      ],
-      "totalWeight": 2675,
-      "ecoFriendly": true,
-      "length": 4939,
-      "mustExport": false,
-      "title": "Audi A6 Avant 55 TFSI e quattro (367hk)",
-      "drivingBan": false,
-      "deductibleVat": false,
-      "body": "Wagon",
-      "registrationPlate": "CKK53G",
-      "numberOfPreviousOwners": 2,
-      "gearbox": "Automatic",
+      "chassisNumber": "WAUZZZF2XMN033698",
+      "numberOfSeats": 5,
+      "textile": "Helläder",
       "battstatResult": {
+        "rankingRangeMin": 1,
         "sohPercent": 89,
         "rankingRangeMax": 3,
-        "rankingRangeMin": 1,
         "ranking": 2
       },
-      "fuels": [
-        {
-          "fuelCode": "Petrol",
-          "enginePower": 252
-        },
-        {
-          "rangeCityWltpDrive": 51,
-          "rangeWltpDrive": 50,
-          "fuelCode": "Electric",
-          "enginePower": 143
-        }
-      ],
-      "taxWeight": 2200,
-      "maxPayload": 466,
-      "numberOfKeys": 2,
       "heading1": "Audi A6",
       "heading2": "Avant 55 TFSI e quattro",
       "heading3": "S-line"
     },
-    "createdAt": "2026-11-27 10:14:14.865837+00:00",
-    "state": "AUCTION_RESOLUTION",
-    "vehicleType": "CAR",
-    "baseObjectId": "532030",
-    "baseObject": {
-      "body": "Wagon",
-      "registrationPlate": "CKK53G",
-      "earliestAvailableAt": null,
-      "year": "2021",
-      "id": "532030",
-      "familyName": "A6",
-      "fabricAndMake": "AUDI",
-      "odometerReading": 108000,
-      "createdAt": "2026-11-27T09:42:16.436034+00:00",
-      "gearbox": "Automatic",
-      "registrationCountry": "se",
-      "state": "PREPARING_SALES_AGREEMENT",
-      "authorityRegisterInformation": {
-        "vehicleInspectionInformation": {
-          "inspections": [
-            {
-              "inspectionType": "5",
-              "odometerReading": 107393,
-              "dateOfInspection": "2026-10-20"
-            },
-            {
-              "inspectionType": "5",
-              "odometerReading": 97185,
-              "dateOfInspection": "2025-09-02"
-            }
-          ],
-          "inspectionGroup": "36/24/14",
-          "odometerReading": 107393,
-          "inspectionPeriod": "2026-10-20 - 2027-12-31",
-          "dateOfInspection": "2026-10-20",
-          "inspectionValidToDate": "2027-12-31",
-          "inspectionExemptionGroup": null
-        },
-        "vehicleOrigin": {
-          "originCode": "INFÖRT",
-          "originCodeReason": null,
-          "importerIdentifier": null,
-          "preRegistrationDate": null,
-          "importRegistrationDate": null,
-          "importedForPersonalUse": false,
-          "importedPreviouslyRegistered": false
-        },
-        "environmentalClassification": {
-          "fuels": [
-            {
-              "co2": "",
-              "nox": "",
-              "nox4": null,
-              "fuelCode": "Petrol",
-              "hcThcNox": "",
-              "consumption": "",
-              "noiseLevel": 69,
-              "emissionUnit": "g/km",
-              "innovationCo2": null,
-              "particleValue": "",
-              "particleMass4": null,
-              "consumptionUnit": "",
-              "rangeNedcDrive": null,
-              "rangeWltpDrive": null,
-              "consumptionUrban": "",
-              "rangeCityWltpDrive": null,
-              "consumptionExtraUrban": "",
-              "electricEnergyConsumption": null,
-              "energyConsumptionWltpDrive": null
-            },
-            {
-              "co2": 0,
-              "nox": "",
-              "nox4": null,
-              "fuelCode": "Electric",
-              "hcThcNox": "",
-              "consumption": "",
-              "noiseLevel": 69,
-              "emissionUnit": "g/km",
-              "innovationCo2": null,
-              "particleValue": "",
-              "particleMass4": null,
-              "consumptionUnit": "",
-              "rangeNedcDrive": null,
-              "rangeWltpDrive": "50",
-              "consumptionUrban": "",
-              "rangeCityWltpDrive": "51",
-              "consumptionExtraUrban": "",
-              "electricEnergyConsumption": null,
-              "energyConsumptionWltpDrive": null
-            }
-          ],
-          "ecoFriendly": true,
-          "emissionClass": "LADDHYBRID",
-          "innovationCode": null,
-          "environmentalClass": "HYBRID",
-          "environmentalClassEuro": "6"
-        },
-        "additionalTechSpecification": {
-          "raceCar": null,
-          "wheelbase1": 2932,
-          "wheelbase2": null,
-          "wheelbase3": null,
-          "wheelbase4": null,
-          "equipment1": null,
-          "equipment2": null,
-          "equipment3": null,
-          "maximumSpeed": 250,
-          "numAxleShafts": 2,
-          "passengerAirBag": false,
-          "tyreDimensionRear": "245/45 R19 102Y",
-          "tyreDimensionFront": "245/45 R19 102Y",
-          "dualSteeringControl": null
-        },
-        "generalTechSpecification": {
-          "eeg": "e1*2007/46*1801*25",
-          "fuels": [
-            {
-              "fuelCode": "Petrol",
-              "powerUnit": "EG",
-              "enginePower": 185,
-              "enginePowerHp": 252,
-              "fuelTankVolume": ""
-            },
-            {
-              "fuelCode": "Electric",
-              "powerUnit": "",
-              "enginePower": 105,
-              "enginePowerHp": 143,
-              "fuelTankVolume": ""
-            }
-          ],
-          "width": 1886,
-          "height": 1432,
-          "length": 4939,
-          "gearbox": "Automatic",
-          "variant": "ADLGAQ1",
-          "version": "QD7AD7DK001RT101B19S54BFBEM9H660FS0",
-          "taxWeight": 2200,
-          "curbWeight": 2209,
-          "maxPayload": 466,
-          "totalWeight": 2675,
-          "chassisCode1": null,
-          "chassisCode2": null,
-          "cubicCapacity": "1984",
-          "numPassengers": "4",
-          "numberOfSeats": 5,
-          "fourWheelDrive": true,
-          "maxPullWeightB": 825,
-          "clutchMechanism1": null,
-          "clutchMechanism2": null,
-          "maxTrailerWeight": 2000,
-          "chassisCodeSupplement": null,
-          "maxPullWieghtNoBreaks": null,
-          "maxPullWeightBExtended": null,
-          "maxSingle Axle TrailerWeight": null
-        },
-        "registrationInformation": {
-          "registrationPlate": "CKK53G",
-          "deregistrationDate": null,
-          "deregistrationText": null,
-          "deregistrationReason": null
-        },
-        "vehicleStatus": {
-          "tax": 360
-        },
-        "vehicleInformation": {
-          "vin": "WAUZZZF2XMN033698",
-          "body": "AC",
-          "type": "CAR",
-          "year": "2020",
-          "model": "A6 AVANT 55 TFSI E",
-          "rawType": "PB",
-          "modelYear": null,
-          "categoryEu": "e1*2007/46*1801*25",
-          "groupNumber": "AU 626010",
-          "modelNumber": "AU 000000",
-          "chassisNumber": "WAUZZZF2XMN033698",
-          "exteriorColor": "Grey",
-          "fabricAndMake": "AUDI",
-          "baseObjectType": "CAR",
-          "manufactureCode": null,
-          "manufactureMonth": "202011",
-          "registrationDate": "2020-11-11",
-          "initialTrafficDate": "2020-12-08",
-          "registrationPlateReused": null
-        }
-      },
-      "exteriorColor": "Grey",
-      "modelName": "A6 Avant 55 TFSI e quattro (367hk)",
-      "fuels": [
-        {
-          "fuelCode": "Petrol",
-          "powerUnit": "EG",
-          "enginePower": 185,
-          "enginePowerHp": 252,
-          "fuelTankVolume": ""
-        },
-        {
-          "fuelCode": "Electric",
-          "powerUnit": "",
-          "enginePower": 105,
-          "enginePowerHp": 143,
-          "fuelTankVolume": ""
-        }
-      ],
-      "odometerUnit": "km",
-      "modelId": null,
-      "brand": "Audi",
-      "baseObjectType": "CAR",
-      "salesFlow": "CONSUMER_CARS",
-      "technicalSpecification": {
-        "modelId": null,
-        "vehicle": {
-          "brand": "Audi",
-          "body": "Wagon",
-          "modelName": "A6 Avant 55 TFSI e quattro (367hk)",
-          "familyName": "A6"
-        },
-        "year": "2021"
-      }
-    },
-    "objectType": "CAR",
-    "statisticalValuation": {
-      "bpOrange": 340584,
-      "bpGreen": null,
-      "bpWhite": 340584,
-      "marketPrice": 340584
-    },
-    "orderableAdditionalServices": {
-      "tradein": false,
-      "transport": true,
-      "insurance": true,
-      "finance": true,
-      "warranty": true,
-      "extraTires": false
-    },
-    "leaseReturnProperties": {},
-    "isReleasable": false,
-    "initialBuyNowAmount": null,
-    "presentationApproved": false,
-    "sellMethod": "BIDDING",
-    "offsiteSalesContact": null,
-    "proactiveBrokering": null,
-    "reducedPrice": false,
-    "conditionClassification": "TESTED",
-    "testDriveAllowed": true,
-    "displayCar360Spin": true,
     "exportable": true,
     "deductibleVat": false,
     "collisionWarranty": null,
@@ -1795,578 +1795,7 @@
       "order": 24
     }
   ],
-  "similarAuctions": [
-    {
-      "id": "314343",
-      "auctionType": "BIDDING",
-      "biddingFee": "4425.00",
-      "biddingFeeCorporate": "5613.00",
-      "mediationFee": 0,
-      "mediationFeeCorporate": 0,
-      "buyNow": false,
-      "closedAt": null,
-      "publishedAt": "2026-12-10T15:25:19.968769+00:00",
-      "countdownDuration": 210,
-      "countdownStartAt": "2026-12-15T10:11:30+00:00",
-      "createdAt": "2026-12-08T10:28:13.397803+00:00",
-      "readyForAuctionAt": "2026-12-13",
-      "currency": "SEK",
-      "maxBidRaise": 100000,
-      "minBidRaise": 500,
-      "startBid": 9000,
-      "openedAt": "2026-12-10T15:25:19.953040+00:00",
-      "processObjectId": "7296035",
-      "readyForCheckout": false,
-      "soldFor": null,
-      "sellMethod": null,
-      "slug": "audi-a6-2-0-tdi-avant-190hk",
-      "auctionUrl": "https://www.kvd.se/auktioner/audi-a6-2-0-tdi-avant-190hk-314343",
-      "state": "OPEN",
-      "targetedAuctionGroupId": null,
-      "updatedAt": "2026-12-14T08:40:55.884429+00:00",
-      "releasing": null,
-      "loan": {
-        "loanCost": 345,
-        "loanCostBuyNow": null
-      },
-      "buyNowAmount": null,
-      "buyNowAvailable": false,
-      "buyNowUntil": null,
-      "eligibleForAdditionalServices": true,
-      "comingSoon": false,
-      "preliminaryPrice": null,
-      "maxAllowedBid": null,
-      "isReserved": false,
-      "isSoldByBuyNow": false,
-      "favouriteCount": 57,
-      "winningBid": null,
-      "activeAuction": {
-        "auctionId": "314343",
-        "closed": false,
-        "countdownInProgress": false,
-        "preliminaryCloseAt": "2026-12-15T10:15:00+00:00",
-        "createdAt": "2026-12-10T15:25:19.955809+00:00",
-        "updatedAt": "2026-12-10T15:25:19.985402+00:00",
-        "vatExcludedBiddingAllowed": false,
-        "reservationPriceReached": false,
-        "bids": [
-          {
-            "id": 18912017,
-            "auctionId": 314343,
-            "bidderAlias": "8",
-            "amount": 40500,
-            "type": "AUTO",
-            "maxBidId": 11048942,
-            "triggeredBy": 11049984,
-            "createdAt": "2026-12-13T21:05:46.194230+00:00",
-            "updatedAt": "2026-12-13T21:05:46.194233+00:00"
-          },
-          {
-            "id": 18912016,
-            "auctionId": 314343,
-            "bidderAlias": "9",
-            "amount": 40000,
-            "type": "NORMAL",
-            "maxBidId": 11049984,
-            "triggeredBy": 11049984,
-            "createdAt": "2026-12-13T21:05:46.194217+00:00",
-            "updatedAt": "2026-12-13T21:05:46.194225+00:00"
-          },
-          {
-            "id": 18912013,
-            "auctionId": 314343,
-            "bidderAlias": "8",
-            "amount": 35500,
-            "type": "AUTO",
-            "maxBidId": 11048942,
-            "triggeredBy": 11049982,
-            "createdAt": "2026-12-13T21:04:53.893749+00:00",
-            "updatedAt": "2026-12-13T21:04:53.893751+00:00"
-          },
-          {
-            "id": 18912012,
-            "auctionId": 314343,
-            "bidderAlias": "9",
-            "amount": 35000,
-            "type": "NORMAL",
-            "maxBidId": 11049982,
-            "triggeredBy": 11049982,
-            "createdAt": "2026-12-13T21:04:53.893737+00:00",
-            "updatedAt": "2026-12-13T21:04:53.893745+00:00"
-          },
-          {
-            "id": 18912007,
-            "auctionId": 314343,
-            "bidderAlias": "8",
-            "amount": 30500,
-            "type": "AUTO",
-            "maxBidId": 11048942,
-            "triggeredBy": 11049979,
-            "createdAt": "2026-12-13T21:04:30.056073+00:00",
-            "updatedAt": "2026-12-13T21:04:30.056076+00:00"
-          },
-          {
-            "id": 18912006,
-            "auctionId": 314343,
-            "bidderAlias": "9",
-            "amount": 30000,
-            "type": "NORMAL",
-            "maxBidId": 11049979,
-            "triggeredBy": 11049979,
-            "createdAt": "2026-12-13T21:04:30.056058+00:00",
-            "updatedAt": "2026-12-13T21:04:30.056069+00:00"
-          },
-          {
-            "id": 18912003,
-            "auctionId": 314343,
-            "bidderAlias": "8",
-            "amount": 28500,
-            "type": "AUTO",
-            "maxBidId": 11048942,
-            "triggeredBy": 11049977,
-            "createdAt": "2026-12-13T21:03:54.895668+00:00",
-            "updatedAt": "2026-12-13T21:03:54.895670+00:00"
-          },
-          {
-            "id": 18912002,
-            "auctionId": 314343,
-            "bidderAlias": "9",
-            "amount": 28000,
-            "type": "NORMAL",
-            "maxBidId": 11049977,
-            "triggeredBy": 11049977,
-            "createdAt": "2026-12-13T21:03:54.895658+00:00",
-            "updatedAt": "2026-12-13T21:03:54.895665+00:00"
-          },
-          {
-            "id": 18912001,
-            "auctionId": 314343,
-            "bidderAlias": "8",
-            "amount": 27500,
-            "type": "AUTO",
-            "maxBidId": 11048942,
-            "triggeredBy": 11049976,
-            "createdAt": "2026-12-13T21:03:39.675980+00:00",
-            "updatedAt": "2026-12-13T21:03:39.675984+00:00"
-          },
-          {
-            "id": 18912000,
-            "auctionId": 314343,
-            "bidderAlias": "9",
-            "amount": 27000,
-            "type": "NORMAL",
-            "maxBidId": 11049976,
-            "triggeredBy": 11049976,
-            "createdAt": "2026-12-13T21:03:39.675969+00:00",
-            "updatedAt": "2026-12-13T21:03:39.675976+00:00"
-          },
-          {
-            "id": 18911999,
-            "auctionId": 314343,
-            "bidderAlias": "8",
-            "amount": 26500,
-            "type": "AUTO",
-            "maxBidId": 11048942,
-            "triggeredBy": 11049975,
-            "createdAt": "2026-12-13T21:03:03.306117+00:00",
-            "updatedAt": "2026-12-13T21:03:03.306129+00:00"
-          },
-          {
-            "id": 18911998,
-            "auctionId": 314343,
-            "bidderAlias": "9",
-            "amount": 26000,
-            "type": "NORMAL",
-            "maxBidId": 11049975,
-            "triggeredBy": 11049975,
-            "createdAt": "2026-12-13T21:03:03.306040+00:00",
-            "updatedAt": "2026-12-13T21:03:03.306111+00:00"
-          },
-          {
-            "id": 18910309,
-            "auctionId": 314343,
-            "bidderAlias": "8",
-            "amount": 25500,
-            "type": "NORMAL",
-            "maxBidId": 11048942,
-            "triggeredBy": 11048942,
-            "createdAt": "2026-12-13T15:03:31.035245+00:00",
-            "updatedAt": "2026-12-13T15:03:31.035247+00:00"
-          },
-          {
-            "id": 18910308,
-            "auctionId": 314343,
-            "bidderAlias": "4",
-            "amount": 25000,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11047534,
-            "triggeredBy": 11048942,
-            "createdAt": "2026-12-13T15:03:31.035235+00:00",
-            "updatedAt": "2026-12-13T15:03:31.035242+00:00"
-          },
-          {
-            "id": 18908978,
-            "auctionId": 314343,
-            "bidderAlias": "4",
-            "amount": 24500,
-            "type": "AUTO",
-            "maxBidId": 11047534,
-            "triggeredBy": 11048219,
-            "createdAt": "2026-12-12T17:59:08.547533+00:00",
-            "updatedAt": "2026-12-12T17:59:08.547534+00:00"
-          },
-          {
-            "id": 18908977,
-            "auctionId": 314343,
-            "bidderAlias": "2",
-            "amount": 24000,
-            "type": "NORMAL",
-            "maxBidId": 11048219,
-            "triggeredBy": 11048219,
-            "createdAt": "2026-12-12T17:59:08.547524+00:00",
-            "updatedAt": "2026-12-12T17:59:08.547530+00:00"
-          },
-          {
-            "id": 18908924,
-            "auctionId": 314343,
-            "bidderAlias": "4",
-            "amount": 23500,
-            "type": "AUTO",
-            "maxBidId": 11047534,
-            "triggeredBy": 11048191,
-            "createdAt": "2026-12-12T17:33:22.476237+00:00",
-            "updatedAt": "2026-12-12T17:33:22.476239+00:00"
-          },
-          {
-            "id": 18908923,
-            "auctionId": 314343,
-            "bidderAlias": "7",
-            "amount": 23000,
-            "type": "NORMAL",
-            "maxBidId": 11048191,
-            "triggeredBy": 11048191,
-            "createdAt": "2026-12-12T17:33:22.476227+00:00",
-            "updatedAt": "2026-12-12T17:33:22.476234+00:00"
-          },
-          {
-            "id": 18908568,
-            "auctionId": 314343,
-            "bidderAlias": "4",
-            "amount": 22500,
-            "type": "AUTO",
-            "maxBidId": 11047534,
-            "triggeredBy": 11047990,
-            "createdAt": "2026-12-12T11:56:09.191979+00:00",
-            "updatedAt": "2026-12-12T11:56:09.191981+00:00"
-          },
-          {
-            "id": 18908567,
-            "auctionId": 314343,
-            "bidderAlias": "6",
-            "amount": 22000,
-            "type": "NORMAL",
-            "maxBidId": 11047990,
-            "triggeredBy": 11047990,
-            "createdAt": "2026-12-12T11:56:09.191971+00:00",
-            "updatedAt": "2026-12-12T11:56:09.191976+00:00"
-          },
-          {
-            "id": 18908566,
-            "auctionId": 314343,
-            "bidderAlias": "4",
-            "amount": 20500,
-            "type": "AUTO",
-            "maxBidId": 11047534,
-            "triggeredBy": 11047989,
-            "createdAt": "2026-12-12T11:55:17.986739+00:00",
-            "updatedAt": "2026-12-12T11:55:17.986742+00:00"
-          },
-          {
-            "id": 18908565,
-            "auctionId": 314343,
-            "bidderAlias": "6",
-            "amount": 20000,
-            "type": "NORMAL",
-            "maxBidId": 11047989,
-            "triggeredBy": 11047989,
-            "createdAt": "2026-12-12T11:55:17.986725+00:00",
-            "updatedAt": "2026-12-12T11:55:17.986733+00:00"
-          },
-          {
-            "id": 18908562,
-            "auctionId": 314343,
-            "bidderAlias": "4",
-            "amount": 14000,
-            "type": "AUTO",
-            "maxBidId": 11047534,
-            "triggeredBy": 11047987,
-            "createdAt": "2026-12-12T11:54:31.448745+00:00",
-            "updatedAt": "2026-12-12T11:54:31.448748+00:00"
-          },
-          {
-            "id": 18908561,
-            "auctionId": 314343,
-            "bidderAlias": "6",
-            "amount": 13500,
-            "type": "NORMAL",
-            "maxBidId": 11047987,
-            "triggeredBy": 11047987,
-            "createdAt": "2026-12-12T11:54:31.448730+00:00",
-            "updatedAt": "2026-12-12T11:54:31.448741+00:00"
-          },
-          {
-            "id": 18908468,
-            "auctionId": 314343,
-            "bidderAlias": "4",
-            "amount": 13000,
-            "type": "AUTO",
-            "maxBidId": 11047534,
-            "triggeredBy": 11047931,
-            "createdAt": "2026-12-12T10:39:58.988327+00:00",
-            "updatedAt": "2026-12-12T10:39:58.988331+00:00"
-          },
-          {
-            "id": 18908467,
-            "auctionId": 314343,
-            "bidderAlias": "5",
-            "amount": 12500,
-            "type": "NORMAL",
-            "maxBidId": 11047931,
-            "triggeredBy": 11047931,
-            "createdAt": "2026-12-12T10:39:58.988316+00:00",
-            "updatedAt": "2026-12-12T10:39:58.988323+00:00"
-          },
-          {
-            "id": 18907763,
-            "auctionId": 314343,
-            "bidderAlias": "4",
-            "amount": 12000,
-            "type": "NORMAL",
-            "maxBidId": 11047534,
-            "triggeredBy": 11047534,
-            "createdAt": "2026-12-11T19:47:21.737714+00:00",
-            "updatedAt": "2026-12-11T19:47:21.737720+00:00"
-          },
-          {
-            "id": 18905712,
-            "auctionId": 314343,
-            "bidderAlias": "3",
-            "amount": 11500,
-            "type": "NORMAL",
-            "maxBidId": 11046339,
-            "triggeredBy": 11046339,
-            "createdAt": "2026-12-11T10:13:26.477784+00:00",
-            "updatedAt": "2026-12-11T10:13:26.477790+00:00"
-          },
-          {
-            "id": 18903551,
-            "auctionId": 314343,
-            "bidderAlias": "1",
-            "amount": 11000,
-            "type": "NORMAL",
-            "maxBidId": 11045101,
-            "triggeredBy": 11045101,
-            "createdAt": "2026-12-10T21:31:16.397188+00:00",
-            "updatedAt": "2026-12-10T21:31:16.397198+00:00"
-          },
-          {
-            "id": 18902714,
-            "auctionId": 314343,
-            "bidderAlias": "2",
-            "amount": 10500,
-            "type": "NORMAL",
-            "maxBidId": 11044587,
-            "triggeredBy": 11044587,
-            "createdAt": "2026-12-10T18:48:55.924543+00:00",
-            "updatedAt": "2026-12-10T18:48:55.924549+00:00"
-          },
-          {
-            "id": 18902709,
-            "auctionId": 314343,
-            "bidderAlias": "1",
-            "amount": 10000,
-            "type": "AUTO",
-            "maxBidId": 11043883,
-            "triggeredBy": 11044583,
-            "createdAt": "2026-12-10T18:48:43.158904+00:00",
-            "updatedAt": "2026-12-10T18:48:43.158907+00:00"
-          },
-          {
-            "id": 18902708,
-            "auctionId": 314343,
-            "bidderAlias": "2",
-            "amount": 9500,
-            "type": "NORMAL",
-            "maxBidId": 11044583,
-            "triggeredBy": 11044583,
-            "createdAt": "2026-12-10T18:48:43.158893+00:00",
-            "updatedAt": "2026-12-10T18:48:43.158901+00:00"
-          },
-          {
-            "id": 18901549,
-            "auctionId": 314343,
-            "bidderAlias": "1",
-            "amount": 9000,
-            "type": "NORMAL",
-            "maxBidId": 11043883,
-            "triggeredBy": 11043883,
-            "createdAt": "2026-12-10T16:54:08.158742+00:00",
-            "updatedAt": "2026-12-10T16:54:08.158748+00:00"
-          }
-        ],
-        "myBidderAlias": null,
-        "myMaxBid": null,
-        "highestBid": {
-          "id": 18912017,
-          "auctionId": 314343,
-          "bidderAlias": null,
-          "amount": 40500,
-          "type": "AUTO",
-          "maxBidId": 11048942,
-          "triggeredBy": 11049984,
-          "createdAt": "2026-12-13T21:05:46.194230+00:00",
-          "updatedAt": "2026-12-13T21:05:46.194233+00:00",
-          "eurAmount": 3600
-        },
-        "buyNowAvailable": false,
-        "releasing": null,
-        "isHighestBidLowerThanResidualLoanValue": false
-      },
-      "processObject": {
-        "initialBuyNowAmount": null,
-        "isFixedPrice": false,
-        "state": "AUCTION",
-        "properties": {
-          "title": "Audi A6 2.0 TDI Avant (190hk)",
-          "modelYear": 2017,
-          "package": "S Line LED-strålkastare",
-          "numberOfPreviousOwners": 9,
-          "odometerUnit": "km",
-          "odometerReading": 236920,
-          "hasUnpaidLoan": false,
-          "exteriorColor": "Black",
-          "fuels": [
-            {
-              "enginePower": 190,
-              "fuelCode": "Diesel",
-              "consumption": 4.5,
-              "co2": 118
-            }
-          ],
-          "deductibleVat": false,
-          "gearbox": "Automatic",
-          "exportable": true,
-          "body": "Wagon",
-          "brand": "Audi",
-          "saleLimitedToCorporate": false,
-          "familyName": "A6",
-          "adHeader": "A6 2.0 TDI Avant (190hk) S Line LED-strålkastare",
-          "ecoFriendly": false,
-          "heavyEquipment": false,
-          "registrationPlate": "PKG980",
-          "mustExport": false,
-          "modelName": "A6 2.0 TDI Avant (190hk)",
-          "heading1": "Audi A6",
-          "heading2": "2.0 TDI Avant",
-          "heading3": "S Line LED-strålkastare"
-        },
-        "buyNowAmount": null,
-        "presentationApproved": false,
-        "testDriveAllowed": true,
-        "sellMethod": "BIDDING",
-        "displayCar360Spin": true,
-        "id": "7296035",
-        "statisticalValuation": {
-          "bpOrange": 130900,
-          "bpWhite": 130900,
-          "marketPrice": 130900,
-          "bpGreen": null
-        },
-        "createdAt": "2026-11-19 08:31:48.583031+00:00",
-        "proactiveBrokering": null,
-        "baseObjectId": "530601",
-        "conditionClassification": "TESTED",
-        "certified": false,
-        "car360Spin": null,
-        "reducedPrice": false,
-        "offsiteSalesContact": null,
-        "leaseReturnProperties": {},
-        "vehicleType": "CAR",
-        "isReleasable": false,
-        "baseObject": {
-          "salesFlow": "CONSUMER_CARS",
-          "state": "MANUAL_VALUATION_PENDING",
-          "earliestAvailableAt": null,
-          "year": "2017",
-          "odometerUnit": "km",
-          "registrationCountry": "se",
-          "odometerReading": null,
-          "modelId": null,
-          "exteriorColor": "Black",
-          "fuels": [
-            {
-              "fuelCode": "Diesel",
-              "powerUnit": "EG",
-              "enginePower": 140,
-              "enginePowerHp": 190,
-              "fuelTankVolume": ""
-            }
-          ],
-          "id": "530601",
-          "body": "Wagon",
-          "gearbox": "Automatic",
-          "createdAt": "2026-11-19T08:31:48.408585+00:00",
-          "brand": "Audi",
-          "fabricAndMake": "AUDI",
-          "familyName": "A6",
-          "baseObjectType": "CAR",
-          "modelName": "A6 2.0 TDI Avant (190hk)",
-          "registrationPlate": "PKG980",
-          "technicalSpecification": {
-            "modelId": null,
-            "vehicle": {
-              "brand": "Audi",
-              "body": "Wagon",
-              "modelName": "A6 2.0 TDI Avant (190hk)",
-              "familyName": "A6"
-            },
-            "year": "2017"
-          }
-        },
-        "objectType": "CAR",
-        "exportable": true,
-        "deductibleVat": false,
-        "collisionWarranty": null,
-        "title": "Audi A6 2.0 TDI Avant (190hk)",
-        "brand": "Audi",
-        "familyName": "A6",
-        "modelName": "A6 2.0 TDI Avant (190hk)",
-        "package": "S Line LED-strålkastare",
-        "heading1": "Audi A6",
-        "heading2": "2.0 TDI Avant",
-        "heading3": "S Line LED-strålkastare"
-      },
-      "previewImages": [
-        {
-          "processObjectId": "7296035",
-          "uri": "https://kvdbil-images.imgix.net/7296035/a98b41cd.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296035/a98b41cd.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 1
-        },
-        {
-          "processObjectId": "7296035",
-          "uri": "https://kvdbil-images.imgix.net/7296035/d314569e.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296035/d314569e.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 2
-        }
-      ],
-      "previewImage": "https://kvdbil-images.imgix.net/7296035/a98b41cd.jpg"
-    }
-  ],
+  "similarAuctions": [],
   "activeAuction": {
     "auctionId": "314538",
     "closed": true,
@@ -2966,6 +2395,6 @@
     "closedAt": "2026-12-14T09:23:11.694567+00:00",
     "updatedAt": "2026-12-14T09:23:11.773385+00:00"
   },
-  "_scraped_at": "2026-12-14T09:54:41.269611+00:00",
+  "_scraped_at": "2026-12-14T11:33:56.346489+00:00",
   "_url": "https://www.kvd.se/auktioner/audi-a6-avant-55-tfsi-e-quattro-367hk-314538"
 }

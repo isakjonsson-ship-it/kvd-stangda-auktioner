@@ -18,14 +18,14 @@
   "startBid": 262000,
   "openedAt": "2026-11-30T13:21:35.298287+00:00",
   "processObjectId": "7296215",
-  "readyForCheckout": false,
-  "soldFor": null,
-  "sellMethod": null,
+  "readyForCheckout": true,
+  "soldFor": 368750,
+  "sellMethod": "BIDDING",
   "slug": "scania-p450lb6x2-4mlb",
   "auctionUrl": "https://www.kvd.se/auktioner/scania-p450lb6x2-4mlb-312701",
-  "state": "BROKERING",
+  "state": "WINNER_CHECKOUT_PENDING",
   "targetedAuctionGroupId": null,
-  "updatedAt": "2026-12-14T08:00:00.614028+00:00",
+  "updatedAt": "2026-12-14T09:59:13.166479+00:00",
   "releasing": null,
   "loan": {
     "loanCost": null,
@@ -42,7 +42,17 @@
   "isSoldByBuyNow": false,
   "favouriteCount": 8,
   "eurBuyNowAmount": null,
-  "winningBid": null,
+  "winningBid": {
+    "id": "125973",
+    "type": "BIDDER",
+    "state": "ACTIVE",
+    "amount": 368750,
+    "brokerId": "microservice",
+    "auctionId": "312701",
+    "createdAt": "2026-12-14T09:59:01.271539+00:00",
+    "updatedAt": "2026-12-14T09:59:13.136038+00:00",
+    "evaluationType": "BROKERING"
+  },
   "processObject": {
     "isReleasable": false,
     "vehicleType": "HEAVY_TRANSPORT",
@@ -1877,8 +1887,8 @@
     "slug": "scania-p450lb6x2-4mlb",
     "auctionType": "BIDDING",
     "closedAt": "2026-12-14T08:00:00.011342+00:00",
-    "updatedAt": "2026-12-14T08:00:00.614028+00:00"
+    "updatedAt": "2026-12-14T09:59:13.166479+00:00"
   },
-  "_scraped_at": "2026-12-14T08:54:26.362781+00:00",
+  "_scraped_at": "2026-12-14T11:33:26.592074+00:00",
   "_url": "https://www.kvd.se/auktioner/scania-p450lb6x2-4mlb-312701"
 }

@@ -44,65 +44,296 @@
   "eurBuyNowAmount": null,
   "winningBid": null,
   "processObject": {
-    "isFixedPrice": false,
-    "car360Spin": null,
-    "certified": false,
     "id": "7293317",
+    "conditionClassification": null,
+    "baseObject": {
+      "id": "524969",
+      "familyName": null,
+      "fabricAndMake": "SCANIA",
+      "brand": null,
+      "registrationCountry": "se",
+      "authorityRegisterInformation": {
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": "",
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Methane",
+              "hcThcNox": "",
+              "consumption": "",
+              "noiseLevel": 81,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "",
+              "consumptionUrban": "",
+              "consumptionExtraUrban": "",
+              "electricEnergyConsumption": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": "EURO 6",
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": "VI"
+        },
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 15304,
+              "dateOfInspection": "2026-09-25"
+            },
+            {
+              "inspectionType": "19",
+              "odometerReading": null,
+              "dateOfInspection": "2025-07-10"
+            }
+          ],
+          "inspectionGroup": "12/12/12",
+          "odometerReading": 15304,
+          "inspectionPeriod": "2026-09-25 - 2027-09-30",
+          "dateOfInspection": "2026-09-25",
+          "inspectionValidToDate": "2027-09-30",
+          "inspectionExemptionGroup": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "RCB65K",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        },
+        "vehicleOrigin": {
+          "originCode": "YTILLV",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "vehicleInformation": {
+          "vin": "YS2P4X20905788205",
+          "body": "BA",
+          "type": "HEAVY_TRUCK",
+          "year": "2025",
+          "model": "P280B4X2NB",
+          "rawType": "LB",
+          "modelYear": null,
+          "categoryEu": null,
+          "groupNumber": "SC 900001",
+          "modelNumber": "SC 000000",
+          "chassisNumber": "YS2P4X20905788205",
+          "exteriorColor": "White",
+          "fabricAndMake": "SCANIA",
+          "baseObjectType": "HEAVY_TRUCK",
+          "manufactureCode": null,
+          "manufactureMonth": "202507",
+          "registrationDate": "2025-09-08",
+          "initialTrafficDate": "2025-09-29",
+          "registrationPlateReused": null
+        },
+        "generalTechSpecification": {
+          "eeg": null,
+          "fuels": [
+            {
+              "fuelCode": "Methane",
+              "powerUnit": "EG",
+              "enginePower": 206,
+              "enginePowerHp": 280,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 2600,
+          "height": 3290,
+          "length": 7710,
+          "gearbox": "Automatic",
+          "variant": null,
+          "version": null,
+          "taxWeight": 18000,
+          "curbWeight": 10679,
+          "maxPayload": 8321,
+          "totalWeight": 19000,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "9291",
+          "numPassengers": "1",
+          "numberOfSeats": 2,
+          "fourWheelDrive": false,
+          "maxPullWeightB": "",
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": 44000,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 4150,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": "LYFT",
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 90,
+          "numAxleShafts": 2,
+          "passengerAirBag": false,
+          "tyreDimensionRear": "315/70 R22,5 150L",
+          "tyreDimensionFront": "315/70 R22,5 156L",
+          "dualSteeringControl": null
+        },
+        "vehicleStatus": {
+          "tax": 984
+        }
+      },
+      "baseObjectType": "HEAVY_TRUCK",
+      "body": null,
+      "year": null,
+      "fuels": [
+        {
+          "fuelCode": "Methane",
+          "powerUnit": "EG",
+          "enginePower": 206,
+          "enginePowerHp": 280,
+          "fuelTankVolume": ""
+        }
+      ],
+      "registrationPlate": "RCB65K",
+      "salesFlow": "CORPORATE_CARS",
+      "odometerReading": null,
+      "createdAt": "2026-10-23T05:01:21.845033+00:00",
+      "state": "MANUAL_VALUATION_PENDING",
+      "gearbox": "Automatic",
+      "exteriorColor": "White",
+      "modelName": null,
+      "earliestAvailableAt": null,
+      "modelId": null,
+      "odometerUnit": "km",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": null,
+          "body": null,
+          "modelName": null,
+          "familyName": null
+        },
+        "year": null
+      }
+    },
+    "leaseReturnProperties": {},
+    "offsiteSalesContact": null,
+    "car360Spin": null,
+    "vehicleType": "HEAVY_TRANSPORT",
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": false,
+      "insurance": false,
+      "finance": false,
+      "warranty": false,
+      "extraTires": false
+    },
+    "baseObjectId": "524969",
+    "proactiveBrokering": null,
+    "objectType": "HEAVY_TRUCK",
+    "isFixedPrice": false,
+    "certified": false,
     "buyNowAmount": null,
+    "statisticalValuation": null,
+    "presentationApproved": false,
+    "displayCar360Spin": true,
+    "reducedPrice": false,
+    "createdAt": "2026-10-23 05:01:22.103344+00:00",
+    "testDriveAllowed": true,
+    "state": "AUCTION_RESOLUTION",
+    "isReleasable": false,
+    "sellMethod": "BIDDING",
+    "initialBuyNowAmount": null,
     "properties": {
-      "mediation": true,
+      "familyName": "Skåpbil med bakgavellyft",
+      "maxTrailerWeight": 44000,
+      "drivingBan": false,
+      "inspectionValidToDate": "2027-09-30",
+      "ecoFriendly": false,
+      "numberOfKeys": 2,
       "remarks": {
-        "TECHNOLOGY_AND_EQUIPMENT": [],
-        "TIRES": [],
-        "ENGINE_AND_GEARBOX": [],
         "EXTERIOR": [],
         "INTERIOR": [],
-        "BRAKES": []
+        "ENGINE_AND_GEARBOX": [],
+        "TIRES": [],
+        "BRAKES": [],
+        "TECHNOLOGY_AND_EQUIPMENT": []
       },
-      "saleLimitedToCorporate": true,
-      "remarksLocalized": {
-        "TIRES": null,
-        "BRAKES": null,
-        "EXTERIOR": null,
-        "INTERIOR": null,
-        "ENGINE_AND_GEARBOX": null,
-        "TECHNOLOGY_AND_EQUIPMENT": null
-      },
-      "towbar": false,
-      "modelName": "P280B4X2NB",
+      "height": 3290,
       "odometerUnit": "km",
-      "maxPullWeightB": 0,
-      "residualLoanValue": 0,
-      "modelYear": 2025,
+      "numberOfPreviousOwners": 1,
+      "environmentalClassEuro": "VI",
+      "heading2": "Skåpbil med bakgavellyft",
+      "initialTrafficDate": "2025-09-29",
+      "mediation": true,
+      "width": 2600,
+      "fuels": [
+        {
+          "fuelCode": "Methane",
+          "enginePower": 280
+        }
+      ],
+      "deductibleVat": true,
+      "totalWeight": 19000,
+      "gearbox": "Automatic",
+      "heading1": "Scania P280 - Gasdriven",
       "registrationPlateCountry": "se",
-      "inspectionValidToDate": "2027-09-30",
+      "taxFee": 984,
+      "saleLimitedToCorporate": true,
       "description": {
-        "pl": "Typ pojazdu: Ciężarówka z nadwoziem skrzyniowym i windą tylną\nProducent: Scania\nModel: P280\nRok produkcji: 2025\nPaliwo: Gaz\n\nUruchamia się w momencie dokumentacji: Tak, i toczy się.\n\nDane techniczne i wyposażenie:\nNadwozie skrzyniowe:\nProducent: SKAB\n\nWewnątrz wymiary skrzyni:\nWysokość: 199 cm\nDługość: 583 cm\nSzerokość: 250 cm\n\nWinda tylna:\nProducent: Zepro\nStatus przeglądu: Brak informacji\n\nCentralne smarowanie\n\nStan i uwagi:\nWgniecenia, otarcia i zarysowania na zewnątrz.\nMalowane boki skrzyni.\nŚlady wcześniejszej dekoracji.\nMałe wgniecenie na przednim zderzaku.\nUszkodzenie prawego przedniego błotnika.\nZarysowania i otarcia wewnątrz skrzyni.\n\nHamulce: Hamulce tarczowe\nZawieszenie: Zawieszenie pneumatyczne z przodu i z tyłu\n\nWymiary opon: Nie podano\nGłębokość bieżnika opon: Powyżej 5 mm\n\nWystępuje rdzewienie, otarcia i zarysowania.\nZobacz zdjęcia oceny stanu.",
         "sv": "yp av fordon: Lastbil med skåp och bakgavellyft\rFabrikat: Scania\rModell: P280\rTillverkningsår: 2025\rDrivmedel: Gas\r\rStartar vid dokumentationstillfället: Ja och rullar.\r\rTekniska uppgifter & utrustning:\rSkåppåbyggnad:\rFabrikat: SKAB\r\rInvändiga skåpmått:\rHöjd: 199 cm\rLängd: 583 cm\rBredd: 250 cm\r\rBakgavellyft:\rFabrikat: Zepro\rBesiktningsstatus: Ingen information\r\rCentralsmörjning\r\rSkick & anmärkningar:\rBucklor, skav och repor utvändigt.\rMålade skåpsidor.\rSpår av tidigare dekor.\rMindre buckla på främre stötfångaren.\rSkada på höger framskärm.\rRepor och skav invändigt i skåpet.\r\rBromsar: Skivbromsar\rFjädring: Luftfjädring fram och bak\r\rDäckdimension: Ej angiven\rMönsterdjup däck: Över 5 mm\r\rRost, skav och repor förekommer.\rSe bilder för skickbedömning.",
         "en": "Vehicle type: Truck with box and tailgate lift Manufacturer: Scania Model: P280 Year of manufacture: 2025 Fuel: Gas Starts at the time of documentation: Yes and rolls. Technical data &amp; equipment: Box body: Manufacturer: SKAB Interior box dimensions: Height: 199 cm Length: 583 cm Width: 250 cm Tailgate lift: Manufacturer: Zepro Inspection status: No information Central lubrication Condition &amp; remarks: Dents, scuffs and scratches on the outside. Painted box sides. Traces of previous decoration. Minor dent on the front bumper. Damage to the right front fender. Scratches and scuffs on the inside of the box. Brakes: Disc brakes Suspension: Air suspension front and rear Tire size: Not specified Tire tread depth: Over 5 mm Rust, scuffs and scratches are present. See pictures for condition assessment.",
-        "da": "Type af køretøj: Lastbil med skab og bagklapløfter\nMærke: Scania\nModel: P280\nProduktionsår: 2025\nBrændstof: Gas\n\nStarter ved dokumentationstidspunkt: Ja og kører.\n\nTekniske oplysninger & udstyr:\nSkabsopbygning:\nMærke: SKAB\n\nIndvendige skabsmål:\nHøjde: 199 cm\nLængde: 583 cm\nBredde: 250 cm\n\nBagklapløfter:\nMærke: Zepro\nSynsstatus: Ingen information\n\nCentral smøring\n\nStand & bemærkninger:\nBulker, slid og ridser udvendigt.\nMalede skabsider.\nSpor af tidligere dekoration.\nMindre bul på forreste kofanger.\nSkade på højre frontskærm.\nRidser og slid indvendigt i skabet.\n\nBremser: Skivebremser\nAffjedring: Luftaffjedring foran og bagpå\n\nDækdimension: Ikke oplyst\nDækmønsterdybde: Over 5 mm\n\nRust, slid og ridser forekommer.\nSe billeder for standsvurdering.",
+        "fi": "Ajoneuvotyyppi: Kuorma-auto, jossa laatikkorakenne ja perälautanostin\nMerkki: Scania\nMalli: P280\nValmistusvuosi: 2025\nPolttoaine: Kaasu\n\nKäynnistyy dokumentointiajankohtana: Kyllä ja liikkuu.\n\nTekniset tiedot & varusteet:\nLaatikkorakenne:\nMerkki: SKAB\n\nLaatikon sisämitat:\nKorkeus: 199 cm\nPituus: 583 cm\nLeveys: 250 cm\n\nPerälautanostin:\nMerkki: Zepro\nKatsastustila: Ei tietoa\n\nKeskiövoitelu\n\nKunto & huomautukset:\\nKolhut, kulumat ja naarmut ulkopuolella.\nmaalatut laatikkopinnat.\nAikaisemman teippauksen jälkiä.\nPieni lommo etupuskuriin.\nVaurio oikeassa etukaaren kohdassa.\nNaarmut ja kulumat laatikon sisällä.\n\nJarrut: Levyjarrut\nJousitus: Ilmajousitus edessä ja takana\n\nRengaskoko: Ei määritelty\nKuvion syvyys: Yli 5 mm\n\nRuostetta, kulumaa ja naarmuja esiintyy.\nKatso kuvat kunnon arvioimiseksi.",
         "et": "Sõiduki tüüp: Veok kastiga ja tagaluugiga tõstuk\nTootja: Scania\nMudel: P280\nTootmisaasta: 2025\nKütus: Gaas\n\nAlustab dokumenteerimise ajal: Jah ja liigub.\n\nTehnilised andmed ja varustus:\nKastiehitise:\nTootja: SKAB\n\nKasti sisemõõtmed:\nKõrgus: 199 cm\nPikkus: 583 cm\nLaius: 250 cm\n\nTagaluugiga tõstuk:\nTootja: Zepro\nÜlevaatuse staatus: Puudub info\n\nKeskeline määrimine\n\nSeisukord ja märkused:\nÕrnused, kulumine ja kriimustused välispinnal.\nVärvitud kasti küljed.\nVarasemate dekoratsioonide jäljed.\nVäike mõlk esistangil.\nKahjustus paremal esisäkil.\nKriimustused ja kulumine kasti sees.\n\nPidurid: Ketaspidurid\nVedrustus: Õhksuspension ees ja taga\n\nRehvimõõt: Pole määratud\nRehvimustri sügavus: Üle 5 mm\n\nRooste, kulumine ja kriimustused esinevad.\nSeisukorra hindamiseks vaadake pilte.",
+        "pl": "Typ pojazdu: Ciężarówka z nadwoziem skrzyniowym i windą tylną\nProducent: Scania\nModel: P280\nRok produkcji: 2025\nPaliwo: Gaz\n\nUruchamia się w momencie dokumentacji: Tak, i toczy się.\n\nDane techniczne i wyposażenie:\nNadwozie skrzyniowe:\nProducent: SKAB\n\nWewnątrz wymiary skrzyni:\nWysokość: 199 cm\nDługość: 583 cm\nSzerokość: 250 cm\n\nWinda tylna:\nProducent: Zepro\nStatus przeglądu: Brak informacji\n\nCentralne smarowanie\n\nStan i uwagi:\nWgniecenia, otarcia i zarysowania na zewnątrz.\nMalowane boki skrzyni.\nŚlady wcześniejszej dekoracji.\nMałe wgniecenie na przednim zderzaku.\nUszkodzenie prawego przedniego błotnika.\nZarysowania i otarcia wewnątrz skrzyni.\n\nHamulce: Hamulce tarczowe\nZawieszenie: Zawieszenie pneumatyczne z przodu i z tyłu\n\nWymiary opon: Nie podano\nGłębokość bieżnika opon: Powyżej 5 mm\n\nWystępuje rdzewienie, otarcia i zarysowania.\nZobacz zdjęcia oceny stanu.",
         "de": "Fahrzeugtyp: Lkw mit Aufbau und Heckklappenheber\nHersteller: Scania\nModell: P280\nBaujahr: 2025\nKraftstoff: Gas\n\nStartet zum Zeitpunkt der Dokumentation: Ja und fahrend.\n\nTechnische Daten & Ausstattung:\nAufbau:\nHersteller: SKAB\n\nInnenmaße Aufbau:\nHöhe: 199 cm\nLänge: 583 cm\nBreite: 250 cm\n\nHeckklappenheber:\nHersteller: Zepro\nPrüfstatus: Keine Informationen\n\nZentralfettung\n\nZustand & Bemerkungen:\nBeulen, Abrieb und Kratzer außen.\nLackierte Aufbauwände.\nSpuren früherer Dekoration.\nKleine Beule an der vorderen Stoßstange.\nSchaden am rechten vorderen Kotflügel.\nKratzer und Abrieb im Innenraum des Aufbaus.\n\nBremsen: Scheibenbremsen\nFederung: Luftfederung vorne und hinten\n\nReifengröße: Nicht angegeben\nProfiltiefe Reifen: Über 5 mm\n\nRost, Abrieb und Kratzer vorhanden.\nSiehe Bilder zur Zustandsbewertung.",
-        "fi": "Ajoneuvotyyppi: Kuorma-auto, jossa laatikkorakenne ja perälautanostin\nMerkki: Scania\nMalli: P280\nValmistusvuosi: 2025\nPolttoaine: Kaasu\n\nKäynnistyy dokumentointiajankohtana: Kyllä ja liikkuu.\n\nTekniset tiedot & varusteet:\nLaatikkorakenne:\nMerkki: SKAB\n\nLaatikon sisämitat:\nKorkeus: 199 cm\nPituus: 583 cm\nLeveys: 250 cm\n\nPerälautanostin:\nMerkki: Zepro\nKatsastustila: Ei tietoa\n\nKeskiövoitelu\n\nKunto & huomautukset:\\nKolhut, kulumat ja naarmut ulkopuolella.\nmaalatut laatikkopinnat.\nAikaisemman teippauksen jälkiä.\nPieni lommo etupuskuriin.\nVaurio oikeassa etukaaren kohdassa.\nNaarmut ja kulumat laatikon sisällä.\n\nJarrut: Levyjarrut\nJousitus: Ilmajousitus edessä ja takana\n\nRengaskoko: Ei määritelty\nKuvion syvyys: Yli 5 mm\n\nRuostetta, kulumaa ja naarmuja esiintyy.\nKatso kuvat kunnon arvioimiseksi."
+        "da": "Type af køretøj: Lastbil med skab og bagklapløfter\nMærke: Scania\nModel: P280\nProduktionsår: 2025\nBrændstof: Gas\n\nStarter ved dokumentationstidspunkt: Ja og kører.\n\nTekniske oplysninger & udstyr:\nSkabsopbygning:\nMærke: SKAB\n\nIndvendige skabsmål:\nHøjde: 199 cm\nLængde: 583 cm\nBredde: 250 cm\n\nBagklapløfter:\nMærke: Zepro\nSynsstatus: Ingen information\n\nCentral smøring\n\nStand & bemærkninger:\nBulker, slid og ridser udvendigt.\nMalede skabsider.\nSpor af tidligere dekoration.\nMindre bul på forreste kofanger.\nSkade på højre frontskærm.\nRidser og slid indvendigt i skabet.\n\nBremser: Skivebremser\nAffjedring: Luftaffjedring foran og bagpå\n\nDækdimension: Ikke oplyst\nDækmønsterdybde: Over 5 mm\n\nRust, slid og ridser forekommer.\nSe billeder for standsvurdering."
       },
+      "odometerReading": 16720,
+      "modelYear": 2025,
+      "maxPayload": 8321,
+      "title": "Scania P280B4X2NB",
+      "exteriorColor": "White",
+      "length": 7710,
+      "importedForPersonalUse": false,
+      "exportable": true,
+      "residualLoanValue": 0,
+      "equipment": [
+        "Alkolås",
+        "Backkamera",
+        "Bakgavellyft",
+        "Fjärrlås",
+        "GPS",
+        "Klimatanläggning",
+        "Motorvärmare",
+        "Automat",
+        "ABS",
+        "Elhissar",
+        "Elspeglar",
+        "Farthållare",
+        "Luftfjädring fram",
+        "Luftfjädring bak",
+        "Skivbroms",
+        "Digital färdskrivare"
+      ],
+      "taxWeight": 18000,
+      "mustExport": false,
+      "brand": "Scania",
+      "registrationCountry": "se",
+      "curbWeight": 10679,
       "inspectionPeriod": "2026-09-25 - 2027-09-30",
       "heavyEquipment": true,
-      "width": 2600,
-      "dateOfInspection": "2026-09-25",
-      "registrationCountry": "se",
+      "registrationPlate": "RCB65K",
       "isRepairObject": false,
-      "maxTrailerWeight": 44000,
-      "exteriorColor": "White",
-      "importedForPersonalUse": false,
-      "taxFee": 984,
-      "chassisNumber": "YS2P4X20905788205",
-      "heading2": "Skåpbil med bakgavellyft",
-      "numberOfSeats": 2,
-      "heading1": "Scania P280 - Gasdriven",
-      "curbWeight": 10679,
-      "height": 3290,
-      "brand": "Scania",
-      "exportable": true,
       "formattedEquipment": [
         {
           "key": "ALKOLAS",
@@ -201,275 +432,44 @@
           "priority": 15
         }
       ],
+      "towbar": false,
+      "remarksLocalized": {
+        "TIRES": null,
+        "BRAKES": null,
+        "EXTERIOR": null,
+        "INTERIOR": null,
+        "ENGINE_AND_GEARBOX": null,
+        "TECHNOLOGY_AND_EQUIPMENT": null
+      },
       "manufactureMonth": "202507",
-      "initialTrafficDate": "2025-09-29",
-      "familyName": "Skåpbil med bakgavellyft",
-      "environmentalClassEuro": "VI",
-      "odometerReading": 16720,
+      "dateOfInspection": "2026-09-25",
       "grades": {
-        "TECHNOLOGY_AND_EQUIPMENT": {
-          "value": 2,
-          "min": 1,
-          "max": 3
-        },
-        "TOTAL": {},
-        "ENGINE_AND_GEARBOX": {
-          "value": 2,
-          "min": 1,
-          "max": 3
-        },
         "EXTERIOR": {},
+        "TOTAL": {},
         "INTERIOR": {},
-        "BRAKES": {
-          "value": 2,
+        "ENGINE_AND_GEARBOX": {
           "min": 1,
+          "value": 2,
+          "max": 3
+        },
+        "BRAKES": {
+          "min": 1,
+          "value": 2,
+          "max": 3
+        },
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "min": 1,
+          "value": 2,
           "max": 3
         }
       },
+      "maxPullWeightB": 0,
+      "modelName": "P280B4X2NB",
       "hasUnpaidLoan": false,
-      "equipment": [
-        "Alkolås",
-        "Backkamera",
-        "Bakgavellyft",
-        "Fjärrlås",
-        "GPS",
-        "Klimatanläggning",
-        "Motorvärmare",
-        "Automat",
-        "ABS",
-        "Elhissar",
-        "Elspeglar",
-        "Farthållare",
-        "Luftfjädring fram",
-        "Luftfjädring bak",
-        "Skivbroms",
-        "Digital färdskrivare"
-      ],
-      "totalWeight": 19000,
-      "ecoFriendly": false,
-      "length": 7710,
-      "mustExport": false,
-      "title": "Scania P280B4X2NB",
-      "drivingBan": false,
-      "deductibleVat": true,
-      "registrationPlate": "RCB65K",
-      "numberOfPreviousOwners": 1,
-      "gearbox": "Automatic",
-      "fuels": [
-        {
-          "fuelCode": "Methane",
-          "enginePower": 280
-        }
-      ],
-      "taxWeight": 18000,
-      "maxPayload": 8321,
-      "numberOfKeys": 2,
+      "chassisNumber": "YS2P4X20905788205",
+      "numberOfSeats": 2,
       "heading3": null
     },
-    "createdAt": "2026-10-23 05:01:22.103344+00:00",
-    "state": "AUCTION_RESOLUTION",
-    "vehicleType": "HEAVY_TRANSPORT",
-    "baseObjectId": "524969",
-    "baseObject": {
-      "body": null,
-      "registrationPlate": "RCB65K",
-      "earliestAvailableAt": null,
-      "year": null,
-      "id": "524969",
-      "familyName": null,
-      "fabricAndMake": "SCANIA",
-      "odometerReading": null,
-      "createdAt": "2026-10-23T05:01:21.845033+00:00",
-      "gearbox": "Automatic",
-      "registrationCountry": "se",
-      "state": "MANUAL_VALUATION_PENDING",
-      "authorityRegisterInformation": {
-        "vehicleInspectionInformation": {
-          "inspections": [
-            {
-              "inspectionType": "5",
-              "odometerReading": 15304,
-              "dateOfInspection": "2026-09-25"
-            },
-            {
-              "inspectionType": "19",
-              "odometerReading": null,
-              "dateOfInspection": "2025-07-10"
-            }
-          ],
-          "inspectionGroup": "12/12/12",
-          "odometerReading": 15304,
-          "inspectionPeriod": "2026-09-25 - 2027-09-30",
-          "dateOfInspection": "2026-09-25",
-          "inspectionValidToDate": "2027-09-30",
-          "inspectionExemptionGroup": null
-        },
-        "vehicleOrigin": {
-          "originCode": "YTILLV",
-          "originCodeReason": null,
-          "importerIdentifier": null,
-          "preRegistrationDate": null,
-          "importRegistrationDate": null,
-          "importedForPersonalUse": false,
-          "importedPreviouslyRegistered": false
-        },
-        "environmentalClassification": {
-          "fuels": [
-            {
-              "co2": "",
-              "nox": "",
-              "nox4": null,
-              "fuelCode": "Methane",
-              "hcThcNox": "",
-              "consumption": "",
-              "noiseLevel": 81,
-              "emissionUnit": "g/km",
-              "innovationCo2": null,
-              "particleValue": "",
-              "particleMass4": null,
-              "consumptionUnit": "",
-              "consumptionUrban": "",
-              "consumptionExtraUrban": "",
-              "electricEnergyConsumption": null
-            }
-          ],
-          "ecoFriendly": false,
-          "emissionClass": "EURO 6",
-          "innovationCode": null,
-          "environmentalClass": null,
-          "environmentalClassEuro": "VI"
-        },
-        "additionalTechSpecification": {
-          "raceCar": null,
-          "wheelbase1": 4150,
-          "wheelbase2": null,
-          "wheelbase3": null,
-          "wheelbase4": null,
-          "equipment1": "LYFT",
-          "equipment2": null,
-          "equipment3": null,
-          "maximumSpeed": 90,
-          "numAxleShafts": 2,
-          "passengerAirBag": false,
-          "tyreDimensionRear": "315/70 R22,5 150L",
-          "tyreDimensionFront": "315/70 R22,5 156L",
-          "dualSteeringControl": null
-        },
-        "generalTechSpecification": {
-          "eeg": null,
-          "fuels": [
-            {
-              "fuelCode": "Methane",
-              "powerUnit": "EG",
-              "enginePower": 206,
-              "enginePowerHp": 280,
-              "fuelTankVolume": ""
-            }
-          ],
-          "width": 2600,
-          "height": 3290,
-          "length": 7710,
-          "gearbox": "Automatic",
-          "variant": null,
-          "version": null,
-          "taxWeight": 18000,
-          "curbWeight": 10679,
-          "maxPayload": 8321,
-          "totalWeight": 19000,
-          "chassisCode1": null,
-          "chassisCode2": null,
-          "cubicCapacity": "9291",
-          "numPassengers": "1",
-          "numberOfSeats": 2,
-          "fourWheelDrive": false,
-          "maxPullWeightB": "",
-          "clutchMechanism1": null,
-          "clutchMechanism2": null,
-          "maxTrailerWeight": 44000,
-          "chassisCodeSupplement": null,
-          "maxPullWieghtNoBreaks": null,
-          "maxPullWeightBExtended": null,
-          "maxSingle Axle TrailerWeight": null
-        },
-        "registrationInformation": {
-          "registrationPlate": "RCB65K",
-          "deregistrationDate": null,
-          "deregistrationText": null,
-          "deregistrationReason": null
-        },
-        "vehicleStatus": {
-          "tax": 984
-        },
-        "vehicleInformation": {
-          "vin": "YS2P4X20905788205",
-          "body": "BA",
-          "type": "HEAVY_TRUCK",
-          "year": "2025",
-          "model": "P280B4X2NB",
-          "rawType": "LB",
-          "modelYear": null,
-          "categoryEu": null,
-          "groupNumber": "SC 900001",
-          "modelNumber": "SC 000000",
-          "chassisNumber": "YS2P4X20905788205",
-          "exteriorColor": "White",
-          "fabricAndMake": "SCANIA",
-          "baseObjectType": "HEAVY_TRUCK",
-          "manufactureCode": null,
-          "manufactureMonth": "202507",
-          "registrationDate": "2025-09-08",
-          "initialTrafficDate": "2025-09-29",
-          "registrationPlateReused": null
-        }
-      },
-      "exteriorColor": "White",
-      "modelName": null,
-      "fuels": [
-        {
-          "fuelCode": "Methane",
-          "powerUnit": "EG",
-          "enginePower": 206,
-          "enginePowerHp": 280,
-          "fuelTankVolume": ""
-        }
-      ],
-      "odometerUnit": "km",
-      "modelId": null,
-      "brand": null,
-      "baseObjectType": "HEAVY_TRUCK",
-      "salesFlow": "CORPORATE_CARS",
-      "technicalSpecification": {
-        "modelId": null,
-        "vehicle": {
-          "brand": null,
-          "body": null,
-          "modelName": null,
-          "familyName": null
-        },
-        "year": null
-      }
-    },
-    "objectType": "HEAVY_TRUCK",
-    "statisticalValuation": null,
-    "orderableAdditionalServices": {
-      "tradein": false,
-      "transport": false,
-      "insurance": false,
-      "finance": false,
-      "warranty": false,
-      "extraTires": false
-    },
-    "leaseReturnProperties": {},
-    "isReleasable": false,
-    "initialBuyNowAmount": null,
-    "presentationApproved": false,
-    "sellMethod": "BIDDING",
-    "offsiteSalesContact": null,
-    "proactiveBrokering": null,
-    "reducedPrice": false,
-    "conditionClassification": null,
-    "testDriveAllowed": true,
-    "displayCar360Spin": true,
     "exportable": true,
     "deductibleVat": true,
     "collisionWarranty": null,
@@ -2220,297 +2220,7 @@
       "order": 87
     }
   ],
-  "similarAuctions": [
-    {
-      "id": "313572",
-      "auctionType": "BIDDING",
-      "biddingFee": "11688.00",
-      "biddingFeeCorporate": "11688.00",
-      "mediationFee": 0,
-      "mediationFeeCorporate": 0,
-      "buyNow": false,
-      "closedAt": null,
-      "publishedAt": "2026-12-02T10:29:38.791103+00:00",
-      "countdownDuration": 210,
-      "countdownStartAt": "2026-12-15T07:56:30+00:00",
-      "createdAt": "2026-12-02T07:50:25.575830+00:00",
-      "readyForAuctionAt": "2026-12-07",
-      "currency": "SEK",
-      "maxBidRaise": 100000,
-      "minBidRaise": 500,
-      "startBid": 210000,
-      "openedAt": "2026-12-02T10:29:38.777103+00:00",
-      "processObjectId": "7294497",
-      "readyForCheckout": false,
-      "soldFor": null,
-      "sellMethod": null,
-      "slug": "scania-r450",
-      "auctionUrl": "https://www.kvd.se/auktioner/scania-r450-313572",
-      "state": "OPEN",
-      "targetedAuctionGroupId": null,
-      "updatedAt": "2026-12-13T21:16:19.652602+00:00",
-      "releasing": null,
-      "loan": {
-        "loanCost": null,
-        "loanCostBuyNow": null
-      },
-      "buyNowAmount": null,
-      "buyNowAvailable": false,
-      "buyNowUntil": null,
-      "eligibleForAdditionalServices": true,
-      "comingSoon": false,
-      "preliminaryPrice": null,
-      "maxAllowedBid": null,
-      "isReserved": false,
-      "isSoldByBuyNow": false,
-      "favouriteCount": 5,
-      "winningBid": null,
-      "activeAuction": {
-        "auctionId": "313572",
-        "closed": false,
-        "countdownInProgress": false,
-        "preliminaryCloseAt": "2026-12-15T08:00:00+00:00",
-        "createdAt": "2026-12-02T10:29:38.778808+00:00",
-        "updatedAt": "2026-12-02T10:29:39.837097+00:00",
-        "vatExcludedBiddingAllowed": true,
-        "reservationPriceReached": false,
-        "bids": [
-          {
-            "id": 18874046,
-            "auctionId": 313572,
-            "bidderAlias": "1",
-            "amount": 250625,
-            "type": "NORMAL",
-            "maxBidId": 11027904,
-            "triggeredBy": 11027904,
-            "createdAt": "2026-12-06T08:45:10.258908+00:00",
-            "updatedAt": "2026-12-06T08:45:10.258910+00:00"
-          },
-          {
-            "id": 18874045,
-            "auctionId": 313572,
-            "bidderAlias": "3",
-            "amount": 250000,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11026007,
-            "triggeredBy": 11027904,
-            "createdAt": "2026-12-06T08:45:10.258899+00:00",
-            "updatedAt": "2026-12-06T08:45:10.258905+00:00"
-          },
-          {
-            "id": 18870751,
-            "auctionId": 313572,
-            "bidderAlias": "3",
-            "amount": 232500,
-            "type": "NORMAL",
-            "maxBidId": 11026007,
-            "triggeredBy": 11026007,
-            "createdAt": "2026-12-04T11:14:16.909545+00:00",
-            "updatedAt": "2026-12-04T11:14:16.909547+00:00"
-          },
-          {
-            "id": 18870750,
-            "auctionId": 313572,
-            "bidderAlias": "1",
-            "amount": 231875,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11019346,
-            "triggeredBy": 11026007,
-            "createdAt": "2026-12-04T11:14:16.909536+00:00",
-            "updatedAt": "2026-12-04T11:14:16.909543+00:00"
-          },
-          {
-            "id": 18864666,
-            "auctionId": 313572,
-            "bidderAlias": "1",
-            "amount": 213125,
-            "type": "AUTO",
-            "maxBidId": 11019346,
-            "triggeredBy": 11022439,
-            "createdAt": "2026-12-03T10:50:05.302569+00:00",
-            "updatedAt": "2026-12-03T10:50:05.302573+00:00"
-          },
-          {
-            "id": 18864665,
-            "auctionId": 313572,
-            "bidderAlias": "2",
-            "amount": 212500,
-            "type": "NORMAL",
-            "maxBidId": 11022439,
-            "triggeredBy": 11022439,
-            "createdAt": "2026-12-03T10:50:05.302556+00:00",
-            "updatedAt": "2026-12-03T10:50:05.302564+00:00"
-          },
-          {
-            "id": 18859319,
-            "auctionId": 313572,
-            "bidderAlias": "1",
-            "amount": 210000,
-            "type": "NORMAL",
-            "maxBidId": 11019346,
-            "triggeredBy": 11019346,
-            "createdAt": "2026-12-02T15:38:25.108323+00:00",
-            "updatedAt": "2026-12-02T15:38:25.108330+00:00"
-          }
-        ],
-        "myBidderAlias": null,
-        "myMaxBid": null,
-        "highestBid": {
-          "id": 18874046,
-          "auctionId": 313572,
-          "bidderAlias": null,
-          "amount": 250625,
-          "type": "NORMAL",
-          "maxBidId": 11027904,
-          "triggeredBy": 11027904,
-          "createdAt": "2026-12-06T08:45:10.258908+00:00",
-          "updatedAt": "2026-12-06T08:45:10.258910+00:00",
-          "eurAmount": 22230
-        },
-        "buyNowAvailable": false,
-        "releasing": null,
-        "isHighestBidLowerThanResidualLoanValue": true
-      },
-      "processObject": {
-        "isFixedPrice": false,
-        "car360Spin": null,
-        "certified": false,
-        "id": "7294497",
-        "buyNowAmount": null,
-        "properties": {
-          "saleLimitedToCorporate": true,
-          "body": "SUV",
-          "registrationPlate": "ESD797",
-          "numberOfPreviousOwners": 3,
-          "familyName": "Skåpbil med bakgavellyft",
-          "heavyEquipment": true,
-          "odometerReading": 572333,
-          "gearbox": "Automatic",
-          "exteriorColor": "White",
-          "modelName": "R450",
-          "fuels": [
-            {
-              "fuelCode": "Diesel",
-              "enginePower": 450
-            }
-          ],
-          "hasUnpaidLoan": true,
-          "odometerUnit": "km",
-          "modelYear": 2015,
-          "ecoFriendly": false,
-          "heading2": "Skåpbil med bakgavellyft",
-          "mustExport": false,
-          "heading1": "Scania R450",
-          "brand": "Scania",
-          "title": "Scania R450",
-          "description": {
-            "pl": "Rodzaj pojazdu: Furgonetka z windą tylną\nProducent: Scania\nModel: R450\nRok produkcji: 2015\n\nMasa własna: 12 891 kg\nDopuszczalna masa całkowita: 27 000 kg\nMaksymalna ładowność: 14 109 kg\n\nUruchamia się w momencie dokumentacji: Tak\n\nWewnętrzne wymiary ładunkowe według danych:\nWysokość: 350 cm\nSzerokość: 255 cm\nDługość: 735 cm\nPrzestrzeń ładunkowa: 18 miejsc na palety\n\nWinda tylna:\nProducent: Zepro\nModel: ZHD 2000-155 MA\nStatus przeglądu: Zatwierdzony do czerwca 2027\n\nStan i uwagi:\nNa częściach samochodu ciężarowego występują zadrapania i uszkodzenia.\n\nHamulce: Hamulce tarczowe\nZawieszenie: Zawieszenie pneumatyczne\n\nGłębokość bieżnika opon: Powyżej 5 mm\n\nWystępuje rdza, otarcia i zadrapania.\nZobacz zdjęcia w celu oceny stanu.",
-            "sv": "Typ av fordon: Skåpbil med bakgavellyft\rFabrikat: Scania\rModell: R450\rTillverkningsår: 2015\r\rTjänstevikt: 12 891 kg\rTotalvikt: 27 000 kg\rMaximal lastvikt: 14 109 kg\r\rStartar vid dokumentationstillfället: Ja\r\rInvändiga lastmått enligt uppgift:\rHöjd: 350 cm\rBredd: 255 cm \rLängd: 735 cm\rLastutrymme: 18 pallplatser\r\rBakgavellyft:\rFabrikat: Zepro\rModell: ZHD 2000-155 MA\rBesiktningsstatus: Godkänd till juni 2027\r\rSkick & anmärkningar:\rRepor och skador förekommer på delar av lastbilen.\r\rBromsar: Skivbromsar\rFjädring: Luftfjädring\r\rMönsterdjup däck: Över 5 mm\r\rRost, skav och repor förekommer.\rSe bilder för skickbedömning.",
-            "en": "Type of vehicle: Van with tail lift Make: Scania Model: R450 Year of manufacture: 2015 Operating weight: 12,891 kg Total weight: 27,000 kg Maximum load weight: 14,109 kg Starting at the time of documentation: Yes Interior load dimensions as stated: Height: 350 cm Width: 255 cm Length: 735 cm Cargo space: 18 pallet spaces Tail lift: Make: Zepro Model: ZHD 2000-155 MA Inspection status: Approved until June 2027 Condition &amp; comments: Scratches and damage occur on parts of the truck. Brakes: Disc brakes Suspension: Air suspension Tire tread depth: Over 5 mm Rust, scuffs and scratches occur. See pictures for condition assessment.",
-            "da": "Køretøjstype: Van med bagklaplift\nMærke: Scania\nModel: R450\nProduktionsår: 2015\n\nTjenestevægt: 12.891 kg\nTotalvægt: 27.000 kg\nMaksimal lasteevne: 14.109 kg\n\nStarter ved dokumentationstidspunkt: Ja\n\nIndvendige lastmål ifølge oplysninger:\nHøjde: 350 cm\nBredde: 255 cm\nLængde: 735 cm\nLasteplads: 18 pallepladser\n\nBagklaplift:\nMærke: Zepro\nModel: ZHD 2000-155 MA\nSynsstatus: Godkendt til juni 2027\n\nStand & bemærkninger:\nRids og skader forekommer på dele af lastbilen.\n\nBremser: Skivebremser\nAffjedring: Luftaffjedring\n\nMønsterdybde dæk: Over 5 mm\n\nRust, slid og ridser forekommer.\nSe billeder for vurdering af stand.",
-            "et": "Sõiduki tüüp: Pakiauto tagaluugi tõstukiga\nTootja: Scania\nMudeli nimetus: R450\nTootmisaasta: 2015\n\nTühi- / tüübikaal: 12 891 kg\nTäismass: 27 000 kg\nMaksimaalne kandevõime: 14 109 kg\n\nKäivitub dokumenteerimise hetkel: Jah\n\nSiseveomõõtmed vastavalt andmetele:\nKõrgus: 350 cm\nLaius: 255 cm\nPikkus: 735 cm\nVeoruumi maht: 18 kaubaaluse kohta\n\nTagaluugi tõstuk:\nTootja: Zepro\nMudeli nimetus: ZHD 2000-155 MA\nÜlevaatuse staatus: Kinnitatud kuni juuni 2027\n\nSeisukord ja märkused:\nKraapsud ja kahjustused esinevad veoauto osadel.\n\nPidurid: Ketaspidurid\nVedrustus: Õhkpadi vedrustus\n\nRehvide mustrisügavus: Üle 5 mm\n\nRost, kulumine ja kriimustused esinevad.\nVaata pilte seisukorra hindamiseks.",
-            "de": "Fahrzeugtyp: Kastenwagen mit Heckklappelift\nHersteller: Scania\nModell: R450\nBaujahr: 2015\n\nDienstgewicht: 12.891 kg\nGesamtgewicht: 27.000 kg\nMaximale Nutzlast: 14.109 kg\n\nStartet zum Zeitpunkt der Dokumentation: Ja\n\nInnenmaße laut Angabe:\nHöhe: 350 cm\nBreite: 255 cm\nLänge: 735 cm\nLaderaum: 18 Palettenplätze\n\nHeckklappelift:\nHersteller: Zepro\nModell: ZHD 2000-155 MA\nPrüfstatus: Zugelassen bis Juni 2027\n\nZustand & Anmerkungen:\nKratzer und Schäden sind an Teilen des LKW vorhanden.\n\nBremsen: Scheibenbremsen\nFederung: Luftfederung\n\nProfiltiefe Reifen: Über 5 mm\n\nRost, Abnutzungsspuren und Kratzer vorhanden.\nSiehe Bilder zur Zustandsbewertung.",
-            "fi": "Ajoneuvotyyppi: Pakettiauto takalaitanostimella\nValmistaja: Scania\nMalli: R450\nValmistusvuosi: 2015\n\nOmapaino: 12 891 kg\nKokonaispaino: 27 000 kg\nMaksimikuorma: 14 109 kg\n\nKäynnistyy dokumentointiaikana: Kyllä\n\nSisäiset kuormaustilat ilmoituksen mukaan:\nKorkeus: 350 cm\nLeveys: 255 cm\nPituus: 735 cm\nKuormatila: 18 lavapaikkaa\n\nTakalaitanostin:\nValmistaja: Zepro\nMalli: ZHD 2000-155 MA\nKatsastustilanne: Hyväksytty kesäkuuhun 2027 asti\n\nKunto & huomautukset:\nNaarmuja ja vaurioita esiintyy osissa kuorma-autoa.\n\nJarrut: Levyjarrut\nJousitus: Ilmajousitus\n\nRenkaiden urasyvyys: Yli 5 mm\n\nRuostetta, kulumaa ja naarmuja esiintyy.\nKatso kuvat kunnon arvioimiseksi."
-          },
-          "exportable": true,
-          "deductibleVat": true,
-          "heading3": null
-        },
-        "createdAt": "2026-11-04 09:10:01.716745+00:00",
-        "state": "AUCTION",
-        "vehicleType": "HEAVY_TRANSPORT",
-        "baseObjectId": "527593",
-        "baseObject": {
-          "body": null,
-          "registrationPlate": "ESD797",
-          "earliestAvailableAt": null,
-          "year": null,
-          "id": "527593",
-          "familyName": null,
-          "fabricAndMake": "SCANIA",
-          "odometerReading": null,
-          "createdAt": "2026-11-04T09:10:01.471136+00:00",
-          "gearbox": "Automatic",
-          "registrationCountry": "se",
-          "state": "MANUAL_VALUATION_PENDING",
-          "exteriorColor": "White",
-          "modelName": null,
-          "fuels": [
-            {
-              "fuelCode": "Diesel",
-              "powerUnit": "EG",
-              "enginePower": 331,
-              "enginePowerHp": 450,
-              "fuelTankVolume": ""
-            }
-          ],
-          "odometerUnit": "km",
-          "modelId": null,
-          "brand": null,
-          "baseObjectType": "HEAVY_TRUCK",
-          "salesFlow": "CORPORATE_CARS_SMALL",
-          "technicalSpecification": {
-            "modelId": null,
-            "vehicle": {
-              "brand": null,
-              "body": null,
-              "modelName": null,
-              "familyName": null
-            },
-            "year": null
-          }
-        },
-        "objectType": "HEAVY_TRUCK",
-        "statisticalValuation": null,
-        "leaseReturnProperties": {},
-        "isReleasable": false,
-        "initialBuyNowAmount": null,
-        "presentationApproved": false,
-        "sellMethod": "BIDDING",
-        "offsiteSalesContact": {
-          "cityLongitude": 16.4985922,
-          "city": "Eskilstuna",
-          "country": "se",
-          "cityLatitude": 59.3478142
-        },
-        "proactiveBrokering": null,
-        "reducedPrice": false,
-        "conditionClassification": null,
-        "testDriveAllowed": true,
-        "displayCar360Spin": true,
-        "exportable": true,
-        "deductibleVat": true,
-        "collisionWarranty": null,
-        "title": "Scania R450",
-        "brand": "Scania",
-        "familyName": "Skåpbil med bakgavellyft",
-        "modelName": "R450",
-        "package": null,
-        "heading1": "Scania R450",
-        "heading2": "Skåpbil med bakgavellyft",
-        "heading3": null
-      },
-      "previewImages": [
-        {
-          "processObjectId": "7294497",
-          "uri": "https://kvdbil-images.imgix.net/7294497/21210c8a.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294497/21210c8a.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 1
-        },
-        {
-          "processObjectId": "7294497",
-          "uri": "https://kvdbil-images.imgix.net/7294497/46ae0d55.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294497/46ae0d55.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 3
-        }
-      ],
-      "previewImage": "https://kvdbil-images.imgix.net/7294497/21210c8a.jpg"
-    }
-  ],
+  "similarAuctions": [],
   "activeAuction": {
     "auctionId": "313435",
     "closed": true,
@@ -3979,6 +3689,6 @@
     "closedAt": "2026-12-14T08:14:55.771790+00:00",
     "updatedAt": "2026-12-14T08:14:55.843508+00:00"
   },
-  "_scraped_at": "2026-12-14T08:54:31.791425+00:00",
+  "_scraped_at": "2026-12-14T11:33:31.467661+00:00",
   "_url": "https://www.kvd.se/auktioner/scania-p280b4x2nb-313435"
 }

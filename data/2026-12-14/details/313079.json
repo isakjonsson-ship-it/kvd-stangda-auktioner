@@ -55,70 +55,301 @@
     "evaluationType": "AUTOMATIC"
   },
   "processObject": {
-    "isFixedPrice": false,
-    "car360Spin": null,
-    "certified": false,
     "id": "7295747",
+    "conditionClassification": null,
+    "baseObject": {
+      "id": "530150",
+      "familyName": "Sprinter",
+      "fabricAndMake": "MERCEDES-BENZ 906BB50",
+      "brand": "Mercedes-Benz",
+      "registrationCountry": "se",
+      "authorityRegisterInformation": {
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": "",
+              "nox": 1.792,
+              "nox4": null,
+              "fuelCode": "Diesel",
+              "hcThcNox": "",
+              "consumption": "",
+              "noiseLevel": 74,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": 0.0007,
+              "particleMass4": null,
+              "consumptionUnit": "",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": "",
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": "",
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": "EURO 5",
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": "V"
+        },
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 150083,
+              "dateOfInspection": "2026-05-28"
+            },
+            {
+              "inspectionType": "6",
+              "odometerReading": 142109,
+              "dateOfInspection": "2025-06-16"
+            }
+          ],
+          "inspectionGroup": "12/12/12",
+          "odometerReading": 150083,
+          "inspectionPeriod": "2026-05-28 - 2027-05-31",
+          "dateOfInspection": "2026-05-28",
+          "inspectionValidToDate": "2027-05-31",
+          "inspectionExemptionGroup": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "CRE273",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "vehicleInformation": {
+          "vin": "WDB9066551S778914",
+          "body": "BB",
+          "type": "HEAVY_TRUCK",
+          "year": "2013",
+          "model": "SPRINTER",
+          "rawType": "LB",
+          "modelYear": "2013",
+          "categoryEu": null,
+          "groupNumber": "MB 916255",
+          "modelNumber": "MB 000000",
+          "chassisNumber": "WDB9066551S778914",
+          "exteriorColor": "White",
+          "fabricAndMake": "MERCEDES-BENZ 906BB50",
+          "baseObjectType": "HEAVY_TRUCK",
+          "manufactureCode": null,
+          "manufactureMonth": "201303",
+          "registrationDate": "2013-03-01",
+          "initialTrafficDate": "2013-05-27",
+          "registrationPlateReused": null
+        },
+        "generalTechSpecification": {
+          "eeg": null,
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 140,
+              "enginePowerHp": 190,
+              "fuelTankVolume": 75
+            }
+          ],
+          "width": 1993,
+          "height": null,
+          "length": 6945,
+          "gearbox": "Automatic",
+          "variant": null,
+          "version": null,
+          "taxWeight": 5300,
+          "curbWeight": 4375,
+          "maxPayload": 925,
+          "totalWeight": 5300,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "2987",
+          "numPassengers": "1",
+          "numberOfSeats": 2,
+          "fourWheelDrive": false,
+          "maxPullWeightB": "",
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": 2000,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 4325,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 90,
+          "numAxleShafts": 2,
+          "passengerAirBag": false,
+          "tyreDimensionRear": "205/75R16C 110/108R",
+          "tyreDimensionFront": "205/75R16C 110/108R",
+          "dualSteeringControl": null
+        },
+        "vehicleStatus": {
+          "tax": 2420
+        }
+      },
+      "baseObjectType": "HEAVY_TRUCK",
+      "body": "Van",
+      "year": "2013",
+      "fuels": [
+        {
+          "fuelCode": "Diesel",
+          "powerUnit": "EG",
+          "enginePower": 140,
+          "enginePowerHp": 190,
+          "fuelTankVolume": 75
+        }
+      ],
+      "registrationPlate": "CRE273",
+      "salesFlow": "CORPORATE_CARS",
+      "odometerReading": null,
+      "createdAt": "2026-11-17T12:06:02.313026+00:00",
+      "state": "MANUAL_VALUATION_PENDING",
+      "gearbox": "Automatic",
+      "exteriorColor": "White",
+      "modelName": "Sprinter 519 CDI (190hk)",
+      "earliestAvailableAt": null,
+      "modelId": null,
+      "odometerUnit": "km",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": "Mercedes-Benz",
+          "body": "Van",
+          "modelName": "Sprinter 519 CDI (190hk)",
+          "familyName": "Sprinter"
+        },
+        "year": "2013"
+      }
+    },
+    "leaseReturnProperties": {},
+    "offsiteSalesContact": null,
+    "car360Spin": null,
+    "vehicleType": "HEAVY_TRANSPORT",
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": false,
+      "insurance": false,
+      "finance": false,
+      "warranty": false,
+      "extraTires": false
+    },
+    "baseObjectId": "530150",
+    "proactiveBrokering": null,
+    "objectType": "HEAVY_TRUCK",
+    "isFixedPrice": false,
+    "certified": false,
     "buyNowAmount": null,
+    "statisticalValuation": null,
+    "presentationApproved": false,
+    "displayCar360Spin": true,
+    "reducedPrice": false,
+    "createdAt": "2026-11-17 12:06:02.547413+00:00",
+    "testDriveAllowed": true,
+    "state": "AUCTION_RESOLUTION",
+    "isReleasable": false,
+    "sellMethod": "BIDDING",
+    "initialBuyNowAmount": null,
     "properties": {
-      "mediation": true,
+      "familyName": "Skåpbil med hyllor/fack",
+      "maxTrailerWeight": 2000,
+      "drivingBan": false,
+      "inspectionValidToDate": "2027-05-31",
+      "ecoFriendly": false,
+      "body": "Van",
       "remarks": {
-        "TECHNOLOGY_AND_EQUIPMENT": [
-          {
-            "key": "Backkamera ur funktion",
-            "category": "TECHNOLOGY_AND_EQUIPMENT",
-            "id": "0"
-          }
-        ],
-        "TIRES": [],
-        "ENGINE_AND_GEARBOX": [],
         "EXTERIOR": [],
         "INTERIOR": [],
-        "BRAKES": []
+        "ENGINE_AND_GEARBOX": [],
+        "TIRES": [],
+        "BRAKES": [],
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "id": "0",
+            "key": "Backkamera ur funktion",
+            "category": "TECHNOLOGY_AND_EQUIPMENT"
+          }
+        ]
       },
-      "saleLimitedToCorporate": true,
-      "remarksLocalized": {
-        "TIRES": null,
-        "BRAKES": null,
-        "EXTERIOR": null,
-        "INTERIOR": null,
-        "ENGINE_AND_GEARBOX": null,
-        "TECHNOLOGY_AND_EQUIPMENT": "Backkamera ur funktion"
-      },
-      "towbar": false,
-      "modelName": "Sprinter",
       "odometerUnit": "km",
-      "maxPullWeightB": 0,
-      "residualLoanValue": 0,
-      "modelYear": 2013,
+      "numberOfPreviousOwners": 2,
+      "environmentalClassEuro": "V",
+      "heading2": "Skåpbil med hyllor/fack",
+      "initialTrafficDate": "2013-05-27",
+      "mediation": true,
+      "width": 1993,
+      "fuels": [
+        {
+          "fuelCode": "Diesel",
+          "enginePower": 190
+        }
+      ],
+      "deductibleVat": true,
+      "totalWeight": 5300,
+      "gearbox": "Automatic",
+      "heading1": "Mercedes Sprinter",
       "registrationPlateCountry": "se",
-      "inspectionValidToDate": "2027-05-31",
+      "taxFee": 2420,
+      "saleLimitedToCorporate": true,
       "description": {
-        "pl": "Rodzaj pojazdu: furgon z zabudową\nMarka: Mercedes-Benz\nModel: Sprinter 906\nRok produkcji: 2013\nMasa całkowita: 5 300 kg\n\nUruchamia się w chwili dokumentacji: Tak, uruchamia się i toczy.\n\nDane techniczne i wyposażenie:\nSkrzynia z półkami i schowkami.\nOświetlenie robocze.\n\nStan i uwagi:\nNa pojeździe występuje wiele ognisk korozji.\nNiektóre oświetlenia robocze są niesprawne.\n\nHamulce: hamulce tarczowe\nZawieszenie: zawieszenie resorowe\n\nWystępuje korozja, otarcia i rysy.\nZobacz zdjęcia dla oceny stanu.",
         "sv": "Typ av fordon: Skåpbil med inredning\rFabrikat: Mercedes-Benz\rModell: Sprinter 906\rTillverkningsår: 2013\rTotalvikt: 5 300 kg\r\rStartar vid dokumentationstillfället: Ja, startar och rullar.\r\rTekniska uppgifter & utrustning:\rSkåp med hyllinredning och förvaringsfack.\rArbetsbelysning.\r\rSkick & anmärkningar:\rFlertalet rostangrepp förekommer på fordonet.\rEnstaka arbetsbelysningar är ur funktion.\r\rBromsar: Skivbromsar\rFjädring: Bladfjädring\r\rRost, skav och repor förekommer.\rSe bilder för skickbedömning.",
         "en": "Vehicle type: Van with interior Make: Mercedes-Benz Model: Sprinter 906 Year of manufacture: 2013 Total weight: 5,300 kg Starts at the time of documentation: Yes, starts and rolls. Technical data &amp; equipment: Cabinet with shelf interior and storage compartment. Work lighting. Condition &amp; remarks: Most rust attacks occur on the vehicle. A few work lights are out of order. Brakes: Disc brakes Suspension: Leaf suspension Rust, scuffs and scratches occur. See pictures for condition assessment.",
-        "da": "Type af køretøj: Kassevogn med indretning\nMærke: Mercedes-Benz\nModel: Sprinter 906\nÅrsmodel: 2013\nTotalvægt: 5.300 kg\n\nStarter ved dokumentationstidspunktet: Ja, starter og kører.\n\nTekniske oplysninger & udstyr:\nKasse med hyldeindretning og opbevaringsrum.\nArbejdsbelysning.\n\nStand & bemærkninger:\nFlere rustangreb forekommer på køretøjet.\nEnkelte arbejdsbelysninger fungerer ikke.\n\nBremser: Skivebremser\nAffjedring: Bladfjeder\n\nRust, skrammer og ridser forekommer.\nSe billeder for tilstandsbedømmelse.",
+        "fi": "Ajoneuvotyyppi: Pakettiauto, varusteltu sisustuksella\nMerkki: Mercedes-Benz\nMalli: Sprinter 906\nValmistusvuosi: 2013\nKokonaispaino: 5 300 kg\n\nKäynnistyy dokumentointiajankohtana: Kyllä, käynnistyy ja liikkuu.\n\nTekniset tiedot ja varusteet:\nLaatikko, jossa hyllyvarustus ja säilytystilat.\nTyövalo.\n\nKunto ja huomautukset:\nAjoneuvossa on useita ruostevaurioita.\nYksittäiset työvalot ovat toimimattomia.\n\nJarrut: levyjarrut\nJousitus: lehtijousitus\n\nRuostetta, kulumaa ja naarmuja esiintyy.\nKatso kuvia kunnon arvioimiseksi.",
         "et": "Sõiduki tüüp: kaubik sisustusega\nTootja: Mercedes-Benz\nMudel: Sprinter 906\nTootmisaasta: 2013\nTäismass: 5 300 kg\n\nKäivitub dokumentatsiooni ajal: Jah, käivitub ja veereb.\n\nTehnilised andmed ja varustus:\nKast riiulite ja hoiutaskutega.\nTöövalgustus.\n\nSeisukord ja märkused:\nSõidukil esineb mitu roostekahjustust.\nMõned töövalgustid ei tööta.\n\nPidurid: ketaspidurid\nVedrustus: lehtvedrustus\n\nRooste, kulumine ja kriimustused esinevad.\nVaata pilte seisukorra hindamiseks.",
+        "pl": "Rodzaj pojazdu: furgon z zabudową\nMarka: Mercedes-Benz\nModel: Sprinter 906\nRok produkcji: 2013\nMasa całkowita: 5 300 kg\n\nUruchamia się w chwili dokumentacji: Tak, uruchamia się i toczy.\n\nDane techniczne i wyposażenie:\nSkrzynia z półkami i schowkami.\nOświetlenie robocze.\n\nStan i uwagi:\nNa pojeździe występuje wiele ognisk korozji.\nNiektóre oświetlenia robocze są niesprawne.\n\nHamulce: hamulce tarczowe\nZawieszenie: zawieszenie resorowe\n\nWystępuje korozja, otarcia i rysy.\nZobacz zdjęcia dla oceny stanu.",
         "de": "Fahrzeugtyp: Kastenwagen mit Ausstattung\nMarke: Mercedes-Benz\nModell: Sprinter 906\nBaujahr: 2013\nGesamtgewicht: 5.300 kg\n\nStartet zum Zeitpunkt der Dokumentation: Ja, startet und rollt.\n\nTechnische Angaben & Ausstattung:\nKasten mit Regalausstattung und Aufbewahrungsfächern.\nArbeitsbeleuchtung.\n\nZustand & Hinweise:\nMehrere Roststellen am Fahrzeug vorhanden.\nEinzelne Arbeitsleuchten sind außer Funktion.\n\nBremsen: Scheibenbremsen\nFahrwerk: Blattfederung\n\nRost, Abschürfungen und Kratzer vorhanden.\nSiehe Bilder zur Zustandsbewertung.",
-        "fi": "Ajoneuvotyyppi: Pakettiauto, varusteltu sisustuksella\nMerkki: Mercedes-Benz\nMalli: Sprinter 906\nValmistusvuosi: 2013\nKokonaispaino: 5 300 kg\n\nKäynnistyy dokumentointiajankohtana: Kyllä, käynnistyy ja liikkuu.\n\nTekniset tiedot ja varusteet:\nLaatikko, jossa hyllyvarustus ja säilytystilat.\nTyövalo.\n\nKunto ja huomautukset:\nAjoneuvossa on useita ruostevaurioita.\nYksittäiset työvalot ovat toimimattomia.\n\nJarrut: levyjarrut\nJousitus: lehtijousitus\n\nRuostetta, kulumaa ja naarmuja esiintyy.\nKatso kuvia kunnon arvioimiseksi."
+        "da": "Type af køretøj: Kassevogn med indretning\nMærke: Mercedes-Benz\nModel: Sprinter 906\nÅrsmodel: 2013\nTotalvægt: 5.300 kg\n\nStarter ved dokumentationstidspunktet: Ja, starter og kører.\n\nTekniske oplysninger & udstyr:\nKasse med hyldeindretning og opbevaringsrum.\nArbejdsbelysning.\n\nStand & bemærkninger:\nFlere rustangreb forekommer på køretøjet.\nEnkelte arbejdsbelysninger fungerer ikke.\n\nBremser: Skivebremser\nAffjedring: Bladfjeder\n\nRust, skrammer og ridser forekommer.\nSe billeder for tilstandsbedømmelse."
       },
+      "odometerReading": 152088,
+      "modelYear": 2013,
+      "maxPayload": 925,
+      "title": "MERCEDES Sprinter",
+      "exteriorColor": "White",
+      "length": 6945,
+      "importedForPersonalUse": false,
+      "exportable": true,
+      "residualLoanValue": 0,
+      "equipment": [
+        "Backkamera",
+        "Automat",
+        "ABS",
+        "Digital färdskrivare",
+        "Bladfjädring fram",
+        "Bladfjädring bak",
+        "Skivbroms bak",
+        "Takskylt - vägarbete",
+        "Inverter",
+        "Skåp inrett med hyllor/fack",
+        "Dieselvärmare",
+        "Elhissar"
+      ],
+      "taxWeight": 5300,
+      "mustExport": false,
+      "brand": "MERCEDES",
+      "registrationCountry": "se",
+      "curbWeight": 4375,
       "inspectionPeriod": "2026-05-28 - 2027-05-31",
       "heavyEquipment": true,
-      "width": 1993,
-      "dateOfInspection": "2026-05-28",
-      "registrationCountry": "se",
+      "registrationPlate": "CRE273",
       "isRepairObject": false,
-      "maxTrailerWeight": 2000,
-      "exteriorColor": "White",
-      "importedForPersonalUse": false,
-      "taxFee": 2420,
-      "chassisNumber": "WDB9066551S778914",
-      "heading2": "Skåpbil med hyllor/fack",
-      "numberOfSeats": 2,
-      "heading1": "Mercedes Sprinter",
-      "curbWeight": 4375,
-      "brand": "MERCEDES",
-      "exportable": true,
       "formattedEquipment": [
         {
           "key": "BACKKAMERA",
@@ -193,275 +424,44 @@
           "priority": 11
         }
       ],
+      "towbar": false,
+      "remarksLocalized": {
+        "TIRES": null,
+        "BRAKES": null,
+        "EXTERIOR": null,
+        "INTERIOR": null,
+        "ENGINE_AND_GEARBOX": null,
+        "TECHNOLOGY_AND_EQUIPMENT": "Backkamera ur funktion"
+      },
       "manufactureMonth": "201303",
-      "initialTrafficDate": "2013-05-27",
-      "familyName": "Skåpbil med hyllor/fack",
-      "environmentalClassEuro": "V",
-      "odometerReading": 152088,
+      "dateOfInspection": "2026-05-28",
       "grades": {
-        "TECHNOLOGY_AND_EQUIPMENT": {
-          "value": 2,
-          "min": 1,
-          "max": 3
-        },
-        "TOTAL": {},
-        "ENGINE_AND_GEARBOX": {
-          "value": 3,
-          "min": 1,
-          "max": 3
-        },
         "EXTERIOR": {},
+        "TOTAL": {},
         "INTERIOR": {},
-        "BRAKES": {
-          "value": 3,
+        "ENGINE_AND_GEARBOX": {
           "min": 1,
+          "value": 3,
+          "max": 3
+        },
+        "BRAKES": {
+          "min": 1,
+          "value": 3,
+          "max": 3
+        },
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "min": 1,
+          "value": 2,
           "max": 3
         }
       },
+      "maxPullWeightB": 0,
+      "modelName": "Sprinter",
       "hasUnpaidLoan": false,
-      "equipment": [
-        "Backkamera",
-        "Automat",
-        "ABS",
-        "Digital färdskrivare",
-        "Bladfjädring fram",
-        "Bladfjädring bak",
-        "Skivbroms bak",
-        "Takskylt - vägarbete",
-        "Inverter",
-        "Skåp inrett med hyllor/fack",
-        "Dieselvärmare",
-        "Elhissar"
-      ],
-      "totalWeight": 5300,
-      "ecoFriendly": false,
-      "length": 6945,
-      "mustExport": false,
-      "title": "MERCEDES Sprinter",
-      "drivingBan": false,
-      "deductibleVat": true,
-      "body": "Van",
-      "registrationPlate": "CRE273",
-      "numberOfPreviousOwners": 2,
-      "gearbox": "Automatic",
-      "fuels": [
-        {
-          "fuelCode": "Diesel",
-          "enginePower": 190
-        }
-      ],
-      "taxWeight": 5300,
-      "maxPayload": 925,
+      "chassisNumber": "WDB9066551S778914",
+      "numberOfSeats": 2,
       "heading3": null
     },
-    "createdAt": "2026-11-17 12:06:02.547413+00:00",
-    "state": "AUCTION_RESOLUTION",
-    "vehicleType": "HEAVY_TRANSPORT",
-    "baseObjectId": "530150",
-    "baseObject": {
-      "body": "Van",
-      "registrationPlate": "CRE273",
-      "earliestAvailableAt": null,
-      "year": "2013",
-      "id": "530150",
-      "familyName": "Sprinter",
-      "fabricAndMake": "MERCEDES-BENZ 906BB50",
-      "odometerReading": null,
-      "createdAt": "2026-11-17T12:06:02.313026+00:00",
-      "gearbox": "Automatic",
-      "registrationCountry": "se",
-      "state": "MANUAL_VALUATION_PENDING",
-      "authorityRegisterInformation": {
-        "vehicleInspectionInformation": {
-          "inspections": [
-            {
-              "inspectionType": "5",
-              "odometerReading": 150083,
-              "dateOfInspection": "2026-05-28"
-            },
-            {
-              "inspectionType": "6",
-              "odometerReading": 142109,
-              "dateOfInspection": "2025-06-16"
-            }
-          ],
-          "inspectionGroup": "12/12/12",
-          "odometerReading": 150083,
-          "inspectionPeriod": "2026-05-28 - 2027-05-31",
-          "dateOfInspection": "2026-05-28",
-          "inspectionValidToDate": "2027-05-31",
-          "inspectionExemptionGroup": null
-        },
-        "vehicleOrigin": {
-          "originCode": "INFÖRT",
-          "originCodeReason": null,
-          "importerIdentifier": null,
-          "preRegistrationDate": null,
-          "importRegistrationDate": null,
-          "importedForPersonalUse": false,
-          "importedPreviouslyRegistered": false
-        },
-        "environmentalClassification": {
-          "fuels": [
-            {
-              "co2": "",
-              "nox": 1.792,
-              "nox4": null,
-              "fuelCode": "Diesel",
-              "hcThcNox": "",
-              "consumption": "",
-              "noiseLevel": 74,
-              "emissionUnit": "g/km",
-              "innovationCo2": null,
-              "particleValue": 0.0007,
-              "particleMass4": null,
-              "consumptionUnit": "",
-              "rangeNedcDrive": null,
-              "rangeWltpDrive": null,
-              "consumptionUrban": "",
-              "rangeCityWltpDrive": null,
-              "consumptionExtraUrban": "",
-              "electricEnergyConsumption": null,
-              "energyConsumptionWltpDrive": null
-            }
-          ],
-          "ecoFriendly": false,
-          "emissionClass": "EURO 5",
-          "innovationCode": null,
-          "environmentalClass": null,
-          "environmentalClassEuro": "V"
-        },
-        "additionalTechSpecification": {
-          "raceCar": null,
-          "wheelbase1": 4325,
-          "wheelbase2": null,
-          "wheelbase3": null,
-          "wheelbase4": null,
-          "equipment1": null,
-          "equipment2": null,
-          "equipment3": null,
-          "maximumSpeed": 90,
-          "numAxleShafts": 2,
-          "passengerAirBag": false,
-          "tyreDimensionRear": "205/75R16C 110/108R",
-          "tyreDimensionFront": "205/75R16C 110/108R",
-          "dualSteeringControl": null
-        },
-        "generalTechSpecification": {
-          "eeg": null,
-          "fuels": [
-            {
-              "fuelCode": "Diesel",
-              "powerUnit": "EG",
-              "enginePower": 140,
-              "enginePowerHp": 190,
-              "fuelTankVolume": 75
-            }
-          ],
-          "width": 1993,
-          "height": null,
-          "length": 6945,
-          "gearbox": "Automatic",
-          "variant": null,
-          "version": null,
-          "taxWeight": 5300,
-          "curbWeight": 4375,
-          "maxPayload": 925,
-          "totalWeight": 5300,
-          "chassisCode1": null,
-          "chassisCode2": null,
-          "cubicCapacity": "2987",
-          "numPassengers": "1",
-          "numberOfSeats": 2,
-          "fourWheelDrive": false,
-          "maxPullWeightB": "",
-          "clutchMechanism1": null,
-          "clutchMechanism2": null,
-          "maxTrailerWeight": 2000,
-          "chassisCodeSupplement": null,
-          "maxPullWieghtNoBreaks": null,
-          "maxPullWeightBExtended": null,
-          "maxSingle Axle TrailerWeight": null
-        },
-        "registrationInformation": {
-          "registrationPlate": "CRE273",
-          "deregistrationDate": null,
-          "deregistrationText": null,
-          "deregistrationReason": null
-        },
-        "vehicleStatus": {
-          "tax": 2420
-        },
-        "vehicleInformation": {
-          "vin": "WDB9066551S778914",
-          "body": "BB",
-          "type": "HEAVY_TRUCK",
-          "year": "2013",
-          "model": "SPRINTER",
-          "rawType": "LB",
-          "modelYear": "2013",
-          "categoryEu": null,
-          "groupNumber": "MB 916255",
-          "modelNumber": "MB 000000",
-          "chassisNumber": "WDB9066551S778914",
-          "exteriorColor": "White",
-          "fabricAndMake": "MERCEDES-BENZ 906BB50",
-          "baseObjectType": "HEAVY_TRUCK",
-          "manufactureCode": null,
-          "manufactureMonth": "201303",
-          "registrationDate": "2013-03-01",
-          "initialTrafficDate": "2013-05-27",
-          "registrationPlateReused": null
-        }
-      },
-      "exteriorColor": "White",
-      "modelName": "Sprinter 519 CDI (190hk)",
-      "fuels": [
-        {
-          "fuelCode": "Diesel",
-          "powerUnit": "EG",
-          "enginePower": 140,
-          "enginePowerHp": 190,
-          "fuelTankVolume": 75
-        }
-      ],
-      "odometerUnit": "km",
-      "modelId": null,
-      "brand": "Mercedes-Benz",
-      "baseObjectType": "HEAVY_TRUCK",
-      "salesFlow": "CORPORATE_CARS",
-      "technicalSpecification": {
-        "modelId": null,
-        "vehicle": {
-          "brand": "Mercedes-Benz",
-          "body": "Van",
-          "modelName": "Sprinter 519 CDI (190hk)",
-          "familyName": "Sprinter"
-        },
-        "year": "2013"
-      }
-    },
-    "objectType": "HEAVY_TRUCK",
-    "statisticalValuation": null,
-    "orderableAdditionalServices": {
-      "tradein": false,
-      "transport": false,
-      "insurance": false,
-      "finance": false,
-      "warranty": false,
-      "extraTires": false
-    },
-    "leaseReturnProperties": {},
-    "isReleasable": false,
-    "initialBuyNowAmount": null,
-    "presentationApproved": false,
-    "sellMethod": "BIDDING",
-    "offsiteSalesContact": null,
-    "proactiveBrokering": null,
-    "reducedPrice": false,
-    "conditionClassification": null,
-    "testDriveAllowed": true,
-    "displayCar360Spin": true,
     "exportable": true,
     "deductibleVat": true,
     "collisionWarranty": null,
@@ -3215,6 +3215,6 @@
     "closedAt": "2026-12-14T08:47:21.517722+00:00",
     "updatedAt": "2026-12-14T08:47:21.971288+00:00"
   },
-  "_scraped_at": "2026-12-14T08:54:41.958873+00:00",
+  "_scraped_at": "2026-12-14T11:33:41.645405+00:00",
   "_url": "https://www.kvd.se/auktioner/mercedes-benz-906bb50-313079"
 }

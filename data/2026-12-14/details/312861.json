@@ -18,14 +18,14 @@
   "startBid": 210000,
   "openedAt": "2026-11-30T08:59:14.662276+00:00",
   "processObjectId": "7295666",
-  "readyForCheckout": false,
-  "soldFor": null,
-  "sellMethod": null,
+  "readyForCheckout": true,
+  "soldFor": 240000,
+  "sellMethod": "BIDDING",
   "slug": "kia-sportage-phev-awd-265hk",
   "auctionUrl": "https://www.kvd.se/auktioner/kia-sportage-phev-awd-265hk-312861",
-  "state": "BROKERING",
+  "state": "WINNER_CHECKOUT_PENDING",
   "targetedAuctionGroupId": null,
-  "updatedAt": "2026-12-14T09:27:25.404760+00:00",
+  "updatedAt": "2026-12-14T10:00:26.478706+00:00",
   "releasing": null,
   "loan": {
     "loanCost": 2007,
@@ -42,88 +42,27 @@
   "isSoldByBuyNow": false,
   "favouriteCount": 45,
   "eurBuyNowAmount": 24380,
-  "winningBid": null,
+  "winningBid": {
+    "id": "125975",
+    "type": "BIDDER",
+    "state": "ACTIVE",
+    "amount": 240000,
+    "brokerId": "microservice",
+    "auctionId": "312861",
+    "createdAt": "2026-12-14T10:00:26.241051+00:00",
+    "updatedAt": "2026-12-14T10:00:26.450645+00:00",
+    "evaluationType": "BROKERING"
+  },
   "processObject": {
-    "isReleasable": false,
-    "vehicleType": "CAR",
-    "proactiveBrokering": null,
-    "leaseReturnProperties": {},
-    "displayCar360Spin": true,
+    "id": "7295666",
+    "conditionClassification": "CERTIFIED",
     "baseObject": {
-      "modelName": "Sportage PHEV AWD (265hk)",
+      "id": "529988",
+      "familyName": "Sportage",
+      "fabricAndMake": "KIA",
+      "brand": "KIA",
+      "registrationCountry": "se",
       "authorityRegisterInformation": {
-        "vehicleInspectionInformation": {
-          "inspections": [
-            {
-              "inspectionType": "5",
-              "odometerReading": 83751,
-              "dateOfInspection": "2026-06-09"
-            },
-            {
-              "inspectionType": "13",
-              "odometerReading": null,
-              "dateOfInspection": "2023-07-18"
-            }
-          ],
-          "inspectionGroup": "36/24/14",
-          "odometerReading": 83751,
-          "inspectionPeriod": "2026-06-09 - 2028-06-30",
-          "dateOfInspection": "2026-06-09",
-          "inspectionValidToDate": "2028-06-30",
-          "inspectionExemptionGroup": null
-        },
-        "vehicleOrigin": {
-          "originCode": "INFÖRT",
-          "originCodeReason": null,
-          "importerIdentifier": null,
-          "preRegistrationDate": null,
-          "importRegistrationDate": null,
-          "importedForPersonalUse": false,
-          "importedPreviouslyRegistered": false
-        },
-        "generalTechSpecification": {
-          "eeg": "e4*2018/858*00079*02",
-          "fuels": [
-            {
-              "fuelCode": "Petrol",
-              "powerUnit": "EG",
-              "enginePower": 132.4,
-              "enginePowerHp": 180,
-              "fuelTankVolume": ""
-            },
-            {
-              "fuelCode": "Electric",
-              "powerUnit": "",
-              "enginePower": 66.9,
-              "enginePowerHp": 91,
-              "fuelTankVolume": ""
-            }
-          ],
-          "width": 1865,
-          "height": 1645,
-          "length": 4515,
-          "gearbox": "Automatic",
-          "variant": "F5P54",
-          "version": "A63F11",
-          "taxWeight": 1940,
-          "curbWeight": 1944,
-          "maxPayload": 471,
-          "totalWeight": 2415,
-          "chassisCode1": null,
-          "chassisCode2": null,
-          "cubicCapacity": "1598",
-          "numPassengers": "4",
-          "numberOfSeats": 5,
-          "fourWheelDrive": true,
-          "maxPullWeightB": 1085,
-          "clutchMechanism1": null,
-          "clutchMechanism2": null,
-          "maxTrailerWeight": null,
-          "chassisCodeSupplement": null,
-          "maxPullWieghtNoBreaks": null,
-          "maxPullWeightBExtended": null,
-          "maxSingle Axle TrailerWeight": null
-        },
         "environmentalClassification": {
           "fuels": [
             {
@@ -175,24 +114,40 @@
           "environmentalClass": "HYBRID",
           "environmentalClassEuro": "6"
         },
-        "additionalTechSpecification": {
-          "raceCar": null,
-          "wheelbase1": 2680,
-          "wheelbase2": null,
-          "wheelbase3": null,
-          "wheelbase4": null,
-          "equipment1": null,
-          "equipment2": null,
-          "equipment3": null,
-          "maximumSpeed": 191,
-          "numAxleShafts": 2,
-          "passengerAirBag": true,
-          "tyreDimensionRear": "235/50R19103V",
-          "tyreDimensionFront": "235/50R19103V",
-          "dualSteeringControl": null
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 83751,
+              "dateOfInspection": "2026-06-09"
+            },
+            {
+              "inspectionType": "13",
+              "odometerReading": null,
+              "dateOfInspection": "2023-07-18"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 83751,
+          "inspectionPeriod": "2026-06-09 - 2028-06-30",
+          "dateOfInspection": "2026-06-09",
+          "inspectionValidToDate": "2028-06-30",
+          "inspectionExemptionGroup": null
         },
-        "vehicleStatus": {
-          "tax": 360
+        "registrationInformation": {
+          "registrationPlate": "YYW00L",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
         },
         "vehicleInformation": {
           "vin": "U5YPV81HDPL110226",
@@ -215,23 +170,72 @@
           "initialTrafficDate": "2023-08-25",
           "registrationPlateReused": null
         },
-        "registrationInformation": {
-          "registrationPlate": "YYW00L",
-          "deregistrationDate": null,
-          "deregistrationText": null,
-          "deregistrationReason": null
+        "generalTechSpecification": {
+          "eeg": "e4*2018/858*00079*02",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 132.4,
+              "enginePowerHp": 180,
+              "fuelTankVolume": ""
+            },
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "",
+              "enginePower": 66.9,
+              "enginePowerHp": 91,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 1865,
+          "height": 1645,
+          "length": 4515,
+          "gearbox": "Automatic",
+          "variant": "F5P54",
+          "version": "A63F11",
+          "taxWeight": 1940,
+          "curbWeight": 1944,
+          "maxPayload": 471,
+          "totalWeight": 2415,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "1598",
+          "numPassengers": "4",
+          "numberOfSeats": 5,
+          "fourWheelDrive": true,
+          "maxPullWeightB": 1085,
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": null,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2680,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 191,
+          "numAxleShafts": 2,
+          "passengerAirBag": true,
+          "tyreDimensionRear": "235/50R19103V",
+          "tyreDimensionFront": "235/50R19103V",
+          "dualSteeringControl": null
+        },
+        "vehicleStatus": {
+          "tax": 360
         }
       },
-      "fabricAndMake": "KIA",
-      "registrationPlate": "YYW00L",
+      "baseObjectType": "CAR",
+      "body": "SUV",
       "year": "2023",
-      "odometerUnit": "km",
-      "createdAt": "2026-11-16T18:41:57.933268+00:00",
-      "id": "529988",
-      "gearbox": "Automatic",
-      "earliestAvailableAt": null,
-      "salesFlow": "CORPORATE_CARS",
-      "familyName": "Sportage",
       "fuels": [
         {
           "fuelCode": "Petrol",
@@ -248,14 +252,17 @@
           "fuelTankVolume": ""
         }
       ],
+      "registrationPlate": "YYW00L",
+      "salesFlow": "CORPORATE_CARS",
       "odometerReading": null,
-      "baseObjectType": "CAR",
-      "exteriorColor": "Black",
-      "modelId": null,
-      "brand": "KIA",
-      "registrationCountry": "se",
+      "createdAt": "2026-11-16T18:41:57.933268+00:00",
       "state": "MANUAL_VALUATION_PENDING",
-      "body": "SUV",
+      "gearbox": "Automatic",
+      "exteriorColor": "Black",
+      "modelName": "Sportage PHEV AWD (265hk)",
+      "earliestAvailableAt": null,
+      "modelId": null,
+      "odometerUnit": "km",
       "technicalSpecification": {
         "modelId": null,
         "vehicle": {
@@ -267,22 +274,154 @@
         "year": "2023"
       }
     },
+    "leaseReturnProperties": {},
+    "offsiteSalesContact": null,
+    "car360Spin": null,
+    "vehicleType": "CAR",
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": true,
+      "insurance": true,
+      "finance": true,
+      "warranty": true,
+      "extraTires": false
+    },
+    "baseObjectId": "529988",
+    "proactiveBrokering": null,
+    "objectType": "CAR",
+    "isFixedPrice": false,
+    "certified": true,
+    "buyNowAmount": 274900,
+    "statisticalValuation": null,
+    "presentationApproved": false,
+    "displayCar360Spin": true,
+    "reducedPrice": true,
     "createdAt": "2026-11-16 18:41:58.265925+00:00",
+    "testDriveAllowed": true,
+    "state": "AUCTION_RESOLUTION",
+    "isReleasable": false,
+    "sellMethod": "BIDDING",
+    "initialBuyNowAmount": 279900,
     "properties": {
-      "towbar": false,
+      "familyName": "Sportage",
+      "adHeader": "Sportage PHEV AWD (265hk) Advance 360 H/K S&V-hjul",
       "drivingBan": false,
-      "inspectionPeriod": "2026-06-09 - 2028-06-30",
-      "odometerUnit": "km",
-      "textile": "Delläder",
-      "heavyEquipment": false,
-      "battstatResult": {
-        "rankingRangeMax": 3,
-        "ranking": 3,
-        "rankingRangeMin": 1,
-        "sohPercent": 100
+      "inspectionValidToDate": "2028-06-30",
+      "ecoFriendly": true,
+      "body": "SUV",
+      "finishType": "Metallic",
+      "numberOfKeys": 2,
+      "remarks": {
+        "EXTERIOR": [
+          {
+            "id": "0",
+            "key": "Flertal stenskott och repor",
+            "category": "EXTERIOR"
+          },
+          {
+            "id": "1",
+            "key": "Fåtal lackskador",
+            "category": "EXTERIOR"
+          }
+        ],
+        "INTERIOR": [
+          {
+            "id": "0",
+            "key": "Invändigt flertal repor, fläckar och märken",
+            "category": "INTERIOR"
+          }
+        ],
+        "ENGINE_AND_GEARBOX": [],
+        "TIRES": [],
+        "BRAKES": [],
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "id": "0",
+            "key": "Missljud från el-baklucka öppning/stängning",
+            "category": "TECHNOLOGY_AND_EQUIPMENT"
+          }
+        ]
       },
-      "maxPayload": 471,
+      "height": 1645,
+      "odometerUnit": "km",
+      "electricType": "Plug-in hybrid",
+      "numberOfPreviousOwners": 1,
+      "environmentalClassEuro": "6",
+      "initialTrafficDate": "2023-08-25",
+      "mediation": true,
+      "width": 1865,
+      "fuels": [
+        {
+          "fuelCode": "Petrol",
+          "enginePower": 180
+        },
+        {
+          "fuelCode": "Electric",
+          "enginePower": 91,
+          "rangeWltpDrive": 70,
+          "rangeCityWltpDrive": 78
+        }
+      ],
+      "deductibleVat": true,
+      "totalWeight": 2415,
       "gearbox": "Automatic",
+      "registrationPlateCountry": "se",
+      "taxFee": 360,
+      "saleLimitedToCorporate": false,
+      "odometerReading": 99010,
+      "modelYear": 2023,
+      "maxPayload": 471,
+      "title": "KIA Sportage PHEV AWD (265hk)",
+      "exteriorColor": "Black",
+      "length": 4515,
+      "importedForPersonalUse": false,
+      "exportable": true,
+      "residualLoanValue": 0,
+      "equipment": [
+        "4WD",
+        "Bluetooth",
+        "Fjärrlås",
+        "GPS",
+        "Radio",
+        "Regnsensor",
+        "Stolsvärme fram",
+        "Sätesvärme bak",
+        "360-kamera",
+        "Adaptiv farthållare",
+        "Antisladdsystem",
+        "Assistanssystem",
+        "Auto hold",
+        "Avtagbar dragkrok",
+        "Dödavinkelvarnare",
+        "Eldriven baklucka",
+        "Elhiss bak",
+        "Elhiss fram",
+        "Elinfällbara speglar",
+        "Elstol förarplats",
+        "Elstol passagerarplats",
+        "Filbytesvarnare",
+        "Isofix bak",
+        "Klimatanläggning",
+        "Matrix LED-strålkastare",
+        "Nyckellöst startsystem",
+        "Parkeringssensorer bak",
+        "Parkeringssensorer fram",
+        "Rattvärme",
+        "Urkopplingsbar passagerarairbag",
+        "USB-ingång",
+        "Lastbågar",
+        "Harman Kardon Sound System"
+      ],
+      "taxWeight": 1940,
+      "package": "Advance 360 H/K S&V-hjul",
+      "mustExport": false,
+      "brand": "KIA",
+      "registrationCountry": "se",
+      "curbWeight": 1944,
+      "inspectionPeriod": "2026-06-09 - 2028-06-30",
+      "heavyEquipment": false,
+      "registrationPlate": "YYW00L",
+      "isRepairObject": false,
       "formattedEquipment": [
         {
           "key": "4WD",
@@ -483,39 +622,7 @@
           "priority": 32
         }
       ],
-      "remarks": {
-        "EXTERIOR": [
-          {
-            "id": "0",
-            "category": "EXTERIOR",
-            "key": "Flertal stenskott och repor"
-          },
-          {
-            "id": "1",
-            "category": "EXTERIOR",
-            "key": "Fåtal lackskador"
-          }
-        ],
-        "BRAKES": [],
-        "ENGINE_AND_GEARBOX": [],
-        "TECHNOLOGY_AND_EQUIPMENT": [
-          {
-            "id": "0",
-            "category": "TECHNOLOGY_AND_EQUIPMENT",
-            "key": "Missljud från el-baklucka öppning/stängning"
-          }
-        ],
-        "TIRES": [],
-        "INTERIOR": [
-          {
-            "id": "0",
-            "category": "INTERIOR",
-            "key": "Invändigt flertal repor, fläckar och märken"
-          }
-        ]
-      },
-      "maxPullWeightB": 1085,
-      "curbWeight": 1944,
+      "towbar": false,
       "remarksLocalized": {
         "TIRES": null,
         "BRAKES": null,
@@ -524,153 +631,56 @@
         "ENGINE_AND_GEARBOX": null,
         "TECHNOLOGY_AND_EQUIPMENT": "Missljud från el-baklucka öppning/stängning"
       },
-      "package": "Advance 360 H/K S&V-hjul",
       "manufactureMonth": "202307",
-      "residualLoanValue": 0,
-      "hasUnpaidLoan": false,
-      "isRepairObject": false,
-      "modelName": "Sportage PHEV AWD (265hk)",
-      "totalWeight": 2415,
-      "height": 1645,
-      "registrationPlate": "YYW00L",
-      "ecoFriendly": true,
-      "equipment": [
-        "4WD",
-        "Bluetooth",
-        "Fjärrlås",
-        "GPS",
-        "Radio",
-        "Regnsensor",
-        "Stolsvärme fram",
-        "Sätesvärme bak",
-        "360-kamera",
-        "Adaptiv farthållare",
-        "Antisladdsystem",
-        "Assistanssystem",
-        "Auto hold",
-        "Avtagbar dragkrok",
-        "Dödavinkelvarnare",
-        "Eldriven baklucka",
-        "Elhiss bak",
-        "Elhiss fram",
-        "Elinfällbara speglar",
-        "Elstol förarplats",
-        "Elstol passagerarplats",
-        "Filbytesvarnare",
-        "Isofix bak",
-        "Klimatanläggning",
-        "Matrix LED-strålkastare",
-        "Nyckellöst startsystem",
-        "Parkeringssensorer bak",
-        "Parkeringssensorer fram",
-        "Rattvärme",
-        "Urkopplingsbar passagerarairbag",
-        "USB-ingång",
-        "Lastbågar",
-        "Harman Kardon Sound System"
-      ],
+      "dateOfInspection": "2026-06-09",
       "grades": {
         "EXTERIOR": {
           "min": 1,
-          "max": 5,
-          "value": 2
-        },
-        "BRAKES": {
-          "min": 1,
-          "max": 3,
-          "value": 3
-        },
-        "ENGINE_AND_GEARBOX": {
-          "min": 1,
-          "max": 3,
-          "value": 3
+          "value": 2,
+          "max": 5
         },
         "TOTAL": {
           "min": 1,
-          "max": 5,
-          "value": 3
-        },
-        "TECHNOLOGY_AND_EQUIPMENT": {
-          "min": 1,
-          "max": 3,
-          "value": 2
+          "value": 3,
+          "max": 5
         },
         "INTERIOR": {
           "min": 1,
-          "max": 5,
-          "value": 3
+          "value": 3,
+          "max": 5
+        },
+        "ENGINE_AND_GEARBOX": {
+          "min": 1,
+          "value": 3,
+          "max": 3
+        },
+        "BRAKES": {
+          "min": 1,
+          "value": 3,
+          "max": 3
+        },
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "min": 1,
+          "value": 2,
+          "max": 3
         }
       },
-      "importedForPersonalUse": false,
-      "odometerReading": 99010,
-      "registrationCountry": "se",
-      "body": "SUV",
-      "taxFee": 360,
-      "adHeader": "Sportage PHEV AWD (265hk) Advance 360 H/K S&V-hjul",
-      "width": 1865,
-      "saleLimitedToCorporate": false,
-      "inspectionValidToDate": "2028-06-30",
-      "length": 4515,
-      "dateOfInspection": "2026-06-09",
-      "finishType": "Metallic",
-      "initialTrafficDate": "2023-08-25",
-      "numberOfSeats": 5,
-      "taxWeight": 1940,
-      "modelYear": 2023,
-      "fuels": [
-        {
-          "enginePower": 180,
-          "fuelCode": "Petrol"
-        },
-        {
-          "rangeWltpDrive": 70,
-          "enginePower": 91,
-          "rangeCityWltpDrive": 78,
-          "fuelCode": "Electric"
-        }
-      ],
+      "maxPullWeightB": 1085,
+      "modelName": "Sportage PHEV AWD (265hk)",
+      "hasUnpaidLoan": false,
       "chassisNumber": "U5YPV81HDPL110226",
-      "electricType": "Plug-in hybrid",
-      "brand": "KIA",
-      "title": "KIA Sportage PHEV AWD (265hk)",
-      "environmentalClassEuro": "6",
-      "numberOfKeys": 2,
-      "mediation": true,
-      "deductibleVat": true,
-      "mustExport": false,
-      "familyName": "Sportage",
-      "numberOfPreviousOwners": 1,
-      "exteriorColor": "Black",
-      "registrationPlateCountry": "se",
-      "exportable": true,
+      "numberOfSeats": 5,
+      "textile": "Delläder",
+      "battstatResult": {
+        "rankingRangeMin": 1,
+        "sohPercent": 100,
+        "rankingRangeMax": 3,
+        "ranking": 3
+      },
       "heading1": "KIA Sportage",
       "heading2": "PHEV AWD",
       "heading3": "Advance 360 H/K S&V-hjul"
     },
-    "id": "7295666",
-    "isFixedPrice": false,
-    "baseObjectId": "529988",
-    "statisticalValuation": null,
-    "certified": true,
-    "conditionClassification": "CERTIFIED",
-    "initialBuyNowAmount": 279900,
-    "presentationApproved": false,
-    "testDriveAllowed": true,
-    "sellMethod": "BIDDING",
-    "reducedPrice": true,
-    "offsiteSalesContact": null,
-    "orderableAdditionalServices": {
-      "tradein": false,
-      "transport": true,
-      "insurance": true,
-      "finance": true,
-      "warranty": true,
-      "extraTires": false
-    },
-    "state": "AUCTION_RESOLUTION",
-    "car360Spin": null,
-    "buyNowAmount": 274900,
-    "objectType": "CAR",
     "exportable": true,
     "deductibleVat": true,
     "collisionWarranty": null,
@@ -1823,456 +1833,7 @@
       "order": 22
     }
   ],
-  "similarAuctions": [
-    {
-      "id": "314719",
-      "auctionType": "BIDDING",
-      "biddingFee": "4425.00",
-      "biddingFeeCorporate": "5613.00",
-      "mediationFee": 0,
-      "mediationFeeCorporate": 0,
-      "buyNow": false,
-      "closedAt": null,
-      "publishedAt": "2026-12-11T10:26:56.275153+00:00",
-      "countdownDuration": 210,
-      "countdownStartAt": "2026-12-16T18:01:30+00:00",
-      "createdAt": "2026-12-10T12:59:12.562426+00:00",
-      "readyForAuctionAt": "2026-12-13",
-      "currency": "SEK",
-      "maxBidRaise": 100000,
-      "minBidRaise": 500,
-      "startBid": 33000,
-      "openedAt": "2026-12-11T15:05:10.475855+00:00",
-      "processObjectId": "7297367",
-      "readyForCheckout": false,
-      "soldFor": null,
-      "sellMethod": null,
-      "slug": "kia-sportage-2-0-crdi-awd-184hk",
-      "auctionUrl": "https://www.kvd.se/auktioner/kia-sportage-2-0-crdi-awd-184hk-314719",
-      "state": "OPEN",
-      "targetedAuctionGroupId": null,
-      "updatedAt": "2026-12-13T18:57:44.331976+00:00",
-      "releasing": null,
-      "loan": {
-        "loanCost": 294,
-        "loanCostBuyNow": null
-      },
-      "buyNowAmount": null,
-      "buyNowAvailable": false,
-      "buyNowUntil": null,
-      "eligibleForAdditionalServices": true,
-      "comingSoon": false,
-      "preliminaryPrice": 110000,
-      "maxAllowedBid": 165000,
-      "isReserved": false,
-      "isSoldByBuyNow": false,
-      "favouriteCount": 10,
-      "winningBid": null,
-      "activeAuction": {
-        "auctionId": "314719",
-        "closed": false,
-        "countdownInProgress": false,
-        "preliminaryCloseAt": "2026-12-16T18:05:00+00:00",
-        "createdAt": "2026-12-11T15:05:10.477569+00:00",
-        "updatedAt": "2026-12-11T15:05:10.495774+00:00",
-        "vatExcludedBiddingAllowed": false,
-        "reservationPriceReached": false,
-        "bids": [
-          {
-            "id": 18911023,
-            "auctionId": 314719,
-            "bidderAlias": "3",
-            "amount": 34500,
-            "type": "NORMAL",
-            "maxBidId": 11049373,
-            "triggeredBy": 11049373,
-            "createdAt": "2026-12-13T17:58:02.005520+00:00",
-            "updatedAt": "2026-12-13T17:58:02.005526+00:00"
-          },
-          {
-            "id": 18910369,
-            "auctionId": 314719,
-            "bidderAlias": "2",
-            "amount": 34000,
-            "type": "NORMAL",
-            "maxBidId": 11048977,
-            "triggeredBy": 11048977,
-            "createdAt": "2026-12-13T15:41:42.421510+00:00",
-            "updatedAt": "2026-12-13T15:41:42.421514+00:00"
-          },
-          {
-            "id": 18910368,
-            "auctionId": 314719,
-            "bidderAlias": "1",
-            "amount": 33500,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11047493,
-            "triggeredBy": 11048977,
-            "createdAt": "2026-12-13T15:41:42.421492+00:00",
-            "updatedAt": "2026-12-13T15:41:42.421504+00:00"
-          },
-          {
-            "id": 18907694,
-            "auctionId": 314719,
-            "bidderAlias": "1",
-            "amount": 33000,
-            "type": "NORMAL",
-            "maxBidId": 11047493,
-            "triggeredBy": 11047493,
-            "createdAt": "2026-12-11T19:04:22.540206+00:00",
-            "updatedAt": "2026-12-11T19:04:22.540217+00:00"
-          }
-        ],
-        "myBidderAlias": null,
-        "myMaxBid": null,
-        "highestBid": {
-          "id": 18911023,
-          "auctionId": 314719,
-          "bidderAlias": null,
-          "amount": 34500,
-          "type": "NORMAL",
-          "maxBidId": 11049373,
-          "triggeredBy": 11049373,
-          "createdAt": "2026-12-13T17:58:02.005520+00:00",
-          "updatedAt": "2026-12-13T17:58:02.005526+00:00",
-          "eurAmount": 3060
-        },
-        "buyNowAvailable": false,
-        "releasing": null,
-        "isHighestBidLowerThanResidualLoanValue": false
-      },
-      "processObject": {
-        "isReleasable": false,
-        "vehicleType": "CAR",
-        "proactiveBrokering": null,
-        "leaseReturnProperties": {},
-        "displayCar360Spin": true,
-        "baseObject": {
-          "modelName": "Sportage 2.0 CRDi AWD (184hk)",
-          "fabricAndMake": "KIA NYA SPORTAGE 2,0 CRD",
-          "registrationPlate": "JBT601",
-          "year": "2016",
-          "odometerUnit": "km",
-          "createdAt": "2026-12-03T11:48:28.105514+00:00",
-          "id": "533069",
-          "gearbox": null,
-          "earliestAvailableAt": null,
-          "salesFlow": "CONSUMER_CARS",
-          "familyName": "Sportage",
-          "fuels": [
-            {
-              "fuelCode": "Diesel",
-              "powerUnit": "EG",
-              "enginePower": 136,
-              "enginePowerHp": 185,
-              "fuelTankVolume": ""
-            }
-          ],
-          "odometerReading": 257800,
-          "baseObjectType": "CAR",
-          "exteriorColor": "White",
-          "modelId": null,
-          "brand": "KIA",
-          "registrationCountry": "se",
-          "state": "PREPARING_SALES_AGREEMENT",
-          "body": "SUV",
-          "technicalSpecification": {
-            "modelId": null,
-            "vehicle": {
-              "brand": "KIA",
-              "body": "SUV",
-              "modelName": "Sportage 2.0 CRDi AWD (184hk)",
-              "familyName": "Sportage"
-            },
-            "year": "2016"
-          }
-        },
-        "createdAt": "2026-12-03 12:52:39.198709+00:00",
-        "properties": {
-          "saleLimitedToCorporate": false,
-          "modelName": "Sportage 2.0 CRDi AWD (184hk)",
-          "registrationPlate": "JBT601",
-          "deductibleVat": false,
-          "odometerUnit": "km",
-          "heavyEquipment": false,
-          "ecoFriendly": false,
-          "mustExport": false,
-          "gearbox": "Manual",
-          "familyName": "Sportage",
-          "modelYear": 2016,
-          "odometerReading": 257640,
-          "fuels": [
-            {
-              "co2": 154,
-              "enginePower": 185,
-              "consumption": 5.9,
-              "fuelCode": "Diesel"
-            }
-          ],
-          "numberOfPreviousOwners": 4,
-          "exteriorColor": "White",
-          "brand": "KIA",
-          "exportable": true,
-          "package": "GT-Line",
-          "title": "KIA Sportage 2.0 CRDi AWD (184hk)",
-          "hasUnpaidLoan": false,
-          "body": "SUV",
-          "adHeader": "Sportage 2.0 CRDi AWD (184hk) GT-Line",
-          "heading1": "KIA Sportage",
-          "heading2": "2.0 CRDi AWD",
-          "heading3": "GT-Line"
-        },
-        "id": "7297367",
-        "isFixedPrice": false,
-        "baseObjectId": "533069",
-        "statisticalValuation": {
-          "bpOrange": 115790,
-          "bpWhite": 115790,
-          "marketPrice": 115790,
-          "bpGreen": null
-        },
-        "certified": false,
-        "conditionClassification": "TESTED",
-        "initialBuyNowAmount": null,
-        "presentationApproved": false,
-        "testDriveAllowed": true,
-        "sellMethod": "BIDDING",
-        "reducedPrice": false,
-        "offsiteSalesContact": null,
-        "state": "AUCTION",
-        "car360Spin": null,
-        "buyNowAmount": null,
-        "objectType": "CAR",
-        "exportable": true,
-        "deductibleVat": false,
-        "collisionWarranty": null,
-        "title": "KIA Sportage 2.0 CRDi AWD (184hk)",
-        "brand": "KIA",
-        "familyName": "Sportage",
-        "modelName": "Sportage 2.0 CRDi AWD (184hk)",
-        "package": "GT-Line",
-        "heading1": "KIA Sportage",
-        "heading2": "2.0 CRDi AWD",
-        "heading3": "GT-Line"
-      },
-      "previewImages": [
-        {
-          "processObjectId": "7297367",
-          "uri": "https://kvdbil-images.imgix.net/7297367/a5755c3a.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297367/a5755c3a.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 1
-        },
-        {
-          "processObjectId": "7297367",
-          "uri": "https://kvdbil-images.imgix.net/7297367/dcc0954e.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297367/dcc0954e.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 2
-        }
-      ],
-      "previewImage": "https://kvdbil-images.imgix.net/7297367/a5755c3a.jpg"
-    },
-    {
-      "id": "310883",
-      "auctionType": "BUY_NOW",
-      "biddingFee": "0.00",
-      "biddingFeeCorporate": "0.00",
-      "mediationFee": 6900,
-      "mediationFeeCorporate": 9875,
-      "buyNow": true,
-      "closedAt": null,
-      "publishedAt": "2026-11-12T16:00:00.233748+00:00",
-      "countdownDuration": 210,
-      "countdownStartAt": null,
-      "createdAt": "2026-11-11T09:14:52.521293+00:00",
-      "readyForAuctionAt": null,
-      "currency": "SEK",
-      "maxBidRaise": 100000,
-      "minBidRaise": 500,
-      "startBid": null,
-      "openedAt": "2026-11-12T16:00:00.163878+00:00",
-      "processObjectId": "7295153",
-      "readyForCheckout": false,
-      "soldFor": null,
-      "sellMethod": null,
-      "slug": "kia-sportage-phev-awd-265hk",
-      "auctionUrl": "https://www.kvd.se/fast-pris/kia-sportage-phev-awd-265hk-310883",
-      "state": "OPEN",
-      "targetedAuctionGroupId": null,
-      "updatedAt": "2026-12-12T19:30:33.384284+00:00",
-      "releasing": null,
-      "loan": {
-        "loanCost": null,
-        "loanCostBuyNow": 2682
-      },
-      "buyNowAmount": 314800,
-      "buyNowAvailable": true,
-      "buyNowUntil": null,
-      "eligibleForAdditionalServices": true,
-      "comingSoon": false,
-      "preliminaryPrice": null,
-      "maxAllowedBid": null,
-      "isReserved": false,
-      "isSoldByBuyNow": false,
-      "favouriteCount": 42,
-      "winningBid": null,
-      "activeAuction": null,
-      "processObject": {
-        "isReleasable": false,
-        "vehicleType": "CAR",
-        "proactiveBrokering": null,
-        "leaseReturnProperties": {},
-        "displayCar360Spin": true,
-        "baseObject": {
-          "modelName": "Sportage PHEV AWD (265hk)",
-          "fabricAndMake": "KIA",
-          "registrationPlate": "UEW08Z",
-          "year": "2024",
-          "odometerUnit": "km",
-          "createdAt": "2026-11-11T09:13:47.582443+00:00",
-          "id": "529003",
-          "gearbox": "Automatic",
-          "earliestAvailableAt": null,
-          "salesFlow": "CONSUMER_CARS",
-          "familyName": "Sportage",
-          "fuels": [
-            {
-              "fuelCode": "Petrol",
-              "powerUnit": "EG",
-              "enginePower": 132.4,
-              "enginePowerHp": 180,
-              "fuelTankVolume": ""
-            },
-            {
-              "fuelCode": "Electric",
-              "powerUnit": "",
-              "enginePower": 66.9,
-              "enginePowerHp": 91,
-              "fuelTankVolume": ""
-            }
-          ],
-          "odometerReading": null,
-          "baseObjectType": "CAR",
-          "exteriorColor": "Green",
-          "modelId": null,
-          "brand": "KIA",
-          "registrationCountry": "se",
-          "state": "MANUAL_VALUATION_PENDING",
-          "body": "SUV",
-          "technicalSpecification": {
-            "modelId": null,
-            "vehicle": {
-              "brand": "KIA",
-              "body": "SUV",
-              "modelName": "Sportage PHEV AWD (265hk)",
-              "familyName": "Sportage"
-            },
-            "year": "2024"
-          }
-        },
-        "createdAt": "2026-11-11 09:13:47.819627+00:00",
-        "properties": {
-          "saleLimitedToCorporate": false,
-          "modelName": "Sportage PHEV AWD (265hk)",
-          "registrationPlate": "UEW08Z",
-          "deductibleVat": false,
-          "manufacturerWarranty": {
-            "odometerReadingLimit": 150000,
-            "expirationDate": "2031-01-30"
-          },
-          "odometerUnit": "km",
-          "heavyEquipment": false,
-          "ecoFriendly": true,
-          "battstatResult": {
-            "rankingRangeMax": 3,
-            "ranking": 3,
-            "rankingRangeMin": 1,
-            "sohPercent": 100
-          },
-          "mustExport": false,
-          "gearbox": "Automatic",
-          "familyName": "Sportage",
-          "modelYear": 2024,
-          "odometerReading": 94190,
-          "fuels": [
-            {
-              "enginePower": 180,
-              "fuelCode": "Petrol"
-            },
-            {
-              "rangeWltpDrive": 70,
-              "enginePower": 91,
-              "rangeCityWltpDrive": 78,
-              "fuelCode": "Electric"
-            }
-          ],
-          "numberOfPreviousOwners": 1,
-          "electricType": "Plug-in hybrid",
-          "exteriorColor": "Green",
-          "brand": "KIA",
-          "exportable": true,
-          "package": "GT Line 360 Panorama",
-          "title": "KIA Sportage PHEV AWD (265hk)",
-          "hasUnpaidLoan": false,
-          "collisionWarranty": "2027-01-30",
-          "body": "SUV",
-          "adHeader": "Sportage PHEV AWD (265hk) GT Line 360 Panorama",
-          "heading1": "KIA Sportage",
-          "heading2": "PHEV AWD",
-          "heading3": "GT Line 360 Panorama"
-        },
-        "id": "7295153",
-        "isFixedPrice": false,
-        "baseObjectId": "529003",
-        "statisticalValuation": null,
-        "certified": true,
-        "conditionClassification": "CERTIFIED",
-        "initialBuyNowAmount": 328800,
-        "presentationApproved": false,
-        "testDriveAllowed": true,
-        "sellMethod": "BUY_NOW",
-        "reducedPrice": true,
-        "offsiteSalesContact": null,
-        "state": "AUCTION",
-        "car360Spin": null,
-        "buyNowAmount": 314800,
-        "objectType": "CAR",
-        "exportable": true,
-        "deductibleVat": false,
-        "collisionWarranty": "2027-01-30",
-        "title": "KIA Sportage PHEV AWD (265hk)",
-        "brand": "KIA",
-        "familyName": "Sportage",
-        "modelName": "Sportage PHEV AWD (265hk)",
-        "package": "GT Line 360 Panorama",
-        "heading1": "KIA Sportage",
-        "heading2": "PHEV AWD",
-        "heading3": "GT Line 360 Panorama"
-      },
-      "previewImages": [
-        {
-          "processObjectId": "7295153",
-          "uri": "https://kvdbil-images.imgix.net/7295153/6622687b.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295153/6622687b.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 1
-        },
-        {
-          "processObjectId": "7295153",
-          "uri": "https://kvdbil-images.imgix.net/7295153/6baf8f1a.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295153/6baf8f1a.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 2
-        }
-      ],
-      "previewImage": "https://kvdbil-images.imgix.net/7295153/6622687b.jpg"
-    }
-  ],
+  "similarAuctions": [],
   "activeAuction": {
     "auctionId": "312861",
     "closed": true,
@@ -2529,8 +2090,8 @@
     "slug": "kia-sportage-phev-awd-265hk",
     "auctionType": "BIDDING",
     "closedAt": "2026-12-14T09:27:25.315254+00:00",
-    "updatedAt": "2026-12-14T09:27:25.404760+00:00"
+    "updatedAt": "2026-12-14T10:00:26.478706+00:00"
   },
-  "_scraped_at": "2026-12-14T09:54:49.150131+00:00",
+  "_scraped_at": "2026-12-14T11:34:04.450663+00:00",
   "_url": "https://www.kvd.se/auktioner/kia-sportage-phev-awd-265hk-312861"
 }

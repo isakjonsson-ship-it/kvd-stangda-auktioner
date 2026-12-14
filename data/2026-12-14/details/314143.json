@@ -55,126 +55,204 @@
     "evaluationType": "AUTOMATIC"
   },
   "processObject": {
-    "isFixedPrice": false,
-    "car360Spin": null,
-    "certified": false,
-    "id": "7296877",
-    "buyNowAmount": null,
-    "properties": {
-      "mediation": true,
-      "remarks": {
-        "TECHNOLOGY_AND_EQUIPMENT": [
-          {
-            "key": "Lås vänster, går ej att använda med fysisk nyckel men fungerar med fjärrlås",
-            "category": "TECHNOLOGY_AND_EQUIPMENT",
-            "id": "0"
-          },
-          {
-            "key": "Avgassystem bristfällig fastsättning",
-            "category": "TECHNOLOGY_AND_EQUIPMENT",
-            "id": "1"
-          },
-          {
-            "key": "Stolsvärme förarplats, ur funktion",
-            "category": "TECHNOLOGY_AND_EQUIPMENT",
-            "id": "2"
-          }
-        ],
-        "TIRES": [
-          {
-            "key": "Däck på bil, fälg funktionsfara",
-            "category": "TIRES",
-            "id": "0"
-          }
-        ],
-        "ENGINE_AND_GEARBOX": [],
-        "EXTERIOR": [
-          {
-            "key": "Stenskott i vindruta",
-            "category": "EXTERIOR",
-            "id": "0"
-          },
-          {
-            "key": "Dålig linjepassning",
-            "category": "EXTERIOR",
-            "id": "1"
-          },
-          {
-            "key": "Gummilist skadad vänster framdörr",
-            "category": "EXTERIOR",
-            "id": "2"
-          },
-          {
-            "key": "Karosskada baklucka",
-            "category": "EXTERIOR",
-            "id": "3"
-          }
-        ],
-        "INTERIOR": [
-          {
-            "key": "Lösa inredningsdetaljer, Inredningsdetalj är trasig",
-            "category": "INTERIOR",
-            "id": "0"
-          },
-          {
-            "key": "Klädsel skadad höger",
-            "category": "INTERIOR",
-            "id": "1"
-          },
-          {
-            "key": "Klädsel ytligt slitage vänster",
-            "category": "INTERIOR",
-            "id": "2"
-          },
-          {
-            "key": "Sliten inredning",
-            "category": "INTERIOR",
-            "id": "3"
-          }
-        ],
-        "BRAKES": [
-          {
-            "key": "Bromsrör fram rostskadade",
-            "category": "BRAKES",
-            "id": "0"
-          }
-        ]
+    "isReleasable": false,
+    "vehicleType": "LIGHT_TRANSPORT",
+    "proactiveBrokering": null,
+    "leaseReturnProperties": {},
+    "displayCar360Spin": true,
+    "baseObject": {
+      "modelName": null,
+      "authorityRegisterInformation": {
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 117758,
+              "dateOfInspection": "2026-01-19"
+            },
+            {
+              "inspectionType": "5",
+              "odometerReading": 111133,
+              "dateOfInspection": "2024-12-18"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 117758,
+          "inspectionPeriod": "2026-01-19 - 2027-03-31",
+          "dateOfInspection": "2026-01-19",
+          "inspectionValidToDate": "2027-03-31",
+          "inspectionExemptionGroup": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "generalTechSpecification": {
+          "eeg": "e9*2007/46*0195*06",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 110,
+              "enginePowerHp": 150,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 1900,
+          "height": 2210,
+          "length": 5013,
+          "gearbox": "Manual",
+          "variant": "ISD8RT",
+          "version": "61Y1N3AM",
+          "taxWeight": 3500,
+          "curbWeight": 2570,
+          "maxPayload": 930,
+          "totalWeight": 3500,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "2953",
+          "numPassengers": "",
+          "numberOfSeats": null,
+          "fourWheelDrive": false,
+          "maxPullWeightB": 750,
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": null,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": 270,
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Diesel",
+              "hcThcNox": "",
+              "consumption": 10.3,
+              "noiseLevel": 77,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "10,3",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": 12.3,
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": 9,
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": "EURO 6",
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": "6"
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2500,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 137,
+          "numAxleShafts": 2,
+          "passengerAirBag": false,
+          "tyreDimensionRear": "195/70R15C 103/101Q",
+          "tyreDimensionFront": "195/70R15C 103/101Q",
+          "dualSteeringControl": null
+        },
+        "vehicleStatus": {
+          "tax": 9393
+        },
+        "vehicleInformation": {
+          "vin": "VWASYTF24H7207441",
+          "body": "BA",
+          "type": "LIGHT_TRUCK",
+          "year": "2017",
+          "model": "NISSAN NT 400",
+          "rawType": "LB",
+          "modelYear": null,
+          "categoryEu": "e9*2007/46*0195*06",
+          "groupNumber": "NA 913017",
+          "modelNumber": "NA 000000",
+          "chassisNumber": "VWASYTF24H7207441",
+          "exteriorColor": "White",
+          "fabricAndMake": "NISSAN",
+          "baseObjectType": "LIGHT_TRUCK",
+          "manufactureCode": null,
+          "manufactureMonth": "201710",
+          "registrationDate": "2017-09-26",
+          "initialTrafficDate": "2017-11-21",
+          "registrationPlateReused": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "YXA249",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        }
       },
-      "saleLimitedToCorporate": false,
-      "textile": "Textil",
-      "remarksLocalized": {
-        "TIRES": "Däck på bil, fälg funktionsfara",
-        "BRAKES": "Bromsrör fram rostskadade",
-        "EXTERIOR": "Stenskott i vindruta. Dålig linjepassning. Gummilist skadad vänster framdörr. Karosskada baklucka",
-        "INTERIOR": "Lösa inredningsdetaljer, Inredningsdetalj är trasig. Klädsel skadad höger. Klädsel ytligt slitage vänster. Sliten inredning",
-        "ENGINE_AND_GEARBOX": null,
-        "TECHNOLOGY_AND_EQUIPMENT": "Lås vänster, går ej att använda med fysisk nyckel men fungerar med fjärrlås. Avgassystem bristfällig fastsättning. Stolsvärme förarplats, ur funktion"
-      },
-      "towbar": false,
-      "modelName": "NT400 Cabstar 3.0 TD (150hk)",
+      "fabricAndMake": "NISSAN",
+      "registrationPlate": "YXA249",
+      "year": null,
       "odometerUnit": "km",
-      "maxPullWeightB": 750,
-      "residualLoanValue": 0,
-      "modelYear": 2017,
-      "registrationPlateCountry": "se",
-      "inspectionValidToDate": "2027-03-31",
-      "inspectionPeriod": "2026-01-19 - 2027-03-31",
-      "heavyEquipment": false,
-      "width": 1900,
-      "dateOfInspection": "2026-01-19",
-      "registrationCountry": "se",
-      "isRepairObject": false,
+      "createdAt": "2026-11-30T08:17:12.868301+00:00",
+      "id": "532279",
+      "gearbox": "Manual",
+      "earliestAvailableAt": null,
+      "salesFlow": "CORPORATE_CARS",
+      "familyName": null,
+      "fuels": [
+        {
+          "fuelCode": "Diesel",
+          "powerUnit": "EG",
+          "enginePower": 110,
+          "enginePowerHp": 150,
+          "fuelTankVolume": ""
+        }
+      ],
+      "odometerReading": null,
+      "baseObjectType": "LIGHT_TRUCK",
       "exteriorColor": "White",
-      "importedForPersonalUse": false,
-      "taxFee": 9393,
-      "chassisNumber": "VWASYTF24H7207441",
-      "finishType": "Solid",
-      "numberOfSeats": 1,
-      "curbWeight": 2570,
-      "height": 2210,
-      "brand": "Nissan",
-      "exportable": true,
-      "package": "Tippflak",
+      "modelId": null,
+      "brand": null,
+      "registrationCountry": "se",
+      "state": "MANUAL_VALUATION_PENDING",
+      "body": null,
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": null,
+          "body": null,
+          "modelName": null,
+          "familyName": null
+        },
+        "year": null
+      }
+    },
+    "createdAt": "2026-11-30 08:17:13.222466+00:00",
+    "properties": {
+      "towbar": false,
+      "drivingBan": false,
+      "inspectionPeriod": "2026-01-19 - 2027-03-31",
+      "odometerUnit": "km",
+      "textile": "Textil",
+      "heavyEquipment": false,
+      "maxPayload": 930,
+      "gearbox": "Manual",
       "formattedEquipment": [
         {
           "key": "AC",
@@ -255,45 +333,104 @@
           "priority": 12
         }
       ],
-      "manufactureMonth": "201710",
-      "initialTrafficDate": "2017-11-21",
-      "familyName": "NT 400",
-      "environmentalClassEuro": "6",
-      "odometerReading": 120630,
-      "adHeader": "NT400 Cabstar 3.0 TD (150hk) Tippflak",
-      "grades": {
-        "TECHNOLOGY_AND_EQUIPMENT": {
-          "value": 2,
-          "min": 1,
-          "max": 3
-        },
-        "TOTAL": {
-          "value": 3,
-          "min": 1,
-          "max": 5
-        },
-        "ENGINE_AND_GEARBOX": {
-          "value": 3,
-          "min": 1,
-          "max": 3
-        },
-        "EXTERIOR": {
-          "value": 4,
-          "min": 1,
-          "max": 5
-        },
-        "INTERIOR": {
-          "value": 3,
-          "min": 1,
-          "max": 5
-        },
-        "BRAKES": {
-          "value": 2,
-          "min": 1,
-          "max": 3
-        }
+      "remarks": {
+        "EXTERIOR": [
+          {
+            "id": "0",
+            "category": "EXTERIOR",
+            "key": "Stenskott i vindruta"
+          },
+          {
+            "id": "1",
+            "category": "EXTERIOR",
+            "key": "Dålig linjepassning"
+          },
+          {
+            "id": "2",
+            "category": "EXTERIOR",
+            "key": "Gummilist skadad vänster framdörr"
+          },
+          {
+            "id": "3",
+            "category": "EXTERIOR",
+            "key": "Karosskada baklucka"
+          }
+        ],
+        "BRAKES": [
+          {
+            "id": "0",
+            "category": "BRAKES",
+            "key": "Bromsrör fram rostskadade"
+          }
+        ],
+        "ENGINE_AND_GEARBOX": [],
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "id": "0",
+            "category": "TECHNOLOGY_AND_EQUIPMENT",
+            "key": "Lås vänster, går ej att använda med fysisk nyckel men fungerar med fjärrlås"
+          },
+          {
+            "id": "1",
+            "category": "TECHNOLOGY_AND_EQUIPMENT",
+            "key": "Avgassystem bristfällig fastsättning"
+          },
+          {
+            "id": "2",
+            "category": "TECHNOLOGY_AND_EQUIPMENT",
+            "key": "Stolsvärme förarplats, ur funktion"
+          }
+        ],
+        "TIRES": [
+          {
+            "id": "0",
+            "category": "TIRES",
+            "key": "Däck på bil, fälg funktionsfara"
+          }
+        ],
+        "INTERIOR": [
+          {
+            "id": "0",
+            "category": "INTERIOR",
+            "key": "Lösa inredningsdetaljer, Inredningsdetalj är trasig"
+          },
+          {
+            "id": "1",
+            "category": "INTERIOR",
+            "key": "Klädsel skadad höger"
+          },
+          {
+            "id": "2",
+            "category": "INTERIOR",
+            "key": "Klädsel ytligt slitage vänster"
+          },
+          {
+            "id": "3",
+            "category": "INTERIOR",
+            "key": "Sliten inredning"
+          }
+        ]
       },
+      "maxPullWeightB": 750,
+      "curbWeight": 2570,
+      "remarksLocalized": {
+        "TIRES": "Däck på bil, fälg funktionsfara",
+        "BRAKES": "Bromsrör fram rostskadade",
+        "EXTERIOR": "Stenskott i vindruta. Dålig linjepassning. Gummilist skadad vänster framdörr. Karosskada baklucka",
+        "INTERIOR": "Lösa inredningsdetaljer, Inredningsdetalj är trasig. Klädsel skadad höger. Klädsel ytligt slitage vänster. Sliten inredning",
+        "ENGINE_AND_GEARBOX": null,
+        "TECHNOLOGY_AND_EQUIPMENT": "Lås vänster, går ej att använda med fysisk nyckel men fungerar med fjärrlås. Avgassystem bristfällig fastsättning. Stolsvärme förarplats, ur funktion"
+      },
+      "package": "Tippflak",
+      "manufactureMonth": "201710",
+      "residualLoanValue": 0,
       "hasUnpaidLoan": false,
+      "isRepairObject": false,
+      "modelName": "NT400 Cabstar 3.0 TD (150hk)",
+      "totalWeight": 3500,
+      "height": 2210,
+      "registrationPlate": "YXA249",
+      "ecoFriendly": false,
       "equipment": [
         "AC",
         "Antispinn",
@@ -309,220 +446,90 @@
         "USB-ingång",
         "Tippflak"
       ],
-      "totalWeight": 3500,
-      "ecoFriendly": false,
+      "grades": {
+        "EXTERIOR": {
+          "min": 1,
+          "max": 5,
+          "value": 4
+        },
+        "BRAKES": {
+          "min": 1,
+          "max": 3,
+          "value": 2
+        },
+        "ENGINE_AND_GEARBOX": {
+          "min": 1,
+          "max": 3,
+          "value": 3
+        },
+        "TOTAL": {
+          "min": 1,
+          "max": 5,
+          "value": 3
+        },
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "min": 1,
+          "max": 3,
+          "value": 2
+        },
+        "INTERIOR": {
+          "min": 1,
+          "max": 5,
+          "value": 3
+        }
+      },
+      "importedForPersonalUse": false,
+      "odometerReading": 120630,
+      "registrationCountry": "se",
+      "taxFee": 9393,
+      "adHeader": "NT400 Cabstar 3.0 TD (150hk) Tippflak",
+      "width": 1900,
+      "saleLimitedToCorporate": false,
+      "inspectionValidToDate": "2027-03-31",
       "length": 5013,
-      "mustExport": false,
-      "title": "Nissan NT400 Cabstar 3.0 TD (150hk)",
-      "drivingBan": false,
-      "deductibleVat": false,
-      "registrationPlate": "YXA249",
-      "numberOfPreviousOwners": 1,
-      "gearbox": "Manual",
+      "dateOfInspection": "2026-01-19",
+      "finishType": "Solid",
+      "initialTrafficDate": "2017-11-21",
+      "numberOfSeats": 1,
+      "taxWeight": 3500,
+      "modelYear": 2017,
       "fuels": [
         {
           "co2": 270,
-          "fuelCode": "Diesel",
+          "enginePower": 150,
           "consumption": 10.3,
-          "enginePower": 150
+          "fuelCode": "Diesel"
         }
       ],
-      "taxWeight": 3500,
-      "maxPayload": 930,
+      "chassisNumber": "VWASYTF24H7207441",
+      "brand": "Nissan",
+      "title": "Nissan NT400 Cabstar 3.0 TD (150hk)",
+      "environmentalClassEuro": "6",
       "numberOfKeys": 2,
+      "mediation": true,
+      "deductibleVat": false,
+      "mustExport": false,
+      "familyName": "NT 400",
+      "numberOfPreviousOwners": 1,
+      "exteriorColor": "White",
+      "registrationPlateCountry": "se",
+      "exportable": true,
       "heading1": "Nissan NT 400",
       "heading2": "NT400 Cabstar 3.0 TD",
       "heading3": "Tippflak"
     },
-    "createdAt": "2026-11-30 08:17:13.222466+00:00",
-    "state": "AUCTION_RESOLUTION",
-    "vehicleType": "LIGHT_TRANSPORT",
+    "id": "7296877",
+    "isFixedPrice": false,
     "baseObjectId": "532279",
-    "baseObject": {
-      "body": null,
-      "registrationPlate": "YXA249",
-      "earliestAvailableAt": null,
-      "year": null,
-      "id": "532279",
-      "familyName": null,
-      "fabricAndMake": "NISSAN",
-      "odometerReading": null,
-      "createdAt": "2026-11-30T08:17:12.868301+00:00",
-      "gearbox": "Manual",
-      "registrationCountry": "se",
-      "state": "MANUAL_VALUATION_PENDING",
-      "authorityRegisterInformation": {
-        "vehicleInspectionInformation": {
-          "inspections": [
-            {
-              "inspectionType": "5",
-              "odometerReading": 117758,
-              "dateOfInspection": "2026-01-19"
-            },
-            {
-              "inspectionType": "5",
-              "odometerReading": 111133,
-              "dateOfInspection": "2024-12-18"
-            }
-          ],
-          "inspectionGroup": "36/24/14",
-          "odometerReading": 117758,
-          "inspectionPeriod": "2026-01-19 - 2027-03-31",
-          "dateOfInspection": "2026-01-19",
-          "inspectionValidToDate": "2027-03-31",
-          "inspectionExemptionGroup": null
-        },
-        "vehicleOrigin": {
-          "originCode": "INFÖRT",
-          "originCodeReason": null,
-          "importerIdentifier": null,
-          "preRegistrationDate": null,
-          "importRegistrationDate": null,
-          "importedForPersonalUse": false,
-          "importedPreviouslyRegistered": false
-        },
-        "environmentalClassification": {
-          "fuels": [
-            {
-              "co2": 270,
-              "nox": "",
-              "nox4": null,
-              "fuelCode": "Diesel",
-              "hcThcNox": "",
-              "consumption": 10.3,
-              "noiseLevel": 77,
-              "emissionUnit": "g/km",
-              "innovationCo2": null,
-              "particleValue": "",
-              "particleMass4": null,
-              "consumptionUnit": "10,3",
-              "rangeNedcDrive": null,
-              "rangeWltpDrive": null,
-              "consumptionUrban": 12.3,
-              "rangeCityWltpDrive": null,
-              "consumptionExtraUrban": 9,
-              "electricEnergyConsumption": null,
-              "energyConsumptionWltpDrive": null
-            }
-          ],
-          "ecoFriendly": false,
-          "emissionClass": "EURO 6",
-          "innovationCode": null,
-          "environmentalClass": null,
-          "environmentalClassEuro": "6"
-        },
-        "additionalTechSpecification": {
-          "raceCar": null,
-          "wheelbase1": 2500,
-          "wheelbase2": null,
-          "wheelbase3": null,
-          "wheelbase4": null,
-          "equipment1": null,
-          "equipment2": null,
-          "equipment3": null,
-          "maximumSpeed": 137,
-          "numAxleShafts": 2,
-          "passengerAirBag": false,
-          "tyreDimensionRear": "195/70R15C 103/101Q",
-          "tyreDimensionFront": "195/70R15C 103/101Q",
-          "dualSteeringControl": null
-        },
-        "generalTechSpecification": {
-          "eeg": "e9*2007/46*0195*06",
-          "fuels": [
-            {
-              "fuelCode": "Diesel",
-              "powerUnit": "EG",
-              "enginePower": 110,
-              "enginePowerHp": 150,
-              "fuelTankVolume": ""
-            }
-          ],
-          "width": 1900,
-          "height": 2210,
-          "length": 5013,
-          "gearbox": "Manual",
-          "variant": "ISD8RT",
-          "version": "61Y1N3AM",
-          "taxWeight": 3500,
-          "curbWeight": 2570,
-          "maxPayload": 930,
-          "totalWeight": 3500,
-          "chassisCode1": null,
-          "chassisCode2": null,
-          "cubicCapacity": "2953",
-          "numPassengers": "",
-          "numberOfSeats": null,
-          "fourWheelDrive": false,
-          "maxPullWeightB": 750,
-          "clutchMechanism1": null,
-          "clutchMechanism2": null,
-          "maxTrailerWeight": null,
-          "chassisCodeSupplement": null,
-          "maxPullWieghtNoBreaks": null,
-          "maxPullWeightBExtended": null,
-          "maxSingle Axle TrailerWeight": null
-        },
-        "registrationInformation": {
-          "registrationPlate": "YXA249",
-          "deregistrationDate": null,
-          "deregistrationText": null,
-          "deregistrationReason": null
-        },
-        "vehicleStatus": {
-          "tax": 9393
-        },
-        "vehicleInformation": {
-          "vin": "VWASYTF24H7207441",
-          "body": "BA",
-          "type": "LIGHT_TRUCK",
-          "year": "2017",
-          "model": "NISSAN NT 400",
-          "rawType": "LB",
-          "modelYear": null,
-          "categoryEu": "e9*2007/46*0195*06",
-          "groupNumber": "NA 913017",
-          "modelNumber": "NA 000000",
-          "chassisNumber": "VWASYTF24H7207441",
-          "exteriorColor": "White",
-          "fabricAndMake": "NISSAN",
-          "baseObjectType": "LIGHT_TRUCK",
-          "manufactureCode": null,
-          "manufactureMonth": "201710",
-          "registrationDate": "2017-09-26",
-          "initialTrafficDate": "2017-11-21",
-          "registrationPlateReused": null
-        }
-      },
-      "exteriorColor": "White",
-      "modelName": null,
-      "fuels": [
-        {
-          "fuelCode": "Diesel",
-          "powerUnit": "EG",
-          "enginePower": 110,
-          "enginePowerHp": 150,
-          "fuelTankVolume": ""
-        }
-      ],
-      "odometerUnit": "km",
-      "modelId": null,
-      "brand": null,
-      "baseObjectType": "LIGHT_TRUCK",
-      "salesFlow": "CORPORATE_CARS",
-      "technicalSpecification": {
-        "modelId": null,
-        "vehicle": {
-          "brand": null,
-          "body": null,
-          "modelName": null,
-          "familyName": null
-        },
-        "year": null
-      }
-    },
-    "objectType": "LIGHT_TRUCK",
     "statisticalValuation": null,
+    "certified": false,
+    "conditionClassification": "TESTED",
+    "initialBuyNowAmount": null,
+    "presentationApproved": false,
+    "testDriveAllowed": true,
+    "sellMethod": "BIDDING",
+    "reducedPrice": false,
+    "offsiteSalesContact": null,
     "orderableAdditionalServices": {
       "tradein": false,
       "transport": true,
@@ -531,17 +538,10 @@
       "warranty": true,
       "extraTires": false
     },
-    "leaseReturnProperties": {},
-    "isReleasable": false,
-    "initialBuyNowAmount": null,
-    "presentationApproved": false,
-    "sellMethod": "BIDDING",
-    "offsiteSalesContact": null,
-    "proactiveBrokering": null,
-    "reducedPrice": false,
-    "conditionClassification": "TESTED",
-    "testDriveAllowed": true,
-    "displayCar360Spin": true,
+    "state": "AUCTION_RESOLUTION",
+    "car360Spin": null,
+    "buyNowAmount": null,
+    "objectType": "LIGHT_TRUCK",
     "exportable": true,
     "deductibleVat": false,
     "collisionWarranty": null,
@@ -2393,6 +2393,6 @@
     "closedAt": "2026-12-14T09:20:05.102665+00:00",
     "updatedAt": "2026-12-14T09:20:05.198615+00:00"
   },
-  "_scraped_at": "2026-12-14T09:54:36.005113+00:00",
+  "_scraped_at": "2026-12-14T11:33:51.218302+00:00",
   "_url": "https://www.kvd.se/auktioner/nissan-nissan-nt-400-nissan-nissan-nt-400-314143"
 }

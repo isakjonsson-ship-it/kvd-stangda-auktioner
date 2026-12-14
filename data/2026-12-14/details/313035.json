@@ -18,14 +18,14 @@
   "startBid": 125000,
   "openedAt": "2026-11-30T09:22:46.169248+00:00",
   "processObjectId": "7296018",
-  "readyForCheckout": false,
-  "soldFor": null,
-  "sellMethod": null,
+  "readyForCheckout": true,
+  "soldFor": 141500,
+  "sellMethod": "BIDDING",
   "slug": "citroen-c3-aircross-100hk",
   "auctionUrl": "https://www.kvd.se/auktioner/citroen-c3-aircross-100hk-313035",
-  "state": "BROKERING",
+  "state": "WINNER_CHECKOUT_PENDING",
   "targetedAuctionGroupId": null,
-  "updatedAt": "2026-12-14T09:30:00.146145+00:00",
+  "updatedAt": "2026-12-14T11:17:59.564621+00:00",
   "releasing": null,
   "loan": {
     "loanCost": 1206,
@@ -42,69 +42,216 @@
   "isSoldByBuyNow": false,
   "favouriteCount": 19,
   "eurBuyNowAmount": 17290,
-  "winningBid": null,
+  "winningBid": {
+    "id": "125983",
+    "type": "BIDDER",
+    "state": "ACTIVE",
+    "amount": 141500,
+    "brokerId": "microservice",
+    "auctionId": "313035",
+    "createdAt": "2026-12-14T11:17:59.349917+00:00",
+    "updatedAt": "2026-12-14T11:17:59.534019+00:00",
+    "evaluationType": "BROKERING"
+  },
   "processObject": {
-    "isFixedPrice": false,
-    "car360Spin": null,
-    "certified": true,
-    "id": "7296018",
-    "buyNowAmount": 194900,
-    "properties": {
-      "mediation": true,
-      "remarks": {
-        "TECHNOLOGY_AND_EQUIPMENT": [
-          {
-            "key": "Torkarblad bak utslitet",
-            "category": "TECHNOLOGY_AND_EQUIPMENT",
-            "id": "0"
-          }
-        ],
-        "TIRES": [],
-        "ENGINE_AND_GEARBOX": [],
-        "EXTERIOR": [],
-        "INTERIOR": [],
-        "BRAKES": []
-      },
-      "saleLimitedToCorporate": false,
-      "textile": "Delläder",
-      "remarksLocalized": {
-        "TIRES": null,
-        "BRAKES": null,
-        "EXTERIOR": null,
-        "INTERIOR": null,
-        "ENGINE_AND_GEARBOX": null,
-        "TECHNOLOGY_AND_EQUIPMENT": "Torkarblad bak utslitet"
-      },
-      "towbar": false,
+    "isReleasable": false,
+    "vehicleType": "CAR",
+    "proactiveBrokering": null,
+    "leaseReturnProperties": {},
+    "displayCar360Spin": true,
+    "baseObject": {
       "modelName": "C3 Aircross (100hk)",
-      "odometerUnit": "km",
-      "maxPullWeightB": 1750,
-      "residualLoanValue": 0,
-      "modelYear": 2025,
-      "registrationPlateCountry": "se",
-      "collisionWarranty": "2029-03-29",
-      "manufacturerWarranty": {
-        "odometerReadingLimit": 100000,
-        "expirationDate": "2029-03-29"
+      "authorityRegisterInformation": {
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "13",
+              "odometerReading": null,
+              "dateOfInspection": "2025-05-27"
+            },
+            {
+              "inspectionType": null,
+              "odometerReading": null,
+              "dateOfInspection": null
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": "",
+          "inspectionPeriod": "2025-05-27 - 2029-03-31",
+          "dateOfInspection": "2025-05-27",
+          "inspectionValidToDate": "2029-03-31",
+          "inspectionExemptionGroup": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "generalTechSpecification": {
+          "eeg": "e2*2018/858*00035*08",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 74,
+              "enginePowerHp": 101,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 1795,
+          "height": 1660,
+          "length": 4395,
+          "gearbox": "Manual",
+          "variant": "G",
+          "version": "HPV4-C1C700",
+          "taxWeight": 1340,
+          "curbWeight": 1343,
+          "maxPayload": 407,
+          "totalWeight": 1750,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "1199",
+          "numPassengers": "4",
+          "numberOfSeats": 5,
+          "fourWheelDrive": false,
+          "maxPullWeightB": 1750,
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": null,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": "",
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Petrol",
+              "hcThcNox": "",
+              "consumption": "",
+              "noiseLevel": 67,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": "",
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": "",
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": "EURO 6",
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": "6"
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2670,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 179,
+          "numAxleShafts": 2,
+          "passengerAirBag": true,
+          "tyreDimensionRear": "215/60 R17",
+          "tyreDimensionFront": "215/60 R17",
+          "dualSteeringControl": null
+        },
+        "vehicleStatus": {
+          "tax": 7162
+        },
+        "vehicleInformation": {
+          "vin": "VR7CGHPVXST090751",
+          "body": "AF",
+          "type": "CAR",
+          "year": "2025",
+          "model": "C3 AIRCROSS",
+          "rawType": "PB",
+          "modelYear": null,
+          "categoryEu": "e2*2018/858*00035*08",
+          "groupNumber": "CI 010000",
+          "modelNumber": "CI 000000",
+          "chassisNumber": "VR7CGHPVXST090751",
+          "exteriorColor": "White",
+          "fabricAndMake": "CITROEN",
+          "baseObjectType": "CAR",
+          "manufactureCode": null,
+          "manufactureMonth": "202505",
+          "registrationDate": "2025-05-23",
+          "initialTrafficDate": "2026-03-30",
+          "registrationPlateReused": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "TRB22P",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        }
       },
-      "inspectionValidToDate": "2029-03-31",
-      "inspectionPeriod": "2025-05-27 - 2029-03-31",
-      "heavyEquipment": false,
-      "width": 1795,
-      "dateOfInspection": "2025-05-27",
-      "registrationCountry": "se",
-      "isRepairObject": false,
+      "fabricAndMake": "CITROEN",
+      "registrationPlate": "TRB22P",
+      "year": "2025",
+      "odometerUnit": "km",
+      "createdAt": "2026-11-19T07:22:51.340189+00:00",
+      "id": "530582",
+      "gearbox": "Manual",
+      "earliestAvailableAt": null,
+      "salesFlow": "CORPORATE_CARS_SMALL",
+      "familyName": "C3",
+      "fuels": [
+        {
+          "fuelCode": "Petrol",
+          "powerUnit": "EG",
+          "enginePower": 74,
+          "enginePowerHp": 101,
+          "fuelTankVolume": ""
+        }
+      ],
+      "odometerReading": null,
+      "baseObjectType": "CAR",
       "exteriorColor": "White",
-      "importedForPersonalUse": false,
-      "taxFee": 7162,
-      "chassisNumber": "VR7CGHPVXST090751",
-      "finishType": "Solid",
-      "numberOfSeats": 5,
-      "curbWeight": 1343,
-      "height": 1660,
+      "modelId": null,
       "brand": "Citroën",
-      "exportable": true,
-      "package": "Plus Backkamera S&V-hjul",
+      "registrationCountry": "se",
+      "state": "MANUAL_VALUATION_PENDING",
+      "body": "Hatchback",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": "Citroën",
+          "body": "Hatchback",
+          "modelName": "C3 Aircross (100hk)",
+          "familyName": "C3"
+        },
+        "year": "2025"
+      }
+    },
+    "createdAt": "2026-11-19 07:22:51.550923+00:00",
+    "properties": {
+      "towbar": false,
+      "drivingBan": false,
+      "inspectionPeriod": "2025-05-27 - 2029-03-31",
+      "odometerUnit": "km",
+      "textile": "Delläder",
+      "heavyEquipment": false,
+      "maxPayload": 407,
+      "gearbox": "Manual",
       "formattedEquipment": [
         {
           "key": "AUTOBROMS",
@@ -251,45 +398,44 @@
           "priority": 23
         }
       ],
-      "manufactureMonth": "202505",
-      "initialTrafficDate": "2026-03-30",
-      "familyName": "C3",
-      "environmentalClassEuro": "6",
-      "odometerReading": 6790,
-      "adHeader": "C3 Aircross (100hk) Plus Backkamera S&V-hjul",
-      "grades": {
-        "TECHNOLOGY_AND_EQUIPMENT": {
-          "value": 2,
-          "min": 1,
-          "max": 3
-        },
-        "TOTAL": {
-          "value": 4,
-          "min": 1,
-          "max": 5
-        },
-        "ENGINE_AND_GEARBOX": {
-          "value": 3,
-          "min": 1,
-          "max": 3
-        },
-        "EXTERIOR": {
-          "value": 4,
-          "min": 1,
-          "max": 5
-        },
-        "INTERIOR": {
-          "value": 4,
-          "min": 1,
-          "max": 5
-        },
-        "BRAKES": {
-          "value": 3,
-          "min": 1,
-          "max": 3
-        }
+      "remarks": {
+        "EXTERIOR": [],
+        "BRAKES": [],
+        "ENGINE_AND_GEARBOX": [],
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "id": "0",
+            "category": "TECHNOLOGY_AND_EQUIPMENT",
+            "key": "Torkarblad bak utslitet"
+          }
+        ],
+        "TIRES": [],
+        "INTERIOR": []
       },
+      "maxPullWeightB": 1750,
+      "curbWeight": 1343,
+      "remarksLocalized": {
+        "TIRES": null,
+        "BRAKES": null,
+        "EXTERIOR": null,
+        "INTERIOR": null,
+        "ENGINE_AND_GEARBOX": null,
+        "TECHNOLOGY_AND_EQUIPMENT": "Torkarblad bak utslitet"
+      },
+      "package": "Plus Backkamera S&V-hjul",
+      "manufactureMonth": "202505",
+      "residualLoanValue": 0,
       "hasUnpaidLoan": false,
+      "isRepairObject": false,
+      "modelName": "C3 Aircross (100hk)",
+      "totalWeight": 1750,
+      "height": 1660,
+      "registrationPlate": "TRB22P",
+      "manufacturerWarranty": {
+        "odometerReadingLimit": 100000,
+        "expirationDate": "2029-03-29"
+      },
+      "ecoFriendly": false,
       "equipment": [
         "Autobroms",
         "Backkamera",
@@ -316,219 +462,90 @@
         "USB-ingång",
         "Smartphone Integration"
       ],
-      "totalWeight": 1750,
-      "ecoFriendly": false,
-      "length": 4395,
-      "mustExport": false,
-      "title": "Citroën C3 Aircross (100hk)",
-      "drivingBan": false,
-      "deductibleVat": true,
+      "grades": {
+        "EXTERIOR": {
+          "min": 1,
+          "max": 5,
+          "value": 4
+        },
+        "BRAKES": {
+          "min": 1,
+          "max": 3,
+          "value": 3
+        },
+        "ENGINE_AND_GEARBOX": {
+          "min": 1,
+          "max": 3,
+          "value": 3
+        },
+        "TOTAL": {
+          "min": 1,
+          "max": 5,
+          "value": 4
+        },
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "min": 1,
+          "max": 3,
+          "value": 2
+        },
+        "INTERIOR": {
+          "min": 1,
+          "max": 5,
+          "value": 4
+        }
+      },
+      "importedForPersonalUse": false,
+      "odometerReading": 6790,
+      "registrationCountry": "se",
       "body": "Hatchback",
-      "registrationPlate": "TRB22P",
-      "numberOfPreviousOwners": 1,
-      "gearbox": "Manual",
+      "taxFee": 7162,
+      "adHeader": "C3 Aircross (100hk) Plus Backkamera S&V-hjul",
+      "width": 1795,
+      "saleLimitedToCorporate": false,
+      "inspectionValidToDate": "2029-03-31",
+      "length": 4395,
+      "dateOfInspection": "2025-05-27",
+      "finishType": "Solid",
+      "initialTrafficDate": "2026-03-30",
+      "numberOfSeats": 5,
+      "taxWeight": 1340,
+      "modelYear": 2025,
       "fuels": [
         {
-          "fuelCode": "Petrol",
-          "enginePower": 101
+          "enginePower": 101,
+          "fuelCode": "Petrol"
         }
       ],
-      "taxWeight": 1340,
-      "maxPayload": 407,
+      "chassisNumber": "VR7CGHPVXST090751",
+      "brand": "Citroën",
+      "title": "Citroën C3 Aircross (100hk)",
+      "environmentalClassEuro": "6",
       "numberOfKeys": 2,
+      "mediation": true,
+      "deductibleVat": true,
+      "mustExport": false,
+      "familyName": "C3",
+      "numberOfPreviousOwners": 1,
+      "exteriorColor": "White",
+      "registrationPlateCountry": "se",
+      "exportable": true,
+      "collisionWarranty": "2029-03-29",
       "heading1": "Citroën C3",
       "heading2": "Aircross",
       "heading3": "Plus Backkamera S&V-hjul"
     },
-    "createdAt": "2026-11-19 07:22:51.550923+00:00",
-    "state": "AUCTION_RESOLUTION",
-    "vehicleType": "CAR",
+    "id": "7296018",
+    "isFixedPrice": false,
     "baseObjectId": "530582",
-    "baseObject": {
-      "body": "Hatchback",
-      "registrationPlate": "TRB22P",
-      "earliestAvailableAt": null,
-      "year": "2025",
-      "id": "530582",
-      "familyName": "C3",
-      "fabricAndMake": "CITROEN",
-      "odometerReading": null,
-      "createdAt": "2026-11-19T07:22:51.340189+00:00",
-      "gearbox": "Manual",
-      "registrationCountry": "se",
-      "state": "MANUAL_VALUATION_PENDING",
-      "authorityRegisterInformation": {
-        "vehicleInspectionInformation": {
-          "inspections": [
-            {
-              "inspectionType": "13",
-              "odometerReading": null,
-              "dateOfInspection": "2025-05-27"
-            },
-            {
-              "inspectionType": null,
-              "odometerReading": null,
-              "dateOfInspection": null
-            }
-          ],
-          "inspectionGroup": "36/24/14",
-          "odometerReading": "",
-          "inspectionPeriod": "2025-05-27 - 2029-03-31",
-          "dateOfInspection": "2025-05-27",
-          "inspectionValidToDate": "2029-03-31",
-          "inspectionExemptionGroup": null
-        },
-        "vehicleOrigin": {
-          "originCode": "INFÖRT",
-          "originCodeReason": null,
-          "importerIdentifier": null,
-          "preRegistrationDate": null,
-          "importRegistrationDate": null,
-          "importedForPersonalUse": false,
-          "importedPreviouslyRegistered": false
-        },
-        "environmentalClassification": {
-          "fuels": [
-            {
-              "co2": "",
-              "nox": "",
-              "nox4": null,
-              "fuelCode": "Petrol",
-              "hcThcNox": "",
-              "consumption": "",
-              "noiseLevel": 67,
-              "emissionUnit": "g/km",
-              "innovationCo2": null,
-              "particleValue": "",
-              "particleMass4": null,
-              "consumptionUnit": "",
-              "rangeNedcDrive": null,
-              "rangeWltpDrive": null,
-              "consumptionUrban": "",
-              "rangeCityWltpDrive": null,
-              "consumptionExtraUrban": "",
-              "electricEnergyConsumption": null,
-              "energyConsumptionWltpDrive": null
-            }
-          ],
-          "ecoFriendly": false,
-          "emissionClass": "EURO 6",
-          "innovationCode": null,
-          "environmentalClass": null,
-          "environmentalClassEuro": "6"
-        },
-        "additionalTechSpecification": {
-          "raceCar": null,
-          "wheelbase1": 2670,
-          "wheelbase2": null,
-          "wheelbase3": null,
-          "wheelbase4": null,
-          "equipment1": null,
-          "equipment2": null,
-          "equipment3": null,
-          "maximumSpeed": 179,
-          "numAxleShafts": 2,
-          "passengerAirBag": true,
-          "tyreDimensionRear": "215/60 R17",
-          "tyreDimensionFront": "215/60 R17",
-          "dualSteeringControl": null
-        },
-        "generalTechSpecification": {
-          "eeg": "e2*2018/858*00035*08",
-          "fuels": [
-            {
-              "fuelCode": "Petrol",
-              "powerUnit": "EG",
-              "enginePower": 74,
-              "enginePowerHp": 101,
-              "fuelTankVolume": ""
-            }
-          ],
-          "width": 1795,
-          "height": 1660,
-          "length": 4395,
-          "gearbox": "Manual",
-          "variant": "G",
-          "version": "HPV4-C1C700",
-          "taxWeight": 1340,
-          "curbWeight": 1343,
-          "maxPayload": 407,
-          "totalWeight": 1750,
-          "chassisCode1": null,
-          "chassisCode2": null,
-          "cubicCapacity": "1199",
-          "numPassengers": "4",
-          "numberOfSeats": 5,
-          "fourWheelDrive": false,
-          "maxPullWeightB": 1750,
-          "clutchMechanism1": null,
-          "clutchMechanism2": null,
-          "maxTrailerWeight": null,
-          "chassisCodeSupplement": null,
-          "maxPullWieghtNoBreaks": null,
-          "maxPullWeightBExtended": null,
-          "maxSingle Axle TrailerWeight": null
-        },
-        "registrationInformation": {
-          "registrationPlate": "TRB22P",
-          "deregistrationDate": null,
-          "deregistrationText": null,
-          "deregistrationReason": null
-        },
-        "vehicleStatus": {
-          "tax": 7162
-        },
-        "vehicleInformation": {
-          "vin": "VR7CGHPVXST090751",
-          "body": "AF",
-          "type": "CAR",
-          "year": "2025",
-          "model": "C3 AIRCROSS",
-          "rawType": "PB",
-          "modelYear": null,
-          "categoryEu": "e2*2018/858*00035*08",
-          "groupNumber": "CI 010000",
-          "modelNumber": "CI 000000",
-          "chassisNumber": "VR7CGHPVXST090751",
-          "exteriorColor": "White",
-          "fabricAndMake": "CITROEN",
-          "baseObjectType": "CAR",
-          "manufactureCode": null,
-          "manufactureMonth": "202505",
-          "registrationDate": "2025-05-23",
-          "initialTrafficDate": "2026-03-30",
-          "registrationPlateReused": null
-        }
-      },
-      "exteriorColor": "White",
-      "modelName": "C3 Aircross (100hk)",
-      "fuels": [
-        {
-          "fuelCode": "Petrol",
-          "powerUnit": "EG",
-          "enginePower": 74,
-          "enginePowerHp": 101,
-          "fuelTankVolume": ""
-        }
-      ],
-      "odometerUnit": "km",
-      "modelId": null,
-      "brand": "Citroën",
-      "baseObjectType": "CAR",
-      "salesFlow": "CORPORATE_CARS_SMALL",
-      "technicalSpecification": {
-        "modelId": null,
-        "vehicle": {
-          "brand": "Citroën",
-          "body": "Hatchback",
-          "modelName": "C3 Aircross (100hk)",
-          "familyName": "C3"
-        },
-        "year": "2025"
-      }
-    },
-    "objectType": "CAR",
     "statisticalValuation": null,
+    "certified": true,
+    "conditionClassification": "CERTIFIED_PLUS",
+    "initialBuyNowAmount": 199900,
+    "presentationApproved": false,
+    "testDriveAllowed": true,
+    "sellMethod": "BIDDING",
+    "reducedPrice": true,
+    "offsiteSalesContact": null,
     "orderableAdditionalServices": {
       "tradein": false,
       "transport": true,
@@ -537,17 +554,10 @@
       "warranty": true,
       "extraTires": false
     },
-    "leaseReturnProperties": {},
-    "isReleasable": false,
-    "initialBuyNowAmount": 199900,
-    "presentationApproved": false,
-    "sellMethod": "BIDDING",
-    "offsiteSalesContact": null,
-    "proactiveBrokering": null,
-    "reducedPrice": true,
-    "conditionClassification": "CERTIFIED_PLUS",
-    "testDriveAllowed": true,
-    "displayCar360Spin": true,
+    "state": "AUCTION_RESOLUTION",
+    "car360Spin": null,
+    "buyNowAmount": 194900,
+    "objectType": "CAR",
     "exportable": true,
     "deductibleVat": true,
     "collisionWarranty": "2029-03-29",
@@ -1260,701 +1270,7 @@
       "order": 14
     }
   ],
-  "similarAuctions": [
-    {
-      "id": "313901",
-      "auctionType": "BIDDING",
-      "biddingFee": "4425.00",
-      "biddingFeeCorporate": "5613.00",
-      "mediationFee": 0,
-      "mediationFeeCorporate": 0,
-      "buyNow": false,
-      "closedAt": null,
-      "publishedAt": "2026-12-09T15:25:21.042039+00:00",
-      "countdownDuration": 210,
-      "countdownStartAt": "2026-12-14T10:54:30+00:00",
-      "createdAt": "2026-12-04T08:17:06.207414+00:00",
-      "readyForAuctionAt": "2026-12-06",
-      "currency": "SEK",
-      "maxBidRaise": 100000,
-      "minBidRaise": 500,
-      "startBid": 8000,
-      "openedAt": "2026-12-09T15:25:21.029980+00:00",
-      "processObjectId": "7296728",
-      "readyForCheckout": false,
-      "soldFor": null,
-      "sellMethod": null,
-      "slug": "citroen-c3-puretech-82hk",
-      "auctionUrl": "https://www.kvd.se/auktioner/citroen-c3-puretech-82hk-313901",
-      "state": "OPEN",
-      "targetedAuctionGroupId": null,
-      "updatedAt": "2026-12-14T09:49:46.259785+00:00",
-      "releasing": null,
-      "loan": {
-        "loanCost": 191,
-        "loanCostBuyNow": null
-      },
-      "buyNowAmount": null,
-      "buyNowAvailable": false,
-      "buyNowUntil": null,
-      "eligibleForAdditionalServices": true,
-      "comingSoon": false,
-      "preliminaryPrice": null,
-      "maxAllowedBid": null,
-      "isReserved": false,
-      "isSoldByBuyNow": false,
-      "favouriteCount": 24,
-      "winningBid": null,
-      "activeAuction": {
-        "auctionId": "313901",
-        "closed": false,
-        "countdownInProgress": false,
-        "preliminaryCloseAt": "2026-12-14T10:58:00+00:00",
-        "createdAt": "2026-12-09T15:25:21.031563+00:00",
-        "updatedAt": "2026-12-09T15:25:21.056074+00:00",
-        "vatExcludedBiddingAllowed": false,
-        "reservationPriceReached": false,
-        "bids": [
-          {
-            "id": 18914247,
-            "auctionId": 313901,
-            "bidderAlias": "5",
-            "amount": 22500,
-            "type": "NORMAL",
-            "maxBidId": 11051220,
-            "triggeredBy": 11051220,
-            "createdAt": "2026-12-14T09:45:51.464426+00:00",
-            "updatedAt": "2026-12-14T09:45:51.464430+00:00"
-          },
-          {
-            "id": 18914246,
-            "auctionId": 313901,
-            "bidderAlias": "6",
-            "amount": 22000,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11051105,
-            "triggeredBy": 11051220,
-            "createdAt": "2026-12-14T09:45:51.464405+00:00",
-            "updatedAt": "2026-12-14T09:45:51.464421+00:00"
-          },
-          {
-            "id": 18914099,
-            "auctionId": 313901,
-            "bidderAlias": "6",
-            "amount": 21500,
-            "type": "AUTO",
-            "maxBidId": 11051105,
-            "triggeredBy": 11051129,
-            "createdAt": "2026-12-14T09:32:17.690547+00:00",
-            "updatedAt": "2026-12-14T09:32:17.690549+00:00"
-          },
-          {
-            "id": 18914098,
-            "auctionId": 313901,
-            "bidderAlias": "5",
-            "amount": 21000,
-            "type": "NORMAL",
-            "maxBidId": 11051129,
-            "triggeredBy": 11051129,
-            "createdAt": "2026-12-14T09:32:17.690537+00:00",
-            "updatedAt": "2026-12-14T09:32:17.690543+00:00"
-          },
-          {
-            "id": 18914058,
-            "auctionId": 313901,
-            "bidderAlias": "6",
-            "amount": 20500,
-            "type": "NORMAL",
-            "maxBidId": 11051105,
-            "triggeredBy": 11051105,
-            "createdAt": "2026-12-14T09:30:40.322804+00:00",
-            "updatedAt": "2026-12-14T09:30:40.322812+00:00"
-          },
-          {
-            "id": 18913867,
-            "auctionId": 313901,
-            "bidderAlias": "5",
-            "amount": 20000,
-            "type": "NORMAL",
-            "maxBidId": 11050994,
-            "triggeredBy": 11050994,
-            "createdAt": "2026-12-14T09:19:53.248156+00:00",
-            "updatedAt": "2026-12-14T09:19:53.248164+00:00"
-          },
-          {
-            "id": 18913108,
-            "auctionId": 313901,
-            "bidderAlias": "4",
-            "amount": 19500,
-            "type": "NORMAL",
-            "maxBidId": 11050567,
-            "triggeredBy": 11050567,
-            "createdAt": "2026-12-14T08:26:19.612778+00:00",
-            "updatedAt": "2026-12-14T08:26:19.612788+00:00"
-          },
-          {
-            "id": 18913090,
-            "auctionId": 313901,
-            "bidderAlias": "5",
-            "amount": 19000,
-            "type": "NORMAL",
-            "maxBidId": 11050557,
-            "triggeredBy": 11050557,
-            "createdAt": "2026-12-14T08:25:00.170487+00:00",
-            "updatedAt": "2026-12-14T08:25:00.170494+00:00"
-          },
-          {
-            "id": 18913051,
-            "auctionId": 313901,
-            "bidderAlias": "4",
-            "amount": 18500,
-            "type": "NORMAL",
-            "maxBidId": 11050536,
-            "triggeredBy": 11050536,
-            "createdAt": "2026-12-14T08:21:46.014270+00:00",
-            "updatedAt": "2026-12-14T08:21:46.014273+00:00"
-          },
-          {
-            "id": 18913050,
-            "auctionId": 313901,
-            "bidderAlias": "5",
-            "amount": 18000,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11050377,
-            "triggeredBy": 11050536,
-            "createdAt": "2026-12-14T08:21:46.014253+00:00",
-            "updatedAt": "2026-12-14T08:21:46.014267+00:00"
-          },
-          {
-            "id": 18912748,
-            "auctionId": 313901,
-            "bidderAlias": "5",
-            "amount": 17500,
-            "type": "NORMAL",
-            "maxBidId": 11050377,
-            "triggeredBy": 11050377,
-            "createdAt": "2026-12-14T07:41:39.780118+00:00",
-            "updatedAt": "2026-12-14T07:41:39.780131+00:00"
-          },
-          {
-            "id": 18912701,
-            "auctionId": 313901,
-            "bidderAlias": "1",
-            "amount": 17000,
-            "type": "NORMAL",
-            "maxBidId": 11050349,
-            "triggeredBy": 11050349,
-            "createdAt": "2026-12-14T07:16:08.561905+00:00",
-            "updatedAt": "2026-12-14T07:16:08.561907+00:00"
-          },
-          {
-            "id": 18912700,
-            "auctionId": 313901,
-            "bidderAlias": "4",
-            "amount": 16500,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11050251,
-            "triggeredBy": 11050349,
-            "createdAt": "2026-12-14T07:16:08.561894+00:00",
-            "updatedAt": "2026-12-14T07:16:08.561902+00:00"
-          },
-          {
-            "id": 18912518,
-            "auctionId": 313901,
-            "bidderAlias": "4",
-            "amount": 16000,
-            "type": "NORMAL",
-            "maxBidId": 11050251,
-            "triggeredBy": 11050251,
-            "createdAt": "2026-12-14T04:33:38.233929+00:00",
-            "updatedAt": "2026-12-14T04:33:38.233936+00:00"
-          },
-          {
-            "id": 18912119,
-            "auctionId": 313901,
-            "bidderAlias": "3",
-            "amount": 15500,
-            "type": "NORMAL",
-            "maxBidId": 11050040,
-            "triggeredBy": 11050040,
-            "createdAt": "2026-12-13T21:41:03.087607+00:00",
-            "updatedAt": "2026-12-13T21:41:03.087618+00:00"
-          },
-          {
-            "id": 18912036,
-            "auctionId": 313901,
-            "bidderAlias": "4",
-            "amount": 15000,
-            "type": "AUTO",
-            "maxBidId": 11049950,
-            "triggeredBy": 11049994,
-            "createdAt": "2026-12-13T21:13:11.874058+00:00",
-            "updatedAt": "2026-12-13T21:13:11.874061+00:00"
-          },
-          {
-            "id": 18912035,
-            "auctionId": 313901,
-            "bidderAlias": "3",
-            "amount": 14500,
-            "type": "NORMAL",
-            "maxBidId": 11049994,
-            "triggeredBy": 11049994,
-            "createdAt": "2026-12-13T21:13:11.874046+00:00",
-            "updatedAt": "2026-12-13T21:13:11.874054+00:00"
-          },
-          {
-            "id": 18912032,
-            "auctionId": 313901,
-            "bidderAlias": "4",
-            "amount": 14000,
-            "type": "AUTO",
-            "maxBidId": 11049950,
-            "triggeredBy": 11049992,
-            "createdAt": "2026-12-13T21:12:58.973835+00:00",
-            "updatedAt": "2026-12-13T21:12:58.973836+00:00"
-          },
-          {
-            "id": 18912031,
-            "auctionId": 313901,
-            "bidderAlias": "3",
-            "amount": 13500,
-            "type": "NORMAL",
-            "maxBidId": 11049992,
-            "triggeredBy": 11049992,
-            "createdAt": "2026-12-13T21:12:58.973826+00:00",
-            "updatedAt": "2026-12-13T21:12:58.973832+00:00"
-          },
-          {
-            "id": 18911951,
-            "auctionId": 313901,
-            "bidderAlias": "4",
-            "amount": 13000,
-            "type": "NORMAL",
-            "maxBidId": 11049950,
-            "triggeredBy": 11049950,
-            "createdAt": "2026-12-13T20:34:06.108008+00:00",
-            "updatedAt": "2026-12-13T20:34:06.108016+00:00"
-          },
-          {
-            "id": 18909610,
-            "auctionId": 313901,
-            "bidderAlias": "3",
-            "amount": 12500,
-            "type": "NORMAL",
-            "maxBidId": 11048559,
-            "triggeredBy": 11048559,
-            "createdAt": "2026-12-13T05:39:48.639161+00:00",
-            "updatedAt": "2026-12-13T05:39:48.639163+00:00"
-          },
-          {
-            "id": 18909609,
-            "auctionId": 313901,
-            "bidderAlias": "1",
-            "amount": 12000,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11047564,
-            "triggeredBy": 11048559,
-            "createdAt": "2026-12-13T05:39:48.639151+00:00",
-            "updatedAt": "2026-12-13T05:39:48.639157+00:00"
-          },
-          {
-            "id": 18907810,
-            "auctionId": 313901,
-            "bidderAlias": "1",
-            "amount": 11500,
-            "type": "NORMAL",
-            "maxBidId": 11047564,
-            "triggeredBy": 11047564,
-            "createdAt": "2026-12-11T20:24:34.863885+00:00",
-            "updatedAt": "2026-12-11T20:24:34.863889+00:00"
-          },
-          {
-            "id": 18907809,
-            "auctionId": 313901,
-            "bidderAlias": "2",
-            "amount": 11000,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11047519,
-            "triggeredBy": 11047564,
-            "createdAt": "2026-12-11T20:24:34.863865+00:00",
-            "updatedAt": "2026-12-11T20:24:34.863880+00:00"
-          },
-          {
-            "id": 18907740,
-            "auctionId": 313901,
-            "bidderAlias": "2",
-            "amount": 10500,
-            "type": "NORMAL",
-            "maxBidId": 11047519,
-            "triggeredBy": 11047519,
-            "createdAt": "2026-12-11T19:31:14.539410+00:00",
-            "updatedAt": "2026-12-11T19:31:14.539414+00:00"
-          },
-          {
-            "id": 18907739,
-            "auctionId": 313901,
-            "bidderAlias": "1",
-            "amount": 10000,
-            "type": "LIMIT_REACHED",
-            "maxBidId": 11044720,
-            "triggeredBy": 11047519,
-            "createdAt": "2026-12-11T19:31:14.539398+00:00",
-            "updatedAt": "2026-12-11T19:31:14.539406+00:00"
-          },
-          {
-            "id": 18902936,
-            "auctionId": 313901,
-            "bidderAlias": "1",
-            "amount": 8000,
-            "type": "NORMAL",
-            "maxBidId": 11044720,
-            "triggeredBy": 11044720,
-            "createdAt": "2026-12-10T19:10:20.284401+00:00",
-            "updatedAt": "2026-12-10T19:10:20.284407+00:00"
-          }
-        ],
-        "myBidderAlias": null,
-        "myMaxBid": null,
-        "highestBid": {
-          "id": 18914247,
-          "auctionId": 313901,
-          "bidderAlias": null,
-          "amount": 22500,
-          "type": "NORMAL",
-          "maxBidId": 11051220,
-          "triggeredBy": 11051220,
-          "createdAt": "2026-12-14T09:45:51.464426+00:00",
-          "updatedAt": "2026-12-14T09:45:51.464430+00:00",
-          "eurAmount": 2000
-        },
-        "buyNowAvailable": false,
-        "releasing": null,
-        "isHighestBidLowerThanResidualLoanValue": false
-      },
-      "processObject": {
-        "isFixedPrice": false,
-        "car360Spin": null,
-        "certified": false,
-        "id": "7296728",
-        "buyNowAmount": null,
-        "properties": {
-          "saleLimitedToCorporate": false,
-          "body": "Hatchback",
-          "registrationPlate": "AJK93L",
-          "numberOfPreviousOwners": 3,
-          "familyName": "C3",
-          "heavyEquipment": false,
-          "odometerReading": 63080,
-          "gearbox": "Manual",
-          "exteriorColor": "White",
-          "modelName": "C3 PureTech (82hk)",
-          "fuels": [
-            {
-              "fuelCode": "Petrol",
-              "enginePower": 83
-            }
-          ],
-          "hasUnpaidLoan": false,
-          "odometerUnit": "km",
-          "modelYear": 2022,
-          "ecoFriendly": false,
-          "mustExport": false,
-          "brand": "Citroën",
-          "title": "Citroën C3 PureTech (82hk)",
-          "exportable": true,
-          "deductibleVat": true,
-          "heading1": "Citroën C3",
-          "heading2": "PureTech",
-          "heading3": null
-        },
-        "createdAt": "2026-11-26 13:12:40.372159+00:00",
-        "state": "AUCTION",
-        "vehicleType": "CAR",
-        "baseObjectId": "531906",
-        "baseObject": {
-          "body": "Hatchback",
-          "registrationPlate": "AJK93L",
-          "earliestAvailableAt": null,
-          "year": "2022",
-          "id": "531906",
-          "familyName": "C3",
-          "fabricAndMake": "CITROEN",
-          "odometerReading": null,
-          "createdAt": "2026-11-26T13:12:40.148880+00:00",
-          "gearbox": "Manual",
-          "registrationCountry": "se",
-          "state": "MANUAL_VALUATION_PENDING",
-          "exteriorColor": "White",
-          "modelName": "C3 PureTech (82hk)",
-          "fuels": [
-            {
-              "fuelCode": "Petrol",
-              "powerUnit": "EG",
-              "enginePower": 61,
-              "enginePowerHp": 83,
-              "fuelTankVolume": ""
-            }
-          ],
-          "odometerUnit": "km",
-          "modelId": null,
-          "brand": "Citroën",
-          "baseObjectType": "CAR",
-          "salesFlow": "CORPORATE_CARS_SMALL",
-          "technicalSpecification": {
-            "modelId": null,
-            "vehicle": {
-              "brand": "Citroën",
-              "body": "Hatchback",
-              "modelName": "C3 PureTech (82hk)",
-              "familyName": "C3"
-            },
-            "year": "2022"
-          }
-        },
-        "objectType": "CAR",
-        "statisticalValuation": {
-          "bpOrange": 110800,
-          "bpGreen": null,
-          "bpWhite": 110800,
-          "marketPrice": 110800
-        },
-        "leaseReturnProperties": {},
-        "isReleasable": false,
-        "initialBuyNowAmount": null,
-        "presentationApproved": false,
-        "sellMethod": "BIDDING",
-        "offsiteSalesContact": null,
-        "proactiveBrokering": null,
-        "reducedPrice": false,
-        "conditionClassification": "TESTED",
-        "testDriveAllowed": true,
-        "displayCar360Spin": true,
-        "exportable": true,
-        "deductibleVat": true,
-        "collisionWarranty": null,
-        "title": "Citroën C3 PureTech (82hk)",
-        "brand": "Citroën",
-        "familyName": "C3",
-        "modelName": "C3 PureTech (82hk)",
-        "package": null,
-        "heading1": "Citroën C3",
-        "heading2": "PureTech",
-        "heading3": null
-      },
-      "previewImages": [
-        {
-          "processObjectId": "7296728",
-          "uri": "https://kvdbil-images.imgix.net/7296728/f3be5e83.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296728/f3be5e83.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 1
-        },
-        {
-          "processObjectId": "7296728",
-          "uri": "https://kvdbil-images.imgix.net/7296728/f852d765.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296728/f852d765.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 2
-        }
-      ],
-      "previewImage": "https://kvdbil-images.imgix.net/7296728/f3be5e83.jpg"
-    },
-    {
-      "id": "314469",
-      "auctionType": "BIDDING",
-      "biddingFee": "5238.00",
-      "biddingFeeCorporate": "6663.00",
-      "mediationFee": 0,
-      "mediationFeeCorporate": 0,
-      "buyNow": false,
-      "closedAt": null,
-      "publishedAt": "2026-12-11T09:16:02.703672+00:00",
-      "countdownDuration": 210,
-      "countdownStartAt": "2026-12-16T19:39:30+00:00",
-      "createdAt": "2026-12-09T07:44:07.730922+00:00",
-      "readyForAuctionAt": "2026-12-13",
-      "currency": "SEK",
-      "maxBidRaise": 100000,
-      "minBidRaise": 500,
-      "startBid": 50000,
-      "openedAt": "2026-12-11T15:05:10.115421+00:00",
-      "processObjectId": "7294022",
-      "readyForCheckout": false,
-      "soldFor": null,
-      "sellMethod": null,
-      "slug": "citroen-c3-aircross-puretech-110hk",
-      "auctionUrl": "https://www.kvd.se/auktioner/citroen-c3-aircross-puretech-110hk-314469",
-      "state": "OPEN",
-      "targetedAuctionGroupId": null,
-      "updatedAt": "2026-12-14T09:31:23.506051+00:00",
-      "releasing": null,
-      "loan": {
-        "loanCost": null,
-        "loanCostBuyNow": null
-      },
-      "buyNowAmount": null,
-      "buyNowAvailable": false,
-      "buyNowUntil": null,
-      "eligibleForAdditionalServices": true,
-      "comingSoon": false,
-      "preliminaryPrice": 140000,
-      "maxAllowedBid": 210000,
-      "isReserved": false,
-      "isSoldByBuyNow": false,
-      "favouriteCount": 9,
-      "winningBid": null,
-      "activeAuction": {
-        "auctionId": "314469",
-        "closed": false,
-        "countdownInProgress": false,
-        "preliminaryCloseAt": "2026-12-16T19:43:00+00:00",
-        "createdAt": "2026-12-11T15:05:10.116850+00:00",
-        "updatedAt": "2026-12-11T15:05:10.136992+00:00",
-        "vatExcludedBiddingAllowed": false,
-        "reservationPriceReached": false,
-        "bids": [],
-        "myBidderAlias": null,
-        "myMaxBid": null,
-        "highestBid": null,
-        "buyNowAvailable": false,
-        "releasing": null,
-        "isHighestBidLowerThanResidualLoanValue": false
-      },
-      "processObject": {
-        "isFixedPrice": false,
-        "car360Spin": null,
-        "certified": true,
-        "id": "7294022",
-        "buyNowAmount": null,
-        "properties": {
-          "saleLimitedToCorporate": false,
-          "body": "SUV",
-          "registrationPlate": "CAG74G",
-          "numberOfPreviousOwners": 4,
-          "familyName": "C3",
-          "heavyEquipment": false,
-          "odometerReading": 43540,
-          "gearbox": "Manual",
-          "exteriorColor": "Grey",
-          "modelName": "C3 Aircross PureTech (110hk)",
-          "fuels": [
-            {
-              "co2": 110,
-              "fuelCode": "Petrol",
-              "consumption": 4.8,
-              "enginePower": 110
-            }
-          ],
-          "hasUnpaidLoan": false,
-          "odometerUnit": "km",
-          "modelYear": 2021,
-          "ecoFriendly": false,
-          "mustExport": false,
-          "brand": "Citroën",
-          "title": "Citroën C3 Aircross PureTech (110hk)",
-          "exportable": true,
-          "deductibleVat": false,
-          "heading1": "Citroën C3",
-          "heading2": "Aircross PureTech",
-          "heading3": null
-        },
-        "createdAt": "2026-10-30 04:14:32.258545+00:00",
-        "state": "AUCTION",
-        "vehicleType": "CAR",
-        "baseObjectId": "526468",
-        "baseObject": {
-          "body": "SUV",
-          "registrationPlate": "CAG74G",
-          "earliestAvailableAt": null,
-          "year": "2021",
-          "id": "526468",
-          "familyName": "C3",
-          "fabricAndMake": "CITROEN",
-          "odometerReading": 43530,
-          "createdAt": "2026-10-30T04:08:02.361365+00:00",
-          "gearbox": "Manual",
-          "registrationCountry": "se",
-          "state": "IMPORTING_INTO_PROCESS_OBJECT",
-          "exteriorColor": "Grey",
-          "modelName": "C3 Aircross PureTech (110hk)",
-          "fuels": [
-            {
-              "fuelCode": "Petrol",
-              "powerUnit": "EG",
-              "enginePower": 81,
-              "enginePowerHp": 110,
-              "fuelTankVolume": ""
-            }
-          ],
-          "odometerUnit": "km",
-          "modelId": null,
-          "brand": "Citroën",
-          "baseObjectType": "CAR",
-          "salesFlow": "CONSUMER_CARS",
-          "technicalSpecification": {
-            "modelId": null,
-            "vehicle": {
-              "brand": "Citroën",
-              "body": "SUV",
-              "modelName": "C3 Aircross PureTech (110hk)",
-              "familyName": "C3"
-            },
-            "year": "2021"
-          }
-        },
-        "objectType": "CAR",
-        "statisticalValuation": {
-          "bpOrange": 148400,
-          "bpGreen": null,
-          "bpWhite": 148400,
-          "marketPrice": 148400
-        },
-        "leaseReturnProperties": {},
-        "isReleasable": false,
-        "initialBuyNowAmount": null,
-        "presentationApproved": false,
-        "sellMethod": "BIDDING",
-        "offsiteSalesContact": null,
-        "proactiveBrokering": null,
-        "reducedPrice": false,
-        "conditionClassification": "CERTIFIED",
-        "testDriveAllowed": true,
-        "displayCar360Spin": true,
-        "exportable": true,
-        "deductibleVat": false,
-        "collisionWarranty": null,
-        "title": "Citroën C3 Aircross PureTech (110hk)",
-        "brand": "Citroën",
-        "familyName": "C3",
-        "modelName": "C3 Aircross PureTech (110hk)",
-        "package": null,
-        "heading1": "Citroën C3",
-        "heading2": "Aircross PureTech",
-        "heading3": null
-      },
-      "previewImages": [
-        {
-          "processObjectId": "7294022",
-          "uri": "https://kvdbil-images.imgix.net/7294022/51afa653.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294022/51afa653.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 1
-        },
-        {
-          "processObjectId": "7294022",
-          "uri": "https://kvdbil-images.imgix.net/7294022/85a8d244.jpg",
-          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7294022/85a8d244.jpg",
-          "type": "PRESENTATION",
-          "contentType": "image",
-          "order": 2
-        }
-      ],
-      "previewImage": "https://kvdbil-images.imgix.net/7294022/51afa653.jpg"
-    }
-  ],
+  "similarAuctions": [],
   "activeAuction": {
     "auctionId": "313035",
     "closed": true,
@@ -2178,8 +1494,8 @@
     "slug": "citroen-c3-aircross-100hk",
     "auctionType": "BIDDING",
     "closedAt": "2026-12-14T09:30:00.017861+00:00",
-    "updatedAt": "2026-12-14T09:30:00.146145+00:00"
+    "updatedAt": "2026-12-14T11:17:59.564621+00:00"
   },
-  "_scraped_at": "2026-12-14T09:54:55.007412+00:00",
+  "_scraped_at": "2026-12-14T11:34:09.572975+00:00",
   "_url": "https://www.kvd.se/auktioner/citroen-c3-aircross-100hk-313035"
 }
