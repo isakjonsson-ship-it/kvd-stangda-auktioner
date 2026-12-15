@@ -1,0 +1,1999 @@
+{
+  "id": "314060",
+  "auctionType": "BIDDING",
+  "biddingFee": "5238.00",
+  "biddingFeeCorporate": "6663.00",
+  "mediationFee": 0,
+  "mediationFeeCorporate": 0,
+  "buyNow": false,
+  "closedAt": "2026-12-15T18:49:00.006566+00:00",
+  "publishedAt": "2026-12-09T16:02:55.293721+00:00",
+  "countdownDuration": 210,
+  "countdownStartAt": "2026-12-15T18:45:30+00:00",
+  "createdAt": "2026-12-05T08:30:14.707848+00:00",
+  "readyForAuctionAt": "2026-12-06",
+  "currency": "SEK",
+  "maxBidRaise": 100000,
+  "minBidRaise": 500,
+  "startBid": 70000,
+  "openedAt": "2026-12-10T15:24:12.178212+00:00",
+  "processObjectId": "7297096",
+  "readyForCheckout": true,
+  "soldFor": 123500,
+  "sellMethod": "BIDDING",
+  "slug": "audi-sq5-3-0-tdi-quattro-313hk",
+  "auctionUrl": "https://www.kvd.se/auktioner/audi-sq5-3-0-tdi-quattro-313hk-314060",
+  "state": "WINNER_CHECKOUT_PENDING",
+  "targetedAuctionGroupId": null,
+  "updatedAt": "2026-12-15T18:49:00.083056+00:00",
+  "releasing": null,
+  "loan": {
+    "loanCost": 1052,
+    "loanCostBuyNow": null
+  },
+  "buyNowAmount": null,
+  "buyNowAvailable": false,
+  "buyNowUntil": null,
+  "eligibleForAdditionalServices": true,
+  "comingSoon": false,
+  "preliminaryPrice": 175000,
+  "maxAllowedBid": 262500,
+  "isReserved": false,
+  "isSoldByBuyNow": false,
+  "favouriteCount": 27,
+  "eurBuyNowAmount": null,
+  "winningBid": {
+    "id": 18918086,
+    "type": "AUTO",
+    "amount": 123500,
+    "auctionId": 314060,
+    "createdAt": "2026-12-14T20:35:19.833508+00:00",
+    "maxBidId": 11048869,
+    "updatedAt": "2026-12-14T20:35:19.833510+00:00",
+    "bidderAlias": null,
+    "triggeredBy": 11053478,
+    "evaluationType": "AUTOMATIC"
+  },
+  "processObject": {
+    "isReleasable": false,
+    "testDriveAllowed": true,
+    "sellMethod": "BIDDING",
+    "properties": {
+      "odometerUnit": "km",
+      "saleLimitedToCorporate": false,
+      "length": 4629,
+      "inspectionValidToDate": "2027-08-31",
+      "equipment": [
+        "4WD",
+        "Antisladdsystem",
+        "Auto hold",
+        "AUX-ingång",
+        "Backkamera",
+        "Bluetooth",
+        "CD-Stereo",
+        "Dödavinkelvarnare",
+        "Eldriven baklucka",
+        "Elhiss bak",
+        "Elhiss fram",
+        "Elinfällbara speglar",
+        "Elstol med minnesfunktion förarplats",
+        "Elstol passagerarplats",
+        "Farthållare",
+        "GPS",
+        "Infällbar dragkrok",
+        "Isofix bak",
+        "Klimatanläggning",
+        "Nyckellöst startsystem",
+        "Parkeringssensorer bak",
+        "Parkeringssensorer fram",
+        "Parkeringsvärmare med fjärrstyrning",
+        "Parkeringsvärmare med tidur",
+        "Radio",
+        "Regnsensor",
+        "Start/Stop-funktion",
+        "Stolsvärme fram",
+        "Urkopplingsbar passagerarairbag",
+        "USB-ingång",
+        "Xenon-ljus",
+        "Öppningsbart panoramatak"
+      ],
+      "finishType": "Metallic",
+      "textile": "Helläder",
+      "initialTrafficDate": "2013-08-01",
+      "formattedEquipment": [
+        {
+          "key": "4WD",
+          "title": "4WD",
+          "description": "Konstant eller inkopplingsbar fyrhjulsdrift",
+          "priority": 0
+        },
+        {
+          "key": "ANTISLADDSYSTEM",
+          "title": "Antisladdsystem",
+          "description": "Ett system som känner av om bilen håller på att sladda. Genom att bromsa enskilda hjul stabiliseras bilen och sladden förhindras, även kallat ESP.",
+          "priority": 1
+        },
+        {
+          "key": "AUTO_HOLD",
+          "title": "Auto hold",
+          "description": "Hindrar bilen tillfälligt från att rulla bakåt när du startar i motlut",
+          "priority": 2
+        },
+        {
+          "key": "AUX_INGANG",
+          "title": "AUX-ingång",
+          "description": "Stereoinkoppling av mobil enhet",
+          "priority": 3
+        },
+        {
+          "key": "BACKKAMERA",
+          "title": "Backkamera",
+          "description": "Kamera som underlättar vid backning",
+          "priority": 4
+        },
+        {
+          "key": "BLUETOOTH",
+          "title": "Bluetooth",
+          "description": "Trådlös uppkoppling mot mobila enheter",
+          "priority": 5
+        },
+        {
+          "key": "CD_STEREO",
+          "title": "CD-Stereo",
+          "description": "Spelare för CD-skivor",
+          "priority": 6
+        },
+        {
+          "key": "DODAVINKELVARNARE",
+          "title": "Dödavinkelvarnare",
+          "description": "Elektroniskt säkerhetssystem som signalerar om det finns hinder i dödavinkeln. Kallas även BLIS",
+          "priority": 7
+        },
+        {
+          "key": "ELDRIVEN_BAKLUCKA",
+          "title": "Eldriven baklucka",
+          "description": "Baklucka som öppnas/stängs elektroniskt.",
+          "priority": 8
+        },
+        {
+          "key": "ELHISS_BAK",
+          "title": "Elhiss bak",
+          "description": "Elektroniska fönsterhissar bak",
+          "priority": 9
+        },
+        {
+          "key": "ELHISS_FRAM",
+          "title": "Elhiss fram",
+          "description": "Elektronisk fönsterhiss fram",
+          "priority": 10
+        },
+        {
+          "key": "ELINFALLBARA_SPEGLAR",
+          "title": "Elinfällbara backspeglar",
+          "description": "Speglar som fälls in automatiskt när bilen låses eller manuellt via knapp",
+          "priority": 11
+        },
+        {
+          "key": "ELSTOL_MED_MINNESFUNKTION_FORARPLATS",
+          "title": "Elstol med minnesfunktion förarplats",
+          "description": "Elektronisk ställbar förarstol med programmerbara lägen",
+          "priority": 12
+        },
+        {
+          "key": "ELSTOL_PASSAGERARPLATS",
+          "title": "Elstol passagerarplat",
+          "description": "Elektronisk ställbar passagerarstol",
+          "priority": 13
+        },
+        {
+          "key": "FARTHALLARE",
+          "title": "Farthållare",
+          "description": "Elektroniskt system som håller inprogrammerad hastighet",
+          "priority": 14
+        },
+        {
+          "key": "GPS",
+          "title": "GPS",
+          "description": "Navigationssystem med vägbeskrivning",
+          "priority": 15
+        },
+        {
+          "key": "INFALLBAR_DRAGKROK",
+          "title": "Infällbar dragkrok",
+          "description": " Anordning för att dra exempelvis personbilssläp, båttrailer mm. Kan fällas in/ut.",
+          "priority": 16
+        },
+        {
+          "key": "ISOFIX_BAK",
+          "title": "Isofix bak",
+          "description": "  Fästsystem för bilbarnstolar enligt internationell standard, även kallat Isofix",
+          "priority": 17
+        },
+        {
+          "key": "KLIMATANLAGGNING",
+          "title": "Klimatanläggning",
+          "description": "Luftkonditionering med möjlighet till automatisk temperaturinställning",
+          "priority": 18
+        },
+        {
+          "key": "NYCKELLOST_STARTSYSTEM",
+          "title": "Nyckellöst startsystem",
+          "description": "Startknapp i bilen utan tändningslås. Även kallat Keyless-go",
+          "priority": 19
+        },
+        {
+          "key": "PARKERINGSSENSORER_BAK",
+          "title": "Parkeringssensorer bak",
+          "description": "Sensorer på stötfångare baktill som varnar för hinder bakom bilen",
+          "priority": 20
+        },
+        {
+          "key": "PARKERINGSSENSORER_FRAM",
+          "title": "Parkeringssensorer fram",
+          "description": "Sensorer på stötfångare som varnar för hinder framför bilen",
+          "priority": 21
+        },
+        {
+          "key": "PARKERINGSVARMARE_MED_FJARRSTYRNING",
+          "title": "Parkeringsvärmare med fjärrstyrning",
+          "description": null,
+          "priority": 22
+        },
+        {
+          "key": "PARKERINGSVARMARE_MED_TIDUR",
+          "title": "Parkeringsvärmare med tidur",
+          "description": null,
+          "priority": 23
+        },
+        {
+          "key": "RADIO",
+          "title": "Radio",
+          "description": "Radiospelare",
+          "priority": 24
+        },
+        {
+          "key": "REGNSENSOR",
+          "title": "Regnsensor",
+          "description": "Automatiska vindrutetorkare, sensorer som reagerar på vatten",
+          "priority": 25
+        },
+        {
+          "key": "START_STOP_FUNKTION",
+          "title": "Start/Stopp-funktion",
+          "description": "Automatisk på och avstängning av motor vid exempelvis trafikljus",
+          "priority": 26
+        },
+        {
+          "key": "STOLSVARME_FRAM",
+          "title": "Stolsvärme fram",
+          "description": "Olika nivåer av värme i stolarna fram som ställs in via en knapp",
+          "priority": 27
+        },
+        {
+          "key": "URKOPPLINGSBAR_PASSAGERARAIRBAG",
+          "title": "Urkopplingsbar passagerarairbag",
+          "description": "Möjlighet att koppla till och från airbagen på passagerarsidan",
+          "priority": 28
+        },
+        {
+          "key": "USB_INGANG",
+          "title": "USB-ingång",
+          "description": "Inkoppling av mobil enhet via USB-kontakt",
+          "priority": 29
+        },
+        {
+          "key": "XENON_LJUS",
+          "title": "Xenon-ljus",
+          "description": "Xenonljus ändrar färg från blått till vitt då lampan är kall",
+          "priority": 30
+        },
+        {
+          "key": "OPPNINGSBART_PANORAMATAK",
+          "title": "Öppningsbart panoramatak",
+          "description": "Glastak som är delvis öppningsbart",
+          "priority": 31
+        }
+      ],
+      "exteriorColor": "Grey",
+      "modelYear": 2014,
+      "brand": "Audi",
+      "title": "Audi SQ5 3.0 TDI quattro (313hk)",
+      "heavyEquipment": false,
+      "maxTrailerWeight": 2400,
+      "mustExport": false,
+      "exportable": true,
+      "totalWeight": 2530,
+      "odometerReading": 218510,
+      "registrationPlateCountry": "se",
+      "deductibleVat": false,
+      "inspectionPeriod": "2026-06-30 - 2027-08-31",
+      "numberOfPreviousOwners": 6,
+      "manufactureMonth": "201307",
+      "maxPullWeightB": 970,
+      "gearbox": "Automatic",
+      "registrationCountry": "se",
+      "mediation": true,
+      "familyName": "SQ5",
+      "maxPayload": 535,
+      "importedForPersonalUse": false,
+      "towbar": false,
+      "ecoFriendly": false,
+      "grades": {
+        "TOTAL": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "value": 2,
+          "min": 1,
+          "max": 3
+        },
+        "BRAKES": {
+          "value": 3,
+          "min": 1,
+          "max": 3
+        },
+        "INTERIOR": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "EXTERIOR": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "ENGINE_AND_GEARBOX": {
+          "value": 2,
+          "min": 1,
+          "max": 3
+        }
+      },
+      "hasUnpaidLoan": false,
+      "remarks": {
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "id": "0",
+            "key": "Fjärrlås, ena nyckelns fjärrlås ur funktion",
+            "category": "TECHNOLOGY_AND_EQUIPMENT"
+          },
+          {
+            "id": "1",
+            "key": "Elinfällbara speglar, missljud",
+            "category": "TECHNOLOGY_AND_EQUIPMENT"
+          },
+          {
+            "id": "2",
+            "key": "Kupéfläkt, missljud",
+            "category": "TECHNOLOGY_AND_EQUIPMENT"
+          },
+          {
+            "id": "3",
+            "key": "Ratt står snett, hjulinställning rekommenderas, Strålkastarglas vänster, slitet",
+            "category": "TECHNOLOGY_AND_EQUIPMENT"
+          }
+        ],
+        "BRAKES": [],
+        "INTERIOR": [],
+        "EXTERIOR": [
+          {
+            "id": "0",
+            "key": "Fåtal rostangrepp",
+            "category": "EXTERIOR"
+          },
+          {
+            "id": "1",
+            "key": "Höger bak ser omlackerad ut då den är väldigt vågig i lacken",
+            "category": "EXTERIOR"
+          },
+          {
+            "id": "2",
+            "key": "Nedre lampor bak båda kondens",
+            "category": "EXTERIOR"
+          }
+        ],
+        "ENGINE_AND_GEARBOX": [
+          {
+            "id": "0",
+            "key": "Mindre oljeläckage",
+            "category": "ENGINE_AND_GEARBOX"
+          },
+          {
+            "id": "1",
+            "key": "Fuktar runt spridare",
+            "category": "ENGINE_AND_GEARBOX"
+          }
+        ],
+        "TIRES": []
+      },
+      "remarksLocalized": {
+        "TIRES": null,
+        "BRAKES": null,
+        "EXTERIOR": "Fåtal rostangrepp. Höger bak ser omlackerad ut då den är väldigt vågig i lacken. Nedre lampor bak båda kondens",
+        "INTERIOR": null,
+        "ENGINE_AND_GEARBOX": "Mindre oljeläckage. Fuktar runt spridare",
+        "TECHNOLOGY_AND_EQUIPMENT": "Fjärrlås, ena nyckelns fjärrlås ur funktion. Elinfällbara speglar, missljud. Kupéfläkt, missljud. Ratt står snett, hjulinställning rekommenderas, Strålkastarglas vänster, slitet"
+      },
+      "registrationPlate": "NWM202",
+      "width": 1898,
+      "height": 1617,
+      "chassisNumber": "WAUZZZ8R8EA017020",
+      "drivingBan": false,
+      "dateOfInspection": "2026-06-30",
+      "numberOfKeys": 2,
+      "environmentalClassEuro": "5",
+      "fuels": [
+        {
+          "enginePower": 313,
+          "co2": 179,
+          "consumption": 6.8,
+          "fuelCode": "Diesel"
+        }
+      ],
+      "body": "SUV",
+      "curbWeight": 1995,
+      "taxFee": 4648,
+      "modelName": "SQ5 3.0 TDI quattro (313hk)",
+      "numberOfSeats": 5,
+      "isRepairObject": false,
+      "residualLoanValue": 0,
+      "taxWeight": 1990,
+      "heading1": "Audi SQ5",
+      "heading2": "3.0 TDI quattro",
+      "heading3": null
+    },
+    "id": "7297096",
+    "initialBuyNowAmount": null,
+    "presentationApproved": false,
+    "objectType": "CAR",
+    "conditionClassification": "TESTED",
+    "vehicleType": "CAR",
+    "baseObjectId": "531585",
+    "certified": false,
+    "statisticalValuation": {
+      "marketPrice": 215384,
+      "bpOrange": 215384,
+      "bpGreen": null,
+      "bpWhite": 215384
+    },
+    "leaseReturnProperties": {},
+    "car360Spin": null,
+    "offsiteSalesContact": null,
+    "proactiveBrokering": null,
+    "buyNowAmount": null,
+    "reducedPrice": false,
+    "baseObject": {
+      "exteriorColor": "Grey",
+      "id": "531585",
+      "gearbox": "Automatic",
+      "baseObjectType": "CAR",
+      "authorityRegisterInformation": {
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2818,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 250,
+          "numAxleShafts": "",
+          "passengerAirBag": true,
+          "tyreDimensionRear": "255/40 R21 102Y",
+          "tyreDimensionFront": "255/40 R21 102Y",
+          "dualSteeringControl": null
+        },
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": 179,
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Diesel",
+              "hcThcNox": "",
+              "consumption": 6.8,
+              "noiseLevel": 75,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "6,8",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": 7.6,
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": 6.4,
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": "EURO 5",
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": "5"
+        },
+        "vehicleInformation": {
+          "vin": "WAUZZZ8R8EA017020",
+          "body": "AC",
+          "type": "CAR",
+          "year": "2013",
+          "model": "SQ5",
+          "rawType": "PB",
+          "modelYear": null,
+          "categoryEu": "e1*2001/116*0473*13",
+          "groupNumber": "AU 284009",
+          "modelNumber": "AU 000000",
+          "chassisNumber": "WAUZZZ8R8EA017020",
+          "exteriorColor": "Grey",
+          "fabricAndMake": "AUDI            8R",
+          "baseObjectType": "CAR",
+          "manufactureCode": null,
+          "manufactureMonth": "201307",
+          "registrationDate": "2013-07-05",
+          "initialTrafficDate": "2013-08-01",
+          "registrationPlateReused": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 216634,
+              "dateOfInspection": "2026-06-30"
+            },
+            {
+              "inspectionType": "5",
+              "odometerReading": 206312,
+              "dateOfInspection": "2025-04-26"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 216634,
+          "inspectionPeriod": "2026-06-30 - 2027-08-31",
+          "dateOfInspection": "2026-06-30",
+          "inspectionValidToDate": "2027-08-31",
+          "inspectionExemptionGroup": null
+        },
+        "generalTechSpecification": {
+          "eeg": "e1*2001/116*0473*13",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 230,
+              "enginePowerHp": 313,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 1898,
+          "height": 1617,
+          "length": 4629,
+          "gearbox": "Automatic",
+          "variant": "XCGQBQ1",
+          "version": "QA8BK001R8R207MJEM1N",
+          "taxWeight": 1990,
+          "curbWeight": 1995,
+          "maxPayload": 535,
+          "totalWeight": 2530,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "2967",
+          "numPassengers": "4",
+          "numberOfSeats": 5,
+          "fourWheelDrive": true,
+          "maxPullWeightB": 970,
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": 2400,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "vehicleStatus": {
+          "tax": 4648
+        },
+        "registrationInformation": {
+          "registrationPlate": "NWM202",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        }
+      },
+      "registrationCountry": "se",
+      "odometerUnit": "km",
+      "earliestAvailableAt": null,
+      "brand": "Audi",
+      "familyName": "SQ5",
+      "fuels": [
+        {
+          "fuelCode": "Diesel",
+          "powerUnit": "EG",
+          "enginePower": 230,
+          "enginePowerHp": 313,
+          "fuelTankVolume": ""
+        }
+      ],
+      "body": "SUV",
+      "year": "2014",
+      "fabricAndMake": "AUDI            8R",
+      "modelName": "SQ5 3.0 TDI quattro (313hk)",
+      "odometerReading": 218000,
+      "salesFlow": "CONSUMER_CARS",
+      "createdAt": "2026-11-24T17:34:24.373772+00:00",
+      "modelId": null,
+      "registrationPlate": "NWM202",
+      "state": "PREPARING_SALES_AGREEMENT",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": "Audi",
+          "body": "SUV",
+          "modelName": "SQ5 3.0 TDI quattro (313hk)",
+          "familyName": "SQ5"
+        },
+        "year": "2014"
+      }
+    },
+    "createdAt": "2026-12-01 08:52:08.509952+00:00",
+    "displayCar360Spin": true,
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": true,
+      "insurance": true,
+      "finance": true,
+      "warranty": true,
+      "extraTires": false
+    },
+    "isFixedPrice": false,
+    "state": "AUCTION_RESOLUTION",
+    "exportable": true,
+    "deductibleVat": false,
+    "collisionWarranty": null,
+    "title": "Audi SQ5 3.0 TDI quattro (313hk)",
+    "brand": "Audi",
+    "familyName": "SQ5",
+    "modelName": "SQ5 3.0 TDI quattro (313hk)",
+    "package": null,
+    "heading1": "Audi SQ5",
+    "heading2": "3.0 TDI quattro",
+    "heading3": null,
+    "media": [
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/45505187.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/45505187.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 1
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/49c99acc.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/49c99acc.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 1
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/0efd5249.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/0efd5249.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/f44c388d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/f44c388d.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/b0f1425e.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/b0f1425e.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 3
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/4f71ca2d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/4f71ca2d.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 4
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/0a75063c.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/0a75063c.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/19e45b3a.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/19e45b3a.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/50692665.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/50692665.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 6
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/6124c156.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/6124c156.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 6
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/c2eb3a0a.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/c2eb3a0a.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/978c37a4.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/978c37a4.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/b3a50d47.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/b3a50d47.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/8d497649.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/8d497649.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/67b0bf0e.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/67b0bf0e.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/3a35e624.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/3a35e624.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/84d8beb2.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/84d8beb2.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/51719b63.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/51719b63.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 11
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/99915890.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/99915890.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 11
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/d65493c6.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/d65493c6.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 12
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/9eed814e.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/9eed814e.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 12
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/46847b72.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/46847b72.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 13
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/86a7e01a.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/86a7e01a.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 13
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/6cfc071c.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/6cfc071c.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 14
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/2f2f67f6.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/2f2f67f6.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 14
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/120397a0.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/120397a0.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 15
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/1addcd46.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/1addcd46.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 15
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/346811ab.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/346811ab.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 16
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/55bf3864.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/55bf3864.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 16
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/5364d160.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/5364d160.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 17
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/08533291.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/08533291.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 18
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/ea814627.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/ea814627.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 19
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/e4e743bb.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/e4e743bb.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 20
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/1234de37.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/1234de37.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 21
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/6e90819c.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/6e90819c.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 22
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/6f0bfaa2.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/6f0bfaa2.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 23
+      },
+      {
+        "processObjectId": "7297096",
+        "uri": "https://kvdbil-images.imgix.net/7297096/830c4805.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/830c4805.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 25
+      }
+    ],
+    "locationInfo": {
+      "id": "560445",
+      "processObjectId": "7297096",
+      "locationType": "FACILITY",
+      "createdAt": "2026-12-03T07:40:52.103026+00:00",
+      "updatedAt": "2026-12-03T07:40:52.103029+00:00",
+      "facilityId": "00000001-0001-0001-0001-000000000001",
+      "parkingZone": "A",
+      "parkingNumber": null,
+      "outgoingTime": null,
+      "leftAt": null,
+      "outgoingType": null,
+      "publicFacilityId": "00000001-0001-0001-0001-000000000001",
+      "facility": {
+        "id": "00000001-0001-0001-0001-000000000001",
+        "name": "Kungälv (Ellesbo)",
+        "operator": "KVD",
+        "legacyIdentifiers": [
+          "GBG, Kungälv",
+          "Kungälv (Ellesbo)"
+        ],
+        "objectTypes": [
+          "CAR",
+          "LIGHT_TRANSPORT",
+          "RECREATIONAL_VEHICLE"
+        ],
+        "createdAt": "2018-03-04T13:18:23.295898+00:00",
+        "calendarOrganisationalUnitId": "3",
+        "parkingAreas": [
+          {
+            "id": 1,
+            "name": "A1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          },
+          {
+            "id": 2,
+            "name": "B1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          }
+        ],
+        "active": true,
+        "latitude": 57.8325714,
+        "longitude": 12.0013274,
+        "distance": null,
+        "address": "Ellesbovägen 150",
+        "postCode": "44290",
+        "city": "Kungälv",
+        "facilityType": "MAXI",
+        "facilityMapUrl": "https://www.google.com/maps/dir/57.8325714,12.0013274/@57.8325714,12.0013274,z13",
+        "contactPhone": "+46101673040",
+        "contactEmail": "leverans.kungalv@kvdbil.se",
+        "allowIncomingTransport": true,
+        "allowLeaseReturns": true,
+        "allowUnplannedDropOffFleetManager": true,
+        "parentFacilityId": null,
+        "publicFacilityId": "00000001-0001-0001-0001-000000000001"
+      }
+    },
+    "valuation": {
+      "id": 242165,
+      "processObjectId": "7297096",
+      "valuatorComment": {
+        "da": "Måske er denne Audi SQ5 med automatgear den rigtige bil til dig, med grå metalliclak, der giver et sobert indtryk. Det åbne panorama-tag lukker ekstra lys ind, mens firehjulstræk giver tryghed hele året rundt. Helt læderindtræk giver en hyggelig følelse, og blindvinkeladvarsel samt bakkamera hjælper dig i trafikken.",
+        "de": "Vielleicht ist dieser Audi SQ5 mit Automatik das richtige Auto für Sie, mit grauem Metalliclack, der einen zurückhaltenden Eindruck macht. Das aufklappbare Panorama-Glasdach lässt zusätzliches Licht herein, während der Allradantrieb ganzjährig Sicherheit bietet. Volllederausstattung sorgt für ein behagliches Gefühl, und der Tote-Winkel-Warner sowie die Rückfahrkamera unterstützen Sie im Verkehr.",
+        "en": "Maybe this Audi SQ5 with automatic transmission is the right car for you, with grey metallic paint that gives a sober impression. The opening panoramic roof lets in extra light while the all-wheel drive provides safety all year round. Full leather interior gives a cozy feel, and blind spot warning as well as rearview camera assist you in traffic.",
+        "et": "Võib-olla on see Audi SQ5 automaatkäigukastiga õige auto sinu jaoks, halli metallikvärviga, mis annab range mulje. Avanev panoraamkatus laseb sisse lisavalgust, samal ajal kui nelikvedu tagab aastaringse turvalisuse. Täisnahkne sisustus annab hubase tunde ning pimeala hoiatus ja tagurduskaamera aitavad sind liikluses.",
+        "fi": "Ehkä tämä Audi SQ5 automaattivaihteistolla on sinulle oikea auto, harmaalla metallic-maalilla, joka antaa hillityn vaikutelman. Aukeneva panoraamakaton ansiosta valoa tulee lisää, ja neliveto tarjoaa luotettavuutta ympäri vuoden. Kokonahkasisustus antaa kodikkaan tunteen, ja kuolleen kulman varoitin sekä peruutuskamera auttavat sinua liikenteessä.",
+        "pl": "Być może ten Audi SQ5 z automatyczną skrzynią biegów jest odpowiednim samochodem dla Ciebie, z szarą metaliczną lakierem, który nadaje stonowany wygląd. Otwierany panoramiczny dach wpuszcza dodatkowe światło, a napęd na cztery koła zapewnia bezpieczeństwo przez cały rok. Pełna skórzana tapicerka daje przytulne odczucie, a system ostrzegania przed martwym polem oraz kamera cofania pomagają Ci w ruchu drogowym.",
+        "sv": "Kanske är denna Audi SQ5 med automat rätt bil för dig, med grå metalliclack som ger ett sobert intryck. Öppningsbart panoramatak släpper in extra ljus medan fyrhjulsdrift ger trygghet året runt. Helläder invändigt ger en ombonad känsla, och dödavinkelvarnare samt backkamera hjälper dig i trafiken."
+      },
+      "generatedValuatorComment": {
+        "en": "",
+        "sv": "Kanske är denna Audi SQ5 med automat rätt bil för dig, med grå metalliclack som ger ett sobert intryck. Öppningsbart panoramatak släpper in extra ljus medan fyrhjulsdrift ger trygghet året runt. Helläder invändigt ger en ombonad känsla, och dödavinkelvarnare samt backkamera hjälper dig i trafiken."
+      },
+      "carDealerPrice": 175000,
+      "endUserTestProtocol": {
+        "tires": {
+          "mountedTires": {
+            "other": {
+              "rimSize": "19",
+              "rimType": "Alu.fälg",
+              "tireType": "Odubbade vinterdäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "UNSTUDDED_WINTER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 3,
+              "frontLeft": 3,
+              "rearRight": 3,
+              "frontRight": 3
+            },
+            "treadDepths": {
+              "rearLeft": 7,
+              "frontLeft": 6,
+              "rearRight": 6,
+              "frontRight": 6
+            }
+          }
+        },
+        "grades": {
+          "TOTAL": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "BRAKES": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          },
+          "EXTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "INTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "ENGINE_AND_GEARBOX": {
+            "max": 3,
+            "min": 1,
+            "value": 2
+          },
+          "TECHNOLOGY_AND_EQUIPMENT": {
+            "max": 3,
+            "min": 1,
+            "value": 2
+          }
+        },
+        "towbar": false,
+        "remarks": {
+          "BRAKES": [],
+          "EXTERIOR": [
+            {
+              "id": "72970962",
+              "key": "Fåtal rostangrepp. Höger bak ser omlackerad ut då den är väldigt vågig i lacken. Nedre lampor bak båda kondens.",
+              "other": null,
+              "point": 0,
+              "category": "EXTERIOR",
+              "text": "Fåtal rostangrepp. Höger bak ser omlackerad ut då den är väldigt vågig i lacken. Nedre lampor bak båda kondens."
+            }
+          ],
+          "INTERIOR": [],
+          "ENGINE_AND_GEARBOX": [
+            {
+              "id": "72970965",
+              "key": "Mindre oljeläckage. Fuktar runt spridare.",
+              "other": null,
+              "point": 0,
+              "category": "ENGINE_AND_GEARBOX",
+              "text": "Mindre oljeläckage. Fuktar runt spridare."
+            }
+          ],
+          "TECHNOLOGY_AND_EQUIPMENT": [
+            {
+              "id": "72970964",
+              "key": "Fjärrlås, ena nyckelns fjärrlås ur funktion. Elinfällbara speglar, missljud. Kupéfläkt, missljud. Ratt står snett, hjulinställning rekommenderas, Strålkastarglas vänster, slitet.",
+              "other": null,
+              "point": 0,
+              "category": "TECHNOLOGY_AND_EQUIPMENT",
+              "text": "Fjärrlås, ena nyckelns fjärrlås ur funktion. Elinfällbara speglar, missljud. Kupéfläkt, missljud. Ratt står snett, hjulinställning rekommenderas, Strålkastarglas vänster, slitet."
+            }
+          ]
+        },
+        "textile": "Helläder",
+        "boatType": null,
+        "equipment": [
+          "Backkamera",
+          "GPS",
+          "Öppningsbart panoramatak",
+          "4WD",
+          "Infällbar dragkrok",
+          "Nyckellöst startsystem",
+          "Bluetooth",
+          "Dödavinkelvarnare",
+          "Eldriven baklucka",
+          "Elstol med minnesfunktion förarplats",
+          "Elstol passagerarplats",
+          "Farthållare",
+          "Klimatanläggning",
+          "Start/Stop-funktion",
+          "USB-ingång",
+          "Antisladdsystem",
+          "Auto hold",
+          "AUX-ingång",
+          "CD-Stereo",
+          "Elhiss bak",
+          "Elhiss fram",
+          "Elinfällbara speglar",
+          "Isofix bak",
+          "Parkeringssensorer bak",
+          "Parkeringssensorer fram",
+          "Parkeringsvärmare med fjärrstyrning",
+          "Parkeringsvärmare med tidur",
+          "Radio",
+          "Regnsensor",
+          "Stolsvärme fram",
+          "Urkopplingsbar passagerarairbag",
+          "Xenon-ljus"
+        ],
+        "boatWidth": null,
+        "createdAt": "2026-12-05T09:28:23",
+        "boatEngine": null,
+        "boatLength": null,
+        "boatWeight": null,
+        "finishType": "Metallic",
+        "protocolId": "264829",
+        "stoveFlames": null,
+        "heatingSystem": null,
+        "numberOfKeys": 2,
+        "boatCeBranded": false,
+        "boatGearModel": null,
+        "numberOfBunks": null,
+        "numberOfSeats": 5,
+        "boatEngineFuel": null,
+        "boatSepticTank": false,
+        "isRepairObject": false,
+        "boatEnginePower": null,
+        "serviceBookType": "ELECTRONIC",
+        "boatExteriorColor": null,
+        "serviceBookStatus": "Service utförd vid följande mil: 2616, 5341, 7907 mil, senast 2017-02-06",
+        "serviceBookStatusI18N": {
+          "da": "Service udført ved følgende km: 26160, 53410, 79070 km, senest 2017-02-06",
+          "de": "Service durchgeführt bei folgenden km: 26160, 53410, 79070 km, zuletzt 2017-02-06",
+          "en": "Service performed at the following km: 26160, 53410, 79070 km, last 2017-02-06",
+          "et": "Hooldus teostatud järgmistel km: 26160, 53410, 79070 km, viimane 2017-02-06",
+          "fi": "Huolto suoritettu seuraavilla km-lukemilla: 26160, 53410, 79070 km, viimeisin 2017-02-06",
+          "pl": "Serwis wykonany przy następujących km: 26160, 53410, 79070 km, ostatni 2017-02-06",
+          "sv": "Service utförd vid följande mil: 2616, 5341, 7907 mil, senast 2017-02-06"
+        },
+        "boatEngineSerialNumber": null,
+        "odometerReadingAfterTest": {
+          "unit": "Mil",
+          "value": 21851
+        },
+        "odometerReadingAfterTestInKm": 218510
+      },
+      "auctionPriceValuation": {
+        "currency": "SEK"
+      },
+      "finalised": true,
+      "includedImageIds": null,
+      "createdAt": "2026-12-05T08:30:14.739477+00:00",
+      "updatedAt": "2026-12-09T16:03:09.046540+00:00",
+      "generatingInProgress": false,
+      "valuatorCommentLocalized": "Kanske är denna Audi SQ5 med automat rätt bil för dig, med grå metalliclack som ger ett sobert intryck. Öppningsbart panoramatak släpper in extra ljus medan fyrhjulsdrift ger trygghet året runt. Helläder invändigt ger en ombonad känsla, och dödavinkelvarnare samt backkamera hjälper dig i trafiken."
+    },
+    "facts": {
+      "default": [
+        {
+          "key": "NUMBER_OF_PREVIOUS_OWNERS",
+          "text": "Antal tidigare ägare",
+          "value": 6,
+          "type": "string"
+        },
+        {
+          "key": "REGISTRATION_PLATE",
+          "text": "Registreringsnummer",
+          "value": "NWM202",
+          "type": "string"
+        },
+        {
+          "key": "MODEL_YEAR",
+          "text": "Modellår",
+          "value": 2014,
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURE_MONTH",
+          "text": "Tillverkningsmånad",
+          "value": "201307",
+          "type": "manufacture_month"
+        },
+        {
+          "key": "ODOMETER_READING",
+          "text": "Mätarställning",
+          "value": 218510,
+          "type": "distance"
+        },
+        {
+          "key": "INITIAL_TRAFFIC_DATE",
+          "text": "Första datum i trafik i Sverige",
+          "value": "2013-08-01",
+          "type": "date"
+        },
+        {
+          "key": "SERVICE_BOOK",
+          "text": "Servicehistorik",
+          "value": "Service utförd vid följande mil: 2616, 5341, 7907 mil, senast 2017-02-06",
+          "type": "string"
+        },
+        {
+          "key": "SERVICE_BOOK_TYPE",
+          "text": "Servicebok",
+          "value": "Elektronisk",
+          "type": "string"
+        },
+        {
+          "key": "GEARBOX",
+          "text": "Växellåda",
+          "value": "Automat",
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_SEATS",
+          "text": "Antal säten",
+          "value": 5,
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_KEYS",
+          "text": "Antal nycklar",
+          "value": 2,
+          "type": "string"
+        },
+        {
+          "key": "EXTERIOR_COLOR",
+          "text": "Färg",
+          "value": "Grå",
+          "type": "string"
+        },
+        {
+          "key": "FINISH_TYPE",
+          "text": "Lack",
+          "value": "Metallic",
+          "type": "string"
+        },
+        {
+          "key": "TEXTILE",
+          "text": "Klädsel",
+          "value": "Helläder",
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURER_WARRANTY",
+          "text": "Nybilsgaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "COLLISION_WARRANTY",
+          "text": "Vagnskadegaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "TAX_FEE",
+          "text": "Skatt årsavgift",
+          "value": "4648 SEK",
+          "type": "string"
+        }
+      ],
+      "additional": [
+        {
+          "key": "CHASSIS_NUMBER",
+          "text": "Chassinummer",
+          "value": "WAUZZZ8R8EA017020",
+          "type": "string"
+        },
+        {
+          "key": "ENGINE_EFFECT_DIESEL",
+          "text": "Motoreffekt (diesel)",
+          "value": 313,
+          "type": "engine_power"
+        },
+        {
+          "key": "TOWBAR",
+          "text": "Dragkrok",
+          "value": "Nej",
+          "type": "string"
+        },
+        {
+          "key": "MAX_PAYLOAD",
+          "text": "Maxlastvikt",
+          "value": 535,
+          "type": "weight"
+        },
+        {
+          "key": "CONSUMPTION_DIESEL",
+          "text": "Bränsleförbr. blandad körning (diesel)",
+          "value": 6.8,
+          "type": "consumption"
+        },
+        {
+          "key": "CO2_DIESEL",
+          "text": "CO2-utsläpp (diesel)",
+          "value": 179,
+          "type": "emission"
+        },
+        {
+          "key": "INSPECTION_VALID_TO_DATE",
+          "text": "Nästa besiktning senast",
+          "value": "2027-08-31",
+          "type": "string"
+        },
+        {
+          "key": "CURB_WEIGHT",
+          "text": "Tjänstevikt",
+          "value": 1995,
+          "type": "weight"
+        },
+        {
+          "key": "TAX_WEIGHT",
+          "text": "Skattevikt",
+          "value": 1990,
+          "type": "weight"
+        },
+        {
+          "key": "MAX_TRAILER_WEIGHT",
+          "text": "Maximal släpvagnsvikt",
+          "value": 2400,
+          "type": "weight"
+        },
+        {
+          "key": "TOTAL_WEIGHT",
+          "text": "Fordonets totalvikt",
+          "value": 2530,
+          "type": "weight"
+        },
+        {
+          "key": "LENGTH",
+          "text": "Längd",
+          "value": 4629,
+          "type": "length"
+        },
+        {
+          "key": "WIDTH",
+          "text": "Bredd",
+          "value": 1898,
+          "type": "length"
+        },
+        {
+          "key": "HEIGHT",
+          "text": "Höjd",
+          "value": 1617,
+          "type": "length"
+        }
+      ],
+      "other": [
+        {
+          "key": "SOLD_IN_SWEDEN",
+          "text": "Svensksåld",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "EXPORTABLE",
+          "text": "Kan exporteras",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "DEDUCTIBLE_VAT",
+          "text": "Avlyftbar moms",
+          "value": "Nej",
+          "type": "string"
+        }
+      ]
+    },
+    "majorFeature": [
+      {
+        "key": "ENGINE_EFFECT_DIESEL",
+        "title": "Motoreffekt (diesel)",
+        "value": 313,
+        "equipment": null
+      },
+      {
+        "key": "OPPNINGSBART_PANORAMATAK",
+        "title": "Öppningsbart panoramatak",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Glastak som är delvis öppningsbart"
+      },
+      {
+        "key": "4WD",
+        "title": "4WD",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Konstant eller inkopplingsbar fyrhjulsdrift"
+      },
+      {
+        "key": "INFALLBAR_DRAGKROK",
+        "title": "Infällbar dragkrok",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": " Anordning för att dra exempelvis personbilssläp, båttrailer mm. Kan fällas in/ut."
+      }
+    ],
+    "batteryTestCertificateAvailable": false
+  },
+  "previewImages": [
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/45505187.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/45505187.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 1
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/49c99acc.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/49c99acc.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 1
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/0efd5249.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/0efd5249.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/f44c388d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/f44c388d.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/b0f1425e.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/b0f1425e.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 3
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/4f71ca2d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/4f71ca2d.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 4
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/0a75063c.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/0a75063c.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/19e45b3a.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/19e45b3a.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/50692665.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/50692665.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 6
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/6124c156.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/6124c156.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 6
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/c2eb3a0a.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/c2eb3a0a.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/978c37a4.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/978c37a4.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/b3a50d47.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/b3a50d47.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/8d497649.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/8d497649.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/67b0bf0e.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/67b0bf0e.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/3a35e624.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/3a35e624.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/84d8beb2.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/84d8beb2.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/51719b63.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/51719b63.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 11
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/99915890.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/99915890.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 11
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/d65493c6.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/d65493c6.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 12
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/9eed814e.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/9eed814e.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 12
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/46847b72.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/46847b72.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 13
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/86a7e01a.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/86a7e01a.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 13
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/6cfc071c.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/6cfc071c.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 14
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/2f2f67f6.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/2f2f67f6.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 14
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/120397a0.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/120397a0.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 15
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/1addcd46.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/1addcd46.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 15
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/346811ab.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/346811ab.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 16
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/55bf3864.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/55bf3864.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 16
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/5364d160.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/5364d160.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 17
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/08533291.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/08533291.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 18
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/ea814627.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/ea814627.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 19
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/e4e743bb.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/e4e743bb.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 20
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/1234de37.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/1234de37.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 21
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/6e90819c.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/6e90819c.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 22
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/6f0bfaa2.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/6f0bfaa2.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 23
+    },
+    {
+      "processObjectId": "7297096",
+      "uri": "https://kvdbil-images.imgix.net/7297096/830c4805.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297096/830c4805.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 25
+    }
+  ],
+  "similarAuctions": [],
+  "activeAuction": {
+    "auctionId": "314060",
+    "closed": true,
+    "countdownInProgress": true,
+    "preliminaryCloseAt": "2026-12-15T18:49:00+00:00",
+    "createdAt": "2026-12-10T15:24:12.179652+00:00",
+    "updatedAt": "2026-12-15T18:49:00.012110+00:00",
+    "vatExcludedBiddingAllowed": false,
+    "reservationPriceReached": true,
+    "bids": [
+      {
+        "id": 18918086,
+        "auctionId": 314060,
+        "bidderAlias": "4",
+        "amount": 123500,
+        "type": "AUTO",
+        "maxBidId": 11048869,
+        "triggeredBy": 11053478,
+        "createdAt": "2026-12-14T20:35:19.833508+00:00",
+        "updatedAt": "2026-12-14T20:35:19.833510+00:00"
+      },
+      {
+        "id": 18918085,
+        "auctionId": 314060,
+        "bidderAlias": "5",
+        "amount": 123000,
+        "type": "NORMAL",
+        "maxBidId": 11053478,
+        "triggeredBy": 11053478,
+        "createdAt": "2026-12-14T20:35:19.833498+00:00",
+        "updatedAt": "2026-12-14T20:35:19.833505+00:00"
+      },
+      {
+        "id": 18910174,
+        "auctionId": 314060,
+        "bidderAlias": "4",
+        "amount": 122500,
+        "type": "NORMAL",
+        "maxBidId": 11048869,
+        "triggeredBy": 11048869,
+        "createdAt": "2026-12-13T13:14:11.709930+00:00",
+        "updatedAt": "2026-12-13T13:14:11.709940+00:00"
+      },
+      {
+        "id": 18909848,
+        "auctionId": 314060,
+        "bidderAlias": "3",
+        "amount": 122000,
+        "type": "NORMAL",
+        "maxBidId": 11048684,
+        "triggeredBy": 11048684,
+        "createdAt": "2026-12-13T09:19:17.568325+00:00",
+        "updatedAt": "2026-12-13T09:19:17.568327+00:00"
+      },
+      {
+        "id": 18909847,
+        "auctionId": 314060,
+        "bidderAlias": "4",
+        "amount": 121500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11048678,
+        "triggeredBy": 11048684,
+        "createdAt": "2026-12-13T09:19:17.568316+00:00",
+        "updatedAt": "2026-12-13T09:19:17.568322+00:00"
+      },
+      {
+        "id": 18909846,
+        "auctionId": 314060,
+        "bidderAlias": "4",
+        "amount": 120500,
+        "type": "AUTO",
+        "maxBidId": 11048678,
+        "triggeredBy": 11048683,
+        "createdAt": "2026-12-13T09:18:47.772723+00:00",
+        "updatedAt": "2026-12-13T09:18:47.772725+00:00"
+      },
+      {
+        "id": 18909845,
+        "auctionId": 314060,
+        "bidderAlias": "3",
+        "amount": 120000,
+        "type": "NORMAL",
+        "maxBidId": 11048683,
+        "triggeredBy": 11048683,
+        "createdAt": "2026-12-13T09:18:47.772714+00:00",
+        "updatedAt": "2026-12-13T09:18:47.772720+00:00"
+      },
+      {
+        "id": 18909844,
+        "auctionId": 314060,
+        "bidderAlias": "4",
+        "amount": 110500,
+        "type": "AUTO",
+        "maxBidId": 11048678,
+        "triggeredBy": 11048682,
+        "createdAt": "2026-12-13T09:18:42.485668+00:00",
+        "updatedAt": "2026-12-13T09:18:42.485670+00:00"
+      },
+      {
+        "id": 18909843,
+        "auctionId": 314060,
+        "bidderAlias": "3",
+        "amount": 110000,
+        "type": "NORMAL",
+        "maxBidId": 11048682,
+        "triggeredBy": 11048682,
+        "createdAt": "2026-12-13T09:18:42.485659+00:00",
+        "updatedAt": "2026-12-13T09:18:42.485665+00:00"
+      },
+      {
+        "id": 18909842,
+        "auctionId": 314060,
+        "bidderAlias": "4",
+        "amount": 100500,
+        "type": "AUTO",
+        "maxBidId": 11048678,
+        "triggeredBy": 11048681,
+        "createdAt": "2026-12-13T09:18:36.719472+00:00",
+        "updatedAt": "2026-12-13T09:18:36.719473+00:00"
+      },
+      {
+        "id": 18909841,
+        "auctionId": 314060,
+        "bidderAlias": "3",
+        "amount": 100000,
+        "type": "NORMAL",
+        "maxBidId": 11048681,
+        "triggeredBy": 11048681,
+        "createdAt": "2026-12-13T09:18:36.719463+00:00",
+        "updatedAt": "2026-12-13T09:18:36.719469+00:00"
+      },
+      {
+        "id": 18909840,
+        "auctionId": 314060,
+        "bidderAlias": "4",
+        "amount": 90500,
+        "type": "AUTO",
+        "maxBidId": 11048678,
+        "triggeredBy": 11048680,
+        "createdAt": "2026-12-13T09:18:30.144093+00:00",
+        "updatedAt": "2026-12-13T09:18:30.144095+00:00"
+      },
+      {
+        "id": 18909839,
+        "auctionId": 314060,
+        "bidderAlias": "3",
+        "amount": 90000,
+        "type": "NORMAL",
+        "maxBidId": 11048680,
+        "triggeredBy": 11048680,
+        "createdAt": "2026-12-13T09:18:30.144083+00:00",
+        "updatedAt": "2026-12-13T09:18:30.144090+00:00"
+      },
+      {
+        "id": 18909837,
+        "auctionId": 314060,
+        "bidderAlias": "4",
+        "amount": 80500,
+        "type": "NORMAL",
+        "maxBidId": 11048678,
+        "triggeredBy": 11048678,
+        "createdAt": "2026-12-13T09:17:19.652375+00:00",
+        "updatedAt": "2026-12-13T09:17:19.652378+00:00"
+      },
+      {
+        "id": 18909836,
+        "auctionId": 314060,
+        "bidderAlias": "3",
+        "amount": 80000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11048003,
+        "triggeredBy": 11048678,
+        "createdAt": "2026-12-13T09:17:19.652363+00:00",
+        "updatedAt": "2026-12-13T09:17:19.652371+00:00"
+      },
+      {
+        "id": 18908589,
+        "auctionId": 314060,
+        "bidderAlias": "3",
+        "amount": 71000,
+        "type": "NORMAL",
+        "maxBidId": 11048003,
+        "triggeredBy": 11048003,
+        "createdAt": "2026-12-12T12:24:13.790368+00:00",
+        "updatedAt": "2026-12-12T12:24:13.790373+00:00"
+      },
+      {
+        "id": 18908470,
+        "auctionId": 314060,
+        "bidderAlias": "2",
+        "amount": 70500,
+        "type": "NORMAL",
+        "maxBidId": 11047933,
+        "triggeredBy": 11047933,
+        "createdAt": "2026-12-12T10:44:16.255927+00:00",
+        "updatedAt": "2026-12-12T10:44:16.255933+00:00"
+      },
+      {
+        "id": 18901971,
+        "auctionId": 314060,
+        "bidderAlias": "1",
+        "amount": 70000,
+        "type": "NORMAL",
+        "maxBidId": 11044140,
+        "triggeredBy": 11044140,
+        "createdAt": "2026-12-10T17:45:04.241131+00:00",
+        "updatedAt": "2026-12-10T17:45:04.241138+00:00"
+      }
+    ],
+    "myBidderAlias": null,
+    "myMaxBid": null,
+    "highestBid": {
+      "id": 18918086,
+      "auctionId": 314060,
+      "bidderAlias": null,
+      "amount": 123500,
+      "type": "AUTO",
+      "maxBidId": 11048869,
+      "triggeredBy": 11053478,
+      "createdAt": "2026-12-14T20:35:19.833508+00:00",
+      "updatedAt": "2026-12-14T20:35:19.833510+00:00",
+      "eurAmount": 10940
+    },
+    "buyNowAvailable": false,
+    "releasing": null,
+    "isHighestBidLowerThanResidualLoanValue": false
+  },
+  "checkoutOrder": null,
+  "previewImage": "https://kvdbil-images.imgix.net/7297096/45505187.jpg",
+  "_list_meta": {
+    "id": "314060",
+    "slug": "audi-sq5-3-0-tdi-quattro-313hk",
+    "auctionType": "BIDDING",
+    "closedAt": "2026-12-15T18:49:00.006566+00:00",
+    "updatedAt": "2026-12-15T18:49:00.083056+00:00"
+  },
+  "_scraped_at": "2026-12-15T19:35:43.089547+00:00",
+  "_url": "https://www.kvd.se/auktioner/audi-sq5-3-0-tdi-quattro-313hk-314060"
+}
