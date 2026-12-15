@@ -1,0 +1,2463 @@
+{
+  "id": "314356",
+  "auctionType": "BIDDING",
+  "biddingFee": "4425.00",
+  "biddingFeeCorporate": "5613.00",
+  "mediationFee": 0,
+  "mediationFeeCorporate": 0,
+  "buyNow": false,
+  "closedAt": "2026-12-15T20:03:02.756472+00:00",
+  "publishedAt": "2026-12-10T07:48:33.809291+00:00",
+  "countdownDuration": 210,
+  "countdownStartAt": "2026-12-15T19:53:30+00:00",
+  "createdAt": "2026-12-08T10:49:09.104301+00:00",
+  "readyForAuctionAt": "2026-12-13",
+  "currency": "SEK",
+  "maxBidRaise": 100000,
+  "minBidRaise": 500,
+  "startBid": 0,
+  "openedAt": "2026-12-10T15:24:12.571369+00:00",
+  "processObjectId": "7296844",
+  "readyForCheckout": true,
+  "soldFor": 51500,
+  "sellMethod": "BIDDING",
+  "slug": "renault-captur-1-2-tce-120hk",
+  "auctionUrl": "https://www.kvd.se/auktioner/renault-captur-1-2-tce-120hk-314356",
+  "state": "WINNER_CHECKOUT_PENDING",
+  "targetedAuctionGroupId": null,
+  "updatedAt": "2026-12-15T20:03:02.830405+00:00",
+  "releasing": null,
+  "loan": {
+    "loanCost": 439,
+    "loanCostBuyNow": null
+  },
+  "buyNowAmount": null,
+  "buyNowAvailable": false,
+  "buyNowUntil": null,
+  "eligibleForAdditionalServices": true,
+  "comingSoon": false,
+  "preliminaryPrice": 70000,
+  "maxAllowedBid": 105000,
+  "isReserved": false,
+  "isSoldByBuyNow": false,
+  "favouriteCount": 25,
+  "eurBuyNowAmount": null,
+  "winningBid": {
+    "id": 18923603,
+    "type": "NORMAL",
+    "amount": 51500,
+    "auctionId": 314356,
+    "createdAt": "2026-12-15T19:59:32.756274+00:00",
+    "maxBidId": 11056714,
+    "updatedAt": "2026-12-15T19:59:32.756282+00:00",
+    "bidderAlias": null,
+    "triggeredBy": 11056714,
+    "evaluationType": "AUTOMATIC"
+  },
+  "processObject": {
+    "isReleasable": false,
+    "testDriveAllowed": true,
+    "sellMethod": "BIDDING",
+    "properties": {
+      "odometerUnit": "km",
+      "saleLimitedToCorporate": false,
+      "length": 4122,
+      "inspectionValidToDate": "2028-01-31",
+      "equipment": [
+        "Antisladdsystem",
+        "AUX-ingång",
+        "Backkamera",
+        "Bluetooth",
+        "Elhiss bak",
+        "Elhiss fram",
+        "Elinfällbara speglar",
+        "Elspeglar",
+        "Farthållare",
+        "Fastmonterad dragkrok",
+        "Fjärrlås",
+        "GPS",
+        "Isofix bak",
+        "Klimatanläggning",
+        "LED-strålkastare",
+        "Parkeringssensorer bak",
+        "Parkeringssensorer fram",
+        "Radio",
+        "Regnsensor",
+        "Start/Stop-funktion",
+        "Stolsvärme fram",
+        "USB-ingång"
+      ],
+      "finishType": "Metallic",
+      "textile": "Textil",
+      "initialTrafficDate": "2018-04-25",
+      "formattedEquipment": [
+        {
+          "key": "ANTISLADDSYSTEM",
+          "title": "Antisladdsystem",
+          "description": "Ett system som känner av om bilen håller på att sladda. Genom att bromsa enskilda hjul stabiliseras bilen och sladden förhindras, även kallat ESP.",
+          "priority": 0
+        },
+        {
+          "key": "AUX_INGANG",
+          "title": "AUX-ingång",
+          "description": "Stereoinkoppling av mobil enhet",
+          "priority": 1
+        },
+        {
+          "key": "BACKKAMERA",
+          "title": "Backkamera",
+          "description": "Kamera som underlättar vid backning",
+          "priority": 2
+        },
+        {
+          "key": "BLUETOOTH",
+          "title": "Bluetooth",
+          "description": "Trådlös uppkoppling mot mobila enheter",
+          "priority": 3
+        },
+        {
+          "key": "ELHISS_BAK",
+          "title": "Elhiss bak",
+          "description": "Elektroniska fönsterhissar bak",
+          "priority": 4
+        },
+        {
+          "key": "ELHISS_FRAM",
+          "title": "Elhiss fram",
+          "description": "Elektronisk fönsterhiss fram",
+          "priority": 5
+        },
+        {
+          "key": "ELINFALLBARA_SPEGLAR",
+          "title": "Elinfällbara backspeglar",
+          "description": "Speglar som fälls in automatiskt när bilen låses eller manuellt via knapp",
+          "priority": 6
+        },
+        {
+          "key": "ELSPEGLAR",
+          "title": "Elspeglar",
+          "description": "Elektroniskt ställbara sidospeglar",
+          "priority": 7
+        },
+        {
+          "key": "FARTHALLARE",
+          "title": "Farthållare",
+          "description": "Elektroniskt system som håller inprogrammerad hastighet",
+          "priority": 8
+        },
+        {
+          "key": "FASTMONTERAD_DRAGKROK",
+          "title": "Fastmonterad dragkrok",
+          "description": " Anordning för att dra exempelvis personbilssläp, båttrailer mm. Fastmonterad på bilen.",
+          "priority": 9
+        },
+        {
+          "key": "FJARRLAS",
+          "title": "Fjärrlås",
+          "description": "Möjliggör att du på distans kan låsa och låsa upp bilen",
+          "priority": 10
+        },
+        {
+          "key": "GPS",
+          "title": "GPS",
+          "description": "Navigationssystem med vägbeskrivning",
+          "priority": 11
+        },
+        {
+          "key": "ISOFIX_BAK",
+          "title": "Isofix bak",
+          "description": "  Fästsystem för bilbarnstolar enligt internationell standard, även kallat Isofix",
+          "priority": 12
+        },
+        {
+          "key": "KLIMATANLAGGNING",
+          "title": "Klimatanläggning",
+          "description": "Luftkonditionering med möjlighet till automatisk temperaturinställning",
+          "priority": 13
+        },
+        {
+          "key": "LED_STRALKASTARE",
+          "title": "LED-strålkastare",
+          "description": "Strålkastare med LED-ljus har ett konstant vitt ljus och har samma ljusstyrka från star",
+          "priority": 14
+        },
+        {
+          "key": "PARKERINGSSENSORER_BAK",
+          "title": "Parkeringssensorer bak",
+          "description": "Sensorer på stötfångare baktill som varnar för hinder bakom bilen",
+          "priority": 15
+        },
+        {
+          "key": "PARKERINGSSENSORER_FRAM",
+          "title": "Parkeringssensorer fram",
+          "description": "Sensorer på stötfångare som varnar för hinder framför bilen",
+          "priority": 16
+        },
+        {
+          "key": "RADIO",
+          "title": "Radio",
+          "description": "Radiospelare",
+          "priority": 17
+        },
+        {
+          "key": "REGNSENSOR",
+          "title": "Regnsensor",
+          "description": "Automatiska vindrutetorkare, sensorer som reagerar på vatten",
+          "priority": 18
+        },
+        {
+          "key": "START_STOP_FUNKTION",
+          "title": "Start/Stopp-funktion",
+          "description": "Automatisk på och avstängning av motor vid exempelvis trafikljus",
+          "priority": 19
+        },
+        {
+          "key": "STOLSVARME_FRAM",
+          "title": "Stolsvärme fram",
+          "description": "Olika nivåer av värme i stolarna fram som ställs in via en knapp",
+          "priority": 20
+        },
+        {
+          "key": "USB_INGANG",
+          "title": "USB-ingång",
+          "description": "Inkoppling av mobil enhet via USB-kontakt",
+          "priority": 21
+        }
+      ],
+      "exteriorColor": "Black",
+      "modelYear": 2018,
+      "brand": "Renault",
+      "title": "Renault Captur 1.2 TCe (120hk)",
+      "heavyEquipment": false,
+      "mustExport": false,
+      "exportable": true,
+      "totalWeight": 1744,
+      "odometerReading": 193660,
+      "registrationPlateCountry": "se",
+      "deductibleVat": false,
+      "inspectionPeriod": "2026-12-04 - 2028-01-31",
+      "numberOfPreviousOwners": 1,
+      "manufactureMonth": "201711",
+      "maxPullWeightB": 1756,
+      "gearbox": "Automatic",
+      "registrationCountry": "se",
+      "mediation": true,
+      "familyName": "Captur",
+      "maxPayload": 379,
+      "importedForPersonalUse": false,
+      "towbar": false,
+      "ecoFriendly": false,
+      "grades": {
+        "TOTAL": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "value": 2,
+          "min": 1,
+          "max": 3
+        },
+        "BRAKES": {
+          "value": 3,
+          "min": 1,
+          "max": 3
+        },
+        "INTERIOR": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "EXTERIOR": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "ENGINE_AND_GEARBOX": {
+          "value": 3,
+          "min": 1,
+          "max": 3
+        }
+      },
+      "hasUnpaidLoan": false,
+      "remarks": {
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "id": "0",
+            "key": "Backkamera visar dålig bild",
+            "category": "TECHNOLOGY_AND_EQUIPMENT"
+          },
+          {
+            "id": "1",
+            "key": "P-sensorer fram varnar utan hinder",
+            "category": "TECHNOLOGY_AND_EQUIPMENT"
+          }
+        ],
+        "BRAKES": [],
+        "INTERIOR": [
+          {
+            "id": "0",
+            "key": "Trasiga inredningsdetaljer",
+            "category": "INTERIOR"
+          },
+          {
+            "id": "1",
+            "key": "Insynsskydd medföljer ej",
+            "category": "INTERIOR"
+          }
+        ],
+        "EXTERIOR": [
+          {
+            "id": "0",
+            "key": "Stenskott i vindruta",
+            "category": "EXTERIOR"
+          },
+          {
+            "id": "1",
+            "key": "Vänster bakljus kondens",
+            "category": "EXTERIOR"
+          },
+          {
+            "id": "2",
+            "key": "Flertal lackskador, stenskott, dörruppslag och repor, Höger bakljus kondens",
+            "category": "EXTERIOR"
+          }
+        ],
+        "ENGINE_AND_GEARBOX": [],
+        "TIRES": []
+      },
+      "remarksLocalized": {
+        "TIRES": null,
+        "BRAKES": null,
+        "EXTERIOR": "Stenskott i vindruta. Vänster bakljus kondens. Flertal lackskador, stenskott, dörruppslag och repor, Höger bakljus kondens",
+        "INTERIOR": "Trasiga inredningsdetaljer. Insynsskydd medföljer ej",
+        "ENGINE_AND_GEARBOX": null,
+        "TECHNOLOGY_AND_EQUIPMENT": "Backkamera visar dålig bild. P-sensorer fram varnar utan hinder"
+      },
+      "registrationPlate": "YZG890",
+      "width": 1778,
+      "height": 1566,
+      "chassisNumber": "VF12R031A58924355",
+      "drivingBan": false,
+      "dateOfInspection": "2026-12-04",
+      "numberOfKeys": 2,
+      "environmentalClassEuro": "6",
+      "fuels": [
+        {
+          "enginePower": 118,
+          "co2": 125,
+          "consumption": 5.5,
+          "fuelCode": "Petrol"
+        }
+      ],
+      "body": "Hatchback",
+      "curbWeight": 1365,
+      "taxFee": 668,
+      "modelName": "Captur 1.2 TCe (120hk)",
+      "numberOfSeats": 5,
+      "isRepairObject": false,
+      "residualLoanValue": 0,
+      "taxWeight": 1360,
+      "heading1": "Renault Captur",
+      "heading2": "1.2 TCe",
+      "heading3": null
+    },
+    "id": "7296844",
+    "initialBuyNowAmount": null,
+    "presentationApproved": false,
+    "objectType": "CAR",
+    "conditionClassification": "TESTED",
+    "vehicleType": "CAR",
+    "baseObjectId": "532150",
+    "certified": false,
+    "statisticalValuation": {
+      "marketPrice": 71000,
+      "bpOrange": 71000,
+      "bpGreen": null,
+      "bpWhite": 71000
+    },
+    "leaseReturnProperties": {},
+    "car360Spin": null,
+    "offsiteSalesContact": null,
+    "proactiveBrokering": null,
+    "buyNowAmount": null,
+    "reducedPrice": false,
+    "baseObject": {
+      "exteriorColor": "Black",
+      "id": "532150",
+      "gearbox": null,
+      "baseObjectType": "CAR",
+      "authorityRegisterInformation": {
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2606,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 192,
+          "numAxleShafts": "",
+          "passengerAirBag": true,
+          "tyreDimensionRear": "205/55 R17 (95)V",
+          "tyreDimensionFront": "205/55 R17 (95)V",
+          "dualSteeringControl": null
+        },
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": 125,
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Petrol",
+              "hcThcNox": "",
+              "consumption": 5.5,
+              "noiseLevel": 71,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "5,5",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": 7,
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": 4.7,
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": "EURO 6",
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": "6"
+        },
+        "vehicleInformation": {
+          "vin": "VF12R031A58924355",
+          "body": "AB",
+          "type": "CAR",
+          "year": "2017",
+          "model": "CAPTUR",
+          "rawType": "PB",
+          "modelYear": null,
+          "categoryEu": "e2*2001/116*0327*83",
+          "groupNumber": "RN 304044",
+          "modelNumber": "RN 000000",
+          "chassisNumber": "VF12R031A58924355",
+          "exteriorColor": "Black",
+          "fabricAndMake": "RENAULT",
+          "baseObjectType": "CAR",
+          "manufactureCode": null,
+          "manufactureMonth": "201711",
+          "registrationDate": "2017-11-22",
+          "initialTrafficDate": "2018-04-25",
+          "registrationPlateReused": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 163999,
+              "dateOfInspection": "2025-10-13"
+            },
+            {
+              "inspectionType": "5",
+              "odometerReading": 141777,
+              "dateOfInspection": "2024-10-07"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 192541,
+          "inspectionPeriod": "2025-10-13 - 2026-12-31",
+          "dateOfInspection": "2025-10-13",
+          "inspectionValidToDate": "2026-12-31",
+          "inspectionExemptionGroup": null
+        },
+        "generalTechSpecification": {
+          "eeg": "e2*2001/116*0327*83",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 87,
+              "enginePowerHp": 118,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 1778,
+          "height": 1566,
+          "length": 4122,
+          "gearbox": null,
+          "variant": "2R03",
+          "version": "2R031A",
+          "taxWeight": 1360,
+          "curbWeight": 1365,
+          "maxPayload": 379,
+          "totalWeight": 1744,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "1197",
+          "numPassengers": "4",
+          "numberOfSeats": 5,
+          "fourWheelDrive": false,
+          "maxPullWeightB": 1756,
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": null,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "vehicleStatus": {
+          "tax": 668
+        },
+        "registrationInformation": {
+          "registrationPlate": "YZG890",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        }
+      },
+      "registrationCountry": "se",
+      "odometerUnit": "km",
+      "earliestAvailableAt": null,
+      "brand": "Renault",
+      "familyName": "Captur",
+      "fuels": [
+        {
+          "fuelCode": "Petrol",
+          "powerUnit": "EG",
+          "enginePower": 87,
+          "enginePowerHp": 118,
+          "fuelTankVolume": ""
+        }
+      ],
+      "body": "Hatchback",
+      "year": "2018",
+      "fabricAndMake": "RENAULT",
+      "modelName": "Captur 1.2 TCe (120hk)",
+      "odometerReading": 195000,
+      "salesFlow": "CONSUMER_CARS",
+      "createdAt": "2026-11-28T11:45:35.030413+00:00",
+      "modelId": null,
+      "registrationPlate": "YZG890",
+      "state": "IMPORTING_INTO_PROCESS_OBJECT",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": "Renault",
+          "body": "Hatchback",
+          "modelName": "Captur 1.2 TCe (120hk)",
+          "familyName": "Captur"
+        },
+        "year": "2018"
+      }
+    },
+    "createdAt": "2026-11-28 11:49:10.321939+00:00",
+    "displayCar360Spin": true,
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": true,
+      "insurance": true,
+      "finance": true,
+      "warranty": true,
+      "extraTires": false
+    },
+    "isFixedPrice": false,
+    "state": "AUCTION_RESOLUTION",
+    "exportable": true,
+    "deductibleVat": false,
+    "collisionWarranty": null,
+    "title": "Renault Captur 1.2 TCe (120hk)",
+    "brand": "Renault",
+    "familyName": "Captur",
+    "modelName": "Captur 1.2 TCe (120hk)",
+    "package": null,
+    "heading1": "Renault Captur",
+    "heading2": "1.2 TCe",
+    "heading3": null,
+    "media": [
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/532802c2.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/532802c2.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 1
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/9731e8d9.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/9731e8d9.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/21efbc39.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/21efbc39.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 3
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/bc75bd65.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/bc75bd65.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 3
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/50a080e9.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/50a080e9.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 4
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/98c2ed2e.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/98c2ed2e.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 4
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/c4b287ea.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/c4b287ea.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/4eb80c75.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/4eb80c75.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/ed169972.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/ed169972.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 6
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/3f9a416f.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/3f9a416f.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 6
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/356ba8de.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/356ba8de.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/c9e44f9c.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/c9e44f9c.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/2e9325d7.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/2e9325d7.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/175a2ce9.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/175a2ce9.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/18fad2e2.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/18fad2e2.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/e51e88ea.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/e51e88ea.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/05d461b6.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/05d461b6.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/307d0fab.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/307d0fab.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/c608b85b.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/c608b85b.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 11
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/5013fb08.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/5013fb08.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 11
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/c102fa6e.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/c102fa6e.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 12
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/d10c74fa.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/d10c74fa.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 12
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/5774aa23.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/5774aa23.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 13
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/b9be48c9.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/b9be48c9.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 13
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/67d11d4d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/67d11d4d.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 14
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/da22196f.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/da22196f.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 14
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/2c10d9ac.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/2c10d9ac.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 15
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/ea240f1f.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/ea240f1f.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 15
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/f4f79bcc.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/f4f79bcc.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 16
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/98390182.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/98390182.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 16
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/44e513e7.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/44e513e7.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 17
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/80c1c021.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/80c1c021.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 17
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/0a69466e.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/0a69466e.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 18
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/714bf65e.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/714bf65e.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 19
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/5299b7ba.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/5299b7ba.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 20
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/974282dd.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/974282dd.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 21
+      },
+      {
+        "processObjectId": "7296844",
+        "uri": "https://kvdbil-images.imgix.net/7296844/86685e0b.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/86685e0b.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 22
+      }
+    ],
+    "locationInfo": {
+      "id": "560766",
+      "processObjectId": "7296844",
+      "locationType": "FACILITY",
+      "createdAt": "2026-12-04T12:23:34.881531+00:00",
+      "updatedAt": "2026-12-04T12:23:34.881535+00:00",
+      "facilityId": "00000001-0001-0001-0001-000000000001",
+      "parkingZone": "A",
+      "parkingNumber": null,
+      "outgoingTime": null,
+      "leftAt": null,
+      "outgoingType": null,
+      "publicFacilityId": "00000001-0001-0001-0001-000000000001",
+      "facility": {
+        "id": "00000001-0001-0001-0001-000000000001",
+        "name": "Kungälv (Ellesbo)",
+        "operator": "KVD",
+        "legacyIdentifiers": [
+          "GBG, Kungälv",
+          "Kungälv (Ellesbo)"
+        ],
+        "objectTypes": [
+          "CAR",
+          "LIGHT_TRANSPORT",
+          "RECREATIONAL_VEHICLE"
+        ],
+        "createdAt": "2018-03-04T13:18:23.295898+00:00",
+        "calendarOrganisationalUnitId": "3",
+        "parkingAreas": [
+          {
+            "id": 1,
+            "name": "A1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          },
+          {
+            "id": 2,
+            "name": "B1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          }
+        ],
+        "active": true,
+        "latitude": 57.8325714,
+        "longitude": 12.0013274,
+        "distance": null,
+        "address": "Ellesbovägen 150",
+        "postCode": "44290",
+        "city": "Kungälv",
+        "facilityType": "MAXI",
+        "facilityMapUrl": "https://www.google.com/maps/dir/57.8325714,12.0013274/@57.8325714,12.0013274,z13",
+        "contactPhone": "+46101673040",
+        "contactEmail": "leverans.kungalv@kvdbil.se",
+        "allowIncomingTransport": true,
+        "allowLeaseReturns": true,
+        "allowUnplannedDropOffFleetManager": true,
+        "parentFacilityId": null,
+        "publicFacilityId": "00000001-0001-0001-0001-000000000001"
+      }
+    },
+    "valuation": {
+      "id": 242344,
+      "processObjectId": "7296844",
+      "valuatorComment": {
+        "da": "Lys vintermørket op med denne Renault Captur med automatgear, som gør hver rejse smidig og afslappet. LED-forlygter lyser effektivt vejen op, mens bakkamera hjælper dig ved parkering, og fartpilot giver god aflastning på langturen. Bluetooth lader dig forbinde mobilen og giver både underholdning og håndfri opkald. Én ejer siden ny. Synet til januar 2028.",
+        "de": "Erhellen Sie die Dunkelheit im Winter mit diesem Renault Captur mit Automatikgetriebe, das jede Fahrt sanft und entspannt macht. LED-Scheinwerfer leuchten die Straße effektiv aus, während die Rückfahrkamera beim Parken hilft und der Tempomat auf langen Fahrten für Komfort sorgt. Bluetooth ermöglicht die Verbindung mit dem Handy und bietet sowohl Unterhaltung als auch Freisprechanrufe. Ein Vorbesitzer seit Neuwagen. Geprüft bis Januar 2028.",
+        "en": "Brighten up the winter darkness with this Renault Captur with automatic transmission that makes every trip smooth and relaxed. LED headlights effectively illuminate the road, while the rearview camera assists with parking and the cruise control provides comfortable relief on long trips. Bluetooth allows you to connect your phone and offers both entertainment and hands-free calls. One owner since new. Inspected until January 2028.",
+        "et": "Valgusta talvepimedus selle Renault Captur automaatkäigukastiga, mis muudab iga sõidu sujuvaks ja mugavaks. LED-tuledega valgustatakse tee tõhusalt, parkimisel aitab tagurduskaamera ning püsikiirusehoidja pakub mugavust pikkadel sõitudel. Bluetooth võimaldab ühendada mobiiltelefoni ning pakub nii meelelahutust kui ka käed-vabad kõnesid. Üks omanik alates uuest. Kontrollitud kuni jaanuar 2028.",
+        "fi": "Vala valoa talven pimeyteen tällä Renault Capturilla, jossa on automaattivaihteisto, joka tekee jokaisesta matkasta sujuvan ja rentouttavan. LED-ajovalot valaisevat tien tehokkaasti, peruutuskamera auttaa pysäköinnissä ja vakionopeudensäädin tarjoaa mukavuutta pitkillä matkoilla. Bluetoothin avulla voit yhdistää puhelimesi, ja se tarjoaa sekä viihdettä että handsfree-puheluita. Yksi omistaja alusta lähtien. Katsastettu tammikuuhun 2028 asti.",
+        "pl": "Rozświetl zimową ciemność tym Renault Captur z automatyczną skrzynią biegów, który sprawia, że każda podróż jest płynna i relaksująca. Reflektory LED skutecznie oświetlają drogę, kamera cofania pomaga podczas parkowania, a tempomat zapewnia komfort podczas długich tras. Bluetooth pozwala na połączenie telefonu i oferuje zarówno rozrywkę, jak i rozmowy w trybie głośnomówiącym. Jeden właściciel od nowości. Badanie techniczne ważne do stycznia 2028.",
+        "sv": "Lys upp vintermörkret med denna Renault Captur med automat som gör varje resa smidig och avslappnad. LED-strålkastare lyser effektivt upp vägen, medan backkamera hjälper dig vid parkering och farthållare ger skön avlastning på långresan. Bluetooth låter dig koppla upp mobilen och ger både underhållning och handsfree-samtal. En ägare sedan ny. Besiktigad till januari 2028."
+      },
+      "generatedValuatorComment": {
+        "en": "",
+        "sv": "Lys upp vintermörkret med denna Renault Captur med automat som gör varje resa smidig och avslappnad. LED-strålkastare lyser effektivt upp vägen, medan backkamera hjälper dig vid parkering och farthållare ger skön avlastning på långresan. Bluetooth låter dig koppla upp mobilen och ger både underhållning och handsfree-samtal. En ägare sedan ny. Besiktigad till januari 2028."
+      },
+      "carDealerPrice": 70000,
+      "endUserTestProtocol": {
+        "tires": {
+          "extraTires": {
+            "other": {
+              "rimSize": "17",
+              "rimType": "Alu.fälg",
+              "tireType": "Sommardäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "SUMMER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 2,
+              "frontLeft": 3,
+              "rearRight": 2,
+              "frontRight": 3
+            },
+            "treadDepths": {
+              "rearLeft": 4,
+              "frontLeft": 5,
+              "rearRight": 4,
+              "frontRight": 5
+            }
+          },
+          "mountedTires": {
+            "other": {
+              "rimSize": "16",
+              "rimType": "Alu.fälg",
+              "tireType": "Dubbade vinterdäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "STUDDED_WINTER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 2,
+              "frontLeft": 2,
+              "rearRight": 2,
+              "frontRight": 2
+            },
+            "treadDepths": {
+              "rearLeft": 4,
+              "frontLeft": 4,
+              "rearRight": 4,
+              "frontRight": 4
+            }
+          }
+        },
+        "grades": {
+          "TOTAL": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "BRAKES": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          },
+          "EXTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "INTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "ENGINE_AND_GEARBOX": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          },
+          "TECHNOLOGY_AND_EQUIPMENT": {
+            "max": 3,
+            "min": 1,
+            "value": 2
+          }
+        },
+        "towbar": false,
+        "remarks": {
+          "BRAKES": [],
+          "EXTERIOR": [
+            {
+              "id": "72968442",
+              "key": "Stenskott i vindruta. Vänster bakljus kondens. Flertal lackskador, stenskott, dörruppslag och repor, Höger bakljus kondens.",
+              "other": null,
+              "point": 0,
+              "category": "EXTERIOR",
+              "text": "Stenskott i vindruta. Vänster bakljus kondens. Flertal lackskador, stenskott, dörruppslag och repor, Höger bakljus kondens."
+            }
+          ],
+          "INTERIOR": [
+            {
+              "id": "72968441",
+              "key": "Trasiga inredningsdetaljer. Insynsskydd medföljer ej",
+              "other": null,
+              "point": 0,
+              "category": "INTERIOR",
+              "text": "Trasiga inredningsdetaljer. Insynsskydd medföljer ej"
+            }
+          ],
+          "ENGINE_AND_GEARBOX": [],
+          "TECHNOLOGY_AND_EQUIPMENT": [
+            {
+              "id": "72968444",
+              "key": "Backkamera visar dålig bild. P-sensorer fram varnar utan hinder.",
+              "other": null,
+              "point": 0,
+              "category": "TECHNOLOGY_AND_EQUIPMENT",
+              "text": "Backkamera visar dålig bild. P-sensorer fram varnar utan hinder."
+            }
+          ]
+        },
+        "textile": "Textil",
+        "boatType": null,
+        "equipment": [
+          "Backkamera",
+          "GPS",
+          "Bluetooth",
+          "Farthållare",
+          "Klimatanläggning",
+          "LED-strålkastare",
+          "Start/Stop-funktion",
+          "USB-ingång",
+          "Antisladdsystem",
+          "AUX-ingång",
+          "Elhiss bak",
+          "Elhiss fram",
+          "Elinfällbara speglar",
+          "Elspeglar",
+          "Fastmonterad dragkrok",
+          "Fjärrlås",
+          "Isofix bak",
+          "Parkeringssensorer bak",
+          "Parkeringssensorer fram",
+          "Radio",
+          "Regnsensor",
+          "Stolsvärme fram"
+        ],
+        "boatWidth": null,
+        "createdAt": "2026-12-08T11:47:14",
+        "boatEngine": null,
+        "boatLength": null,
+        "boatWeight": null,
+        "finishType": "Metallic",
+        "protocolId": "265026",
+        "stoveFlames": null,
+        "heatingSystem": null,
+        "numberOfKeys": 2,
+        "boatCeBranded": false,
+        "boatGearModel": null,
+        "numberOfBunks": null,
+        "numberOfSeats": 5,
+        "boatEngineFuel": null,
+        "boatSepticTank": false,
+        "isRepairObject": false,
+        "boatEnginePower": null,
+        "serviceBookType": "EXISTS",
+        "boatExteriorColor": null,
+        "serviceBookStatus": "Service utförd vid följande mil: 2024, 4001, 5963, 8214, 10427, 15732 mil, senast 2025-06-10",
+        "serviceBookStatusI18N": {
+          "da": "Service udført ved følgende km: 20240, 40010, 59630, 82140, 104270, 157320 km, senest 2025-06-10",
+          "de": "Service durchgeführt bei folgenden km: 20240, 40010, 59630, 82140, 104270, 157320 km, zuletzt am 2025-06-10",
+          "en": "Service performed at the following km: 20240, 40010, 59630, 82140, 104270, 157320 km, latest 2025-06-10",
+          "et": "Hooldus tehtud järgmistel km-arvudel: 20240, 40010, 59630, 82140, 104270, 157320 km, viimane 2025-06-10",
+          "fi": "Huolto tehty seuraavilla kilometreillä: 20240, 40010, 59630, 82140, 104270, 157320 km, viimeisin 2025-06-10",
+          "pl": "Serwis wykonany przy przebiegu: 20240, 40010, 59630, 82140, 104270, 157320 km, ostatni 2025-06-10",
+          "sv": "Service utförd vid följande mil: 2024, 4001, 5963, 8214, 10427, 15732 mil, senast 2025-06-10"
+        },
+        "boatEngineSerialNumber": null,
+        "odometerReadingAfterTest": {
+          "unit": "Mil",
+          "value": 19366
+        },
+        "odometerReadingAfterTestInKm": 193660
+      },
+      "auctionPriceValuation": {
+        "currency": "SEK"
+      },
+      "finalised": true,
+      "includedImageIds": null,
+      "createdAt": "2026-12-08T10:49:09.126708+00:00",
+      "updatedAt": "2026-12-10T07:48:43.655163+00:00",
+      "generatingInProgress": false,
+      "valuatorCommentLocalized": "Lys upp vintermörkret med denna Renault Captur med automat som gör varje resa smidig och avslappnad. LED-strålkastare lyser effektivt upp vägen, medan backkamera hjälper dig vid parkering och farthållare ger skön avlastning på långresan. Bluetooth låter dig koppla upp mobilen och ger både underhållning och handsfree-samtal. En ägare sedan ny. Besiktigad till januari 2028."
+    },
+    "facts": {
+      "default": [
+        {
+          "key": "NUMBER_OF_PREVIOUS_OWNERS",
+          "text": "Antal tidigare ägare",
+          "value": 1,
+          "type": "string"
+        },
+        {
+          "key": "REGISTRATION_PLATE",
+          "text": "Registreringsnummer",
+          "value": "YZG890",
+          "type": "string"
+        },
+        {
+          "key": "MODEL_YEAR",
+          "text": "Modellår",
+          "value": 2018,
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURE_MONTH",
+          "text": "Tillverkningsmånad",
+          "value": "201711",
+          "type": "manufacture_month"
+        },
+        {
+          "key": "ODOMETER_READING",
+          "text": "Mätarställning",
+          "value": 193660,
+          "type": "distance"
+        },
+        {
+          "key": "INITIAL_TRAFFIC_DATE",
+          "text": "Första datum i trafik i Sverige",
+          "value": "2018-04-25",
+          "type": "date"
+        },
+        {
+          "key": "SERVICE_BOOK",
+          "text": "Servicehistorik",
+          "value": "Service utförd vid följande mil: 2024, 4001, 5963, 8214, 10427, 15732 mil, senast 2025-06-10",
+          "type": "string"
+        },
+        {
+          "key": "SERVICE_BOOK_TYPE",
+          "text": "Servicebok",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "GEARBOX",
+          "text": "Växellåda",
+          "value": "Automat",
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_SEATS",
+          "text": "Antal säten",
+          "value": 5,
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_KEYS",
+          "text": "Antal nycklar",
+          "value": 2,
+          "type": "string"
+        },
+        {
+          "key": "EXTERIOR_COLOR",
+          "text": "Färg",
+          "value": "Svart",
+          "type": "string"
+        },
+        {
+          "key": "FINISH_TYPE",
+          "text": "Lack",
+          "value": "Metallic",
+          "type": "string"
+        },
+        {
+          "key": "TEXTILE",
+          "text": "Klädsel",
+          "value": "Textil",
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURER_WARRANTY",
+          "text": "Nybilsgaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "COLLISION_WARRANTY",
+          "text": "Vagnskadegaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "TAX_FEE",
+          "text": "Skatt årsavgift",
+          "value": "668 SEK",
+          "type": "string"
+        }
+      ],
+      "additional": [
+        {
+          "key": "CHASSIS_NUMBER",
+          "text": "Chassinummer",
+          "value": "VF12R031A58924355",
+          "type": "string"
+        },
+        {
+          "key": "ENGINE_EFFECT_PETROL",
+          "text": "Motoreffekt (bensin)",
+          "value": 118,
+          "type": "engine_power"
+        },
+        {
+          "key": "TOWBAR",
+          "text": "Dragkrok",
+          "value": "Nej",
+          "type": "string"
+        },
+        {
+          "key": "MAX_PAYLOAD",
+          "text": "Maxlastvikt",
+          "value": 379,
+          "type": "weight"
+        },
+        {
+          "key": "CONSUMPTION_PETROL",
+          "text": "Bränsleförbr. blandad körning (bensin)",
+          "value": 5.5,
+          "type": "consumption"
+        },
+        {
+          "key": "CO2_PETROL",
+          "text": "CO2-utsläpp (bensin)",
+          "value": 125,
+          "type": "emission"
+        },
+        {
+          "key": "INSPECTION_VALID_TO_DATE",
+          "text": "Nästa besiktning senast",
+          "value": "2028-01-31",
+          "type": "string"
+        },
+        {
+          "key": "CURB_WEIGHT",
+          "text": "Tjänstevikt",
+          "value": 1365,
+          "type": "weight"
+        },
+        {
+          "key": "TAX_WEIGHT",
+          "text": "Skattevikt",
+          "value": 1360,
+          "type": "weight"
+        },
+        {
+          "key": "TOTAL_WEIGHT",
+          "text": "Fordonets totalvikt",
+          "value": 1744,
+          "type": "weight"
+        },
+        {
+          "key": "LENGTH",
+          "text": "Längd",
+          "value": 4122,
+          "type": "length"
+        },
+        {
+          "key": "WIDTH",
+          "text": "Bredd",
+          "value": 1778,
+          "type": "length"
+        },
+        {
+          "key": "HEIGHT",
+          "text": "Höjd",
+          "value": 1566,
+          "type": "length"
+        }
+      ],
+      "other": [
+        {
+          "key": "SOLD_IN_SWEDEN",
+          "text": "Svensksåld",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "EXPORTABLE",
+          "text": "Kan exporteras",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "DEDUCTIBLE_VAT",
+          "text": "Avlyftbar moms",
+          "value": "Nej",
+          "type": "string"
+        }
+      ]
+    },
+    "majorFeature": [
+      {
+        "key": "FASTMONTERAD_DRAGKROK",
+        "title": "Fastmonterad dragkrok",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": " Anordning för att dra exempelvis personbilssläp, båttrailer mm. Fastmonterad på bilen."
+      },
+      {
+        "key": "BACKKAMERA",
+        "title": "Backkamera",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Kamera som underlättar vid backning"
+      },
+      {
+        "key": "LED_STRALKASTARE",
+        "title": "LED-strålkastare",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Strålkastare med LED-ljus har ett konstant vitt ljus och har samma ljusstyrka från star"
+      },
+      {
+        "key": "GPS",
+        "title": "GPS",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Navigationssystem med vägbeskrivning"
+      }
+    ],
+    "batteryTestCertificateAvailable": false
+  },
+  "previewImages": [
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/532802c2.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/532802c2.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 1
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/9731e8d9.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/9731e8d9.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/21efbc39.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/21efbc39.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 3
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/bc75bd65.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/bc75bd65.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 3
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/50a080e9.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/50a080e9.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 4
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/98c2ed2e.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/98c2ed2e.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 4
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/c4b287ea.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/c4b287ea.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/4eb80c75.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/4eb80c75.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/ed169972.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/ed169972.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 6
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/3f9a416f.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/3f9a416f.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 6
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/356ba8de.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/356ba8de.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/c9e44f9c.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/c9e44f9c.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/2e9325d7.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/2e9325d7.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/175a2ce9.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/175a2ce9.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/18fad2e2.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/18fad2e2.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/e51e88ea.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/e51e88ea.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/05d461b6.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/05d461b6.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/307d0fab.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/307d0fab.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/c608b85b.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/c608b85b.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 11
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/5013fb08.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/5013fb08.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 11
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/c102fa6e.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/c102fa6e.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 12
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/d10c74fa.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/d10c74fa.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 12
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/5774aa23.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/5774aa23.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 13
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/b9be48c9.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/b9be48c9.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 13
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/67d11d4d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/67d11d4d.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 14
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/da22196f.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/da22196f.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 14
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/2c10d9ac.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/2c10d9ac.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 15
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/ea240f1f.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/ea240f1f.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 15
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/f4f79bcc.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/f4f79bcc.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 16
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/98390182.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/98390182.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 16
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/44e513e7.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/44e513e7.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 17
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/80c1c021.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/80c1c021.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 17
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/0a69466e.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/0a69466e.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 18
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/714bf65e.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/714bf65e.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 19
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/5299b7ba.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/5299b7ba.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 20
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/974282dd.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/974282dd.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 21
+    },
+    {
+      "processObjectId": "7296844",
+      "uri": "https://kvdbil-images.imgix.net/7296844/86685e0b.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296844/86685e0b.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 22
+    }
+  ],
+  "similarAuctions": [],
+  "activeAuction": {
+    "auctionId": "314356",
+    "closed": true,
+    "countdownInProgress": true,
+    "preliminaryCloseAt": "2026-12-15T20:03:02.749054+00:00",
+    "createdAt": "2026-12-10T15:24:12.572778+00:00",
+    "updatedAt": "2026-12-15T20:03:02.759511+00:00",
+    "vatExcludedBiddingAllowed": false,
+    "reservationPriceReached": true,
+    "bids": [
+      {
+        "id": 18923603,
+        "auctionId": 314356,
+        "bidderAlias": "13",
+        "amount": 51500,
+        "type": "NORMAL",
+        "maxBidId": 11056714,
+        "triggeredBy": 11056714,
+        "createdAt": "2026-12-15T19:59:32.756274+00:00",
+        "updatedAt": "2026-12-15T19:59:32.756282+00:00"
+      },
+      {
+        "id": 18923593,
+        "auctionId": 314356,
+        "bidderAlias": "12",
+        "amount": 51000,
+        "type": "NORMAL",
+        "maxBidId": 11056706,
+        "triggeredBy": 11056706,
+        "createdAt": "2026-12-15T19:56:39.275322+00:00",
+        "updatedAt": "2026-12-15T19:56:39.275331+00:00"
+      },
+      {
+        "id": 18923320,
+        "auctionId": 314356,
+        "bidderAlias": "11",
+        "amount": 50500,
+        "type": "NORMAL",
+        "maxBidId": 11056528,
+        "triggeredBy": 11056528,
+        "createdAt": "2026-12-15T19:13:56.789464+00:00",
+        "updatedAt": "2026-12-15T19:13:56.789501+00:00"
+      },
+      {
+        "id": 18923175,
+        "auctionId": 314356,
+        "bidderAlias": "13",
+        "amount": 50000,
+        "type": "AUTO",
+        "maxBidId": 11055722,
+        "triggeredBy": 11056441,
+        "createdAt": "2026-12-15T18:54:31.606989+00:00",
+        "updatedAt": "2026-12-15T18:54:31.606991+00:00"
+      },
+      {
+        "id": 18923174,
+        "auctionId": 314356,
+        "bidderAlias": "15",
+        "amount": 49500,
+        "type": "NORMAL",
+        "maxBidId": 11056441,
+        "triggeredBy": 11056441,
+        "createdAt": "2026-12-15T18:54:31.606972+00:00",
+        "updatedAt": "2026-12-15T18:54:31.606984+00:00"
+      },
+      {
+        "id": 18922385,
+        "auctionId": 314356,
+        "bidderAlias": "13",
+        "amount": 49000,
+        "type": "AUTO",
+        "maxBidId": 11055722,
+        "triggeredBy": 11055968,
+        "createdAt": "2026-12-15T16:16:45.012980+00:00",
+        "updatedAt": "2026-12-15T16:16:45.012983+00:00"
+      },
+      {
+        "id": 18922384,
+        "auctionId": 314356,
+        "bidderAlias": "14",
+        "amount": 48500,
+        "type": "NORMAL",
+        "maxBidId": 11055968,
+        "triggeredBy": 11055968,
+        "createdAt": "2026-12-15T16:16:45.012970+00:00",
+        "updatedAt": "2026-12-15T16:16:45.012977+00:00"
+      },
+      {
+        "id": 18922348,
+        "auctionId": 314356,
+        "bidderAlias": "13",
+        "amount": 48000,
+        "type": "AUTO",
+        "maxBidId": 11055722,
+        "triggeredBy": 11055948,
+        "createdAt": "2026-12-15T16:11:01.583818+00:00",
+        "updatedAt": "2026-12-15T16:11:01.583820+00:00"
+      },
+      {
+        "id": 18922347,
+        "auctionId": 314356,
+        "bidderAlias": "14",
+        "amount": 47500,
+        "type": "NORMAL",
+        "maxBidId": 11055948,
+        "triggeredBy": 11055948,
+        "createdAt": "2026-12-15T16:11:01.583807+00:00",
+        "updatedAt": "2026-12-15T16:11:01.583815+00:00"
+      },
+      {
+        "id": 18922332,
+        "auctionId": 314356,
+        "bidderAlias": "13",
+        "amount": 47000,
+        "type": "AUTO",
+        "maxBidId": 11055722,
+        "triggeredBy": 11055937,
+        "createdAt": "2026-12-15T15:57:55.435504+00:00",
+        "updatedAt": "2026-12-15T15:57:55.435509+00:00"
+      },
+      {
+        "id": 18922331,
+        "auctionId": 314356,
+        "bidderAlias": "11",
+        "amount": 46500,
+        "type": "NORMAL",
+        "maxBidId": 11055937,
+        "triggeredBy": 11055937,
+        "createdAt": "2026-12-15T15:57:55.435458+00:00",
+        "updatedAt": "2026-12-15T15:57:55.435466+00:00"
+      },
+      {
+        "id": 18922330,
+        "auctionId": 314356,
+        "bidderAlias": "13",
+        "amount": 46000,
+        "type": "AUTO",
+        "maxBidId": 11055722,
+        "triggeredBy": 11055936,
+        "createdAt": "2026-12-15T15:57:40.698641+00:00",
+        "updatedAt": "2026-12-15T15:57:40.698643+00:00"
+      },
+      {
+        "id": 18922329,
+        "auctionId": 314356,
+        "bidderAlias": "11",
+        "amount": 45500,
+        "type": "NORMAL",
+        "maxBidId": 11055936,
+        "triggeredBy": 11055936,
+        "createdAt": "2026-12-15T15:57:40.698632+00:00",
+        "updatedAt": "2026-12-15T15:57:40.698638+00:00"
+      },
+      {
+        "id": 18921972,
+        "auctionId": 314356,
+        "bidderAlias": "13",
+        "amount": 45000,
+        "type": "NORMAL",
+        "maxBidId": 11055722,
+        "triggeredBy": 11055722,
+        "createdAt": "2026-12-15T12:59:49.675690+00:00",
+        "updatedAt": "2026-12-15T12:59:49.675695+00:00"
+      },
+      {
+        "id": 18921971,
+        "auctionId": 314356,
+        "bidderAlias": "12",
+        "amount": 44500,
+        "type": "AUTO",
+        "maxBidId": 11055207,
+        "triggeredBy": 11055721,
+        "createdAt": "2026-12-15T12:59:40.817122+00:00",
+        "updatedAt": "2026-12-15T12:59:40.817126+00:00"
+      },
+      {
+        "id": 18921970,
+        "auctionId": 314356,
+        "bidderAlias": "13",
+        "amount": 44000,
+        "type": "NORMAL",
+        "maxBidId": 11055721,
+        "triggeredBy": 11055721,
+        "createdAt": "2026-12-15T12:59:40.817089+00:00",
+        "updatedAt": "2026-12-15T12:59:40.817116+00:00"
+      },
+      {
+        "id": 18921119,
+        "auctionId": 314356,
+        "bidderAlias": "12",
+        "amount": 43500,
+        "type": "NORMAL",
+        "maxBidId": 11055207,
+        "triggeredBy": 11055207,
+        "createdAt": "2026-12-15T11:08:49.270679+00:00",
+        "updatedAt": "2026-12-15T11:08:49.270687+00:00"
+      },
+      {
+        "id": 18921116,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 43000,
+        "type": "AUTO",
+        "maxBidId": 11053887,
+        "triggeredBy": 11055205,
+        "createdAt": "2026-12-15T11:08:44.374358+00:00",
+        "updatedAt": "2026-12-15T11:08:44.374359+00:00"
+      },
+      {
+        "id": 18921115,
+        "auctionId": 314356,
+        "bidderAlias": "12",
+        "amount": 42500,
+        "type": "NORMAL",
+        "maxBidId": 11055205,
+        "triggeredBy": 11055205,
+        "createdAt": "2026-12-15T11:08:44.374349+00:00",
+        "updatedAt": "2026-12-15T11:08:44.374354+00:00"
+      },
+      {
+        "id": 18921114,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 42000,
+        "type": "AUTO",
+        "maxBidId": 11053887,
+        "triggeredBy": 11055204,
+        "createdAt": "2026-12-15T11:08:37.622361+00:00",
+        "updatedAt": "2026-12-15T11:08:37.622363+00:00"
+      },
+      {
+        "id": 18921113,
+        "auctionId": 314356,
+        "bidderAlias": "12",
+        "amount": 41500,
+        "type": "NORMAL",
+        "maxBidId": 11055204,
+        "triggeredBy": 11055204,
+        "createdAt": "2026-12-15T11:08:37.622352+00:00",
+        "updatedAt": "2026-12-15T11:08:37.622358+00:00"
+      },
+      {
+        "id": 18918821,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 41000,
+        "type": "NORMAL",
+        "maxBidId": 11053887,
+        "triggeredBy": 11053887,
+        "createdAt": "2026-12-15T06:45:18.962011+00:00",
+        "updatedAt": "2026-12-15T06:45:18.962018+00:00"
+      },
+      {
+        "id": 18918818,
+        "auctionId": 314356,
+        "bidderAlias": "11",
+        "amount": 40500,
+        "type": "NORMAL",
+        "maxBidId": 11053885,
+        "triggeredBy": 11053885,
+        "createdAt": "2026-12-15T06:44:17.297924+00:00",
+        "updatedAt": "2026-12-15T06:44:17.297927+00:00"
+      },
+      {
+        "id": 18918817,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 40000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11048038,
+        "triggeredBy": 11053885,
+        "createdAt": "2026-12-15T06:44:17.297912+00:00",
+        "updatedAt": "2026-12-15T06:44:17.297922+00:00"
+      },
+      {
+        "id": 18917968,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 39500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11053409,
+        "createdAt": "2026-12-14T19:49:44.163863+00:00",
+        "updatedAt": "2026-12-14T19:49:44.163864+00:00"
+      },
+      {
+        "id": 18917967,
+        "auctionId": 314356,
+        "bidderAlias": "10",
+        "amount": 39000,
+        "type": "NORMAL",
+        "maxBidId": 11053409,
+        "triggeredBy": 11053409,
+        "createdAt": "2026-12-14T19:49:44.163854+00:00",
+        "updatedAt": "2026-12-14T19:49:44.163860+00:00"
+      },
+      {
+        "id": 18916684,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 38500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11052634,
+        "createdAt": "2026-12-14T16:53:07.763876+00:00",
+        "updatedAt": "2026-12-14T16:53:07.763878+00:00"
+      },
+      {
+        "id": 18916683,
+        "auctionId": 314356,
+        "bidderAlias": "10",
+        "amount": 38000,
+        "type": "NORMAL",
+        "maxBidId": 11052634,
+        "triggeredBy": 11052634,
+        "createdAt": "2026-12-14T16:53:07.763867+00:00",
+        "updatedAt": "2026-12-14T16:53:07.763873+00:00"
+      },
+      {
+        "id": 18916682,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 37500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11052633,
+        "createdAt": "2026-12-14T16:52:35.958075+00:00",
+        "updatedAt": "2026-12-14T16:52:35.958077+00:00"
+      },
+      {
+        "id": 18916681,
+        "auctionId": 314356,
+        "bidderAlias": "10",
+        "amount": 37000,
+        "type": "NORMAL",
+        "maxBidId": 11052633,
+        "triggeredBy": 11052633,
+        "createdAt": "2026-12-14T16:52:35.958067+00:00",
+        "updatedAt": "2026-12-14T16:52:35.958072+00:00"
+      },
+      {
+        "id": 18916677,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 36500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11052630,
+        "createdAt": "2026-12-14T16:52:09.946031+00:00",
+        "updatedAt": "2026-12-14T16:52:09.946033+00:00"
+      },
+      {
+        "id": 18916676,
+        "auctionId": 314356,
+        "bidderAlias": "10",
+        "amount": 36000,
+        "type": "NORMAL",
+        "maxBidId": 11052630,
+        "triggeredBy": 11052630,
+        "createdAt": "2026-12-14T16:52:09.946021+00:00",
+        "updatedAt": "2026-12-14T16:52:09.946028+00:00"
+      },
+      {
+        "id": 18911884,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 35500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11049900,
+        "createdAt": "2026-12-13T20:01:26.237115+00:00",
+        "updatedAt": "2026-12-13T20:01:26.237118+00:00"
+      },
+      {
+        "id": 18911883,
+        "auctionId": 314356,
+        "bidderAlias": "9",
+        "amount": 35000,
+        "type": "NORMAL",
+        "maxBidId": 11049900,
+        "triggeredBy": 11049900,
+        "createdAt": "2026-12-13T20:01:26.237107+00:00",
+        "updatedAt": "2026-12-13T20:01:26.237112+00:00"
+      },
+      {
+        "id": 18911880,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 34500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11049898,
+        "createdAt": "2026-12-13T20:01:16.208822+00:00",
+        "updatedAt": "2026-12-13T20:01:16.208824+00:00"
+      },
+      {
+        "id": 18911879,
+        "auctionId": 314356,
+        "bidderAlias": "9",
+        "amount": 34000,
+        "type": "NORMAL",
+        "maxBidId": 11049898,
+        "triggeredBy": 11049898,
+        "createdAt": "2026-12-13T20:01:16.208813+00:00",
+        "updatedAt": "2026-12-13T20:01:16.208819+00:00"
+      },
+      {
+        "id": 18911876,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 33500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11049896,
+        "createdAt": "2026-12-13T20:01:01.484378+00:00",
+        "updatedAt": "2026-12-13T20:01:01.484382+00:00"
+      },
+      {
+        "id": 18911875,
+        "auctionId": 314356,
+        "bidderAlias": "9",
+        "amount": 33000,
+        "type": "NORMAL",
+        "maxBidId": 11049896,
+        "triggeredBy": 11049896,
+        "createdAt": "2026-12-13T20:01:01.484366+00:00",
+        "updatedAt": "2026-12-13T20:01:01.484374+00:00"
+      },
+      {
+        "id": 18911873,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 31500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11049894,
+        "createdAt": "2026-12-13T20:00:40.274426+00:00",
+        "updatedAt": "2026-12-13T20:00:40.274431+00:00"
+      },
+      {
+        "id": 18911872,
+        "auctionId": 314356,
+        "bidderAlias": "9",
+        "amount": 31000,
+        "type": "NORMAL",
+        "maxBidId": 11049894,
+        "triggeredBy": 11049894,
+        "createdAt": "2026-12-13T20:00:40.274411+00:00",
+        "updatedAt": "2026-12-13T20:00:40.274421+00:00"
+      },
+      {
+        "id": 18911869,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 30500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11049891,
+        "createdAt": "2026-12-13T20:00:22.896993+00:00",
+        "updatedAt": "2026-12-13T20:00:22.896995+00:00"
+      },
+      {
+        "id": 18911868,
+        "auctionId": 314356,
+        "bidderAlias": "9",
+        "amount": 30000,
+        "type": "NORMAL",
+        "maxBidId": 11049891,
+        "triggeredBy": 11049891,
+        "createdAt": "2026-12-13T20:00:22.896983+00:00",
+        "updatedAt": "2026-12-13T20:00:22.896990+00:00"
+      },
+      {
+        "id": 18911865,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 29500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11049889,
+        "createdAt": "2026-12-13T20:00:07.754031+00:00",
+        "updatedAt": "2026-12-13T20:00:07.754035+00:00"
+      },
+      {
+        "id": 18911864,
+        "auctionId": 314356,
+        "bidderAlias": "9",
+        "amount": 29000,
+        "type": "NORMAL",
+        "maxBidId": 11049889,
+        "triggeredBy": 11049889,
+        "createdAt": "2026-12-13T20:00:07.754020+00:00",
+        "updatedAt": "2026-12-13T20:00:07.754028+00:00"
+      },
+      {
+        "id": 18911861,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 28500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11049887,
+        "createdAt": "2026-12-13T19:59:52.702477+00:00",
+        "updatedAt": "2026-12-13T19:59:52.702479+00:00"
+      },
+      {
+        "id": 18911860,
+        "auctionId": 314356,
+        "bidderAlias": "9",
+        "amount": 28000,
+        "type": "NORMAL",
+        "maxBidId": 11049887,
+        "triggeredBy": 11049887,
+        "createdAt": "2026-12-13T19:59:52.702466+00:00",
+        "updatedAt": "2026-12-13T19:59:52.702474+00:00"
+      },
+      {
+        "id": 18911855,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 27500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11049884,
+        "createdAt": "2026-12-13T19:59:24.628394+00:00",
+        "updatedAt": "2026-12-13T19:59:24.628396+00:00"
+      },
+      {
+        "id": 18911854,
+        "auctionId": 314356,
+        "bidderAlias": "9",
+        "amount": 27000,
+        "type": "NORMAL",
+        "maxBidId": 11049884,
+        "triggeredBy": 11049884,
+        "createdAt": "2026-12-13T19:59:24.628385+00:00",
+        "updatedAt": "2026-12-13T19:59:24.628391+00:00"
+      },
+      {
+        "id": 18909009,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 26500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11048236,
+        "createdAt": "2026-12-12T18:44:24.880113+00:00",
+        "updatedAt": "2026-12-12T18:44:24.880116+00:00"
+      },
+      {
+        "id": 18909008,
+        "auctionId": 314356,
+        "bidderAlias": "7",
+        "amount": 26000,
+        "type": "NORMAL",
+        "maxBidId": 11048236,
+        "triggeredBy": 11048236,
+        "createdAt": "2026-12-12T18:44:24.880100+00:00",
+        "updatedAt": "2026-12-12T18:44:24.880108+00:00"
+      },
+      {
+        "id": 18908968,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 20500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11048213,
+        "createdAt": "2026-12-12T17:52:13.245832+00:00",
+        "updatedAt": "2026-12-12T17:52:13.245834+00:00"
+      },
+      {
+        "id": 18908967,
+        "auctionId": 314356,
+        "bidderAlias": "8",
+        "amount": 20000,
+        "type": "NORMAL",
+        "maxBidId": 11048213,
+        "triggeredBy": 11048213,
+        "createdAt": "2026-12-12T17:52:13.245822+00:00",
+        "updatedAt": "2026-12-12T17:52:13.245829+00:00"
+      },
+      {
+        "id": 18908966,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 18500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11048212,
+        "createdAt": "2026-12-12T17:52:02.574530+00:00",
+        "updatedAt": "2026-12-12T17:52:02.574532+00:00"
+      },
+      {
+        "id": 18908965,
+        "auctionId": 314356,
+        "bidderAlias": "8",
+        "amount": 18000,
+        "type": "NORMAL",
+        "maxBidId": 11048212,
+        "triggeredBy": 11048212,
+        "createdAt": "2026-12-12T17:52:02.574522+00:00",
+        "updatedAt": "2026-12-12T17:52:02.574527+00:00"
+      },
+      {
+        "id": 18908964,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 17500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11048211,
+        "createdAt": "2026-12-12T17:51:52.038758+00:00",
+        "updatedAt": "2026-12-12T17:51:52.038761+00:00"
+      },
+      {
+        "id": 18908963,
+        "auctionId": 314356,
+        "bidderAlias": "8",
+        "amount": 17000,
+        "type": "NORMAL",
+        "maxBidId": 11048211,
+        "triggeredBy": 11048211,
+        "createdAt": "2026-12-12T17:51:52.038745+00:00",
+        "updatedAt": "2026-12-12T17:51:52.038754+00:00"
+      },
+      {
+        "id": 18908661,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 16500,
+        "type": "AUTO",
+        "maxBidId": 11048038,
+        "triggeredBy": 11048042,
+        "createdAt": "2026-12-12T13:30:52.285139+00:00",
+        "updatedAt": "2026-12-12T13:30:52.285142+00:00"
+      },
+      {
+        "id": 18908660,
+        "auctionId": 314356,
+        "bidderAlias": "7",
+        "amount": 16000,
+        "type": "NORMAL",
+        "maxBidId": 11048042,
+        "triggeredBy": 11048042,
+        "createdAt": "2026-12-12T13:30:52.285124+00:00",
+        "updatedAt": "2026-12-12T13:30:52.285136+00:00"
+      },
+      {
+        "id": 18908654,
+        "auctionId": 314356,
+        "bidderAlias": "6",
+        "amount": 15500,
+        "type": "NORMAL",
+        "maxBidId": 11048038,
+        "triggeredBy": 11048038,
+        "createdAt": "2026-12-12T13:03:51.650062+00:00",
+        "updatedAt": "2026-12-12T13:03:51.650064+00:00"
+      },
+      {
+        "id": 18908653,
+        "auctionId": 314356,
+        "bidderAlias": "5",
+        "amount": 15000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11047743,
+        "triggeredBy": 11048038,
+        "createdAt": "2026-12-12T13:03:51.650053+00:00",
+        "updatedAt": "2026-12-12T13:03:51.650059+00:00"
+      },
+      {
+        "id": 18908131,
+        "auctionId": 314356,
+        "bidderAlias": "5",
+        "amount": 3500,
+        "type": "NORMAL",
+        "maxBidId": 11047743,
+        "triggeredBy": 11047743,
+        "createdAt": "2026-12-12T00:52:38.715187+00:00",
+        "updatedAt": "2026-12-12T00:52:38.715191+00:00"
+      },
+      {
+        "id": 18908130,
+        "auctionId": 314356,
+        "bidderAlias": "4",
+        "amount": 3000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11047584,
+        "triggeredBy": 11047743,
+        "createdAt": "2026-12-12T00:52:38.715175+00:00",
+        "updatedAt": "2026-12-12T00:52:38.715182+00:00"
+      },
+      {
+        "id": 18907845,
+        "auctionId": 314356,
+        "bidderAlias": "4",
+        "amount": 2500,
+        "type": "NORMAL",
+        "maxBidId": 11047584,
+        "triggeredBy": 11047584,
+        "createdAt": "2026-12-11T20:38:29.814190+00:00",
+        "updatedAt": "2026-12-11T20:38:29.814192+00:00"
+      },
+      {
+        "id": 18907844,
+        "auctionId": 314356,
+        "bidderAlias": "3",
+        "amount": 2000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11047561,
+        "triggeredBy": 11047584,
+        "createdAt": "2026-12-11T20:38:29.814182+00:00",
+        "updatedAt": "2026-12-11T20:38:29.814188+00:00"
+      },
+      {
+        "id": 18907805,
+        "auctionId": 314356,
+        "bidderAlias": "3",
+        "amount": 1500,
+        "type": "NORMAL",
+        "maxBidId": 11047561,
+        "triggeredBy": 11047561,
+        "createdAt": "2026-12-11T20:17:59.229503+00:00",
+        "updatedAt": "2026-12-11T20:17:59.229511+00:00"
+      },
+      {
+        "id": 18907507,
+        "auctionId": 314356,
+        "bidderAlias": "2",
+        "amount": 1000,
+        "type": "NORMAL",
+        "maxBidId": 11047378,
+        "triggeredBy": 11047378,
+        "createdAt": "2026-12-11T16:11:54.827625+00:00",
+        "updatedAt": "2026-12-11T16:11:54.827632+00:00"
+      },
+      {
+        "id": 18905488,
+        "auctionId": 314356,
+        "bidderAlias": "1",
+        "amount": 500,
+        "type": "NORMAL",
+        "maxBidId": 11046207,
+        "triggeredBy": 11046207,
+        "createdAt": "2026-12-11T10:04:14.066930+00:00",
+        "updatedAt": "2026-12-11T10:04:14.066937+00:00"
+      }
+    ],
+    "myBidderAlias": null,
+    "myMaxBid": null,
+    "highestBid": {
+      "id": 18923603,
+      "auctionId": 314356,
+      "bidderAlias": null,
+      "amount": 51500,
+      "type": "NORMAL",
+      "maxBidId": 11056714,
+      "triggeredBy": 11056714,
+      "createdAt": "2026-12-15T19:59:32.756274+00:00",
+      "updatedAt": "2026-12-15T19:59:32.756282+00:00",
+      "eurAmount": 4570
+    },
+    "buyNowAvailable": false,
+    "releasing": null,
+    "isHighestBidLowerThanResidualLoanValue": false
+  },
+  "checkoutOrder": null,
+  "previewImage": "https://kvdbil-images.imgix.net/7296844/532802c2.jpg",
+  "_list_meta": {
+    "id": "314356",
+    "slug": "renault-captur-1-2-tce-120hk",
+    "auctionType": "BIDDING",
+    "closedAt": "2026-12-15T20:03:02.756472+00:00",
+    "updatedAt": "2026-12-15T20:03:02.830405+00:00"
+  },
+  "_scraped_at": "2026-12-15T20:35:50.026203+00:00",
+  "_url": "https://www.kvd.se/auktioner/renault-captur-1-2-tce-120hk-314356"
+}
