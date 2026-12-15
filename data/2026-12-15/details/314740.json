@@ -1,0 +1,2576 @@
+{
+  "id": "314740",
+  "auctionType": "BIDDING",
+  "biddingFee": "4425.00",
+  "biddingFeeCorporate": "5613.00",
+  "mediationFee": 0,
+  "mediationFeeCorporate": 0,
+  "buyNow": false,
+  "closedAt": "2026-12-15T10:17:13.609583+00:00",
+  "publishedAt": "2026-12-10T15:21:14.252071+00:00",
+  "countdownDuration": 210,
+  "countdownStartAt": "2026-12-15T10:09:30+00:00",
+  "createdAt": "2026-12-10T13:51:40.152183+00:00",
+  "readyForAuctionAt": "2026-12-14",
+  "currency": "SEK",
+  "maxBidRaise": 100000,
+  "minBidRaise": 500,
+  "startBid": 36000,
+  "openedAt": "2026-12-10T15:21:14.240432+00:00",
+  "processObjectId": "7295850",
+  "readyForCheckout": true,
+  "soldFor": 88500,
+  "sellMethod": "BIDDING",
+  "slug": "renault-express-1-5-dci-skap-95hk",
+  "auctionUrl": "https://www.kvd.se/auktioner/renault-express-1-5-dci-skap-95hk-314740",
+  "state": "WINNER_CHECKOUT_PENDING",
+  "targetedAuctionGroupId": null,
+  "updatedAt": "2026-12-15T10:17:13.760824+00:00",
+  "releasing": null,
+  "loan": {
+    "loanCost": 754,
+    "loanCostBuyNow": null
+  },
+  "buyNowAmount": null,
+  "buyNowAvailable": false,
+  "buyNowUntil": null,
+  "eligibleForAdditionalServices": true,
+  "comingSoon": false,
+  "preliminaryPrice": 115000,
+  "maxAllowedBid": 172500,
+  "isReserved": false,
+  "isSoldByBuyNow": false,
+  "favouriteCount": 18,
+  "eurBuyNowAmount": null,
+  "winningBid": {
+    "id": 18920592,
+    "type": "NORMAL",
+    "amount": 88500,
+    "auctionId": 314740,
+    "createdAt": "2026-12-15T10:13:43.605133+00:00",
+    "maxBidId": 11054906,
+    "updatedAt": "2026-12-15T10:13:43.605138+00:00",
+    "bidderAlias": null,
+    "triggeredBy": 11054906,
+    "evaluationType": "AUTOMATIC"
+  },
+  "processObject": {
+    "isReleasable": false,
+    "testDriveAllowed": true,
+    "sellMethod": "BIDDING",
+    "properties": {
+      "odometerUnit": "km",
+      "saleLimitedToCorporate": false,
+      "length": 4393,
+      "inspectionValidToDate": "2027-09-30",
+      "equipment": [
+        "AC",
+        "Antisladdsystem",
+        "Antispinn",
+        "Assistanssystem",
+        "Bluetooth",
+        "Elhiss fram",
+        "Elspeglar",
+        "Farthållare",
+        "Fastmonterad dragkrok",
+        "Fjärrlås",
+        "Motorvärmare",
+        "Parkeringssensorer bak",
+        "Parkeringsvärmare med tidur",
+        "Radio",
+        "Regnsensor",
+        "Start/Stop-funktion",
+        "Stolsvärme fram",
+        "USB-ingång"
+      ],
+      "finishType": "Solid",
+      "textile": "Delläder",
+      "initialTrafficDate": "2021-10-05",
+      "formattedEquipment": [
+        {
+          "key": "AC",
+          "title": "AC",
+          "description": "Luftkonditionering utan möjlighet till automatisk temperaturinställning",
+          "priority": 0
+        },
+        {
+          "key": "ANTISLADDSYSTEM",
+          "title": "Antisladdsystem",
+          "description": "Ett system som känner av om bilen håller på att sladda. Genom att bromsa enskilda hjul stabiliseras bilen och sladden förhindras, även kallat ESP.",
+          "priority": 1
+        },
+        {
+          "key": "ANTISPINN",
+          "title": "Antispinn",
+          "description": "Hjälpsystem som förhindrar att hjulen spinner",
+          "priority": 2
+        },
+        {
+          "key": "ASSISTANSSYSTEM",
+          "title": "Assistanssystem",
+          "description": "Uppkopplad tjänst för att exempelvis kunna kontrollera din bil på distans med hjälp av en mobilapp. Funktioner som bygger på 2G eller 3G-uppkoppling kan sluta fungera i samband med att dessa nätverk stängs ner av operatörerna.",
+          "priority": 3
+        },
+        {
+          "key": "BLUETOOTH",
+          "title": "Bluetooth",
+          "description": "Trådlös uppkoppling mot mobila enheter",
+          "priority": 4
+        },
+        {
+          "key": "ELHISS_FRAM",
+          "title": "Elhiss fram",
+          "description": "Elektronisk fönsterhiss fram",
+          "priority": 5
+        },
+        {
+          "key": "ELSPEGLAR",
+          "title": "Elspeglar",
+          "description": "Elektroniskt ställbara sidospeglar",
+          "priority": 6
+        },
+        {
+          "key": "FARTHALLARE",
+          "title": "Farthållare",
+          "description": "Elektroniskt system som håller inprogrammerad hastighet",
+          "priority": 7
+        },
+        {
+          "key": "FASTMONTERAD_DRAGKROK",
+          "title": "Fastmonterad dragkrok",
+          "description": " Anordning för att dra exempelvis personbilssläp, båttrailer mm. Fastmonterad på bilen.",
+          "priority": 8
+        },
+        {
+          "key": "FJARRLAS",
+          "title": "Fjärrlås",
+          "description": "Möjliggör att du på distans kan låsa och låsa upp bilen",
+          "priority": 9
+        },
+        {
+          "key": "MOTORVARMARE",
+          "title": "Motorvärmare",
+          "description": null,
+          "priority": 10
+        },
+        {
+          "key": "PARKERINGSSENSORER_BAK",
+          "title": "Parkeringssensorer bak",
+          "description": "Sensorer på stötfångare baktill som varnar för hinder bakom bilen",
+          "priority": 11
+        },
+        {
+          "key": "PARKERINGSVARMARE_MED_TIDUR",
+          "title": "Parkeringsvärmare med tidur",
+          "description": null,
+          "priority": 12
+        },
+        {
+          "key": "RADIO",
+          "title": "Radio",
+          "description": "Radiospelare",
+          "priority": 13
+        },
+        {
+          "key": "REGNSENSOR",
+          "title": "Regnsensor",
+          "description": "Automatiska vindrutetorkare, sensorer som reagerar på vatten",
+          "priority": 14
+        },
+        {
+          "key": "START_STOP_FUNKTION",
+          "title": "Start/Stopp-funktion",
+          "description": "Automatisk på och avstängning av motor vid exempelvis trafikljus",
+          "priority": 15
+        },
+        {
+          "key": "STOLSVARME_FRAM",
+          "title": "Stolsvärme fram",
+          "description": "Olika nivåer av värme i stolarna fram som ställs in via en knapp",
+          "priority": 16
+        },
+        {
+          "key": "USB_INGANG",
+          "title": "USB-ingång",
+          "description": "Inkoppling av mobil enhet via USB-kontakt",
+          "priority": 17
+        }
+      ],
+      "exteriorColor": "White",
+      "modelYear": 2021,
+      "brand": "Renault",
+      "title": "Renault Express 1.5 dCi Skåp (95hk)",
+      "heavyEquipment": false,
+      "mustExport": false,
+      "exportable": true,
+      "totalWeight": 2002,
+      "odometerReading": 81080,
+      "registrationPlateCountry": "se",
+      "deductibleVat": true,
+      "inspectionPeriod": "2026-07-29 - 2027-09-30",
+      "numberOfPreviousOwners": 2,
+      "manufactureMonth": "202104",
+      "maxPullWeightB": 1498,
+      "gearbox": "Manual",
+      "registrationCountry": "se",
+      "mediation": true,
+      "familyName": "Express",
+      "maxPayload": 601,
+      "importedForPersonalUse": false,
+      "towbar": true,
+      "ecoFriendly": false,
+      "grades": {
+        "TOTAL": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "value": 2,
+          "min": 1,
+          "max": 3
+        },
+        "BRAKES": {
+          "value": 3,
+          "min": 1,
+          "max": 3
+        },
+        "INTERIOR": {
+          "value": 4,
+          "min": 1,
+          "max": 5
+        },
+        "EXTERIOR": {
+          "value": 4,
+          "min": 1,
+          "max": 5
+        },
+        "ENGINE_AND_GEARBOX": {
+          "value": 3,
+          "min": 1,
+          "max": 3
+        }
+      },
+      "hasUnpaidLoan": false,
+      "remarks": {
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "id": "0",
+            "key": "Halvljus vänster ur funktion",
+            "category": "TECHNOLOGY_AND_EQUIPMENT"
+          }
+        ],
+        "BRAKES": [],
+        "INTERIOR": [
+          {
+            "id": "0",
+            "key": "Spår av tidigare utrustning",
+            "category": "INTERIOR"
+          }
+        ],
+        "EXTERIOR": [
+          {
+            "id": "0",
+            "key": "Spår efter tidigare dekor",
+            "category": "EXTERIOR"
+          }
+        ],
+        "ENGINE_AND_GEARBOX": [],
+        "TIRES": [
+          {
+            "id": "0",
+            "key": "Fälgar på bilen kantstötta",
+            "category": "TIRES"
+          }
+        ]
+      },
+      "remarksLocalized": {
+        "TIRES": "Fälgar på bilen kantstötta",
+        "BRAKES": null,
+        "EXTERIOR": "Spår efter tidigare dekor",
+        "INTERIOR": "Spår av tidigare utrustning",
+        "ENGINE_AND_GEARBOX": null,
+        "TECHNOLOGY_AND_EQUIPMENT": "Halvljus vänster ur funktion"
+      },
+      "registrationPlate": "APX31W",
+      "width": 1775,
+      "height": 1805,
+      "chassisNumber": "VF1RJK00567560546",
+      "drivingBan": false,
+      "dateOfInspection": "2026-07-29",
+      "numberOfKeys": 2,
+      "environmentalClassEuro": "6",
+      "fuels": [
+        {
+          "enginePower": 95,
+          "co2": 111,
+          "consumption": 4.4,
+          "fuelCode": "Diesel"
+        }
+      ],
+      "body": "Van",
+      "curbWeight": 1401,
+      "taxFee": 2892,
+      "modelName": "Express 1.5 dCi Skåp (95hk)",
+      "numberOfSeats": 2,
+      "isRepairObject": false,
+      "residualLoanValue": 0,
+      "taxWeight": 2000,
+      "heading1": "Renault Express",
+      "heading2": "1.5 dCi Skåp",
+      "heading3": null
+    },
+    "id": "7295850",
+    "initialBuyNowAmount": null,
+    "presentationApproved": false,
+    "objectType": "LIGHT_TRUCK",
+    "conditionClassification": "TESTED",
+    "vehicleType": "LIGHT_TRANSPORT",
+    "baseObjectId": "530332",
+    "certified": false,
+    "statisticalValuation": {
+      "marketPrice": 123100,
+      "bpOrange": 123100,
+      "bpGreen": null,
+      "bpWhite": 123100
+    },
+    "leaseReturnProperties": {},
+    "car360Spin": null,
+    "offsiteSalesContact": null,
+    "proactiveBrokering": null,
+    "buyNowAmount": null,
+    "reducedPrice": false,
+    "baseObject": {
+      "exteriorColor": "White",
+      "id": "530332",
+      "gearbox": "Manual",
+      "baseObjectType": "LIGHT_TRUCK",
+      "authorityRegisterInformation": {
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2812,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 163,
+          "numAxleShafts": 2,
+          "passengerAirBag": true,
+          "tyreDimensionRear": "185/65 R15 (88) T",
+          "tyreDimensionFront": "185/65 R15 (88) T",
+          "dualSteeringControl": null
+        },
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": 111,
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Diesel",
+              "hcThcNox": "",
+              "consumption": 4.4,
+              "noiseLevel": 70,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "4,4",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": 4.8,
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": 4.1,
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": "EURO 6",
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": "6"
+        },
+        "vehicleInformation": {
+          "vin": "VF1RJK00567560546",
+          "body": "BB",
+          "type": "LIGHT_TRUCK",
+          "year": "2021",
+          "model": "EXPRESS",
+          "rawType": "LB",
+          "modelYear": null,
+          "categoryEu": "e2*2007/46*0717*01",
+          "groupNumber": "RN 937142",
+          "modelNumber": "RN 000000",
+          "chassisNumber": "VF1RJK00567560546",
+          "exteriorColor": "White",
+          "fabricAndMake": "RENAULT",
+          "baseObjectType": "LIGHT_TRUCK",
+          "manufactureCode": null,
+          "manufactureMonth": "202104",
+          "registrationDate": "2021-05-21",
+          "initialTrafficDate": "2021-10-05",
+          "registrationPlateReused": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 77949,
+              "dateOfInspection": "2026-07-29"
+            },
+            {
+              "inspectionType": "5",
+              "odometerReading": 38119,
+              "dateOfInspection": "2024-09-17"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 77949,
+          "inspectionPeriod": "2026-07-29 - 2027-09-30",
+          "dateOfInspection": "2026-07-29",
+          "inspectionValidToDate": "2027-09-30",
+          "inspectionExemptionGroup": null
+        },
+        "generalTechSpecification": {
+          "eeg": "e2*2007/46*0717*01",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 70,
+              "enginePowerHp": 95,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 1775,
+          "height": 1805,
+          "length": 4393,
+          "gearbox": "Manual",
+          "variant": "FD0",
+          "version": "AB6TA13C2130",
+          "taxWeight": 2000,
+          "curbWeight": 1401,
+          "maxPayload": 601,
+          "totalWeight": 2002,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "1461",
+          "numPassengers": "1",
+          "numberOfSeats": 2,
+          "fourWheelDrive": false,
+          "maxPullWeightB": 1498,
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": null,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "vehicleStatus": {
+          "tax": 2892
+        },
+        "registrationInformation": {
+          "registrationPlate": "APX31W",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        }
+      },
+      "registrationCountry": "se",
+      "odometerUnit": "km",
+      "earliestAvailableAt": null,
+      "brand": "Renault",
+      "familyName": "Express",
+      "fuels": [
+        {
+          "fuelCode": "Diesel",
+          "powerUnit": "EG",
+          "enginePower": 70,
+          "enginePowerHp": 95,
+          "fuelTankVolume": ""
+        }
+      ],
+      "body": "Van",
+      "year": "2021",
+      "fabricAndMake": "RENAULT",
+      "modelName": "Express 1.5 dCi Skåp (95hk)",
+      "odometerReading": null,
+      "salesFlow": "CORPORATE_CARS",
+      "createdAt": "2026-11-18T07:39:05.963258+00:00",
+      "modelId": null,
+      "registrationPlate": "APX31W",
+      "state": "MANUAL_VALUATION_PENDING",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": "Renault",
+          "body": "Van",
+          "modelName": "Express 1.5 dCi Skåp (95hk)",
+          "familyName": "Express"
+        },
+        "year": "2021"
+      }
+    },
+    "createdAt": "2026-11-18 07:39:06.299377+00:00",
+    "displayCar360Spin": true,
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": true,
+      "insurance": true,
+      "finance": true,
+      "warranty": true,
+      "extraTires": false
+    },
+    "isFixedPrice": false,
+    "state": "AUCTION_RESOLUTION",
+    "exportable": true,
+    "deductibleVat": true,
+    "collisionWarranty": null,
+    "title": "Renault Express 1.5 dCi Skåp (95hk)",
+    "brand": "Renault",
+    "familyName": "Express",
+    "modelName": "Express 1.5 dCi Skåp (95hk)",
+    "package": null,
+    "heading1": "Renault Express",
+    "heading2": "1.5 dCi Skåp",
+    "heading3": null,
+    "media": [
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/402fabce.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/402fabce.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 1
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/8f48b910.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/8f48b910.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/b3bfa32d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/b3bfa32d.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 3
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/45c07333.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/45c07333.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 4
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/98935b88.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/98935b88.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/aa59440a.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/aa59440a.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 6
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/f9cdcfca.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/f9cdcfca.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/37e93505.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/37e93505.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/5bde21be.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/5bde21be.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/acfbfa15.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/acfbfa15.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/56b385f5.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/56b385f5.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/fff0ef27.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/fff0ef27.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 11
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/25a44fca.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/25a44fca.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 13
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/3f978ad0.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/3f978ad0.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 15
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/de36af7b.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/de36af7b.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 17
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/0d5c81a3.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/0d5c81a3.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 19
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/a7763efb.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/a7763efb.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 21
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/678366f1.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/678366f1.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 23
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/4ce4ad2c.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/4ce4ad2c.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 25
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/b36320c5.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/b36320c5.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 29
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/68585788.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/68585788.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 33
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/d8e60207.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/d8e60207.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 34
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/d951f887.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/d951f887.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 35
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/91aeff55.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/91aeff55.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 36
+      },
+      {
+        "processObjectId": "7295850",
+        "uri": "https://kvdbil-images.imgix.net/7295850/2efcc17d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/2efcc17d.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 37
+      }
+    ],
+    "locationInfo": {
+      "id": "558860",
+      "processObjectId": "7295850",
+      "locationType": "FACILITY",
+      "createdAt": "2026-11-23T08:16:07.333492+00:00",
+      "updatedAt": "2026-11-23T08:16:07.333496+00:00",
+      "facilityId": "5c29b210-3560-475a-8ffd-fa069bd4fbaa",
+      "parkingZone": "A",
+      "parkingNumber": null,
+      "outgoingTime": null,
+      "leftAt": null,
+      "outgoingType": null,
+      "publicFacilityId": "5c29b210-3560-475a-8ffd-fa069bd4fbaa",
+      "facility": {
+        "id": "5c29b210-3560-475a-8ffd-fa069bd4fbaa",
+        "name": "Åkersberga (Brännbacken)",
+        "operator": "KVD",
+        "legacyIdentifiers": [
+          "STHLM, Brännbacken",
+          "Åkersberga (Brännbacken)"
+        ],
+        "objectTypes": [
+          "LIGHT_TRANSPORT",
+          "RECREATIONAL_VEHICLE",
+          "HEAVY_TRANSPORT",
+          "MACHINES"
+        ],
+        "createdAt": "2023-11-14T08:41:55.066545+00:00",
+        "calendarOrganisationalUnitId": "33",
+        "parkingAreas": [],
+        "active": true,
+        "latitude": 59.50360655861917,
+        "longitude": 18.38039552464276,
+        "distance": null,
+        "address": "Brännbacksvägen 11",
+        "postCode": "18491",
+        "city": "Åkersberga",
+        "facilityType": "MAXI",
+        "facilityMapUrl": "https://www.google.com/maps/dir/59.50360655861917,18.38039552464276/@59.50360655861917,18.38039552464276,z13",
+        "contactPhone": "+46101651400",
+        "contactEmail": "akersberga.brannbacken@kvdbil.se",
+        "allowIncomingTransport": true,
+        "allowLeaseReturns": true,
+        "allowUnplannedDropOffFleetManager": true,
+        "parentFacilityId": null,
+        "publicFacilityId": "5c29b210-3560-475a-8ffd-fa069bd4fbaa"
+      }
+    },
+    "valuation": {
+      "id": 241624,
+      "processObjectId": "7295850",
+      "valuatorComment": {
+        "da": "Her kommer en Renault Express, som passer til dig, der ønsker en praktisk og fleksibel bil til både hverdag og arbejde. Del-læderindtræk giver en behagelig følelse i kabinen, og anhængertræk gør det nemt, når du skal have en trailer eller cykler med. Hjælpesystemer, fartpilot, AC og bluetooth gør hver tur komfortabel og sikker. Synet til september 2027.",
+        "de": "Hier kommt ein Renault Express, der für Sie geeignet ist, wenn Sie ein praktisches und flexibles Fahrzeug für Alltag und Arbeit suchen. Teil-Leder-Ausstattung sorgt für ein angenehmes Gefühl im Innenraum, und eine Anhängerkupplung erleichtert das Mitnehmen von Anhängern oder Fahrrädern. Assistenzsysteme, Tempomat, Klimaanlage und Bluetooth machen jede Fahrt komfortabel und sicher. Geprüft bis September 2027.",
+        "en": "Here comes a Renault Express suited for those who want a practical and flexible car for both everyday use and work. Partial leather upholstery provides a comfortable feel in the cabin, and the tow bar makes it easy when you need to carry a trailer or bicycles. Assistance systems, cruise control, AC, and Bluetooth make every trip comfortable and safe. Inspected until September 2027.",
+        "et": "Siin on Renault Express, mis sobib neile, kes otsivad praktilist ja paindlikku autot nii igapäevaseks kasutamiseks kui tööks. Osaline nahkpolster annab kabiinile meeldiva tunde ja haakekonks teeb lihtsaks haagise või jalgrataste kaasaveo. Abisüsteemid, tempomaat, kliimaseade ja Bluetooth muudavad iga sõidu mugavaks ja turvaliseks. Kontrollitud kuni septembrini 2027.",
+        "fi": "Tässä on Renault Express, joka sopii sinulle, joka haluat käytännöllisen ja joustavan auton sekä arkeen että työhön. Osittainen nahkaverhoilu tarjoaa miellyttävän tuntuman ohjaamossa, ja vetokoukku tekee peräkärryn tai polkupyörien kuljettamisesta helppoa. Avustinjärjestelmät, vakionopeudensäädin, ilmastointi ja Bluetooth tekevät jokaisesta matkasta mukavan ja turvallisen. Katsastettu syyskuuhun 2027 asti.",
+        "pl": "Oto Renault Express, odpowiedni dla osób, które chcą praktyczny i elastyczny samochód zarówno do codziennego użytku, jak i pracy. Częściowe skórzane wykończenie zapewnia przyjemne odczucie w kabinie, a hak holowniczy ułatwia przewóz przyczepy lub rowerów. Systemy wsparcia, tempomat, klimatyzacja oraz Bluetooth sprawiają, że każda podróż jest wygodna i bezpieczna. Badanie techniczne ważne do września 2027.",
+        "sv": "Här kommer en Renault Express som passar dig som vill ha en praktisk och flexibel bil för både vardag och jobb. Delläderinredning ger en skön känsla i kupén och dragkrok gör det enkelt när du behöver ta med släp eller cyklar. Assistanssystem, farthållare, AC och bluetooth gör varje resa bekväm och trygg. Besiktigad till september 2027."
+      },
+      "generatedValuatorComment": {
+        "en": "",
+        "sv": "Här kommer en Renault Express som passar dig som vill ha en praktisk och flexibel bil för både vardag och jobb. Delläderinredning ger en skön känsla i kupén och dragkrok gör det enkelt när du behöver ta med släp eller cyklar. Assistanssystem, farthållare, AC och bluetooth gör varje resa bekväm och trygg. Besiktigad till september 2027."
+      },
+      "carDealerPrice": 115000,
+      "endUserTestProtocol": {
+        "tires": {
+          "extraTires": {
+            "other": {
+              "rimSize": "15",
+              "rimType": "Plåtfälg",
+              "tireType": "Sommardäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "SUMMER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 3,
+              "frontLeft": 2,
+              "rearRight": 3,
+              "frontRight": 2
+            },
+            "treadDepths": {
+              "rearLeft": 5,
+              "frontLeft": 4,
+              "rearRight": 5,
+              "frontRight": 4
+            }
+          },
+          "mountedTires": {
+            "other": {
+              "rimSize": "15",
+              "rimType": "Alu.fälg",
+              "tireType": "Odubbade vinterdäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "UNSTUDDED_WINTER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 3,
+              "frontLeft": 3,
+              "rearRight": 3,
+              "frontRight": 3
+            },
+            "treadDepths": {
+              "rearLeft": 6,
+              "frontLeft": 6,
+              "rearRight": 6,
+              "frontRight": 6
+            }
+          }
+        },
+        "grades": {
+          "TOTAL": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "BRAKES": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          },
+          "EXTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 4
+          },
+          "INTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 4
+          },
+          "ENGINE_AND_GEARBOX": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          },
+          "TECHNOLOGY_AND_EQUIPMENT": {
+            "max": 3,
+            "min": 1,
+            "value": 2
+          }
+        },
+        "towbar": true,
+        "remarks": {
+          "BRAKES": [],
+          "EXTERIOR": [
+            {
+              "id": "72958502",
+              "key": "Spår efter tidigare dekor.",
+              "other": null,
+              "point": 0,
+              "category": "EXTERIOR",
+              "text": "Spår efter tidigare dekor."
+            }
+          ],
+          "INTERIOR": [
+            {
+              "id": "72958501",
+              "key": "Spår av tidigare utrustning.",
+              "other": null,
+              "point": 0,
+              "category": "INTERIOR",
+              "text": "Spår av tidigare utrustning."
+            }
+          ],
+          "ENGINE_AND_GEARBOX": [],
+          "TECHNOLOGY_AND_EQUIPMENT": [
+            {
+              "id": "72958504",
+              "key": "Halvljus vänster ur funktion.",
+              "other": null,
+              "point": 0,
+              "category": "TECHNOLOGY_AND_EQUIPMENT",
+              "text": "Halvljus vänster ur funktion."
+            }
+          ]
+        },
+        "textile": "Delläder",
+        "boatType": null,
+        "equipment": [
+          "Assistanssystem",
+          "AC",
+          "Bluetooth",
+          "Farthållare",
+          "Motorvärmare",
+          "Start/Stop-funktion",
+          "USB-ingång",
+          "Antisladdsystem",
+          "Antispinn",
+          "Elhiss fram",
+          "Elspeglar",
+          "Fastmonterad dragkrok",
+          "Fjärrlås",
+          "Parkeringssensorer bak",
+          "Parkeringsvärmare med tidur",
+          "Radio",
+          "Regnsensor",
+          "Stolsvärme fram"
+        ],
+        "boatWidth": null,
+        "createdAt": "2026-11-30T09:02:11",
+        "boatEngine": null,
+        "boatLength": null,
+        "boatWeight": null,
+        "finishType": "Solid",
+        "protocolId": "264280",
+        "stoveFlames": null,
+        "heatingSystem": null,
+        "numberOfKeys": 2,
+        "boatCeBranded": false,
+        "boatGearModel": null,
+        "numberOfBunks": null,
+        "numberOfSeats": 2,
+        "boatEngineFuel": null,
+        "boatSepticTank": false,
+        "isRepairObject": false,
+        "boatEnginePower": null,
+        "serviceBookType": "EXISTS",
+        "boatExteriorColor": null,
+        "serviceBookStatus": "Service utförd vid följande mil: 2247, 5221 mil, senast 2025-05-08",
+        "serviceBookStatusI18N": {
+          "da": "Service udført ved følgende km: 22470, 52210 km, senest 2025-05-08",
+          "de": "Service durchgeführt bei folgenden km: 22470, 52210 km, zuletzt 2025-05-08",
+          "en": "Service performed at the following km: 22470, 52210 km, last on 2025-05-08",
+          "et": "Hooldus tehtud järgmistel km: 22470, 52210 km, viimane 2025-05-08",
+          "fi": "Huolto tehty seuraavilla km-lukemilla: 22470, 52210 km, viimeksi 2025-05-08",
+          "pl": "Serwis wykonany przy następującym przebiegu km: 22470, 52210 km, ostatnio 2025-05-08",
+          "sv": "Service utförd vid följande mil: 2247, 5221 mil, senast 2025-05-08"
+        },
+        "boatEngineSerialNumber": null,
+        "odometerReadingAfterTest": {
+          "unit": "Mil",
+          "value": 8108
+        },
+        "odometerReadingAfterTestInKm": 81080
+      },
+      "auctionPriceValuation": {
+        "currency": "SEK"
+      },
+      "finalised": true,
+      "includedImageIds": null,
+      "createdAt": "2026-11-30T08:04:28.973013+00:00",
+      "updatedAt": "2026-12-10T13:51:39.773020+00:00",
+      "generatingInProgress": false,
+      "valuatorCommentLocalized": "Här kommer en Renault Express som passar dig som vill ha en praktisk och flexibel bil för både vardag och jobb. Delläderinredning ger en skön känsla i kupén och dragkrok gör det enkelt när du behöver ta med släp eller cyklar. Assistanssystem, farthållare, AC och bluetooth gör varje resa bekväm och trygg. Besiktigad till september 2027."
+    },
+    "facts": {
+      "default": [
+        {
+          "key": "NUMBER_OF_PREVIOUS_OWNERS",
+          "text": "Antal tidigare ägare",
+          "value": 2,
+          "type": "string"
+        },
+        {
+          "key": "REGISTRATION_PLATE",
+          "text": "Registreringsnummer",
+          "value": "APX31W",
+          "type": "string"
+        },
+        {
+          "key": "MODEL_YEAR",
+          "text": "Modellår",
+          "value": 2021,
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURE_MONTH",
+          "text": "Tillverkningsmånad",
+          "value": "202104",
+          "type": "manufacture_month"
+        },
+        {
+          "key": "ODOMETER_READING",
+          "text": "Mätarställning",
+          "value": 81080,
+          "type": "distance"
+        },
+        {
+          "key": "INITIAL_TRAFFIC_DATE",
+          "text": "Första datum i trafik i Sverige",
+          "value": "2021-10-05",
+          "type": "date"
+        },
+        {
+          "key": "SERVICE_BOOK",
+          "text": "Servicehistorik",
+          "value": "Service utförd vid följande mil: 2247, 5221 mil, senast 2025-05-08",
+          "type": "string"
+        },
+        {
+          "key": "SERVICE_BOOK_TYPE",
+          "text": "Servicebok",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "GEARBOX",
+          "text": "Växellåda",
+          "value": "Manuell",
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_SEATS",
+          "text": "Antal säten",
+          "value": 2,
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_KEYS",
+          "text": "Antal nycklar",
+          "value": 2,
+          "type": "string"
+        },
+        {
+          "key": "EXTERIOR_COLOR",
+          "text": "Färg",
+          "value": "Vit",
+          "type": "string"
+        },
+        {
+          "key": "FINISH_TYPE",
+          "text": "Lack",
+          "value": "Solid",
+          "type": "string"
+        },
+        {
+          "key": "TEXTILE",
+          "text": "Klädsel",
+          "value": "Delläder",
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURER_WARRANTY",
+          "text": "Nybilsgaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "COLLISION_WARRANTY",
+          "text": "Vagnskadegaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "TAX_FEE",
+          "text": "Skatt årsavgift",
+          "value": "2892 SEK",
+          "type": "string"
+        }
+      ],
+      "additional": [
+        {
+          "key": "CHASSIS_NUMBER",
+          "text": "Chassinummer",
+          "value": "VF1RJK00567560546",
+          "type": "string"
+        },
+        {
+          "key": "ENGINE_EFFECT_DIESEL",
+          "text": "Motoreffekt (diesel)",
+          "value": 95,
+          "type": "engine_power"
+        },
+        {
+          "key": "TOWBAR",
+          "text": "Dragkrok",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "MAX_PAYLOAD",
+          "text": "Maxlastvikt",
+          "value": 601,
+          "type": "weight"
+        },
+        {
+          "key": "CONSUMPTION_DIESEL",
+          "text": "Bränsleförbr. blandad körning (diesel)",
+          "value": 4.4,
+          "type": "consumption"
+        },
+        {
+          "key": "CO2_DIESEL",
+          "text": "CO2-utsläpp (diesel)",
+          "value": 111,
+          "type": "emission"
+        },
+        {
+          "key": "INSPECTION_VALID_TO_DATE",
+          "text": "Nästa besiktning senast",
+          "value": "2027-09-30",
+          "type": "string"
+        },
+        {
+          "key": "CURB_WEIGHT",
+          "text": "Tjänstevikt",
+          "value": 1401,
+          "type": "weight"
+        },
+        {
+          "key": "TAX_WEIGHT",
+          "text": "Skattevikt",
+          "value": 2000,
+          "type": "weight"
+        },
+        {
+          "key": "TOTAL_WEIGHT",
+          "text": "Fordonets totalvikt",
+          "value": 2002,
+          "type": "weight"
+        },
+        {
+          "key": "LENGTH",
+          "text": "Längd",
+          "value": 4393,
+          "type": "length"
+        },
+        {
+          "key": "WIDTH",
+          "text": "Bredd",
+          "value": 1775,
+          "type": "length"
+        },
+        {
+          "key": "HEIGHT",
+          "text": "Höjd",
+          "value": 1805,
+          "type": "length"
+        }
+      ],
+      "other": [
+        {
+          "key": "SOLD_IN_SWEDEN",
+          "text": "Svensksåld",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "EXPORTABLE",
+          "text": "Kan exporteras",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "DEDUCTIBLE_VAT",
+          "text": "Avlyftbar moms",
+          "value": "Ja",
+          "type": "string"
+        }
+      ]
+    },
+    "majorFeature": [
+      {
+        "key": "TOWBAR",
+        "title": "Dragkrok",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": ""
+      },
+      {
+        "key": "ASSISTANSSYSTEM",
+        "title": "Assistanssystem",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Uppkopplad tjänst för att exempelvis kunna kontrollera din bil på distans med hjälp av en mobilapp. Funktioner som bygger på 2G eller 3G-uppkoppling kan sluta fungera i samband med att dessa nätverk stängs ner av operatörerna."
+      },
+      {
+        "key": "AC",
+        "title": "AC",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Luftkonditionering utan möjlighet till automatisk temperaturinställning"
+      },
+      {
+        "key": "BLUETOOTH",
+        "title": "Bluetooth",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Trådlös uppkoppling mot mobila enheter"
+      }
+    ],
+    "batteryTestCertificateAvailable": false
+  },
+  "previewImages": [
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/402fabce.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/402fabce.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 1
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/8f48b910.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/8f48b910.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/b3bfa32d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/b3bfa32d.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 3
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/45c07333.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/45c07333.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 4
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/98935b88.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/98935b88.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/aa59440a.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/aa59440a.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 6
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/f9cdcfca.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/f9cdcfca.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/37e93505.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/37e93505.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/5bde21be.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/5bde21be.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/acfbfa15.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/acfbfa15.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/56b385f5.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/56b385f5.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/fff0ef27.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/fff0ef27.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 11
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/25a44fca.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/25a44fca.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 13
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/3f978ad0.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/3f978ad0.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 15
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/de36af7b.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/de36af7b.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 17
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/0d5c81a3.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/0d5c81a3.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 19
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/a7763efb.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/a7763efb.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 21
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/678366f1.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/678366f1.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 23
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/4ce4ad2c.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/4ce4ad2c.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 25
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/b36320c5.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/b36320c5.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 29
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/68585788.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/68585788.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 33
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/d8e60207.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/d8e60207.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 34
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/d951f887.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/d951f887.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 35
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/91aeff55.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/91aeff55.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 36
+    },
+    {
+      "processObjectId": "7295850",
+      "uri": "https://kvdbil-images.imgix.net/7295850/2efcc17d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295850/2efcc17d.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 37
+    }
+  ],
+  "similarAuctions": [
+    {
+      "id": "313687",
+      "auctionType": "BIDDING",
+      "biddingFee": "4425.00",
+      "biddingFeeCorporate": "5613.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-12-14T15:08:55.130507+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-17T09:10:30+00:00",
+      "createdAt": "2026-12-02T14:01:23.525964+00:00",
+      "readyForAuctionAt": "2026-12-14",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 38000,
+      "openedAt": "2026-12-14T15:08:55.113574+00:00",
+      "processObjectId": "7295832",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "renault-express-1-5-dci-skap-95hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/renault-express-1-5-dci-skap-95hk-313687",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-14T20:08:31.621831+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": null,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": null,
+      "maxAllowedBid": null,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 2,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "313687",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-17T09:14:00+00:00",
+        "createdAt": "2026-12-14T15:08:55.115797+00:00",
+        "updatedAt": "2026-12-14T15:08:55.148714+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": null,
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "isReleasable": false,
+        "vehicleType": "LIGHT_TRANSPORT",
+        "proactiveBrokering": null,
+        "leaseReturnProperties": {},
+        "displayCar360Spin": true,
+        "baseObject": {
+          "modelName": "Express 1.5 dCi Skåp (95hk)",
+          "fabricAndMake": "RENAULT",
+          "registrationPlate": "ZNG62Y",
+          "year": "2021",
+          "odometerUnit": "km",
+          "createdAt": "2026-11-18T07:28:41.147954+00:00",
+          "id": "530316",
+          "gearbox": "Manual",
+          "earliestAvailableAt": null,
+          "salesFlow": "CORPORATE_CARS",
+          "familyName": "Express",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 70,
+              "enginePowerHp": 95,
+              "fuelTankVolume": ""
+            }
+          ],
+          "odometerReading": null,
+          "baseObjectType": "LIGHT_TRUCK",
+          "exteriorColor": "White",
+          "modelId": null,
+          "brand": "Renault",
+          "registrationCountry": "se",
+          "state": "MANUAL_VALUATION_PENDING",
+          "body": "Van",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Renault",
+              "body": "Van",
+              "modelName": "Express 1.5 dCi Skåp (95hk)",
+              "familyName": "Express"
+            },
+            "year": "2021"
+          }
+        },
+        "createdAt": "2026-11-18 07:28:41.660412+00:00",
+        "properties": {
+          "saleLimitedToCorporate": false,
+          "modelName": "Express 1.5 dCi Skåp (95hk)",
+          "registrationPlate": "ZNG62Y",
+          "deductibleVat": true,
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "ecoFriendly": false,
+          "mustExport": false,
+          "gearbox": "Manual",
+          "familyName": "Express",
+          "modelYear": 2021,
+          "odometerReading": 76820,
+          "fuels": [
+            {
+              "co2": 111,
+              "enginePower": 95,
+              "consumption": 4.4,
+              "fuelCode": "Diesel"
+            }
+          ],
+          "numberOfPreviousOwners": 2,
+          "exteriorColor": "White",
+          "brand": "Renault",
+          "exportable": true,
+          "title": "Renault Express 1.5 dCi Skåp (95hk)",
+          "hasUnpaidLoan": false,
+          "body": "Van",
+          "heading1": "Renault Express",
+          "heading2": "1.5 dCi Skåp",
+          "heading3": null
+        },
+        "id": "7295832",
+        "isFixedPrice": false,
+        "baseObjectId": "530316",
+        "statisticalValuation": {
+          "bpOrange": 124500,
+          "bpWhite": 124500,
+          "marketPrice": 124500,
+          "bpGreen": null
+        },
+        "certified": false,
+        "conditionClassification": "TESTED",
+        "initialBuyNowAmount": null,
+        "presentationApproved": false,
+        "testDriveAllowed": true,
+        "sellMethod": "BIDDING",
+        "reducedPrice": false,
+        "offsiteSalesContact": null,
+        "state": "AUCTION",
+        "car360Spin": null,
+        "buyNowAmount": null,
+        "objectType": "LIGHT_TRUCK",
+        "exportable": true,
+        "deductibleVat": true,
+        "collisionWarranty": null,
+        "title": "Renault Express 1.5 dCi Skåp (95hk)",
+        "brand": "Renault",
+        "familyName": "Express",
+        "modelName": "Express 1.5 dCi Skåp (95hk)",
+        "package": null,
+        "heading1": "Renault Express",
+        "heading2": "1.5 dCi Skåp",
+        "heading3": null
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7295832",
+          "uri": "https://kvdbil-images.imgix.net/7295832/d8464d35.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295832/d8464d35.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7295832",
+          "uri": "https://kvdbil-images.imgix.net/7295832/ef9e3ccb.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295832/ef9e3ccb.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7295832/d8464d35.jpg"
+    },
+    {
+      "id": "314753",
+      "auctionType": "BIDDING",
+      "biddingFee": "4425.00",
+      "biddingFeeCorporate": "5613.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-12-10T15:21:14.409404+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-15T11:29:30+00:00",
+      "createdAt": "2026-12-10T14:04:05.774916+00:00",
+      "readyForAuctionAt": "2026-12-14",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 14000,
+      "openedAt": "2026-12-10T15:21:14.396625+00:00",
+      "processObjectId": "7296013",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "renault-express-1-5-dci-skap-95hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/renault-express-1-5-dci-skap-95hk-314753",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-15T09:20:46.279660+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 622,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 115000,
+      "maxAllowedBid": 172500,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 41,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "314753",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-15T11:33:00+00:00",
+        "createdAt": "2026-12-10T15:21:14.398086+00:00",
+        "updatedAt": "2026-12-10T15:21:14.425506+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": true,
+        "bids": [
+          {
+            "id": 18919797,
+            "auctionId": 314753,
+            "bidderAlias": "5",
+            "amount": 73000,
+            "type": "AUTO",
+            "maxBidId": 11054302,
+            "triggeredBy": 11054437,
+            "createdAt": "2026-12-15T09:20:46.171083+00:00",
+            "updatedAt": "2026-12-15T09:20:46.171087+00:00"
+          },
+          {
+            "id": 18919796,
+            "auctionId": 314753,
+            "bidderAlias": "4",
+            "amount": 72500,
+            "type": "NORMAL",
+            "maxBidId": 11054437,
+            "triggeredBy": 11054437,
+            "createdAt": "2026-12-15T09:20:46.171069+00:00",
+            "updatedAt": "2026-12-15T09:20:46.171079+00:00"
+          },
+          {
+            "id": 18919559,
+            "auctionId": 314753,
+            "bidderAlias": "5",
+            "amount": 72000,
+            "type": "NORMAL",
+            "maxBidId": 11054302,
+            "triggeredBy": 11054302,
+            "createdAt": "2026-12-15T09:07:49.752887+00:00",
+            "updatedAt": "2026-12-15T09:07:49.752889+00:00"
+          },
+          {
+            "id": 18919558,
+            "auctionId": 314753,
+            "bidderAlias": "4",
+            "amount": 71500,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11054283,
+            "triggeredBy": 11054302,
+            "createdAt": "2026-12-15T09:07:49.752876+00:00",
+            "updatedAt": "2026-12-15T09:07:49.752885+00:00"
+          },
+          {
+            "id": 18919524,
+            "auctionId": 314753,
+            "bidderAlias": "4",
+            "amount": 70500,
+            "type": "NORMAL",
+            "maxBidId": 11054283,
+            "triggeredBy": 11054283,
+            "createdAt": "2026-12-15T09:06:35.521770+00:00",
+            "updatedAt": "2026-12-15T09:06:35.521771+00:00"
+          },
+          {
+            "id": 18919523,
+            "auctionId": 314753,
+            "bidderAlias": "5",
+            "amount": 70000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11054256,
+            "triggeredBy": 11054283,
+            "createdAt": "2026-12-15T09:06:35.521762+00:00",
+            "updatedAt": "2026-12-15T09:06:35.521767+00:00"
+          },
+          {
+            "id": 18919520,
+            "auctionId": 314753,
+            "bidderAlias": "5",
+            "amount": 69000,
+            "type": "AUTO",
+            "maxBidId": 11054256,
+            "triggeredBy": 11054281,
+            "createdAt": "2026-12-15T09:06:25.146290+00:00",
+            "updatedAt": "2026-12-15T09:06:25.146293+00:00"
+          },
+          {
+            "id": 18919519,
+            "auctionId": 314753,
+            "bidderAlias": "4",
+            "amount": 68500,
+            "type": "NORMAL",
+            "maxBidId": 11054281,
+            "triggeredBy": 11054281,
+            "createdAt": "2026-12-15T09:06:25.146273+00:00",
+            "updatedAt": "2026-12-15T09:06:25.146285+00:00"
+          },
+          {
+            "id": 18919513,
+            "auctionId": 314753,
+            "bidderAlias": "5",
+            "amount": 66000,
+            "type": "AUTO",
+            "maxBidId": 11054256,
+            "triggeredBy": 11054277,
+            "createdAt": "2026-12-15T09:05:49.340095+00:00",
+            "updatedAt": "2026-12-15T09:05:49.340097+00:00"
+          },
+          {
+            "id": 18919512,
+            "auctionId": 314753,
+            "bidderAlias": "4",
+            "amount": 65500,
+            "type": "NORMAL",
+            "maxBidId": 11054277,
+            "triggeredBy": 11054277,
+            "createdAt": "2026-12-15T09:05:49.340085+00:00",
+            "updatedAt": "2026-12-15T09:05:49.340092+00:00"
+          },
+          {
+            "id": 18919475,
+            "auctionId": 314753,
+            "bidderAlias": "5",
+            "amount": 62000,
+            "type": "NORMAL",
+            "maxBidId": 11054256,
+            "triggeredBy": 11054256,
+            "createdAt": "2026-12-15T09:03:18.791535+00:00",
+            "updatedAt": "2026-12-15T09:03:18.791538+00:00"
+          },
+          {
+            "id": 18919474,
+            "auctionId": 314753,
+            "bidderAlias": "4",
+            "amount": 61500,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11052774,
+            "triggeredBy": 11054256,
+            "createdAt": "2026-12-15T09:03:18.791522+00:00",
+            "updatedAt": "2026-12-15T09:03:18.791531+00:00"
+          },
+          {
+            "id": 18919465,
+            "auctionId": 314753,
+            "bidderAlias": "4",
+            "amount": 60500,
+            "type": "AUTO",
+            "maxBidId": 11052774,
+            "triggeredBy": 11054251,
+            "createdAt": "2026-12-15T09:02:53.172123+00:00",
+            "updatedAt": "2026-12-15T09:02:53.172126+00:00"
+          },
+          {
+            "id": 18919464,
+            "auctionId": 314753,
+            "bidderAlias": "5",
+            "amount": 60000,
+            "type": "NORMAL",
+            "maxBidId": 11054251,
+            "triggeredBy": 11054251,
+            "createdAt": "2026-12-15T09:02:53.172113+00:00",
+            "updatedAt": "2026-12-15T09:02:53.172119+00:00"
+          },
+          {
+            "id": 18919454,
+            "auctionId": 314753,
+            "bidderAlias": "4",
+            "amount": 55500,
+            "type": "AUTO",
+            "maxBidId": 11052774,
+            "triggeredBy": 11054245,
+            "createdAt": "2026-12-15T09:02:27.934232+00:00",
+            "updatedAt": "2026-12-15T09:02:27.934236+00:00"
+          },
+          {
+            "id": 18919453,
+            "auctionId": 314753,
+            "bidderAlias": "5",
+            "amount": 55000,
+            "type": "NORMAL",
+            "maxBidId": 11054245,
+            "triggeredBy": 11054245,
+            "createdAt": "2026-12-15T09:02:27.934215+00:00",
+            "updatedAt": "2026-12-15T09:02:27.934227+00:00"
+          },
+          {
+            "id": 18919451,
+            "auctionId": 314753,
+            "bidderAlias": "4",
+            "amount": 50500,
+            "type": "AUTO",
+            "maxBidId": 11052774,
+            "triggeredBy": 11054243,
+            "createdAt": "2026-12-15T09:02:18.585995+00:00",
+            "updatedAt": "2026-12-15T09:02:18.585997+00:00"
+          },
+          {
+            "id": 18919450,
+            "auctionId": 314753,
+            "bidderAlias": "5",
+            "amount": 50000,
+            "type": "NORMAL",
+            "maxBidId": 11054243,
+            "triggeredBy": 11054243,
+            "createdAt": "2026-12-15T09:02:18.585985+00:00",
+            "updatedAt": "2026-12-15T09:02:18.585992+00:00"
+          },
+          {
+            "id": 18919431,
+            "auctionId": 314753,
+            "bidderAlias": "4",
+            "amount": 47000,
+            "type": "AUTO",
+            "maxBidId": 11052774,
+            "triggeredBy": 11054231,
+            "createdAt": "2026-12-15T09:01:00.437464+00:00",
+            "updatedAt": "2026-12-15T09:01:00.437469+00:00"
+          },
+          {
+            "id": 18919430,
+            "auctionId": 314753,
+            "bidderAlias": "5",
+            "amount": 46500,
+            "type": "NORMAL",
+            "maxBidId": 11054231,
+            "triggeredBy": 11054231,
+            "createdAt": "2026-12-15T09:01:00.437449+00:00",
+            "updatedAt": "2026-12-15T09:01:00.437459+00:00"
+          },
+          {
+            "id": 18916915,
+            "auctionId": 314753,
+            "bidderAlias": "4",
+            "amount": 46000,
+            "type": "NORMAL",
+            "maxBidId": 11052774,
+            "triggeredBy": 11052774,
+            "createdAt": "2026-12-14T17:30:27.338716+00:00",
+            "updatedAt": "2026-12-14T17:30:27.338719+00:00"
+          },
+          {
+            "id": 18916914,
+            "auctionId": 314753,
+            "bidderAlias": "1",
+            "amount": 45500,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11047356,
+            "triggeredBy": 11052774,
+            "createdAt": "2026-12-14T17:30:27.338701+00:00",
+            "updatedAt": "2026-12-14T17:30:27.338711+00:00"
+          },
+          {
+            "id": 18909940,
+            "auctionId": 314753,
+            "bidderAlias": "1",
+            "amount": 25500,
+            "type": "AUTO",
+            "maxBidId": 11047356,
+            "triggeredBy": 11048735,
+            "createdAt": "2026-12-13T10:56:04.162749+00:00",
+            "updatedAt": "2026-12-13T10:56:04.162753+00:00"
+          },
+          {
+            "id": 18909939,
+            "auctionId": 314753,
+            "bidderAlias": "3",
+            "amount": 25000,
+            "type": "NORMAL",
+            "maxBidId": 11048735,
+            "triggeredBy": 11048735,
+            "createdAt": "2026-12-13T10:56:04.162735+00:00",
+            "updatedAt": "2026-12-13T10:56:04.162745+00:00"
+          },
+          {
+            "id": 18909938,
+            "auctionId": 314753,
+            "bidderAlias": "1",
+            "amount": 20500,
+            "type": "AUTO",
+            "maxBidId": 11047356,
+            "triggeredBy": 11048734,
+            "createdAt": "2026-12-13T10:55:46.045120+00:00",
+            "updatedAt": "2026-12-13T10:55:46.045123+00:00"
+          },
+          {
+            "id": 18909937,
+            "auctionId": 314753,
+            "bidderAlias": "3",
+            "amount": 20000,
+            "type": "NORMAL",
+            "maxBidId": 11048734,
+            "triggeredBy": 11048734,
+            "createdAt": "2026-12-13T10:55:46.045109+00:00",
+            "updatedAt": "2026-12-13T10:55:46.045117+00:00"
+          },
+          {
+            "id": 18908303,
+            "auctionId": 314753,
+            "bidderAlias": "1",
+            "amount": 16500,
+            "type": "AUTO",
+            "maxBidId": 11047356,
+            "triggeredBy": 11047841,
+            "createdAt": "2026-12-12T08:37:54.925503+00:00",
+            "updatedAt": "2026-12-12T08:37:54.925507+00:00"
+          },
+          {
+            "id": 18908302,
+            "auctionId": 314753,
+            "bidderAlias": "2",
+            "amount": 16000,
+            "type": "NORMAL",
+            "maxBidId": 11047841,
+            "triggeredBy": 11047841,
+            "createdAt": "2026-12-12T08:37:54.925491+00:00",
+            "updatedAt": "2026-12-12T08:37:54.925499+00:00"
+          },
+          {
+            "id": 18907472,
+            "auctionId": 314753,
+            "bidderAlias": "1",
+            "amount": 14000,
+            "type": "NORMAL",
+            "maxBidId": 11047356,
+            "triggeredBy": 11047356,
+            "createdAt": "2026-12-11T15:51:53.961800+00:00",
+            "updatedAt": "2026-12-11T15:51:53.961805+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18919797,
+          "auctionId": 314753,
+          "bidderAlias": null,
+          "amount": 73000,
+          "type": "AUTO",
+          "maxBidId": 11054302,
+          "triggeredBy": 11054437,
+          "createdAt": "2026-12-15T09:20:46.171083+00:00",
+          "updatedAt": "2026-12-15T09:20:46.171087+00:00",
+          "eurAmount": 6470
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "isReleasable": false,
+        "vehicleType": "LIGHT_TRANSPORT",
+        "proactiveBrokering": null,
+        "leaseReturnProperties": {},
+        "displayCar360Spin": true,
+        "baseObject": {
+          "modelName": "Express 1.5 dCi Skåp (95hk)",
+          "fabricAndMake": "RENAULT",
+          "registrationPlate": "YCZ05L",
+          "year": "2023",
+          "odometerUnit": "km",
+          "createdAt": "2026-11-19T07:10:55.949461+00:00",
+          "id": "530577",
+          "gearbox": "Manual",
+          "earliestAvailableAt": null,
+          "salesFlow": "CORPORATE_CARS_SMALL",
+          "familyName": "Express",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 70,
+              "enginePowerHp": 95,
+              "fuelTankVolume": ""
+            }
+          ],
+          "odometerReading": null,
+          "baseObjectType": "LIGHT_TRUCK",
+          "exteriorColor": "White",
+          "modelId": null,
+          "brand": "Renault",
+          "registrationCountry": "se",
+          "state": "MANUAL_VALUATION_PENDING",
+          "body": "Van",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Renault",
+              "body": "Van",
+              "modelName": "Express 1.5 dCi Skåp (95hk)",
+              "familyName": "Express"
+            },
+            "year": "2023"
+          }
+        },
+        "createdAt": "2026-11-19 07:10:56.229907+00:00",
+        "properties": {
+          "saleLimitedToCorporate": false,
+          "modelName": "Express 1.5 dCi Skåp (95hk)",
+          "registrationPlate": "YCZ05L",
+          "deductibleVat": true,
+          "odometerUnit": "km",
+          "heavyEquipment": false,
+          "ecoFriendly": false,
+          "mustExport": false,
+          "gearbox": "Manual",
+          "familyName": "Express",
+          "modelYear": 2023,
+          "odometerReading": 174610,
+          "fuels": [
+            {
+              "enginePower": 95,
+              "fuelCode": "Diesel"
+            }
+          ],
+          "numberOfPreviousOwners": 2,
+          "exteriorColor": "White",
+          "brand": "Renault",
+          "exportable": true,
+          "package": "Kamera Värmare",
+          "title": "Renault Express 1.5 dCi Skåp (95hk)",
+          "hasUnpaidLoan": false,
+          "body": "Van",
+          "adHeader": "Express 1.5 dCi Skåp (95hk)",
+          "heading1": "Renault Express",
+          "heading2": "1.5 dCi Skåp",
+          "heading3": "Kamera Värmare"
+        },
+        "id": "7296013",
+        "isFixedPrice": false,
+        "baseObjectId": "530577",
+        "statisticalValuation": null,
+        "certified": false,
+        "conditionClassification": "TESTED",
+        "initialBuyNowAmount": null,
+        "presentationApproved": false,
+        "testDriveAllowed": true,
+        "sellMethod": "BIDDING",
+        "reducedPrice": false,
+        "offsiteSalesContact": null,
+        "state": "AUCTION",
+        "car360Spin": null,
+        "buyNowAmount": null,
+        "objectType": "LIGHT_TRUCK",
+        "exportable": true,
+        "deductibleVat": true,
+        "collisionWarranty": null,
+        "title": "Renault Express 1.5 dCi Skåp (95hk)",
+        "brand": "Renault",
+        "familyName": "Express",
+        "modelName": "Express 1.5 dCi Skåp (95hk)",
+        "package": "Kamera Värmare",
+        "heading1": "Renault Express",
+        "heading2": "1.5 dCi Skåp",
+        "heading3": "Kamera Värmare"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7296013",
+          "uri": "https://kvdbil-images.imgix.net/7296013/18e80220.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296013/18e80220.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7296013",
+          "uri": "https://kvdbil-images.imgix.net/7296013/140983e4.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296013/140983e4.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7296013/18e80220.jpg"
+    }
+  ],
+  "activeAuction": {
+    "auctionId": "314740",
+    "closed": true,
+    "countdownInProgress": true,
+    "preliminaryCloseAt": "2026-12-15T10:17:13.601838+00:00",
+    "createdAt": "2026-12-10T15:21:14.241871+00:00",
+    "updatedAt": "2026-12-15T10:17:13.612422+00:00",
+    "vatExcludedBiddingAllowed": false,
+    "reservationPriceReached": true,
+    "bids": [
+      {
+        "id": 18920592,
+        "auctionId": 314740,
+        "bidderAlias": "5",
+        "amount": 88500,
+        "type": "NORMAL",
+        "maxBidId": 11054906,
+        "triggeredBy": 11054906,
+        "createdAt": "2026-12-15T10:13:43.605133+00:00",
+        "updatedAt": "2026-12-15T10:13:43.605138+00:00"
+      },
+      {
+        "id": 18920581,
+        "auctionId": 314740,
+        "bidderAlias": "8",
+        "amount": 88000,
+        "type": "NORMAL",
+        "maxBidId": 11054900,
+        "triggeredBy": 11054900,
+        "createdAt": "2026-12-15T10:12:52.310010+00:00",
+        "updatedAt": "2026-12-15T10:12:52.310056+00:00"
+      },
+      {
+        "id": 18920574,
+        "auctionId": 314740,
+        "bidderAlias": "5",
+        "amount": 87500,
+        "type": "AUTO",
+        "maxBidId": 11054887,
+        "triggeredBy": 11054895,
+        "createdAt": "2026-12-15T10:12:10.428898+00:00",
+        "updatedAt": "2026-12-15T10:12:10.428902+00:00"
+      },
+      {
+        "id": 18920573,
+        "auctionId": 314740,
+        "bidderAlias": "8",
+        "amount": 87000,
+        "type": "NORMAL",
+        "maxBidId": 11054895,
+        "triggeredBy": 11054895,
+        "createdAt": "2026-12-15T10:12:10.428880+00:00",
+        "updatedAt": "2026-12-15T10:12:10.428894+00:00"
+      },
+      {
+        "id": 18920560,
+        "auctionId": 314740,
+        "bidderAlias": "5",
+        "amount": 86500,
+        "type": "NORMAL",
+        "maxBidId": 11054887,
+        "triggeredBy": 11054887,
+        "createdAt": "2026-12-15T10:11:37.824644+00:00",
+        "updatedAt": "2026-12-15T10:11:37.824650+00:00"
+      },
+      {
+        "id": 18920544,
+        "auctionId": 314740,
+        "bidderAlias": "1",
+        "amount": 86000,
+        "type": "NORMAL",
+        "maxBidId": 11054877,
+        "triggeredBy": 11054877,
+        "createdAt": "2026-12-15T10:11:08.598593+00:00",
+        "updatedAt": "2026-12-15T10:11:08.598598+00:00"
+      },
+      {
+        "id": 18920521,
+        "auctionId": 314740,
+        "bidderAlias": "8",
+        "amount": 85500,
+        "type": "NORMAL",
+        "maxBidId": 11054864,
+        "triggeredBy": 11054864,
+        "createdAt": "2026-12-15T10:10:10.382142+00:00",
+        "updatedAt": "2026-12-15T10:10:10.382145+00:00"
+      },
+      {
+        "id": 18920520,
+        "auctionId": 314740,
+        "bidderAlias": "5",
+        "amount": 85000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11054849,
+        "triggeredBy": 11054864,
+        "createdAt": "2026-12-15T10:10:10.382116+00:00",
+        "updatedAt": "2026-12-15T10:10:10.382138+00:00"
+      },
+      {
+        "id": 18920494,
+        "auctionId": 314740,
+        "bidderAlias": "5",
+        "amount": 84500,
+        "type": "NORMAL",
+        "maxBidId": 11054849,
+        "triggeredBy": 11054849,
+        "createdAt": "2026-12-15T10:08:24.407061+00:00",
+        "updatedAt": "2026-12-15T10:08:24.407068+00:00"
+      },
+      {
+        "id": 18920470,
+        "auctionId": 314740,
+        "bidderAlias": "8",
+        "amount": 84000,
+        "type": "AUTO",
+        "maxBidId": 11054828,
+        "triggeredBy": 11054835,
+        "createdAt": "2026-12-15T10:07:27.955741+00:00",
+        "updatedAt": "2026-12-15T10:07:27.955743+00:00"
+      },
+      {
+        "id": 18920469,
+        "auctionId": 314740,
+        "bidderAlias": "1",
+        "amount": 83500,
+        "type": "NORMAL",
+        "maxBidId": 11054835,
+        "triggeredBy": 11054835,
+        "createdAt": "2026-12-15T10:07:27.955732+00:00",
+        "updatedAt": "2026-12-15T10:07:27.955738+00:00"
+      },
+      {
+        "id": 18920458,
+        "auctionId": 314740,
+        "bidderAlias": "8",
+        "amount": 83000,
+        "type": "NORMAL",
+        "maxBidId": 11054828,
+        "triggeredBy": 11054828,
+        "createdAt": "2026-12-15T10:06:17.768726+00:00",
+        "updatedAt": "2026-12-15T10:06:17.768733+00:00"
+      },
+      {
+        "id": 18920235,
+        "auctionId": 314740,
+        "bidderAlias": "1",
+        "amount": 82500,
+        "type": "NORMAL",
+        "maxBidId": 11054692,
+        "triggeredBy": 11054692,
+        "createdAt": "2026-12-15T09:53:08.659719+00:00",
+        "updatedAt": "2026-12-15T09:53:08.659726+00:00"
+      },
+      {
+        "id": 18920019,
+        "auctionId": 314740,
+        "bidderAlias": "7",
+        "amount": 82000,
+        "type": "NORMAL",
+        "maxBidId": 11054563,
+        "triggeredBy": 11054563,
+        "createdAt": "2026-12-15T09:37:35.995031+00:00",
+        "updatedAt": "2026-12-15T09:37:35.995035+00:00"
+      },
+      {
+        "id": 18920018,
+        "auctionId": 314740,
+        "bidderAlias": "1",
+        "amount": 81500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11045069,
+        "triggeredBy": 11054563,
+        "createdAt": "2026-12-15T09:37:35.995019+00:00",
+        "updatedAt": "2026-12-15T09:37:35.995027+00:00"
+      },
+      {
+        "id": 18920017,
+        "auctionId": 314740,
+        "bidderAlias": "1",
+        "amount": 80500,
+        "type": "AUTO",
+        "maxBidId": 11045069,
+        "triggeredBy": 11054562,
+        "createdAt": "2026-12-15T09:37:31.770158+00:00",
+        "updatedAt": "2026-12-15T09:37:31.770161+00:00"
+      },
+      {
+        "id": 18920016,
+        "auctionId": 314740,
+        "bidderAlias": "7",
+        "amount": 80000,
+        "type": "NORMAL",
+        "maxBidId": 11054562,
+        "triggeredBy": 11054562,
+        "createdAt": "2026-12-15T09:37:31.770145+00:00",
+        "updatedAt": "2026-12-15T09:37:31.770154+00:00"
+      },
+      {
+        "id": 18920015,
+        "auctionId": 314740,
+        "bidderAlias": "1",
+        "amount": 75500,
+        "type": "AUTO",
+        "maxBidId": 11045069,
+        "triggeredBy": 11054561,
+        "createdAt": "2026-12-15T09:37:27.101094+00:00",
+        "updatedAt": "2026-12-15T09:37:27.101098+00:00"
+      },
+      {
+        "id": 18920014,
+        "auctionId": 314740,
+        "bidderAlias": "7",
+        "amount": 75000,
+        "type": "NORMAL",
+        "maxBidId": 11054561,
+        "triggeredBy": 11054561,
+        "createdAt": "2026-12-15T09:37:27.101071+00:00",
+        "updatedAt": "2026-12-15T09:37:27.101089+00:00"
+      },
+      {
+        "id": 18919286,
+        "auctionId": 314740,
+        "bidderAlias": "1",
+        "amount": 64000,
+        "type": "AUTO",
+        "maxBidId": 11045069,
+        "triggeredBy": 11054151,
+        "createdAt": "2026-12-15T08:45:32.278864+00:00",
+        "updatedAt": "2026-12-15T08:45:32.278866+00:00"
+      },
+      {
+        "id": 18919285,
+        "auctionId": 314740,
+        "bidderAlias": "6",
+        "amount": 63500,
+        "type": "NORMAL",
+        "maxBidId": 11054151,
+        "triggeredBy": 11054151,
+        "createdAt": "2026-12-15T08:45:32.278854+00:00",
+        "updatedAt": "2026-12-15T08:45:32.278861+00:00"
+      },
+      {
+        "id": 18915517,
+        "auctionId": 314740,
+        "bidderAlias": "1",
+        "amount": 60500,
+        "type": "AUTO",
+        "maxBidId": 11045069,
+        "triggeredBy": 11051948,
+        "createdAt": "2026-12-14T11:23:41.956818+00:00",
+        "updatedAt": "2026-12-14T11:23:41.956821+00:00"
+      },
+      {
+        "id": 18915516,
+        "auctionId": 314740,
+        "bidderAlias": "5",
+        "amount": 60000,
+        "type": "NORMAL",
+        "maxBidId": 11051948,
+        "triggeredBy": 11051948,
+        "createdAt": "2026-12-14T11:23:41.956810+00:00",
+        "updatedAt": "2026-12-14T11:23:41.956816+00:00"
+      },
+      {
+        "id": 18915505,
+        "auctionId": 314740,
+        "bidderAlias": "1",
+        "amount": 50500,
+        "type": "AUTO",
+        "maxBidId": 11045069,
+        "triggeredBy": 11051942,
+        "createdAt": "2026-12-14T11:23:07.040364+00:00",
+        "updatedAt": "2026-12-14T11:23:07.040368+00:00"
+      },
+      {
+        "id": 18915504,
+        "auctionId": 314740,
+        "bidderAlias": "5",
+        "amount": 50000,
+        "type": "NORMAL",
+        "maxBidId": 11051942,
+        "triggeredBy": 11051942,
+        "createdAt": "2026-12-14T11:23:07.040348+00:00",
+        "updatedAt": "2026-12-14T11:23:07.040359+00:00"
+      },
+      {
+        "id": 18915500,
+        "auctionId": 314740,
+        "bidderAlias": "1",
+        "amount": 42500,
+        "type": "AUTO",
+        "maxBidId": 11045069,
+        "triggeredBy": 11051938,
+        "createdAt": "2026-12-14T11:22:45.298134+00:00",
+        "updatedAt": "2026-12-14T11:22:45.298136+00:00"
+      },
+      {
+        "id": 18915499,
+        "auctionId": 314740,
+        "bidderAlias": "5",
+        "amount": 42000,
+        "type": "NORMAL",
+        "maxBidId": 11051938,
+        "triggeredBy": 11051938,
+        "createdAt": "2026-12-14T11:22:45.298123+00:00",
+        "updatedAt": "2026-12-14T11:22:45.298130+00:00"
+      },
+      {
+        "id": 18908541,
+        "auctionId": 314740,
+        "bidderAlias": "1",
+        "amount": 41500,
+        "type": "AUTO",
+        "maxBidId": 11045069,
+        "triggeredBy": 11047974,
+        "createdAt": "2026-12-12T11:44:36.183421+00:00",
+        "updatedAt": "2026-12-12T11:44:36.183423+00:00"
+      },
+      {
+        "id": 18908540,
+        "auctionId": 314740,
+        "bidderAlias": "4",
+        "amount": 41000,
+        "type": "NORMAL",
+        "maxBidId": 11047974,
+        "triggeredBy": 11047974,
+        "createdAt": "2026-12-12T11:44:36.183411+00:00",
+        "updatedAt": "2026-12-12T11:44:36.183418+00:00"
+      },
+      {
+        "id": 18908267,
+        "auctionId": 314740,
+        "bidderAlias": "1",
+        "amount": 40500,
+        "type": "AUTO",
+        "maxBidId": 11045069,
+        "triggeredBy": 11047820,
+        "createdAt": "2026-12-12T07:56:36.175075+00:00",
+        "updatedAt": "2026-12-12T07:56:36.175078+00:00"
+      },
+      {
+        "id": 18908266,
+        "auctionId": 314740,
+        "bidderAlias": "3",
+        "amount": 40000,
+        "type": "NORMAL",
+        "maxBidId": 11047820,
+        "triggeredBy": 11047820,
+        "createdAt": "2026-12-12T07:56:36.175061+00:00",
+        "updatedAt": "2026-12-12T07:56:36.175070+00:00"
+      },
+      {
+        "id": 18903492,
+        "auctionId": 314740,
+        "bidderAlias": "1",
+        "amount": 38500,
+        "type": "NORMAL",
+        "maxBidId": 11045069,
+        "triggeredBy": 11045069,
+        "createdAt": "2026-12-10T21:03:07.225330+00:00",
+        "updatedAt": "2026-12-10T21:03:07.225334+00:00"
+      },
+      {
+        "id": 18903491,
+        "auctionId": 314740,
+        "bidderAlias": "2",
+        "amount": 38000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11045038,
+        "triggeredBy": 11045069,
+        "createdAt": "2026-12-10T21:03:07.225316+00:00",
+        "updatedAt": "2026-12-10T21:03:07.225325+00:00"
+      },
+      {
+        "id": 18903435,
+        "auctionId": 314740,
+        "bidderAlias": "2",
+        "amount": 36500,
+        "type": "NORMAL",
+        "maxBidId": 11045038,
+        "triggeredBy": 11045038,
+        "createdAt": "2026-12-10T20:36:19.295023+00:00",
+        "updatedAt": "2026-12-10T20:36:19.295029+00:00"
+      },
+      {
+        "id": 18902856,
+        "auctionId": 314740,
+        "bidderAlias": "1",
+        "amount": 36000,
+        "type": "NORMAL",
+        "maxBidId": 11044672,
+        "triggeredBy": 11044672,
+        "createdAt": "2026-12-10T19:00:46.148071+00:00",
+        "updatedAt": "2026-12-10T19:00:46.148077+00:00"
+      }
+    ],
+    "myBidderAlias": null,
+    "myMaxBid": null,
+    "highestBid": {
+      "id": 18920592,
+      "auctionId": 314740,
+      "bidderAlias": null,
+      "amount": 88500,
+      "type": "NORMAL",
+      "maxBidId": 11054906,
+      "triggeredBy": 11054906,
+      "createdAt": "2026-12-15T10:13:43.605133+00:00",
+      "updatedAt": "2026-12-15T10:13:43.605138+00:00",
+      "eurAmount": 7840
+    },
+    "buyNowAvailable": false,
+    "releasing": null,
+    "isHighestBidLowerThanResidualLoanValue": false
+  },
+  "checkoutOrder": null,
+  "previewImage": "https://kvdbil-images.imgix.net/7295850/402fabce.jpg",
+  "_list_meta": {
+    "id": "314740",
+    "slug": "renault-express-1-5-dci-skap-95hk",
+    "auctionType": "BIDDING",
+    "closedAt": "2026-12-15T10:17:13.609583+00:00",
+    "updatedAt": "2026-12-15T10:17:13.760824+00:00"
+  },
+  "_scraped_at": "2026-12-15T10:35:29.436857+00:00",
+  "_url": "https://www.kvd.se/auktioner/renault-express-1-5-dci-skap-95hk-314740"
+}
