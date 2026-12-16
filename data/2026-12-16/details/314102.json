@@ -1,0 +1,2906 @@
+{
+  "id": "314102",
+  "auctionType": "BIDDING",
+  "biddingFee": "5238.00",
+  "biddingFeeCorporate": "6663.00",
+  "mediationFee": 0,
+  "mediationFeeCorporate": 0,
+  "buyNow": true,
+  "closedAt": "2026-12-16T09:04:47.405765+00:00",
+  "publishedAt": "2026-12-07T08:07:53.138658+00:00",
+  "countdownDuration": 210,
+  "countdownStartAt": "2026-12-16T08:56:30+00:00",
+  "createdAt": "2026-12-07T07:55:00.969074+00:00",
+  "readyForAuctionAt": null,
+  "currency": "SEK",
+  "maxBidRaise": 100000,
+  "minBidRaise": 500,
+  "startBid": 65000,
+  "openedAt": "2026-12-07T08:07:53.125696+00:00",
+  "processObjectId": "7290883",
+  "readyForCheckout": true,
+  "soldFor": 109000,
+  "sellMethod": "BIDDING",
+  "slug": "seat-leon-1-5-tsi-sportstourer-130hk",
+  "auctionUrl": "https://www.kvd.se/auktioner/seat-leon-1-5-tsi-sportstourer-130hk-314102",
+  "state": "WINNER_CHECKOUT_PENDING",
+  "targetedAuctionGroupId": null,
+  "updatedAt": "2026-12-16T09:14:56.962722+00:00",
+  "releasing": null,
+  "loan": {
+    "loanCost": 920,
+    "loanCostBuyNow": 1047
+  },
+  "buyNowAmount": 122800,
+  "buyNowAvailable": false,
+  "buyNowUntil": "2026-12-14T08:56:30+00:00",
+  "eligibleForAdditionalServices": true,
+  "comingSoon": false,
+  "preliminaryPrice": 160000,
+  "maxAllowedBid": 240000,
+  "isReserved": false,
+  "isSoldByBuyNow": false,
+  "favouriteCount": 61,
+  "eurBuyNowAmount": 10830,
+  "winningBid": {
+    "id": "126189",
+    "type": "BIDDER",
+    "state": "ACTIVE",
+    "amount": 109000,
+    "brokerId": "microservice",
+    "auctionId": "314102",
+    "createdAt": "2026-12-16T09:14:56.747874+00:00",
+    "updatedAt": "2026-12-16T09:14:56.938029+00:00",
+    "evaluationType": "BROKERING"
+  },
+  "processObject": {
+    "isReleasable": false,
+    "testDriveAllowed": true,
+    "sellMethod": "BIDDING",
+    "properties": {
+      "package": "Style CarPlay",
+      "odometerUnit": "km",
+      "saleLimitedToCorporate": false,
+      "length": 4642,
+      "inspectionValidToDate": "2027-01-31",
+      "equipment": [
+        "Aktiv parkeringshjälp",
+        "Antisladdsystem",
+        "Antispinn",
+        "Assistanssystem",
+        "Auto hold",
+        "Autobroms",
+        "Elhiss bak",
+        "Elhiss fram",
+        "Elinfällbara speglar",
+        "Elspeglar",
+        "Farthållare",
+        "Filbytesvarnare",
+        "Fjärrlås",
+        "Isofix bak",
+        "Klimatanläggning",
+        "LED-strålkastare",
+        "Nyckellöst startsystem",
+        "Parkeringssensorer bak",
+        "Parkeringssensorer fram",
+        "Rattvärme",
+        "Regnsensor",
+        "Smartphone integration",
+        "Start/Stop-funktion",
+        "Stolsvärme fram",
+        "Urkopplingsbar passagerarairbag",
+        "USB-ingång"
+      ],
+      "finishType": "Solid",
+      "textile": "Textil",
+      "initialTrafficDate": "2020-10-01",
+      "formattedEquipment": [
+        {
+          "key": "AKTIV_PARKERINGSHJALP",
+          "title": "Aktiv parkeringshjälp",
+          "description": " Parkeringshjälp som använder ultraljudssensorer där den mäter upp utrymme mellan bilar.",
+          "priority": 0
+        },
+        {
+          "key": "ANTISLADDSYSTEM",
+          "title": "Antisladdsystem",
+          "description": "Ett system som känner av om bilen håller på att sladda. Genom att bromsa enskilda hjul stabiliseras bilen och sladden förhindras, även kallat ESP.",
+          "priority": 1
+        },
+        {
+          "key": "ANTISPINN",
+          "title": "Antispinn",
+          "description": "Hjälpsystem som förhindrar att hjulen spinner",
+          "priority": 2
+        },
+        {
+          "key": "ASSISTANSSYSTEM",
+          "title": "Assistanssystem",
+          "description": "Uppkopplad tjänst för att exempelvis kunna kontrollera din bil på distans med hjälp av en mobilapp. Funktioner som bygger på 2G eller 3G-uppkoppling kan sluta fungera i samband med att dessa nätverk stängs ner av operatörerna.",
+          "priority": 3
+        },
+        {
+          "key": "AUTO_HOLD",
+          "title": "Auto hold",
+          "description": "Hindrar bilen tillfälligt från att rulla bakåt när du startar i motlut",
+          "priority": 4
+        },
+        {
+          "key": "AUTOBROMS",
+          "title": "Autobroms",
+          "description": "Automatisk inbromsning vid lägre hastigheter för mötande fordon och hinder framför bilen (City Safety)",
+          "priority": 5
+        },
+        {
+          "key": "ELHISS_BAK",
+          "title": "Elhiss bak",
+          "description": "Elektroniska fönsterhissar bak",
+          "priority": 6
+        },
+        {
+          "key": "ELHISS_FRAM",
+          "title": "Elhiss fram",
+          "description": "Elektronisk fönsterhiss fram",
+          "priority": 7
+        },
+        {
+          "key": "ELINFALLBARA_SPEGLAR",
+          "title": "Elinfällbara backspeglar",
+          "description": "Speglar som fälls in automatiskt när bilen låses eller manuellt via knapp",
+          "priority": 8
+        },
+        {
+          "key": "ELSPEGLAR",
+          "title": "Elspeglar",
+          "description": "Elektroniskt ställbara sidospeglar",
+          "priority": 9
+        },
+        {
+          "key": "FARTHALLARE",
+          "title": "Farthållare",
+          "description": "Elektroniskt system som håller inprogrammerad hastighet",
+          "priority": 10
+        },
+        {
+          "key": "FILBYTESVARNARE",
+          "title": "Filbytesvarnare",
+          "description": "Elektroniskt säkerhetssystem som varnar vid oplanerade filbyten",
+          "priority": 11
+        },
+        {
+          "key": "FJARRLAS",
+          "title": "Fjärrlås",
+          "description": "Möjliggör att du på distans kan låsa och låsa upp bilen",
+          "priority": 12
+        },
+        {
+          "key": "ISOFIX_BAK",
+          "title": "Isofix bak",
+          "description": "  Fästsystem för bilbarnstolar enligt internationell standard, även kallat Isofix",
+          "priority": 13
+        },
+        {
+          "key": "KLIMATANLAGGNING",
+          "title": "Klimatanläggning",
+          "description": "Luftkonditionering med möjlighet till automatisk temperaturinställning",
+          "priority": 14
+        },
+        {
+          "key": "LED_STRALKASTARE",
+          "title": "LED-strålkastare",
+          "description": "Strålkastare med LED-ljus har ett konstant vitt ljus och har samma ljusstyrka från star",
+          "priority": 15
+        },
+        {
+          "key": "NYCKELLOST_STARTSYSTEM",
+          "title": "Nyckellöst startsystem",
+          "description": "Startknapp i bilen utan tändningslås. Även kallat Keyless-go",
+          "priority": 16
+        },
+        {
+          "key": "PARKERINGSSENSORER_BAK",
+          "title": "Parkeringssensorer bak",
+          "description": "Sensorer på stötfångare baktill som varnar för hinder bakom bilen",
+          "priority": 17
+        },
+        {
+          "key": "PARKERINGSSENSORER_FRAM",
+          "title": "Parkeringssensorer fram",
+          "description": "Sensorer på stötfångare som varnar för hinder framför bilen",
+          "priority": 18
+        },
+        {
+          "key": "RATTVARME",
+          "title": "Rattvärme",
+          "description": "Eluppvärmd ratt",
+          "priority": 19
+        },
+        {
+          "key": "REGNSENSOR",
+          "title": "Regnsensor",
+          "description": "Automatiska vindrutetorkare, sensorer som reagerar på vatten",
+          "priority": 20
+        },
+        {
+          "key": "SMARTPHONE_INTEGRATION",
+          "title": "Smartphone integration",
+          "description": null,
+          "priority": 21
+        },
+        {
+          "key": "START_STOP_FUNKTION",
+          "title": "Start/Stopp-funktion",
+          "description": "Automatisk på och avstängning av motor vid exempelvis trafikljus",
+          "priority": 22
+        },
+        {
+          "key": "STOLSVARME_FRAM",
+          "title": "Stolsvärme fram",
+          "description": "Olika nivåer av värme i stolarna fram som ställs in via en knapp",
+          "priority": 23
+        },
+        {
+          "key": "URKOPPLINGSBAR_PASSAGERARAIRBAG",
+          "title": "Urkopplingsbar passagerarairbag",
+          "description": "Möjlighet att koppla till och från airbagen på passagerarsidan",
+          "priority": 24
+        },
+        {
+          "key": "USB_INGANG",
+          "title": "USB-ingång",
+          "description": "Inkoppling av mobil enhet via USB-kontakt",
+          "priority": 25
+        }
+      ],
+      "exteriorColor": "White",
+      "modelYear": 2021,
+      "brand": "Seat",
+      "title": "Seat Leon 1.5 TSI Sportstourer (130hk)",
+      "heavyEquipment": false,
+      "maxTrailerWeight": 1400,
+      "mustExport": false,
+      "exportable": true,
+      "totalWeight": 1960,
+      "odometerReading": 120300,
+      "registrationPlateCountry": "se",
+      "deductibleVat": false,
+      "inspectionPeriod": "2025-11-25 - 2027-01-31",
+      "numberOfPreviousOwners": 3,
+      "manufactureMonth": "202007",
+      "maxPullWeightB": 1540,
+      "adHeader": "Leon 1.5 TSI Sportstourer (130hk) Style CarPlay",
+      "gearbox": "Manual",
+      "registrationCountry": "se",
+      "mediation": false,
+      "familyName": "Leon",
+      "maxPayload": 561,
+      "importedForPersonalUse": false,
+      "towbar": false,
+      "ecoFriendly": false,
+      "grades": {
+        "TOTAL": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "value": 3,
+          "min": 1,
+          "max": 3
+        },
+        "BRAKES": {
+          "value": 3,
+          "min": 1,
+          "max": 3
+        },
+        "INTERIOR": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "EXTERIOR": {
+          "value": 3,
+          "min": 1,
+          "max": 5
+        },
+        "ENGINE_AND_GEARBOX": {
+          "value": 3,
+          "min": 1,
+          "max": 3
+        }
+      },
+      "hasUnpaidLoan": false,
+      "remarks": {
+        "TECHNOLOGY_AND_EQUIPMENT": [],
+        "BRAKES": [],
+        "INTERIOR": [],
+        "EXTERIOR": [
+          {
+            "id": "0",
+            "key": "Fälgar på bilen kantstötta",
+            "category": "EXTERIOR"
+          },
+          {
+            "id": "1",
+            "key": "Stenskott i vindruta",
+            "category": "EXTERIOR"
+          },
+          {
+            "id": "2",
+            "key": "Fåtal lackskador och bucklor",
+            "category": "EXTERIOR"
+          },
+          {
+            "id": "3",
+            "key": "Spricka i bakljus höger sida",
+            "category": "EXTERIOR"
+          }
+        ],
+        "ENGINE_AND_GEARBOX": [],
+        "TIRES": []
+      },
+      "remarksLocalized": {
+        "TIRES": null,
+        "BRAKES": null,
+        "EXTERIOR": "Fälgar på bilen kantstötta. Stenskott i vindruta. Fåtal lackskador och bucklor. Spricka i bakljus höger sida",
+        "INTERIOR": null,
+        "ENGINE_AND_GEARBOX": null,
+        "TECHNOLOGY_AND_EQUIPMENT": null
+      },
+      "registrationPlate": "BZO184",
+      "width": 1800,
+      "height": 1448,
+      "chassisNumber": "VSSZZZKLZMR004380",
+      "drivingBan": false,
+      "dateOfInspection": "2025-11-25",
+      "numberOfKeys": 2,
+      "environmentalClassEuro": "6",
+      "fuels": [
+        {
+          "enginePower": 131,
+          "co2": 109,
+          "consumption": 4.8,
+          "fuelCode": "Petrol"
+        }
+      ],
+      "body": "Wagon",
+      "curbWeight": 1399,
+      "taxFee": 668,
+      "modelName": "Leon 1.5 TSI Sportstourer (130hk)",
+      "numberOfSeats": 5,
+      "isRepairObject": false,
+      "residualLoanValue": 0,
+      "taxWeight": 1390,
+      "heading1": "Seat Leon",
+      "heading2": "1.5 TSI Sportstourer",
+      "heading3": "Style CarPlay"
+    },
+    "id": "7290883",
+    "initialBuyNowAmount": 149900,
+    "presentationApproved": false,
+    "objectType": "CAR",
+    "conditionClassification": "TESTED",
+    "vehicleType": "CAR",
+    "baseObjectId": "520111",
+    "certified": false,
+    "statisticalValuation": null,
+    "leaseReturnProperties": {},
+    "car360Spin": null,
+    "offsiteSalesContact": null,
+    "proactiveBrokering": null,
+    "buyNowAmount": 122800,
+    "reducedPrice": true,
+    "baseObject": {
+      "exteriorColor": "White",
+      "id": "520111",
+      "gearbox": "Manual",
+      "baseObjectType": "CAR",
+      "authorityRegisterInformation": {
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2670,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 213,
+          "numAxleShafts": 2,
+          "passengerAirBag": false,
+          "tyreDimensionRear": "205/55 R16 91V",
+          "tyreDimensionFront": "205/55 R16 91V",
+          "dualSteeringControl": null
+        },
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": 109,
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Petrol",
+              "hcThcNox": "",
+              "consumption": 4.8,
+              "noiseLevel": 67,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "4,8",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": 6.2,
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": 3.9,
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": "EURO 6",
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": "6"
+        },
+        "vehicleInformation": {
+          "vin": "VSSZZZKLZMR004380",
+          "body": "AC",
+          "type": "CAR",
+          "year": "2020",
+          "model": "LEON SPORTSTOURER",
+          "rawType": "PB",
+          "modelYear": null,
+          "categoryEu": "e9*2007/46*3167*04",
+          "groupNumber": "S4 036561",
+          "modelNumber": "S4 000000",
+          "chassisNumber": "VSSZZZKLZMR004380",
+          "exteriorColor": "White",
+          "fabricAndMake": "SEAT",
+          "baseObjectType": "CAR",
+          "manufactureCode": null,
+          "manufactureMonth": "202007",
+          "registrationDate": "2020-07-30",
+          "initialTrafficDate": "2020-10-01",
+          "registrationPlateReused": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 98625,
+              "dateOfInspection": "2025-11-25"
+            },
+            {
+              "inspectionType": "5",
+              "odometerReading": 41145,
+              "dateOfInspection": "2023-11-20"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 98625,
+          "inspectionPeriod": "2025-11-25 - 2027-01-31",
+          "dateOfInspection": "2025-11-25",
+          "inspectionValidToDate": "2027-01-31",
+          "inspectionExemptionGroup": null
+        },
+        "generalTechSpecification": {
+          "eeg": "e9*2007/46*3167*04",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 96,
+              "enginePowerHp": 131,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 1800,
+          "height": 1448,
+          "length": 4642,
+          "gearbox": "Manual",
+          "variant": "FDPBAX0",
+          "version": "FM6SFM6AJ0154BFVL1AAG",
+          "taxWeight": 1390,
+          "curbWeight": 1399,
+          "maxPayload": 561,
+          "totalWeight": 1960,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "1498",
+          "numPassengers": "4",
+          "numberOfSeats": 5,
+          "fourWheelDrive": false,
+          "maxPullWeightB": 1540,
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": 1400,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "vehicleStatus": {
+          "tax": 668
+        },
+        "registrationInformation": {
+          "registrationPlate": "BZO184",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        }
+      },
+      "registrationCountry": "se",
+      "odometerUnit": "km",
+      "earliestAvailableAt": null,
+      "brand": "Seat",
+      "familyName": "Leon",
+      "fuels": [
+        {
+          "fuelCode": "Petrol",
+          "powerUnit": "EG",
+          "enginePower": 96,
+          "enginePowerHp": 131,
+          "fuelTankVolume": ""
+        }
+      ],
+      "body": "Wagon",
+      "year": "2021",
+      "fabricAndMake": "SEAT",
+      "modelName": "Leon 1.5 TSI Sportstourer (130hk)",
+      "odometerReading": null,
+      "salesFlow": "CONSUMER_CARS",
+      "createdAt": "2026-10-02T14:46:07.079583+00:00",
+      "modelId": null,
+      "registrationPlate": "BZO184",
+      "state": "MANUAL_VALUATION_PENDING",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": "Seat",
+          "body": "Wagon",
+          "modelName": "Leon 1.5 TSI Sportstourer (130hk)",
+          "familyName": "Leon"
+        },
+        "year": "2021"
+      }
+    },
+    "createdAt": "2026-10-02 14:46:07.272150+00:00",
+    "displayCar360Spin": true,
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": true,
+      "insurance": true,
+      "finance": true,
+      "warranty": true,
+      "extraTires": true
+    },
+    "isFixedPrice": false,
+    "state": "AUCTION_RESOLUTION",
+    "exportable": true,
+    "deductibleVat": false,
+    "collisionWarranty": null,
+    "title": "Seat Leon 1.5 TSI Sportstourer (130hk)",
+    "brand": "Seat",
+    "familyName": "Leon",
+    "modelName": "Leon 1.5 TSI Sportstourer (130hk)",
+    "package": "Style CarPlay",
+    "heading1": "Seat Leon",
+    "heading2": "1.5 TSI Sportstourer",
+    "heading3": "Style CarPlay",
+    "media": [
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/ccb62054.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/ccb62054.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 1
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/af3768be.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/af3768be.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/62c2ff95.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/62c2ff95.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/77a9f624.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/77a9f624.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 3
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/8841549f.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/8841549f.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 4
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/19788274.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/19788274.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/5fa1a0a5.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/5fa1a0a5.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 6
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/7c42bc63.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/7c42bc63.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 6
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/2086f1ee.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/2086f1ee.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/1c5478ee.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/1c5478ee.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/3488b4d8.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/3488b4d8.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/0870bd1b.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/0870bd1b.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/443bb17d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/443bb17d.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/7dce70b5.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/7dce70b5.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/bacccb6e.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/bacccb6e.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/71e5e7b5.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/71e5e7b5.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/bcd72a5d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/bcd72a5d.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 11
+      },
+      {
+        "processObjectId": "7290883",
+        "uri": "https://kvdbil-images.imgix.net/7290883/ec9e5943.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/ec9e5943.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 12
+      }
+    ],
+    "locationInfo": {
+      "id": "550517",
+      "processObjectId": "7290883",
+      "locationType": "FACILITY",
+      "createdAt": "2026-10-02T14:46:07.909959+00:00",
+      "updatedAt": "2026-10-02T14:46:07.909962+00:00",
+      "facilityId": "00000005-0005-0005-0005-000000000005",
+      "parkingZone": "A",
+      "parkingNumber": null,
+      "outgoingTime": null,
+      "leftAt": null,
+      "outgoingType": null,
+      "publicFacilityId": "00000005-0005-0005-0005-000000000005",
+      "facility": {
+        "id": "00000005-0005-0005-0005-000000000005",
+        "name": "Svedala",
+        "operator": "KVD",
+        "legacyIdentifiers": [
+          "Malmö",
+          "Svedala"
+        ],
+        "objectTypes": [
+          "CAR",
+          "LIGHT_TRANSPORT"
+        ],
+        "createdAt": "2018-03-04T13:18:23.295898+00:00",
+        "calendarOrganisationalUnitId": "7",
+        "parkingAreas": [
+          {
+            "id": 9,
+            "name": "A1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          },
+          {
+            "id": 10,
+            "name": "B1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          }
+        ],
+        "active": true,
+        "latitude": 55.5112433,
+        "longitude": 13.251069,
+        "distance": null,
+        "address": "Svetsaregatan 2",
+        "postCode": "23351",
+        "city": "Svedala",
+        "facilityType": "MAXI",
+        "facilityMapUrl": "https://www.google.com/maps/dir/55.5112433,13.251069/@55.5112433,13.251069,z13",
+        "contactPhone": "+46101673045",
+        "contactEmail": "leverans.svedala@kvdbil.se",
+        "allowIncomingTransport": true,
+        "allowLeaseReturns": true,
+        "allowUnplannedDropOffFleetManager": true,
+        "parentFacilityId": null,
+        "publicFacilityId": "00000005-0005-0005-0005-000000000005"
+      }
+    },
+    "valuation": {
+      "id": 236564,
+      "processObjectId": "7290883",
+      "valuatorComment": {
+        "da": "Hvordan har du det med en Seat Leon med manuel gearkasse, der byder på køreglæde hver dag. Smartphone-integration gør det nemt at holde styr på musik og opkald, mens vognbaneskiftevarsler hjælper dig med at holde kursen. LED-forlygter giver et moderne udtryk og godt udsyn, og aktiv parkeringsassistent gør hver parkering lettere.",
+        "de": "Wie gefällt dir ein Seat Leon mit manuellem Getriebe, das täglich Fahrspaß bietet. Die Smartphone-Integration ermöglicht es dir, Musik und Anrufe einfach im Blick zu behalten, während der Spurwechselwarner dir hilft, auf Kurs zu bleiben. LED-Scheinwerfer sorgen für einen modernen Ausdruck und gute Sicht, und die aktive Einparkhilfe erleichtert jedes Parken.",
+        "en": "How do you feel about a Seat Leon with a manual gearbox that invites driving pleasure every day. Smartphone integration makes it easy to keep track of music and calls while lane change warning helps you stay on course. LED headlights give a modern look and good visibility, and active parking assist makes every parking easier.",
+        "et": "Kuidas sa tunned end Seat Leoni suhtes, millel on käsikäigukast ja mis pakub igapäevast sõidurõõmu. Nutitelefoni integratsioon võimaldab sul lihtsalt muusikat ja kõnesid jälgida, samal ajal kui sõiduraja vahetamise hoiatus aitab sul kursil püsida. LED-esituled annavad kaasaegse ilme ja hea nähtavuse ning aktiivne parkimisabi teeb iga parkimise lihtsamaks.",
+        "fi": "Miltä sinusta tuntuu Seat Leon, jossa on manuaalivaihteisto ja joka tarjoaa ajamisen iloa joka päivä. Älypuhelinintegraatio helpottaa musiikin ja puheluiden seuraamista, kun taas kaistanvaihtoavustin auttaa sinussa pysymään oikealla kurssilla. LED-ajovalot antavat modernin ilmeen ja hyvän näkyvyyden, ja aktiivinen pysäköintiapu helpottaa jokaista pysäköintiä.",
+        "pl": "Co sądzisz o Seat Leon z manualną skrzynią biegów, która zaprasza do codziennej radości z jazdy. Integracja ze smartfonem pozwala łatwo kontrolować muzykę i połączenia, a ostrzeganie o zmianie pasa pomaga utrzymać kurs. Reflektory LED nadają nowoczesny wygląd i dobrą widoczność, a aktywna pomoc przy parkowaniu ułatwia każde parkowanie.",
+        "sv": "Hur känner du för en Seat Leon med manuell växellåda som bjuder in till körglädje varje dag. Smartphone integration gör att du enkelt håller koll på musik och samtal medan filbytesvarnare hjälper dig att hålla kursen. LED-strålkastare ger ett modernt uttryck och fin sikt, och aktiv parkeringshjälp underlättar varje parkering."
+      },
+      "generatedValuatorComment": {
+        "en": "",
+        "sv": "Hur känner du för en Seat Leon med manuell växellåda som bjuder in till körglädje varje dag. Smartphone integration gör att du enkelt håller koll på musik och samtal medan filbytesvarnare hjälper dig att hålla kursen. LED-strålkastare ger ett modernt uttryck och fin sikt, och aktiv parkeringshjälp underlättar varje parkering."
+      },
+      "carDealerPrice": 160000,
+      "endUserTestProtocol": {
+        "tires": {
+          "extraTires": {
+            "other": {
+              "rimSize": "16",
+              "rimType": "Alu.fälg",
+              "tireType": "Odubbade vinterdäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "UNSTUDDED_WINTER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 3,
+              "frontLeft": 1,
+              "rearRight": 3,
+              "frontRight": 1
+            },
+            "treadDepths": {
+              "rearLeft": 7,
+              "frontLeft": 3,
+              "rearRight": 7,
+              "frontRight": 3
+            }
+          },
+          "mountedTires": {
+            "other": {
+              "rimSize": "16",
+              "rimType": "Alu.fälg",
+              "tireType": "Sommardäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "SUMMER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 2,
+              "frontLeft": 2,
+              "rearRight": 2,
+              "frontRight": 1
+            },
+            "treadDepths": {
+              "rearLeft": 4,
+              "frontLeft": 3,
+              "rearRight": 4,
+              "frontRight": 2
+            }
+          }
+        },
+        "grades": {
+          "TOTAL": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "BRAKES": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          },
+          "EXTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "INTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "ENGINE_AND_GEARBOX": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          },
+          "TECHNOLOGY_AND_EQUIPMENT": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          }
+        },
+        "towbar": false,
+        "remarks": {
+          "BRAKES": [],
+          "EXTERIOR": [
+            {
+              "id": "72908832",
+              "key": "Fälgar på bilen kantstötta. Stenskott i vindruta. Fåtal lackskador och bucklor. Spricka i bakljus höger sida.",
+              "other": null,
+              "point": 0,
+              "category": "EXTERIOR",
+              "text": "Fälgar på bilen kantstötta. Stenskott i vindruta. Fåtal lackskador och bucklor. Spricka i bakljus höger sida."
+            }
+          ],
+          "INTERIOR": [],
+          "ENGINE_AND_GEARBOX": [],
+          "TECHNOLOGY_AND_EQUIPMENT": []
+        },
+        "textile": "Textil",
+        "boatType": null,
+        "equipment": [
+          "Assistanssystem",
+          "Nyckellöst startsystem",
+          "Autobroms",
+          "Farthållare",
+          "Filbytesvarnare",
+          "Klimatanläggning",
+          "LED-strålkastare",
+          "Rattvärme",
+          "Start/Stop-funktion",
+          "USB-ingång",
+          "Aktiv parkeringshjälp",
+          "Antisladdsystem",
+          "Antispinn",
+          "Auto hold",
+          "Elhiss bak",
+          "Elhiss fram",
+          "Elinfällbara speglar",
+          "Elspeglar",
+          "Fjärrlås",
+          "Isofix bak",
+          "Parkeringssensorer bak",
+          "Parkeringssensorer fram",
+          "Regnsensor",
+          "Smartphone integration",
+          "Stolsvärme fram",
+          "Urkopplingsbar passagerarairbag"
+        ],
+        "boatWidth": null,
+        "createdAt": "2026-10-02T16:08:26",
+        "boatEngine": null,
+        "boatLength": null,
+        "boatWeight": null,
+        "finishType": "Solid",
+        "protocolId": "258618",
+        "stoveFlames": null,
+        "heatingSystem": null,
+        "numberOfKeys": 2,
+        "boatCeBranded": false,
+        "boatGearModel": null,
+        "numberOfBunks": null,
+        "numberOfSeats": null,
+        "boatEngineFuel": null,
+        "boatSepticTank": false,
+        "isRepairObject": false,
+        "boatEnginePower": null,
+        "serviceBookType": "EXISTS",
+        "boatExteriorColor": null,
+        "serviceBookStatus": "Service utförd vid följande mil: 2801, 5935, 9401 mil, senast 2025-10-01",
+        "serviceBookStatusI18N": {
+          "da": "Service udført ved følgende km: 28010, 59350, 94010 km, senest 2025-10-01",
+          "de": "Service durchgeführt bei folgenden km: 28010, 59350, 94010 km, zuletzt 2025-10-01",
+          "en": "Service performed at the following km: 28010, 59350, 94010 km, most recently 2025-10-01",
+          "et": "Hooldus tehtud järgmistel kilomeetritel: 28010, 59350, 94010 km, viimane 2025-10-01",
+          "fi": "Huolto tehty seuraavilla kilometreillä: 28010, 59350, 94010 km, viimeksi 2025-10-01",
+          "pl": "Serwis wykonany przy następujących km: 28010, 59350, 94010 km, ostatnio 2025-10-01",
+          "sv": "Service utförd vid följande mil: 2801, 5935, 9401 mil, senast 2025-10-01"
+        },
+        "boatEngineSerialNumber": null,
+        "odometerReadingAfterTest": {
+          "unit": "Mil",
+          "value": 12030
+        },
+        "odometerReadingAfterTestInKm": 120300
+      },
+      "auctionPriceValuation": {
+        "currency": "SEK"
+      },
+      "finalised": true,
+      "includedImageIds": null,
+      "createdAt": "2026-10-02T14:47:51.057588+00:00",
+      "updatedAt": "2026-12-07T08:02:50.901970+00:00",
+      "generatingInProgress": false,
+      "valuatorCommentLocalized": "Hur känner du för en Seat Leon med manuell växellåda som bjuder in till körglädje varje dag. Smartphone integration gör att du enkelt håller koll på musik och samtal medan filbytesvarnare hjälper dig att hålla kursen. LED-strålkastare ger ett modernt uttryck och fin sikt, och aktiv parkeringshjälp underlättar varje parkering."
+    },
+    "facts": {
+      "default": [
+        {
+          "key": "NUMBER_OF_PREVIOUS_OWNERS",
+          "text": "Antal tidigare ägare",
+          "value": 3,
+          "type": "string"
+        },
+        {
+          "key": "REGISTRATION_PLATE",
+          "text": "Registreringsnummer",
+          "value": "BZO184",
+          "type": "string"
+        },
+        {
+          "key": "MODEL_YEAR",
+          "text": "Modellår",
+          "value": 2021,
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURE_MONTH",
+          "text": "Tillverkningsmånad",
+          "value": "202007",
+          "type": "manufacture_month"
+        },
+        {
+          "key": "ODOMETER_READING",
+          "text": "Mätarställning",
+          "value": 120300,
+          "type": "distance"
+        },
+        {
+          "key": "INITIAL_TRAFFIC_DATE",
+          "text": "Första datum i trafik i Sverige",
+          "value": "2020-10-01",
+          "type": "date"
+        },
+        {
+          "key": "SERVICE_BOOK",
+          "text": "Servicehistorik",
+          "value": "Service utförd vid följande mil: 2801, 5935, 9401 mil, senast 2025-10-01",
+          "type": "string"
+        },
+        {
+          "key": "SERVICE_BOOK_TYPE",
+          "text": "Servicebok",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "GEARBOX",
+          "text": "Växellåda",
+          "value": "Manuell",
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_SEATS",
+          "text": "Antal säten",
+          "value": 5,
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_KEYS",
+          "text": "Antal nycklar",
+          "value": 2,
+          "type": "string"
+        },
+        {
+          "key": "EXTERIOR_COLOR",
+          "text": "Färg",
+          "value": "Vit",
+          "type": "string"
+        },
+        {
+          "key": "FINISH_TYPE",
+          "text": "Lack",
+          "value": "Solid",
+          "type": "string"
+        },
+        {
+          "key": "TEXTILE",
+          "text": "Klädsel",
+          "value": "Textil",
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURER_WARRANTY",
+          "text": "Nybilsgaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "COLLISION_WARRANTY",
+          "text": "Vagnskadegaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "TAX_FEE",
+          "text": "Skatt årsavgift",
+          "value": "668 SEK",
+          "type": "string"
+        }
+      ],
+      "additional": [
+        {
+          "key": "CHASSIS_NUMBER",
+          "text": "Chassinummer",
+          "value": "VSSZZZKLZMR004380",
+          "type": "string"
+        },
+        {
+          "key": "ENGINE_EFFECT_PETROL",
+          "text": "Motoreffekt (bensin)",
+          "value": 131,
+          "type": "engine_power"
+        },
+        {
+          "key": "TOWBAR",
+          "text": "Dragkrok",
+          "value": "Nej",
+          "type": "string"
+        },
+        {
+          "key": "MAX_PAYLOAD",
+          "text": "Maxlastvikt",
+          "value": 561,
+          "type": "weight"
+        },
+        {
+          "key": "CONSUMPTION_PETROL",
+          "text": "Bränsleförbr. blandad körning (bensin)",
+          "value": 4.8,
+          "type": "consumption"
+        },
+        {
+          "key": "CO2_PETROL",
+          "text": "CO2-utsläpp (bensin)",
+          "value": 109,
+          "type": "emission"
+        },
+        {
+          "key": "INSPECTION_VALID_TO_DATE",
+          "text": "Nästa besiktning senast",
+          "value": "2027-01-31",
+          "type": "string"
+        },
+        {
+          "key": "CURB_WEIGHT",
+          "text": "Tjänstevikt",
+          "value": 1399,
+          "type": "weight"
+        },
+        {
+          "key": "TAX_WEIGHT",
+          "text": "Skattevikt",
+          "value": 1390,
+          "type": "weight"
+        },
+        {
+          "key": "MAX_TRAILER_WEIGHT",
+          "text": "Maximal släpvagnsvikt",
+          "value": 1400,
+          "type": "weight"
+        },
+        {
+          "key": "TOTAL_WEIGHT",
+          "text": "Fordonets totalvikt",
+          "value": 1960,
+          "type": "weight"
+        },
+        {
+          "key": "LENGTH",
+          "text": "Längd",
+          "value": 4642,
+          "type": "length"
+        },
+        {
+          "key": "WIDTH",
+          "text": "Bredd",
+          "value": 1800,
+          "type": "length"
+        },
+        {
+          "key": "HEIGHT",
+          "text": "Höjd",
+          "value": 1448,
+          "type": "length"
+        }
+      ],
+      "other": [
+        {
+          "key": "SOLD_IN_SWEDEN",
+          "text": "Svensksåld",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "EXPORTABLE",
+          "text": "Kan exporteras",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "DEDUCTIBLE_VAT",
+          "text": "Avlyftbar moms",
+          "value": "Nej",
+          "type": "string"
+        }
+      ]
+    },
+    "majorFeature": [
+      {
+        "key": "SMARTPHONE_INTEGRATION",
+        "title": "Smartphone integration",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": null
+      },
+      {
+        "key": "LED_STRALKASTARE",
+        "title": "LED-strålkastare",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Strålkastare med LED-ljus har ett konstant vitt ljus och har samma ljusstyrka från star"
+      },
+      {
+        "key": "FILBYTESVARNARE",
+        "title": "Filbytesvarnare",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Elektroniskt säkerhetssystem som varnar vid oplanerade filbyten"
+      },
+      {
+        "key": "ASSISTANSSYSTEM",
+        "title": "Assistanssystem",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Uppkopplad tjänst för att exempelvis kunna kontrollera din bil på distans med hjälp av en mobilapp. Funktioner som bygger på 2G eller 3G-uppkoppling kan sluta fungera i samband med att dessa nätverk stängs ner av operatörerna."
+      }
+    ],
+    "batteryTestCertificateAvailable": false
+  },
+  "previewImages": [
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/ccb62054.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/ccb62054.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 1
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/af3768be.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/af3768be.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/62c2ff95.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/62c2ff95.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/77a9f624.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/77a9f624.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 3
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/8841549f.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/8841549f.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 4
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/19788274.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/19788274.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/5fa1a0a5.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/5fa1a0a5.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 6
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/7c42bc63.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/7c42bc63.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 6
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/2086f1ee.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/2086f1ee.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/1c5478ee.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/1c5478ee.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/3488b4d8.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/3488b4d8.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/0870bd1b.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/0870bd1b.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/443bb17d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/443bb17d.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/7dce70b5.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/7dce70b5.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/bacccb6e.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/bacccb6e.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/71e5e7b5.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/71e5e7b5.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/bcd72a5d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/bcd72a5d.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 11
+    },
+    {
+      "processObjectId": "7290883",
+      "uri": "https://kvdbil-images.imgix.net/7290883/ec9e5943.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7290883/ec9e5943.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 12
+    }
+  ],
+  "similarAuctions": [
+    {
+      "id": "314990",
+      "auctionType": "BIDDING",
+      "biddingFee": "4425.00",
+      "biddingFeeCorporate": "5613.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-12-14T15:11:31.374327+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-17T17:12:30+00:00",
+      "createdAt": "2026-12-14T09:35:54.530945+00:00",
+      "readyForAuctionAt": "2026-12-13",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 3000,
+      "openedAt": "2026-12-14T15:11:31.357704+00:00",
+      "processObjectId": "7296971",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "seat-leon-1-4-tsi-sc-140hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/seat-leon-1-4-tsi-sc-140hk-314990",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-15T11:39:02.084835+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": null,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 85000,
+      "maxAllowedBid": 127500,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 16,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "314990",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-17T17:16:00+00:00",
+        "createdAt": "2026-12-14T15:11:31.359784+00:00",
+        "updatedAt": "2026-12-14T15:11:31.392174+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": null,
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "id": "7296971",
+        "conditionClassification": "TESTED",
+        "baseObject": {
+          "id": "532390",
+          "familyName": "Leon",
+          "fabricAndMake": "SEAT            5F",
+          "brand": "Seat",
+          "registrationCountry": "se",
+          "baseObjectType": "CAR",
+          "body": "Hatchback",
+          "year": "2014",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 103,
+              "enginePowerHp": 140,
+              "fuelTankVolume": ""
+            }
+          ],
+          "registrationPlate": "WCC651",
+          "salesFlow": "CONSUMER_CARS",
+          "odometerReading": 135000,
+          "createdAt": "2026-11-30T12:18:33.757081+00:00",
+          "state": "IMPORTING_INTO_PROCESS_OBJECT",
+          "gearbox": "Manual",
+          "exteriorColor": "Red",
+          "modelName": "Leon 1.4 TSI SC (140hk)",
+          "earliestAvailableAt": null,
+          "modelId": null,
+          "odometerUnit": "km",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Seat",
+              "body": "Hatchback",
+              "modelName": "Leon 1.4 TSI SC (140hk)",
+              "familyName": "Leon"
+            },
+            "year": "2014"
+          }
+        },
+        "leaseReturnProperties": {},
+        "offsiteSalesContact": null,
+        "car360Spin": null,
+        "vehicleType": "CAR",
+        "baseObjectId": "532390",
+        "proactiveBrokering": null,
+        "objectType": "CAR",
+        "isFixedPrice": false,
+        "certified": false,
+        "buyNowAmount": null,
+        "statisticalValuation": {
+          "bpGreen": null,
+          "bpOrange": 79169,
+          "marketPrice": 79169,
+          "bpWhite": 79169
+        },
+        "presentationApproved": false,
+        "displayCar360Spin": true,
+        "reducedPrice": false,
+        "createdAt": "2026-11-30 12:23:11.839778+00:00",
+        "testDriveAllowed": true,
+        "state": "AUCTION",
+        "isReleasable": false,
+        "sellMethod": "BIDDING",
+        "initialBuyNowAmount": null,
+        "properties": {
+          "familyName": "Leon",
+          "package": "FR",
+          "mustExport": false,
+          "brand": "Seat",
+          "saleLimitedToCorporate": false,
+          "adHeader": "Leon 1.4 TSI SC (140hk) FR",
+          "ecoFriendly": false,
+          "body": "Hatchback",
+          "heavyEquipment": false,
+          "registrationPlate": "WCC651",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "consumption": 5.2,
+              "enginePower": 140,
+              "co2": 119
+            }
+          ],
+          "deductibleVat": false,
+          "odometerReading": 137060,
+          "modelYear": 2014,
+          "gearbox": "Manual",
+          "title": "Seat Leon 1.4 TSI SC (140hk)",
+          "exteriorColor": "Red",
+          "modelName": "Leon 1.4 TSI SC (140hk)",
+          "hasUnpaidLoan": false,
+          "odometerUnit": "km",
+          "numberOfPreviousOwners": 9,
+          "exportable": true,
+          "heading1": "Seat Leon",
+          "heading2": "1.4 TSI SC",
+          "heading3": "FR"
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "Seat Leon 1.4 TSI SC (140hk)",
+        "brand": "Seat",
+        "familyName": "Leon",
+        "modelName": "Leon 1.4 TSI SC (140hk)",
+        "package": "FR",
+        "heading1": "Seat Leon",
+        "heading2": "1.4 TSI SC",
+        "heading3": "FR"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7296971",
+          "uri": "https://kvdbil-images.imgix.net/7296971/bfb7f5c9.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296971/bfb7f5c9.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7296971",
+          "uri": "https://kvdbil-images.imgix.net/7296971/5418f409.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296971/5418f409.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7296971/bfb7f5c9.jpg"
+    },
+    {
+      "id": "314309",
+      "auctionType": "BIDDING",
+      "biddingFee": "4425.00",
+      "biddingFeeCorporate": "5613.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-12-14T09:32:45.537795+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-17T17:01:30+00:00",
+      "createdAt": "2026-12-08T08:48:11.642457+00:00",
+      "readyForAuctionAt": "2026-12-13",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 10000,
+      "openedAt": "2026-12-14T15:11:29.225661+00:00",
+      "processObjectId": "7296179",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "seat-leon-1-8-tsi-160hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/seat-leon-1-8-tsi-160hk-314309",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-16T00:01:07.319625+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 358,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 80000,
+      "maxAllowedBid": 120000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 17,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "314309",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-17T17:05:00+00:00",
+        "createdAt": "2026-12-14T15:11:29.227872+00:00",
+        "updatedAt": "2026-12-14T15:11:29.257280+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18924055,
+            "auctionId": 314309,
+            "bidderAlias": "5",
+            "amount": 42000,
+            "type": "NORMAL",
+            "maxBidId": 11056981,
+            "triggeredBy": 11056981,
+            "createdAt": "2026-12-16T00:01:06.955637+00:00",
+            "updatedAt": "2026-12-16T00:01:06.955645+00:00"
+          },
+          {
+            "id": 18918151,
+            "auctionId": 314309,
+            "bidderAlias": "2",
+            "amount": 41500,
+            "type": "NORMAL",
+            "maxBidId": 11053512,
+            "triggeredBy": 11053512,
+            "createdAt": "2026-12-14T20:52:58.783679+00:00",
+            "updatedAt": "2026-12-14T20:52:58.783683+00:00"
+          },
+          {
+            "id": 18918150,
+            "auctionId": 314309,
+            "bidderAlias": "4",
+            "amount": 41000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11053498,
+            "triggeredBy": 11053512,
+            "createdAt": "2026-12-14T20:52:58.783665+00:00",
+            "updatedAt": "2026-12-14T20:52:58.783674+00:00"
+          },
+          {
+            "id": 18918140,
+            "auctionId": 314309,
+            "bidderAlias": "4",
+            "amount": 40500,
+            "type": "AUTO",
+            "maxBidId": 11053498,
+            "triggeredBy": 11053506,
+            "createdAt": "2026-12-14T20:48:17.277768+00:00",
+            "updatedAt": "2026-12-14T20:48:17.277770+00:00"
+          },
+          {
+            "id": 18918139,
+            "auctionId": 314309,
+            "bidderAlias": "2",
+            "amount": 40000,
+            "type": "NORMAL",
+            "maxBidId": 11053506,
+            "triggeredBy": 11053506,
+            "createdAt": "2026-12-14T20:48:17.277758+00:00",
+            "updatedAt": "2026-12-14T20:48:17.277765+00:00"
+          },
+          {
+            "id": 18918134,
+            "auctionId": 314309,
+            "bidderAlias": "4",
+            "amount": 39500,
+            "type": "AUTO",
+            "maxBidId": 11053498,
+            "triggeredBy": 11053503,
+            "createdAt": "2026-12-14T20:47:19.177605+00:00",
+            "updatedAt": "2026-12-14T20:47:19.177607+00:00"
+          },
+          {
+            "id": 18918133,
+            "auctionId": 314309,
+            "bidderAlias": "2",
+            "amount": 39000,
+            "type": "NORMAL",
+            "maxBidId": 11053503,
+            "triggeredBy": 11053503,
+            "createdAt": "2026-12-14T20:47:19.177596+00:00",
+            "updatedAt": "2026-12-14T20:47:19.177602+00:00"
+          },
+          {
+            "id": 18918128,
+            "auctionId": 314309,
+            "bidderAlias": "4",
+            "amount": 38000,
+            "type": "AUTO",
+            "maxBidId": 11053498,
+            "triggeredBy": 11053500,
+            "createdAt": "2026-12-14T20:45:50.634462+00:00",
+            "updatedAt": "2026-12-14T20:45:50.634465+00:00"
+          },
+          {
+            "id": 18918127,
+            "auctionId": 314309,
+            "bidderAlias": "3",
+            "amount": 37500,
+            "type": "NORMAL",
+            "maxBidId": 11053500,
+            "triggeredBy": 11053500,
+            "createdAt": "2026-12-14T20:45:50.634449+00:00",
+            "updatedAt": "2026-12-14T20:45:50.634457+00:00"
+          },
+          {
+            "id": 18918124,
+            "auctionId": 314309,
+            "bidderAlias": "4",
+            "amount": 36500,
+            "type": "NORMAL",
+            "maxBidId": 11053498,
+            "triggeredBy": 11053498,
+            "createdAt": "2026-12-14T20:45:00.341528+00:00",
+            "updatedAt": "2026-12-14T20:45:00.341536+00:00"
+          },
+          {
+            "id": 18918123,
+            "auctionId": 314309,
+            "bidderAlias": "3",
+            "amount": 36000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11053497,
+            "triggeredBy": 11053498,
+            "createdAt": "2026-12-14T20:45:00.341520+00:00",
+            "updatedAt": "2026-12-14T20:45:00.341525+00:00"
+          },
+          {
+            "id": 18918122,
+            "auctionId": 314309,
+            "bidderAlias": "3",
+            "amount": 35500,
+            "type": "NORMAL",
+            "maxBidId": 11053497,
+            "triggeredBy": 11053497,
+            "createdAt": "2026-12-14T20:44:28.941347+00:00",
+            "updatedAt": "2026-12-14T20:44:28.941349+00:00"
+          },
+          {
+            "id": 18918121,
+            "auctionId": 314309,
+            "bidderAlias": "4",
+            "amount": 35000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11053490,
+            "triggeredBy": 11053497,
+            "createdAt": "2026-12-14T20:44:28.941336+00:00",
+            "updatedAt": "2026-12-14T20:44:28.941344+00:00"
+          },
+          {
+            "id": 18918120,
+            "auctionId": 314309,
+            "bidderAlias": "4",
+            "amount": 34000,
+            "type": "AUTO",
+            "maxBidId": 11053490,
+            "triggeredBy": 11053496,
+            "createdAt": "2026-12-14T20:44:14.931159+00:00",
+            "updatedAt": "2026-12-14T20:44:14.931161+00:00"
+          },
+          {
+            "id": 18918119,
+            "auctionId": 314309,
+            "bidderAlias": "3",
+            "amount": 33500,
+            "type": "NORMAL",
+            "maxBidId": 11053496,
+            "triggeredBy": 11053496,
+            "createdAt": "2026-12-14T20:44:14.931150+00:00",
+            "updatedAt": "2026-12-14T20:44:14.931156+00:00"
+          },
+          {
+            "id": 18918118,
+            "auctionId": 314309,
+            "bidderAlias": "4",
+            "amount": 31500,
+            "type": "AUTO",
+            "maxBidId": 11053490,
+            "triggeredBy": 11053495,
+            "createdAt": "2026-12-14T20:43:11.308183+00:00",
+            "updatedAt": "2026-12-14T20:43:11.308185+00:00"
+          },
+          {
+            "id": 18918117,
+            "auctionId": 314309,
+            "bidderAlias": "3",
+            "amount": 31000,
+            "type": "NORMAL",
+            "maxBidId": 11053495,
+            "triggeredBy": 11053495,
+            "createdAt": "2026-12-14T20:43:11.308174+00:00",
+            "updatedAt": "2026-12-14T20:43:11.308180+00:00"
+          },
+          {
+            "id": 18918108,
+            "auctionId": 314309,
+            "bidderAlias": "4",
+            "amount": 23500,
+            "type": "NORMAL",
+            "maxBidId": 11053490,
+            "triggeredBy": 11053490,
+            "createdAt": "2026-12-14T20:41:25.757144+00:00",
+            "updatedAt": "2026-12-14T20:41:25.757146+00:00"
+          },
+          {
+            "id": 18918107,
+            "auctionId": 314309,
+            "bidderAlias": "3",
+            "amount": 23000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11053468,
+            "triggeredBy": 11053490,
+            "createdAt": "2026-12-14T20:41:25.757134+00:00",
+            "updatedAt": "2026-12-14T20:41:25.757141+00:00"
+          },
+          {
+            "id": 18918097,
+            "auctionId": 314309,
+            "bidderAlias": "3",
+            "amount": 20500,
+            "type": "AUTO",
+            "maxBidId": 11053468,
+            "triggeredBy": 11053484,
+            "createdAt": "2026-12-14T20:39:24.906828+00:00",
+            "updatedAt": "2026-12-14T20:39:24.906830+00:00"
+          },
+          {
+            "id": 18918096,
+            "auctionId": 314309,
+            "bidderAlias": "2",
+            "amount": 20000,
+            "type": "NORMAL",
+            "maxBidId": 11053484,
+            "triggeredBy": 11053484,
+            "createdAt": "2026-12-14T20:39:24.906820+00:00",
+            "updatedAt": "2026-12-14T20:39:24.906826+00:00"
+          },
+          {
+            "id": 18918095,
+            "auctionId": 314309,
+            "bidderAlias": "3",
+            "amount": 18500,
+            "type": "AUTO",
+            "maxBidId": 11053468,
+            "triggeredBy": 11053483,
+            "createdAt": "2026-12-14T20:39:12.730226+00:00",
+            "updatedAt": "2026-12-14T20:39:12.730231+00:00"
+          },
+          {
+            "id": 18918094,
+            "auctionId": 314309,
+            "bidderAlias": "2",
+            "amount": 18000,
+            "type": "NORMAL",
+            "maxBidId": 11053483,
+            "triggeredBy": 11053483,
+            "createdAt": "2026-12-14T20:39:12.730207+00:00",
+            "updatedAt": "2026-12-14T20:39:12.730219+00:00"
+          },
+          {
+            "id": 18918092,
+            "auctionId": 314309,
+            "bidderAlias": "3",
+            "amount": 17500,
+            "type": "AUTO",
+            "maxBidId": 11053468,
+            "triggeredBy": 11053481,
+            "createdAt": "2026-12-14T20:38:55.281610+00:00",
+            "updatedAt": "2026-12-14T20:38:55.281612+00:00"
+          },
+          {
+            "id": 18918091,
+            "auctionId": 314309,
+            "bidderAlias": "2",
+            "amount": 17000,
+            "type": "NORMAL",
+            "maxBidId": 11053481,
+            "triggeredBy": 11053481,
+            "createdAt": "2026-12-14T20:38:55.281600+00:00",
+            "updatedAt": "2026-12-14T20:38:55.281606+00:00"
+          },
+          {
+            "id": 18918090,
+            "auctionId": 314309,
+            "bidderAlias": "3",
+            "amount": 15500,
+            "type": "AUTO",
+            "maxBidId": 11053468,
+            "triggeredBy": 11053480,
+            "createdAt": "2026-12-14T20:37:43.039521+00:00",
+            "updatedAt": "2026-12-14T20:37:43.039523+00:00"
+          },
+          {
+            "id": 18918089,
+            "auctionId": 314309,
+            "bidderAlias": "2",
+            "amount": 15000,
+            "type": "NORMAL",
+            "maxBidId": 11053480,
+            "triggeredBy": 11053480,
+            "createdAt": "2026-12-14T20:37:43.039512+00:00",
+            "updatedAt": "2026-12-14T20:37:43.039518+00:00"
+          },
+          {
+            "id": 18918084,
+            "auctionId": 314309,
+            "bidderAlias": "3",
+            "amount": 13500,
+            "type": "AUTO",
+            "maxBidId": 11053468,
+            "triggeredBy": 11053477,
+            "createdAt": "2026-12-14T20:34:48.085771+00:00",
+            "updatedAt": "2026-12-14T20:34:48.085774+00:00"
+          },
+          {
+            "id": 18918083,
+            "auctionId": 314309,
+            "bidderAlias": "2",
+            "amount": 13000,
+            "type": "NORMAL",
+            "maxBidId": 11053477,
+            "triggeredBy": 11053477,
+            "createdAt": "2026-12-14T20:34:48.085758+00:00",
+            "updatedAt": "2026-12-14T20:34:48.085768+00:00"
+          },
+          {
+            "id": 18918080,
+            "auctionId": 314309,
+            "bidderAlias": "3",
+            "amount": 12000,
+            "type": "AUTO",
+            "maxBidId": 11053468,
+            "triggeredBy": 11053475,
+            "createdAt": "2026-12-14T20:33:31.099846+00:00",
+            "updatedAt": "2026-12-14T20:33:31.099850+00:00"
+          },
+          {
+            "id": 18918079,
+            "auctionId": 314309,
+            "bidderAlias": "2",
+            "amount": 11500,
+            "type": "NORMAL",
+            "maxBidId": 11053475,
+            "triggeredBy": 11053475,
+            "createdAt": "2026-12-14T20:33:31.099825+00:00",
+            "updatedAt": "2026-12-14T20:33:31.099841+00:00"
+          },
+          {
+            "id": 18918068,
+            "auctionId": 314309,
+            "bidderAlias": "3",
+            "amount": 11000,
+            "type": "NORMAL",
+            "maxBidId": 11053468,
+            "triggeredBy": 11053468,
+            "createdAt": "2026-12-14T20:26:53.479460+00:00",
+            "updatedAt": "2026-12-14T20:26:53.479470+00:00"
+          },
+          {
+            "id": 18918000,
+            "auctionId": 314309,
+            "bidderAlias": "2",
+            "amount": 10500,
+            "type": "NORMAL",
+            "maxBidId": 11053430,
+            "triggeredBy": 11053430,
+            "createdAt": "2026-12-14T19:58:45.090630+00:00",
+            "updatedAt": "2026-12-14T19:58:45.090636+00:00"
+          },
+          {
+            "id": 18916799,
+            "auctionId": 314309,
+            "bidderAlias": "1",
+            "amount": 10000,
+            "type": "NORMAL",
+            "maxBidId": 11052704,
+            "triggeredBy": 11052704,
+            "createdAt": "2026-12-14T17:15:04.095394+00:00",
+            "updatedAt": "2026-12-14T17:15:04.095402+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18924055,
+          "auctionId": 314309,
+          "bidderAlias": null,
+          "amount": 42000,
+          "type": "NORMAL",
+          "maxBidId": 11056981,
+          "triggeredBy": 11056981,
+          "createdAt": "2026-12-16T00:01:06.955637+00:00",
+          "updatedAt": "2026-12-16T00:01:06.955645+00:00",
+          "eurAmount": 3710
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "id": "7296179",
+        "conditionClassification": "TESTED",
+        "baseObject": {
+          "id": "530848",
+          "familyName": "Leon",
+          "fabricAndMake": "SEAT            1P",
+          "brand": "Seat",
+          "registrationCountry": "se",
+          "baseObjectType": "CAR",
+          "body": "Hatchback",
+          "year": "2011",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 118,
+              "enginePowerHp": 160,
+              "fuelTankVolume": ""
+            }
+          ],
+          "registrationPlate": "JNN950",
+          "salesFlow": "CONSUMER_CARS",
+          "odometerReading": 40000,
+          "createdAt": "2026-11-20T10:43:36.137269+00:00",
+          "state": "WAITING_FOR_OWNER_SIGNATURE",
+          "gearbox": "Automatic",
+          "exteriorColor": "Grey",
+          "modelName": "Leon 1.8 TSI (160hk)",
+          "earliestAvailableAt": null,
+          "modelId": null,
+          "odometerUnit": "km",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Seat",
+              "body": "Hatchback",
+              "modelName": "Leon 1.8 TSI (160hk)",
+              "familyName": "Leon"
+            },
+            "year": "2011"
+          }
+        },
+        "leaseReturnProperties": {},
+        "offsiteSalesContact": null,
+        "car360Spin": null,
+        "vehicleType": "CAR",
+        "baseObjectId": "530848",
+        "proactiveBrokering": null,
+        "objectType": "CAR",
+        "isFixedPrice": false,
+        "certified": false,
+        "buyNowAmount": null,
+        "statisticalValuation": {
+          "bpGreen": null,
+          "bpOrange": 85685,
+          "marketPrice": 85685,
+          "bpWhite": 85685
+        },
+        "presentationApproved": false,
+        "displayCar360Spin": true,
+        "reducedPrice": false,
+        "createdAt": "2026-11-20 10:50:42.932749+00:00",
+        "testDriveAllowed": true,
+        "state": "AUCTION",
+        "isReleasable": false,
+        "sellMethod": "BIDDING",
+        "initialBuyNowAmount": null,
+        "properties": {
+          "familyName": "Leon",
+          "package": "Style Lågmil",
+          "mustExport": false,
+          "brand": "Seat",
+          "saleLimitedToCorporate": false,
+          "adHeader": "Leon 1.8 TSI (160hk) Style Lågmil",
+          "ecoFriendly": false,
+          "body": "Hatchback",
+          "heavyEquipment": false,
+          "registrationPlate": "JNN950",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "consumption": 6.6,
+              "enginePower": 160,
+              "co2": 153
+            }
+          ],
+          "deductibleVat": false,
+          "odometerReading": 36060,
+          "modelYear": 2011,
+          "gearbox": "Automatic",
+          "title": "Seat Leon 1.8 TSI (160hk)",
+          "exteriorColor": "Grey",
+          "modelName": "Leon 1.8 TSI (160hk)",
+          "hasUnpaidLoan": false,
+          "odometerUnit": "km",
+          "numberOfPreviousOwners": 1,
+          "exportable": true,
+          "heading1": "Seat Leon",
+          "heading2": "1.8 TSI",
+          "heading3": "Style Lågmil"
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "Seat Leon 1.8 TSI (160hk)",
+        "brand": "Seat",
+        "familyName": "Leon",
+        "modelName": "Leon 1.8 TSI (160hk)",
+        "package": "Style Lågmil",
+        "heading1": "Seat Leon",
+        "heading2": "1.8 TSI",
+        "heading3": "Style Lågmil"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7296179",
+          "uri": "https://kvdbil-images.imgix.net/7296179/2f8d8d1f.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296179/2f8d8d1f.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7296179",
+          "uri": "https://kvdbil-images.imgix.net/7296179/869bd35e.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296179/869bd35e.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7296179/2f8d8d1f.jpg"
+    },
+    {
+      "id": "314468",
+      "auctionType": "BIDDING",
+      "biddingFee": "5775.00",
+      "biddingFeeCorporate": "7438.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-12-10T10:14:19.348880+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-22T12:56:30+00:00",
+      "createdAt": "2026-12-09T07:36:21.191102+00:00",
+      "readyForAuctionAt": "2026-12-20",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 146000,
+      "openedAt": "2026-12-10T10:15:40.671763+00:00",
+      "processObjectId": "7296612",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "seat-leon-1-4-e-hybrid-plug-in-sportstourer-204hk",
+      "auctionUrl": "https://www.kvd.se/auktioner/seat-leon-1-4-e-hybrid-plug-in-sportstourer-204hk-314468",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-15T19:00:11.971875+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": null,
+        "loanCostBuyNow": 1661
+      },
+      "buyNowAmount": 194900,
+      "buyNowAvailable": true,
+      "buyNowUntil": "2026-12-20T12:56:30+00:00",
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 220000,
+      "maxAllowedBid": 330000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 18,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "314468",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-22T13:00:00+00:00",
+        "createdAt": "2026-12-10T10:15:40.673289+00:00",
+        "updatedAt": "2026-12-10T10:15:40.690959+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": null,
+        "buyNowAvailable": true,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "id": "7296612",
+        "conditionClassification": "CERTIFIED",
+        "baseObject": {
+          "id": "531702",
+          "familyName": "Leon",
+          "fabricAndMake": "SEAT",
+          "brand": "Seat",
+          "registrationCountry": "se",
+          "baseObjectType": "CAR",
+          "body": "Wagon",
+          "year": "2022",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 110,
+              "enginePowerHp": 150,
+              "fuelTankVolume": ""
+            },
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "",
+              "enginePower": 80,
+              "enginePowerHp": 109,
+              "fuelTankVolume": ""
+            }
+          ],
+          "registrationPlate": "JCT88N",
+          "salesFlow": "CORPORATE_CARS",
+          "odometerReading": null,
+          "createdAt": "2026-11-25T12:07:15.666789+00:00",
+          "state": "MANUAL_VALUATION_PENDING",
+          "gearbox": "Automatic",
+          "exteriorColor": "White",
+          "modelName": "Leon 1.4 e-Hybrid Plug-in Sportstourer (204hk)",
+          "earliestAvailableAt": null,
+          "modelId": null,
+          "odometerUnit": "km",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Seat",
+              "body": "Wagon",
+              "modelName": "Leon 1.4 e-Hybrid Plug-in Sportstourer (204hk)",
+              "familyName": "Leon"
+            },
+            "year": "2022"
+          }
+        },
+        "leaseReturnProperties": {},
+        "offsiteSalesContact": null,
+        "car360Spin": null,
+        "vehicleType": "CAR",
+        "baseObjectId": "531702",
+        "proactiveBrokering": null,
+        "objectType": "CAR",
+        "isFixedPrice": false,
+        "certified": true,
+        "buyNowAmount": 194900,
+        "statisticalValuation": {
+          "bpGreen": null,
+          "bpOrange": 252900,
+          "marketPrice": 252900,
+          "bpWhite": 252900
+        },
+        "presentationApproved": false,
+        "displayCar360Spin": true,
+        "reducedPrice": true,
+        "createdAt": "2026-11-25 12:07:16.140830+00:00",
+        "testDriveAllowed": true,
+        "state": "AUCTION",
+        "isReleasable": false,
+        "sellMethod": "BIDDING",
+        "initialBuyNowAmount": 199900,
+        "properties": {
+          "familyName": "Leon",
+          "package": "FR",
+          "mustExport": false,
+          "brand": "Seat",
+          "saleLimitedToCorporate": false,
+          "adHeader": "Leon 1.4 e-Hybrid Plug-in Sportstourer (204hk) FR",
+          "ecoFriendly": true,
+          "body": "Wagon",
+          "heavyEquipment": false,
+          "registrationPlate": "JCT88N",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "enginePower": 150
+            },
+            {
+              "fuelCode": "Electric",
+              "enginePower": 109,
+              "rangeWltpDrive": 65,
+              "rangeCityWltpDrive": 69
+            }
+          ],
+          "deductibleVat": true,
+          "odometerReading": 49350,
+          "modelYear": 2022,
+          "gearbox": "Automatic",
+          "title": "Seat Leon 1.4 e-Hybrid Plug-in Sportstourer (204hk)",
+          "exteriorColor": "White",
+          "modelName": "Leon 1.4 e-Hybrid Plug-in Sportstourer (204hk)",
+          "hasUnpaidLoan": false,
+          "odometerUnit": "km",
+          "electricType": "Plug-in hybrid",
+          "numberOfPreviousOwners": 2,
+          "exportable": true,
+          "battstatResult": {
+            "rankingRangeMin": 1,
+            "sohPercent": 94,
+            "rankingRangeMax": 3,
+            "ranking": 3
+          },
+          "heading1": "Seat Leon",
+          "heading2": "1.4 e-Hybrid Plug-in Sportstourer",
+          "heading3": "FR"
+        },
+        "exportable": true,
+        "deductibleVat": true,
+        "collisionWarranty": null,
+        "title": "Seat Leon 1.4 e-Hybrid Plug-in Sportstourer (204hk)",
+        "brand": "Seat",
+        "familyName": "Leon",
+        "modelName": "Leon 1.4 e-Hybrid Plug-in Sportstourer (204hk)",
+        "package": "FR",
+        "heading1": "Seat Leon",
+        "heading2": "1.4 e-Hybrid Plug-in Sportstourer",
+        "heading3": "FR"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7296612",
+          "uri": "https://kvdbil-images.imgix.net/7296612/8a76ce80.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296612/8a76ce80.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7296612",
+          "uri": "https://kvdbil-images.imgix.net/7296612/1e827bd4.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296612/1e827bd4.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7296612/8a76ce80.jpg"
+    }
+  ],
+  "activeAuction": {
+    "auctionId": "314102",
+    "closed": true,
+    "countdownInProgress": true,
+    "preliminaryCloseAt": "2026-12-16T09:04:47.397310+00:00",
+    "createdAt": "2026-12-07T08:07:53.127240+00:00",
+    "updatedAt": "2026-12-16T09:04:47.408323+00:00",
+    "vatExcludedBiddingAllowed": false,
+    "reservationPriceReached": false,
+    "bids": [
+      {
+        "id": 18924751,
+        "auctionId": 314102,
+        "bidderAlias": "7",
+        "amount": 108000,
+        "type": "AUTO",
+        "maxBidId": 11057363,
+        "triggeredBy": 11057383,
+        "createdAt": "2026-12-16T09:01:17.403246+00:00",
+        "updatedAt": "2026-12-16T09:01:17.403249+00:00"
+      },
+      {
+        "id": 18924750,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 107500,
+        "type": "NORMAL",
+        "maxBidId": 11057383,
+        "triggeredBy": 11057383,
+        "createdAt": "2026-12-16T09:01:17.403238+00:00",
+        "updatedAt": "2026-12-16T09:01:17.403244+00:00"
+      },
+      {
+        "id": 18924716,
+        "auctionId": 314102,
+        "bidderAlias": "7",
+        "amount": 105500,
+        "type": "NORMAL",
+        "maxBidId": 11057363,
+        "triggeredBy": 11057363,
+        "createdAt": "2026-12-16T08:58:32.652781+00:00",
+        "updatedAt": "2026-12-16T08:58:32.652784+00:00"
+      },
+      {
+        "id": 18924715,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 105000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057347,
+        "triggeredBy": 11057363,
+        "createdAt": "2026-12-16T08:58:32.652769+00:00",
+        "updatedAt": "2026-12-16T08:58:32.652777+00:00"
+      },
+      {
+        "id": 18924706,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 101500,
+        "type": "AUTO",
+        "maxBidId": 11057347,
+        "triggeredBy": 11057358,
+        "createdAt": "2026-12-16T08:58:06.802998+00:00",
+        "updatedAt": "2026-12-16T08:58:06.803000+00:00"
+      },
+      {
+        "id": 18924705,
+        "auctionId": 314102,
+        "bidderAlias": "6",
+        "amount": 101000,
+        "type": "NORMAL",
+        "maxBidId": 11057358,
+        "triggeredBy": 11057358,
+        "createdAt": "2026-12-16T08:58:06.802989+00:00",
+        "updatedAt": "2026-12-16T08:58:06.802995+00:00"
+      },
+      {
+        "id": 18924702,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 100500,
+        "type": "AUTO",
+        "maxBidId": 11057347,
+        "triggeredBy": 11057356,
+        "createdAt": "2026-12-16T08:58:01.217592+00:00",
+        "updatedAt": "2026-12-16T08:58:01.217595+00:00"
+      },
+      {
+        "id": 18924701,
+        "auctionId": 314102,
+        "bidderAlias": "6",
+        "amount": 100000,
+        "type": "NORMAL",
+        "maxBidId": 11057356,
+        "triggeredBy": 11057356,
+        "createdAt": "2026-12-16T08:58:01.217583+00:00",
+        "updatedAt": "2026-12-16T08:58:01.217589+00:00"
+      },
+      {
+        "id": 18924700,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 98000,
+        "type": "AUTO",
+        "maxBidId": 11057347,
+        "triggeredBy": 11057355,
+        "createdAt": "2026-12-16T08:57:55.403396+00:00",
+        "updatedAt": "2026-12-16T08:57:55.403399+00:00"
+      },
+      {
+        "id": 18924699,
+        "auctionId": 314102,
+        "bidderAlias": "6",
+        "amount": 97500,
+        "type": "NORMAL",
+        "maxBidId": 11057355,
+        "triggeredBy": 11057355,
+        "createdAt": "2026-12-16T08:57:55.403387+00:00",
+        "updatedAt": "2026-12-16T08:57:55.403393+00:00"
+      },
+      {
+        "id": 18924694,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 97000,
+        "type": "AUTO",
+        "maxBidId": 11057347,
+        "triggeredBy": 11057352,
+        "createdAt": "2026-12-16T08:57:46.441002+00:00",
+        "updatedAt": "2026-12-16T08:57:46.441005+00:00"
+      },
+      {
+        "id": 18924693,
+        "auctionId": 314102,
+        "bidderAlias": "6",
+        "amount": 96500,
+        "type": "NORMAL",
+        "maxBidId": 11057352,
+        "triggeredBy": 11057352,
+        "createdAt": "2026-12-16T08:57:46.440990+00:00",
+        "updatedAt": "2026-12-16T08:57:46.440998+00:00"
+      },
+      {
+        "id": 18924684,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 95500,
+        "type": "NORMAL",
+        "maxBidId": 11057347,
+        "triggeredBy": 11057347,
+        "createdAt": "2026-12-16T08:57:27.883819+00:00",
+        "updatedAt": "2026-12-16T08:57:27.883823+00:00"
+      },
+      {
+        "id": 18924683,
+        "auctionId": 314102,
+        "bidderAlias": "6",
+        "amount": 95000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057345,
+        "triggeredBy": 11057347,
+        "createdAt": "2026-12-16T08:57:27.883806+00:00",
+        "updatedAt": "2026-12-16T08:57:27.883814+00:00"
+      },
+      {
+        "id": 18924680,
+        "auctionId": 314102,
+        "bidderAlias": "6",
+        "amount": 93500,
+        "type": "NORMAL",
+        "maxBidId": 11057345,
+        "triggeredBy": 11057345,
+        "createdAt": "2026-12-16T08:57:01.214835+00:00",
+        "updatedAt": "2026-12-16T08:57:01.214842+00:00"
+      },
+      {
+        "id": 18924673,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 93000,
+        "type": "NORMAL",
+        "maxBidId": 11057341,
+        "triggeredBy": 11057341,
+        "createdAt": "2026-12-16T08:56:25.062137+00:00",
+        "updatedAt": "2026-12-16T08:56:25.062145+00:00"
+      },
+      {
+        "id": 18924670,
+        "auctionId": 314102,
+        "bidderAlias": "5",
+        "amount": 92500,
+        "type": "NORMAL",
+        "maxBidId": 11057339,
+        "triggeredBy": 11057339,
+        "createdAt": "2026-12-16T08:56:08.247072+00:00",
+        "updatedAt": "2026-12-16T08:56:08.247087+00:00"
+      },
+      {
+        "id": 18924669,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 92000,
+        "type": "AUTO",
+        "maxBidId": 11050029,
+        "triggeredBy": 11057338,
+        "createdAt": "2026-12-16T08:56:01.591975+00:00",
+        "updatedAt": "2026-12-16T08:56:01.591978+00:00"
+      },
+      {
+        "id": 18924668,
+        "auctionId": 314102,
+        "bidderAlias": "5",
+        "amount": 91500,
+        "type": "NORMAL",
+        "maxBidId": 11057338,
+        "triggeredBy": 11057338,
+        "createdAt": "2026-12-16T08:56:01.591930+00:00",
+        "updatedAt": "2026-12-16T08:56:01.591969+00:00"
+      },
+      {
+        "id": 18924502,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 91000,
+        "type": "AUTO",
+        "maxBidId": 11050029,
+        "triggeredBy": 11057242,
+        "createdAt": "2026-12-16T08:24:58.164215+00:00",
+        "updatedAt": "2026-12-16T08:24:58.164217+00:00"
+      },
+      {
+        "id": 18924501,
+        "auctionId": 314102,
+        "bidderAlias": "4",
+        "amount": 90500,
+        "type": "NORMAL",
+        "maxBidId": 11057242,
+        "triggeredBy": 11057242,
+        "createdAt": "2026-12-16T08:24:58.164206+00:00",
+        "updatedAt": "2026-12-16T08:24:58.164213+00:00"
+      },
+      {
+        "id": 18924499,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 85500,
+        "type": "AUTO",
+        "maxBidId": 11050029,
+        "triggeredBy": 11057240,
+        "createdAt": "2026-12-16T08:24:13.087512+00:00",
+        "updatedAt": "2026-12-16T08:24:13.087516+00:00"
+      },
+      {
+        "id": 18924498,
+        "auctionId": 314102,
+        "bidderAlias": "4",
+        "amount": 85000,
+        "type": "NORMAL",
+        "maxBidId": 11057240,
+        "triggeredBy": 11057240,
+        "createdAt": "2026-12-16T08:24:13.087497+00:00",
+        "updatedAt": "2026-12-16T08:24:13.087507+00:00"
+      },
+      {
+        "id": 18924497,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 81000,
+        "type": "AUTO",
+        "maxBidId": 11050029,
+        "triggeredBy": 11057239,
+        "createdAt": "2026-12-16T08:24:06.843578+00:00",
+        "updatedAt": "2026-12-16T08:24:06.843582+00:00"
+      },
+      {
+        "id": 18924496,
+        "auctionId": 314102,
+        "bidderAlias": "4",
+        "amount": 80500,
+        "type": "NORMAL",
+        "maxBidId": 11057239,
+        "triggeredBy": 11057239,
+        "createdAt": "2026-12-16T08:24:06.843554+00:00",
+        "updatedAt": "2026-12-16T08:24:06.843573+00:00"
+      },
+      {
+        "id": 18923741,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 75500,
+        "type": "AUTO",
+        "maxBidId": 11050029,
+        "triggeredBy": 11056801,
+        "createdAt": "2026-12-15T20:57:25.094900+00:00",
+        "updatedAt": "2026-12-15T20:57:25.094902+00:00"
+      },
+      {
+        "id": 18923740,
+        "auctionId": 314102,
+        "bidderAlias": "3",
+        "amount": 75000,
+        "type": "NORMAL",
+        "maxBidId": 11056801,
+        "triggeredBy": 11056801,
+        "createdAt": "2026-12-15T20:57:25.094888+00:00",
+        "updatedAt": "2026-12-15T20:57:25.094897+00:00"
+      },
+      {
+        "id": 18923739,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 74500,
+        "type": "AUTO",
+        "maxBidId": 11050029,
+        "triggeredBy": 11056800,
+        "createdAt": "2026-12-15T20:57:11.974652+00:00",
+        "updatedAt": "2026-12-15T20:57:11.974656+00:00"
+      },
+      {
+        "id": 18923738,
+        "auctionId": 314102,
+        "bidderAlias": "3",
+        "amount": 74000,
+        "type": "NORMAL",
+        "maxBidId": 11056800,
+        "triggeredBy": 11056800,
+        "createdAt": "2026-12-15T20:57:11.974638+00:00",
+        "updatedAt": "2026-12-15T20:57:11.974647+00:00"
+      },
+      {
+        "id": 18923730,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 73500,
+        "type": "AUTO",
+        "maxBidId": 11050029,
+        "triggeredBy": 11056795,
+        "createdAt": "2026-12-15T20:54:11.275596+00:00",
+        "updatedAt": "2026-12-15T20:54:11.275598+00:00"
+      },
+      {
+        "id": 18923729,
+        "auctionId": 314102,
+        "bidderAlias": "3",
+        "amount": 73000,
+        "type": "NORMAL",
+        "maxBidId": 11056795,
+        "triggeredBy": 11056795,
+        "createdAt": "2026-12-15T20:54:11.275586+00:00",
+        "updatedAt": "2026-12-15T20:54:11.275593+00:00"
+      },
+      {
+        "id": 18923728,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 71500,
+        "type": "AUTO",
+        "maxBidId": 11050029,
+        "triggeredBy": 11056794,
+        "createdAt": "2026-12-15T20:53:34.927087+00:00",
+        "updatedAt": "2026-12-15T20:53:34.927089+00:00"
+      },
+      {
+        "id": 18923727,
+        "auctionId": 314102,
+        "bidderAlias": "3",
+        "amount": 71000,
+        "type": "NORMAL",
+        "maxBidId": 11056794,
+        "triggeredBy": 11056794,
+        "createdAt": "2026-12-15T20:53:34.927075+00:00",
+        "updatedAt": "2026-12-15T20:53:34.927084+00:00"
+      },
+      {
+        "id": 18912100,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 70500,
+        "type": "NORMAL",
+        "maxBidId": 11050029,
+        "triggeredBy": 11050029,
+        "createdAt": "2026-12-13T21:26:26.710003+00:00",
+        "updatedAt": "2026-12-13T21:26:26.710011+00:00"
+      },
+      {
+        "id": 18912091,
+        "auctionId": 314102,
+        "bidderAlias": "1",
+        "amount": 70000,
+        "type": "AUTO",
+        "maxBidId": 11049963,
+        "triggeredBy": 11050024,
+        "createdAt": "2026-12-13T21:26:03.276793+00:00",
+        "updatedAt": "2026-12-13T21:26:03.276794+00:00"
+      },
+      {
+        "id": 18912090,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 69500,
+        "type": "NORMAL",
+        "maxBidId": 11050024,
+        "triggeredBy": 11050024,
+        "createdAt": "2026-12-13T21:26:03.276783+00:00",
+        "updatedAt": "2026-12-13T21:26:03.276790+00:00"
+      },
+      {
+        "id": 18911976,
+        "auctionId": 314102,
+        "bidderAlias": "1",
+        "amount": 69000,
+        "type": "NORMAL",
+        "maxBidId": 11049963,
+        "triggeredBy": 11049963,
+        "createdAt": "2026-12-13T20:50:45.503252+00:00",
+        "updatedAt": "2026-12-13T20:50:45.503259+00:00"
+      },
+      {
+        "id": 18909654,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 68500,
+        "type": "NORMAL",
+        "maxBidId": 11048582,
+        "triggeredBy": 11048582,
+        "createdAt": "2026-12-13T07:26:01.594706+00:00",
+        "updatedAt": "2026-12-13T07:26:01.594714+00:00"
+      },
+      {
+        "id": 18909653,
+        "auctionId": 314102,
+        "bidderAlias": "1",
+        "amount": 68000,
+        "type": "AUTO",
+        "maxBidId": 11036780,
+        "triggeredBy": 11048581,
+        "createdAt": "2026-12-13T07:25:19.117143+00:00",
+        "updatedAt": "2026-12-13T07:25:19.117145+00:00"
+      },
+      {
+        "id": 18909652,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 67500,
+        "type": "NORMAL",
+        "maxBidId": 11048581,
+        "triggeredBy": 11048581,
+        "createdAt": "2026-12-13T07:25:19.117132+00:00",
+        "updatedAt": "2026-12-13T07:25:19.117140+00:00"
+      },
+      {
+        "id": 18909651,
+        "auctionId": 314102,
+        "bidderAlias": "1",
+        "amount": 67000,
+        "type": "AUTO",
+        "maxBidId": 11036780,
+        "triggeredBy": 11048580,
+        "createdAt": "2026-12-13T07:25:01.142841+00:00",
+        "updatedAt": "2026-12-13T07:25:01.142843+00:00"
+      },
+      {
+        "id": 18909650,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 66500,
+        "type": "NORMAL",
+        "maxBidId": 11048580,
+        "triggeredBy": 11048580,
+        "createdAt": "2026-12-13T07:25:01.142832+00:00",
+        "updatedAt": "2026-12-13T07:25:01.142838+00:00"
+      },
+      {
+        "id": 18909647,
+        "auctionId": 314102,
+        "bidderAlias": "1",
+        "amount": 66000,
+        "type": "AUTO",
+        "maxBidId": 11036780,
+        "triggeredBy": 11048578,
+        "createdAt": "2026-12-13T07:24:34.247739+00:00",
+        "updatedAt": "2026-12-13T07:24:34.247742+00:00"
+      },
+      {
+        "id": 18909646,
+        "auctionId": 314102,
+        "bidderAlias": "2",
+        "amount": 65500,
+        "type": "NORMAL",
+        "maxBidId": 11048578,
+        "triggeredBy": 11048578,
+        "createdAt": "2026-12-13T07:24:34.247729+00:00",
+        "updatedAt": "2026-12-13T07:24:34.247737+00:00"
+      },
+      {
+        "id": 18889361,
+        "auctionId": 314102,
+        "bidderAlias": "1",
+        "amount": 65000,
+        "type": "NORMAL",
+        "maxBidId": 11036780,
+        "triggeredBy": 11036780,
+        "createdAt": "2026-12-08T19:56:56.379721+00:00",
+        "updatedAt": "2026-12-08T19:56:56.379729+00:00"
+      }
+    ],
+    "myBidderAlias": null,
+    "myMaxBid": null,
+    "highestBid": {
+      "id": 18924751,
+      "auctionId": 314102,
+      "bidderAlias": null,
+      "amount": 108000,
+      "type": "AUTO",
+      "maxBidId": 11057363,
+      "triggeredBy": 11057383,
+      "createdAt": "2026-12-16T09:01:17.403246+00:00",
+      "updatedAt": "2026-12-16T09:01:17.403249+00:00",
+      "eurAmount": 9520
+    },
+    "buyNowAvailable": false,
+    "releasing": null,
+    "isHighestBidLowerThanResidualLoanValue": false
+  },
+  "checkoutOrder": null,
+  "previewImage": "https://kvdbil-images.imgix.net/7290883/ccb62054.jpg",
+  "_list_meta": {
+    "id": "314102",
+    "slug": "seat-leon-1-5-tsi-sportstourer-130hk",
+    "auctionType": "BIDDING",
+    "closedAt": "2026-12-16T09:04:47.405765+00:00",
+    "updatedAt": "2026-12-16T09:14:56.962722+00:00"
+  },
+  "_scraped_at": "2026-12-16T09:36:45.596995+00:00",
+  "_url": "https://www.kvd.se/auktioner/seat-leon-1-5-tsi-sportstourer-130hk-314102"
+}
