@@ -1,0 +1,2823 @@
+{
+  "id": "312991",
+  "auctionType": "BIDDING",
+  "biddingFee": "13150.00",
+  "biddingFeeCorporate": "18750.00",
+  "mediationFee": 0,
+  "mediationFeeCorporate": 0,
+  "buyNow": true,
+  "closedAt": "2026-12-16T09:41:14.265007+00:00",
+  "publishedAt": "2026-12-02T09:29:12.360539+00:00",
+  "countdownDuration": 210,
+  "countdownStartAt": "2026-12-16T09:26:30+00:00",
+  "createdAt": "2026-11-26T15:16:31.140372+00:00",
+  "readyForAuctionAt": "2026-12-13",
+  "currency": "SEK",
+  "maxBidRaise": 100000,
+  "minBidRaise": 500,
+  "startBid": 574000,
+  "openedAt": "2026-12-02T09:31:38.665980+00:00",
+  "processObjectId": "7295530",
+  "readyForCheckout": false,
+  "soldFor": null,
+  "sellMethod": null,
+  "slug": "bmw-x5-xdrive50e-lci-g05-489hk",
+  "auctionUrl": "https://www.kvd.se/auktioner/bmw-x5-xdrive50e-lci-g05-489hk-312991",
+  "state": "BROKERING",
+  "targetedAuctionGroupId": null,
+  "updatedAt": "2026-12-16T09:41:14.386973+00:00",
+  "releasing": null,
+  "loan": {
+    "loanCost": 5926,
+    "loanCostBuyNow": 6517
+  },
+  "buyNowAmount": 764900,
+  "buyNowAvailable": false,
+  "buyNowUntil": "2026-12-14T09:26:30+00:00",
+  "eligibleForAdditionalServices": true,
+  "comingSoon": false,
+  "preliminaryPrice": 820000,
+  "maxAllowedBid": 1230000,
+  "isReserved": false,
+  "isSoldByBuyNow": false,
+  "favouriteCount": 64,
+  "eurBuyNowAmount": 67420,
+  "winningBid": null,
+  "processObject": {
+    "createdAt": "2026-11-16 09:17:10.802219+00:00",
+    "leaseReturnProperties": {},
+    "car360Spin": null,
+    "reducedPrice": true,
+    "baseObjectId": "529809",
+    "initialBuyNowAmount": 774900,
+    "sellMethod": "BIDDING",
+    "proactiveBrokering": null,
+    "state": "AUCTION_RESOLUTION",
+    "isReleasable": false,
+    "displayCar360Spin": true,
+    "offsiteSalesContact": null,
+    "objectType": "CAR",
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": true,
+      "insurance": true,
+      "finance": true,
+      "warranty": true,
+      "extraTires": false
+    },
+    "vehicleType": "CAR",
+    "properties": {
+      "drivingBan": false,
+      "ecoFriendly": true,
+      "battstatResult": {
+        "ranking": 3,
+        "rankingRangeMin": 1,
+        "rankingRangeMax": 3,
+        "sohPercent": 100
+      },
+      "gearbox": "Automatic",
+      "totalWeight": 3200,
+      "formattedEquipment": [
+        {
+          "key": "4WD",
+          "title": "4WD",
+          "description": "Konstant eller inkopplingsbar fyrhjulsdrift",
+          "priority": 0
+        },
+        {
+          "key": "ANTISPINN",
+          "title": "Antispinn",
+          "description": "Hjälpsystem som förhindrar att hjulen spinner",
+          "priority": 1
+        },
+        {
+          "key": "AUTOBROMS",
+          "title": "Autobroms",
+          "description": "Automatisk inbromsning vid lägre hastigheter för mötande fordon och hinder framför bilen (City Safety)",
+          "priority": 2
+        },
+        {
+          "key": "BACKKAMERA",
+          "title": "Backkamera",
+          "description": "Kamera som underlättar vid backning",
+          "priority": 3
+        },
+        {
+          "key": "BLUETOOTH",
+          "title": "Bluetooth",
+          "description": "Trådlös uppkoppling mot mobila enheter",
+          "priority": 4
+        },
+        {
+          "key": "ELSPEGLAR",
+          "title": "Elspeglar",
+          "description": "Elektroniskt ställbara sidospeglar",
+          "priority": 5
+        },
+        {
+          "key": "FJARRLAS",
+          "title": "Fjärrlås",
+          "description": "Möjliggör att du på distans kan låsa och låsa upp bilen",
+          "priority": 6
+        },
+        {
+          "key": "GPS",
+          "title": "GPS",
+          "description": "Navigationssystem med vägbeskrivning",
+          "priority": 7
+        },
+        {
+          "key": "RADIO",
+          "title": "Radio",
+          "description": "Radiospelare",
+          "priority": 8
+        },
+        {
+          "key": "REGNSENSOR",
+          "title": "Regnsensor",
+          "description": "Automatiska vindrutetorkare, sensorer som reagerar på vatten",
+          "priority": 9
+        },
+        {
+          "key": "STOLSVARME_FRAM",
+          "title": "Stolsvärme fram",
+          "description": "Olika nivåer av värme i stolarna fram som ställs in via en knapp",
+          "priority": 10
+        },
+        {
+          "key": "SATESVARME_BAK",
+          "title": "Sätesvärme bak",
+          "description": "Elektroniskt uppvärmt baksäte",
+          "priority": 11
+        },
+        {
+          "key": "360_KAMERA",
+          "title": "360 kamera",
+          "description": "Omgivningskamera. Innefattar även bildrekonstruerande varianter.",
+          "priority": 12
+        },
+        {
+          "key": "ADAPTIV_FARTHALLARE",
+          "title": "Adaptiv farthållare",
+          "description": "Farthållare som hjälper till att hålla ett givet avstånd till framförvarande fordon.",
+          "priority": 13
+        },
+        {
+          "key": "AKTIV_PARKERINGSHJALP",
+          "title": "Aktiv parkeringshjälp",
+          "description": " Parkeringshjälp som använder ultraljudssensorer där den mäter upp utrymme mellan bilar.",
+          "priority": 14
+        },
+        {
+          "key": "ANTISLADDSYSTEM",
+          "title": "Antisladdsystem",
+          "description": "Ett system som känner av om bilen håller på att sladda. Genom att bromsa enskilda hjul stabiliseras bilen och sladden förhindras, även kallat ESP.",
+          "priority": 15
+        },
+        {
+          "key": "ASSISTANSSYSTEM",
+          "title": "Assistanssystem",
+          "description": "Uppkopplad tjänst för att exempelvis kunna kontrollera din bil på distans med hjälp av en mobilapp. Funktioner som bygger på 2G eller 3G-uppkoppling kan sluta fungera i samband med att dessa nätverk stängs ner av operatörerna.",
+          "priority": 16
+        },
+        {
+          "key": "AUTO_HOLD",
+          "title": "Auto hold",
+          "description": "Hindrar bilen tillfälligt från att rulla bakåt när du startar i motlut",
+          "priority": 17
+        },
+        {
+          "key": "DODAVINKELVARNARE",
+          "title": "Dödavinkelvarnare",
+          "description": "Elektroniskt säkerhetssystem som signalerar om det finns hinder i dödavinkeln. Kallas även BLIS",
+          "priority": 18
+        },
+        {
+          "key": "ELDRIVEN_BAKLUCKA",
+          "title": "Eldriven baklucka",
+          "description": "Baklucka som öppnas/stängs elektroniskt.",
+          "priority": 19
+        },
+        {
+          "key": "ELHISS_BAK",
+          "title": "Elhiss bak",
+          "description": "Elektroniska fönsterhissar bak",
+          "priority": 20
+        },
+        {
+          "key": "ELHISS_FRAM",
+          "title": "Elhiss fram",
+          "description": "Elektronisk fönsterhiss fram",
+          "priority": 21
+        },
+        {
+          "key": "ELINFALLBARA_SPEGLAR",
+          "title": "Elinfällbara backspeglar",
+          "description": "Speglar som fälls in automatiskt när bilen låses eller manuellt via knapp",
+          "priority": 22
+        },
+        {
+          "key": "ELSTOL_MED_MINNESFUNKTION_FORARPLATS",
+          "title": "Elstol med minnesfunktion förarplats",
+          "description": "Elektronisk ställbar förarstol med programmerbara lägen",
+          "priority": 23
+        },
+        {
+          "key": "ELSTOL_PASSAGERARPLATS",
+          "title": "Elstol passagerarplat",
+          "description": "Elektronisk ställbar passagerarstol",
+          "priority": 24
+        },
+        {
+          "key": "FILBYTESVARNARE",
+          "title": "Filbytesvarnare",
+          "description": "Elektroniskt säkerhetssystem som varnar vid oplanerade filbyten",
+          "priority": 25
+        },
+        {
+          "key": "HEAD_UP_DISPLAY",
+          "title": "Head-up display",
+          "description": null,
+          "priority": 26
+        },
+        {
+          "key": "INFALLBAR_DRAGKROK",
+          "title": "Infällbar dragkrok",
+          "description": " Anordning för att dra exempelvis personbilssläp, båttrailer mm. Kan fällas in/ut.",
+          "priority": 27
+        },
+        {
+          "key": "ISOFIX_BAK",
+          "title": "Isofix bak",
+          "description": "  Fästsystem för bilbarnstolar enligt internationell standard, även kallat Isofix",
+          "priority": 28
+        },
+        {
+          "key": "KLIMATANLAGGNING",
+          "title": "Klimatanläggning",
+          "description": "Luftkonditionering med möjlighet till automatisk temperaturinställning",
+          "priority": 29
+        },
+        {
+          "key": "KURVLJUS",
+          "title": "Kurvljus",
+          "description": "Maximerar ljusstyrkan i kurvor och korsningar",
+          "priority": 30
+        },
+        {
+          "key": "LASTSKYDD_LASTNAT",
+          "title": "Lastskydd/lastnät",
+          "description": null,
+          "priority": 31
+        },
+        {
+          "key": "ADAPTIV_LED_STRALKASTARE",
+          "title": "Adaptiv LED-strålkastare",
+          "description": null,
+          "priority": 32
+        },
+        {
+          "key": "LUFTFJADRING_JUSTERBAR",
+          "title": "Luftfjädring (justerbar)",
+          "description": null,
+          "priority": 33
+        },
+        {
+          "key": "NYCKELLOST_STARTSYSTEM",
+          "title": "Nyckellöst startsystem",
+          "description": "Startknapp i bilen utan tändningslås. Även kallat Keyless-go",
+          "priority": 34
+        },
+        {
+          "key": "PARKERINGSSENSORER_BAK",
+          "title": "Parkeringssensorer bak",
+          "description": "Sensorer på stötfångare baktill som varnar för hinder bakom bilen",
+          "priority": 35
+        },
+        {
+          "key": "PARKERINGSSENSORER_FRAM",
+          "title": "Parkeringssensorer fram",
+          "description": "Sensorer på stötfångare som varnar för hinder framför bilen",
+          "priority": 36
+        },
+        {
+          "key": "PARKERINGSVARMARE_MED_TIDUR",
+          "title": "Parkeringsvärmare med tidur",
+          "description": null,
+          "priority": 37
+        },
+        {
+          "key": "RATTVARME",
+          "title": "Rattvärme",
+          "description": "Eluppvärmd ratt",
+          "priority": 38
+        },
+        {
+          "key": "SMARTPHONE_INTEGRATION",
+          "title": "Smartphone integration",
+          "description": null,
+          "priority": 39
+        },
+        {
+          "key": "URKOPPLINGSBAR_PASSAGERARAIRBAG",
+          "title": "Urkopplingsbar passagerarairbag",
+          "description": "Möjlighet att koppla till och från airbagen på passagerarsidan",
+          "priority": 40
+        },
+        {
+          "key": "USB_INGANG",
+          "title": "USB-ingång",
+          "description": "Inkoppling av mobil enhet via USB-kontakt",
+          "priority": 41
+        },
+        {
+          "key": "OPPNINGSBART_PANORAMATAK",
+          "title": "Öppningsbart panoramatak",
+          "description": "Glastak som är delvis öppningsbart",
+          "priority": 42
+        },
+        {
+          "key": "M_SPORTPAKET_PRO",
+          "title": "M Sportpaket Pro",
+          "description": null,
+          "priority": 43
+        },
+        {
+          "key": "AKUSTIK_KOMFORT_GLASRUTOR",
+          "title": "Akustik komfort glasrutor",
+          "description": null,
+          "priority": 44
+        },
+        {
+          "key": "BMW_NJURE_ICONIC_GLOW",
+          "title": "BMW njure iconic glow",
+          "description": null,
+          "priority": 45
+        },
+        {
+          "key": "LUFTKONDITIONERAD_FRAMSTOL",
+          "title": "Luftkonditionerad framstol",
+          "description": null,
+          "priority": 46
+        },
+        {
+          "key": "VARMEKOMFORTPAKET_FRAM",
+          "title": "Värmekomfortpaket fram",
+          "description": null,
+          "priority": 47
+        },
+        {
+          "key": "DAB_MOTTAGARMODUL",
+          "title": "DAB mottagarmodul",
+          "description": null,
+          "priority": 48
+        },
+        {
+          "key": "BOWERS_WILKINS_HIGH_END_SOUND_SYSTEM",
+          "title": "Bowers & Wilkins High End Sound System",
+          "description": null,
+          "priority": 49
+        },
+        {
+          "key": "INNOVATIONSPAKET",
+          "title": "Innovationspaket",
+          "description": null,
+          "priority": 50
+        }
+      ],
+      "manufactureMonth": "202308",
+      "isRepairObject": false,
+      "title": "BMW X5 xDrive50e LCI, G05 (489hk)",
+      "numberOfKeys": 2,
+      "finishType": "Metallic",
+      "textile": "Helläder",
+      "odometerUnit": "km",
+      "width": 2004,
+      "familyName": "X5",
+      "exteriorColor": "Black",
+      "registrationPlate": "UMG62X",
+      "environmentalClassEuro": "6",
+      "exportable": true,
+      "inspectionValidToDate": "2028-10-31",
+      "inspectionPeriod": "2026-10-15 - 2028-10-31",
+      "grades": {
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "min": 1,
+          "value": 3,
+          "max": 3
+        },
+        "INTERIOR": {
+          "min": 1,
+          "value": 4,
+          "max": 5
+        },
+        "TOTAL": {
+          "min": 1,
+          "value": 4,
+          "max": 5
+        },
+        "ENGINE_AND_GEARBOX": {
+          "min": 1,
+          "value": 3,
+          "max": 3
+        },
+        "EXTERIOR": {
+          "min": 1,
+          "value": 4,
+          "max": 5
+        },
+        "BRAKES": {
+          "min": 1,
+          "value": 3,
+          "max": 3
+        }
+      },
+      "deductibleVat": true,
+      "taxFee": 360,
+      "saleLimitedToCorporate": false,
+      "modelYear": 2024,
+      "maxPayload": 585,
+      "numberOfSeats": 5,
+      "registrationCountry": "se",
+      "curbWeight": 2615,
+      "maxPullWeightB": 750,
+      "importedForPersonalUse": false,
+      "height": 1755,
+      "dateOfInspection": "2026-10-15",
+      "package": "M Sportpaket Pro B&W",
+      "length": 4935,
+      "body": "SUV",
+      "remarksLocalized": {
+        "TIRES": null,
+        "BRAKES": null,
+        "EXTERIOR": "Sidospegel höger, kondens i blinkersglas",
+        "INTERIOR": null,
+        "ENGINE_AND_GEARBOX": null,
+        "TECHNOLOGY_AND_EQUIPMENT": null
+      },
+      "electricType": "Plug-in hybrid",
+      "mediation": true,
+      "remarks": {
+        "TECHNOLOGY_AND_EQUIPMENT": [],
+        "INTERIOR": [],
+        "TIRES": [],
+        "ENGINE_AND_GEARBOX": [],
+        "EXTERIOR": [
+          {
+            "key": "Sidospegel höger, kondens i blinkersglas",
+            "category": "EXTERIOR",
+            "id": "0"
+          }
+        ],
+        "BRAKES": []
+      },
+      "equipment": [
+        "4WD",
+        "Antispinn",
+        "Autobroms",
+        "Backkamera",
+        "Bluetooth",
+        "Elspeglar",
+        "Fjärrlås",
+        "GPS",
+        "Radio",
+        "Regnsensor",
+        "Stolsvärme fram",
+        "Sätesvärme bak",
+        "360-kamera",
+        "Adaptiv farthållare",
+        "Aktiv parkeringshjälp",
+        "Antisladdsystem",
+        "Assistanssystem",
+        "Auto hold",
+        "Dödavinkelvarnare",
+        "Eldriven baklucka",
+        "Elhiss bak",
+        "Elhiss fram",
+        "Elinfällbara speglar",
+        "Elstol med minnesfunktion förarplats",
+        "Elstol passagerarplats",
+        "Filbytesvarnare",
+        "Head-up display",
+        "Infällbar dragkrok",
+        "Isofix bak",
+        "Klimatanläggning",
+        "Kurvljus",
+        "Lastskydd/lastnät",
+        "Adaptiv LED-strålkastare",
+        "Luftfjädring (justerbar)",
+        "Nyckellöst startsystem",
+        "Parkeringssensorer bak",
+        "Parkeringssensorer fram",
+        "Parkeringsvärmare med tidur",
+        "Rattvärme",
+        "Smartphone integration",
+        "Urkopplingsbar passagerarairbag",
+        "USB-ingång",
+        "Öppningsbart panoramatak",
+        "M Sportpaket Pro",
+        "Akustik komfort glasrutor",
+        "BMW njure iconic glow",
+        "Luftkonditionerad framstol",
+        "Värmekomfortpaket fram",
+        "DAB-mottagarmodul",
+        "Bowers & Wilkins High End Sound System",
+        "Innovationspaket"
+      ],
+      "taxWeight": 2610,
+      "fuels": [
+        {
+          "enginePower": 313,
+          "fuelCode": "Petrol"
+        },
+        {
+          "enginePower": 197,
+          "fuelCode": "Electric",
+          "rangeWltpDrive": 106,
+          "rangeCityWltpDrive": 120
+        }
+      ],
+      "registrationPlateCountry": "se",
+      "numberOfPreviousOwners": 1,
+      "hasUnpaidLoan": false,
+      "residualLoanValue": 0,
+      "towbar": false,
+      "mustExport": false,
+      "adHeader": "X5 xDrive50e LCI, G05 (489hk) M Sportpaket Pro B&W",
+      "odometerReading": 78670,
+      "modelName": "X5 xDrive50e LCI, G05 (489hk)",
+      "maxTrailerWeight": 2700,
+      "chassisNumber": "WBA41EU04R9T50128",
+      "heavyEquipment": false,
+      "initialTrafficDate": "2023-10-30",
+      "brand": "BMW",
+      "heading1": "BMW X5",
+      "heading2": "xDrive50e LCI, G05",
+      "heading3": "M Sportpaket Pro B&W"
+    },
+    "testDriveAllowed": true,
+    "certified": true,
+    "presentationApproved": false,
+    "statisticalValuation": null,
+    "buyNowAmount": 764900,
+    "conditionClassification": "CERTIFIED_PLUS",
+    "id": "7295530",
+    "baseObject": {
+      "createdAt": "2026-11-16T09:17:10.547754+00:00",
+      "fabricAndMake": "BMW",
+      "earliestAvailableAt": null,
+      "body": "SUV",
+      "state": "MANUAL_VALUATION_PENDING",
+      "modelId": null,
+      "gearbox": "Automatic",
+      "baseObjectType": "CAR",
+      "odometerReading": null,
+      "familyName": "X5",
+      "registrationCountry": "se",
+      "modelName": "X5 xDrive50e LCI, G05 (489hk)",
+      "authorityRegisterInformation": {
+        "vehicleStatus": {
+          "tax": 360
+        },
+        "vehicleInformation": {
+          "vin": "WBA41EU04R9T50128",
+          "body": "AC",
+          "type": "CAR",
+          "year": "2023",
+          "model": "X5 XDRIVE50E",
+          "rawType": "PB",
+          "modelYear": null,
+          "categoryEu": "e1*2007/46*1918*16",
+          "groupNumber": "BW 610117",
+          "modelNumber": "BW 000000",
+          "chassisNumber": "WBA41EU04R9T50128",
+          "exteriorColor": "Black",
+          "fabricAndMake": "BMW",
+          "baseObjectType": "CAR",
+          "manufactureCode": null,
+          "manufactureMonth": "202308",
+          "registrationDate": "2023-09-08",
+          "initialTrafficDate": "2023-10-30",
+          "registrationPlateReused": null
+        },
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": "",
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Petrol",
+              "hcThcNox": "",
+              "consumption": "",
+              "noiseLevel": 67,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": "",
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": "",
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            },
+            {
+              "co2": 0,
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Electric",
+              "hcThcNox": "",
+              "consumption": "",
+              "noiseLevel": "",
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": "106",
+              "consumptionUrban": "",
+              "rangeCityWltpDrive": "120",
+              "consumptionExtraUrban": "",
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": true,
+          "emissionClass": "LADDHYBRID",
+          "innovationCode": null,
+          "environmentalClass": "HYBRID",
+          "environmentalClassEuro": "6"
+        },
+        "generalTechSpecification": {
+          "eeg": "e1*2007/46*1918*16",
+          "fuels": [
+            {
+              "fuelCode": "Petrol",
+              "powerUnit": "EG",
+              "enginePower": 230,
+              "enginePowerHp": 313,
+              "fuelTankVolume": ""
+            },
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "",
+              "enginePower": 145,
+              "enginePowerHp": 197,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 2004,
+          "height": 1755,
+          "length": 4935,
+          "gearbox": "Automatic",
+          "variant": "41EU",
+          "version": "IAB5090A",
+          "taxWeight": 2610,
+          "curbWeight": 2615,
+          "maxPayload": 585,
+          "totalWeight": 3200,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "2998",
+          "numPassengers": "4",
+          "numberOfSeats": 5,
+          "fourWheelDrive": true,
+          "maxPullWeightB": 750,
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": 2700,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2975,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 250,
+          "numAxleShafts": 2,
+          "passengerAirBag": true,
+          "tyreDimensionRear": "315/30 R22 107 Y",
+          "tyreDimensionFront": "275/35 R22 104 Y",
+          "dualSteeringControl": null
+        },
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 77287,
+              "dateOfInspection": "2026-10-15"
+            },
+            {
+              "inspectionType": "13",
+              "odometerReading": null,
+              "dateOfInspection": "2023-09-08"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 77287,
+          "inspectionPeriod": "2026-10-15 - 2028-10-31",
+          "dateOfInspection": "2026-10-15",
+          "inspectionValidToDate": "2028-10-31",
+          "inspectionExemptionGroup": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "UMG62X",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        }
+      },
+      "year": "2024",
+      "id": "529809",
+      "fuels": [
+        {
+          "fuelCode": "Petrol",
+          "powerUnit": "EG",
+          "enginePower": 230,
+          "enginePowerHp": 313,
+          "fuelTankVolume": ""
+        },
+        {
+          "fuelCode": "Electric",
+          "powerUnit": "",
+          "enginePower": 145,
+          "enginePowerHp": 197,
+          "fuelTankVolume": ""
+        }
+      ],
+      "brand": "BMW",
+      "odometerUnit": "km",
+      "salesFlow": "CORPORATE_CARS",
+      "exteriorColor": "Black",
+      "registrationPlate": "UMG62X",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": "BMW",
+          "body": "SUV",
+          "modelName": "X5 xDrive50e LCI, G05 (489hk)",
+          "familyName": "X5"
+        },
+        "year": "2024"
+      }
+    },
+    "isFixedPrice": false,
+    "exportable": true,
+    "deductibleVat": true,
+    "collisionWarranty": null,
+    "title": "BMW X5 xDrive50e LCI, G05 (489hk)",
+    "brand": "BMW",
+    "familyName": "X5",
+    "modelName": "X5 xDrive50e LCI, G05 (489hk)",
+    "package": "M Sportpaket Pro B&W",
+    "heading1": "BMW X5",
+    "heading2": "xDrive50e LCI, G05",
+    "heading3": "M Sportpaket Pro B&W",
+    "media": [
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/7a8372bb.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/7a8372bb.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 1
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/c7582ffa.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/c7582ffa.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/40b209c8.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/40b209c8.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 3
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/89579d46.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/89579d46.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 3
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/f1fa0686.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/f1fa0686.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 4
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/37fdbfff.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/37fdbfff.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 4
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/01bce158.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/01bce158.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/17a93ab6.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/17a93ab6.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/613e89ac.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/613e89ac.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 6
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/f63eecb4.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/f63eecb4.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 6
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/eb2d55ad.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/eb2d55ad.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/bbc591e8.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/bbc591e8.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/840b9352.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/840b9352.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/57e6bb46.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/57e6bb46.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/665e2f22.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/665e2f22.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/b7835c22.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/b7835c22.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/f256694d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/f256694d.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/a852f522.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/a852f522.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/d656e230.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/d656e230.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 11
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/6d213e5f.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/6d213e5f.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 12
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/21c3983a.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/21c3983a.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 13
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/4036b323.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/4036b323.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 14
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/365626c1.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/365626c1.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 15
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/843671f8.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/843671f8.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 16
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/dfcedb76.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/dfcedb76.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 17
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/f72879d7.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/f72879d7.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 18
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/3602dea8.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/3602dea8.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 19
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/5cc2e926.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/5cc2e926.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 20
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/9a40baa1.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/9a40baa1.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 21
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/5bf9a8a2.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/5bf9a8a2.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 22
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/77067ec0.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/77067ec0.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 23
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/72a0d0da.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/72a0d0da.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 24
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/fefcee72.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/fefcee72.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 25
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/29685b72.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/29685b72.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 26
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/579420fd.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/579420fd.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 27
+      },
+      {
+        "processObjectId": "7295530",
+        "uri": "https://kvdbil-images.imgix.net/7295530/0a736605.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/0a736605.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 28
+      }
+    ],
+    "locationInfo": {
+      "id": "559069",
+      "processObjectId": "7295530",
+      "locationType": "FACILITY",
+      "createdAt": "2026-11-24T07:42:38.673899+00:00",
+      "updatedAt": "2026-11-24T07:42:38.673902+00:00",
+      "facilityId": "00000002-0002-0002-0002-000000000002",
+      "parkingZone": "A",
+      "parkingNumber": null,
+      "outgoingTime": null,
+      "leftAt": null,
+      "outgoingType": null,
+      "publicFacilityId": "00000002-0002-0002-0002-000000000002",
+      "facility": {
+        "id": "00000002-0002-0002-0002-000000000002",
+        "name": "Åkersberga (Runö)",
+        "operator": "KVD",
+        "legacyIdentifiers": [
+          "Åkersberga (Runö)"
+        ],
+        "objectTypes": [
+          "CAR"
+        ],
+        "createdAt": "2018-03-04T13:18:23.295898+00:00",
+        "calendarOrganisationalUnitId": "4",
+        "parkingAreas": [
+          {
+            "id": 3,
+            "name": "A1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          },
+          {
+            "id": 4,
+            "name": "B1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          }
+        ],
+        "active": true,
+        "latitude": 59.4819664,
+        "longitude": 18.2749312,
+        "distance": null,
+        "address": "Näsvägen 19",
+        "postCode": "18440",
+        "city": "Åkersberga",
+        "facilityType": "MAXI",
+        "facilityMapUrl": "https://www.google.com/maps/dir/59.4819664,18.2749312/@59.4819664,18.2749312,z13",
+        "contactPhone": "+46765518068",
+        "contactEmail": "leverans.akersberga@kvdbil.se",
+        "allowIncomingTransport": true,
+        "allowLeaseReturns": false,
+        "allowUnplannedDropOffFleetManager": true,
+        "parentFacilityId": null,
+        "publicFacilityId": "00000002-0002-0002-0002-000000000002"
+      }
+    },
+    "valuation": {
+      "id": 241456,
+      "processObjectId": "7295530",
+      "valuatorComment": {
+        "da": "Denne BMW X5 xDrive50e med M Sport Pro-pakken er en eksklusiv plug-in hybrid, der kombinerer kraftfuld ydelse med en imponerende kørekomfort og et selvsikkert ydre. Det lyse hellæderinteriør sammen med panoramasoltaget skaber en luftigt og luksuriøs kabine, hvor Bowers & Wilkins-lydsystemet leverer en lydoplevelse ud over det sædvanlige. Med luftaffjedring og 360-kamera er dette en virkelig attraktivt udstyret X5, som føles hjemme både på lange motorvejsrejser og i bymiljø, med en dejlig balance mellem sport, luksus og moderne plug-in hybridteknologi. Synet til oktober 2028.",
+        "de": "Dieser BMW X5 xDrive50e mit M Sport Pro-Paket ist ein exklusiver Plug-in-Hybrid, der kraftvolle Leistung mit beeindruckendem Fahrkomfort und einem selbstbewussten Äußeren verbindet. Das helle Volllederinterieur zusammen mit dem Panorama-Glasschiebedach schafft eine luftige und hochwertige Kabine, in der das Bowers & Wilkins Soundsystem ein außergewöhnliches Klangerlebnis bietet. Mit Luftfederung und 360-Grad-Kamera ist dies ein wirklich attraktiv ausgestatteter X5, der sich sowohl auf langen Autobahnfahrten als auch in der Stadtumgebung zuhause fühlt, mit einer herrlichen Balance zwischen Sportlichkeit, Luxus und moderner Plug-in-Hybrid-Technologie. Geprüft bis Oktober 2028.",
+        "en": "This BMW X5 xDrive50e with M Sport Pro package is an exclusive plug-in hybrid that combines powerful performance with impressive ride comfort and a confident exterior. The light full leather interior together with the panoramic roof creates an airy and premium cabin, where the Bowers & Wilkins sound system offers an extraordinary audio experience. With air suspension and 360-degree camera, this is a truly attractively equipped X5 that feels at home both on long motorway journeys and in urban environments, with a delightful balance between sportiness, luxury, and modern plug-in hybrid technology. Inspected until October 2028.",
+        "et": "See BMW X5 xDrive50e M Sport Pro paketiga on eksklusiivne pistikhübriid, mis ühendab võimsa jõudluse muljetavaldava sõidumugavuse ja enesekindla välimusega. Heledast täisnahast interjöör koos panoraamkatusega loob õhulise ja kvaliteetse salongi, kus Bowers & Wilkins helisüsteem pakub erakordset helielamust. Õhkvedrustuse ja 360-kraadise kaameraga on see tõeliselt atraktiivselt varustatud X5, mis sobib nii pikkadeks maanteesõitudeks kui ka linnakeskkonda, pakkudes meeldivat tasakaalu sportlikkuse, luksuse ja kaasaegse pistikhübriidtehnoloogia vahel. Kontrollitud kuni oktoober 2028.",
+        "fi": "Tämä BMW X5 xDrive50e M Sport Pro -paketilla on eksklusiivinen ladattava hybridi, joka yhdistää voimakkaan suorituskyvyn vaikuttavaan ajo mukavuuteen ja itsevarmaan ulkonäköön. Vaalea täysnahkainen sisustus ja panoraamakatto luovat ilmavan ja ylellisen matkustamon, jossa Bowers & Wilkins -äänentoistojärjestelmä tarjoaa poikkeuksellisen äänielämyksen. Ilmajousituksen ja 360-kameran ansiosta tämä on todella houkuttelevasti varusteltu X5, joka tuntuu kotoisalta niin pitkillä moottoritieajoilla kuin kaupunkialueilla, tarjoten erinomaisen tasapainon urheilullisuuden, ylellisyyden ja modernin ladattavan hybriditeknologian välillä. Katsastettu lokakuuhun 2028 asti.",
+        "pl": "Ten BMW X5 xDrive50e z pakietem M Sport Pro to ekskluzywny hybrydowy samochód plug-in, łączący potężne osiągi z imponującym komfortem jazdy i pewnym siebie wyglądem zewnętrznym. Jasna tapicerka ze skóry naturalnej wraz z panoramicznym dachem tworzą przestronne i luksusowe wnętrze, gdzie system dźwiękowy Bowers & Wilkins oferuje wyjątkowe doznania audio. Dzięki zawieszeniu pneumatycznemu i kamerze 360 stopni to naprawdę atrakcyjnie wyposażony X5, który sprawdza się zarówno podczas długich podróży autostradą, jak i w miejskim otoczeniu, oferując doskonałą równowagę między sportowym charakterem, luksusem a nowoczesną technologią hybrydową plug-in. Przegląd ważny do października 2028.",
+        "sv": "Denna BMW X5 xDrive50e med M Sport Pro-paket är en exklusiv laddhybrid som förenar kraftfull prestanda med en imponerande åkkomfort och ett självsäkert yttre. Den ljusa helläderinredningen tillsammans med panoramataket skapar en luftig och påkostad kupé, där Bowers & Wilkins-ljudsystemet bjuder på en ljudupplevelse utöver det vanliga. Med luftfjädring och 360-kamera är detta en riktigt attraktivt utrustad X5 som känns lika hemma på långa motorvägsresor som i stadsmiljö, med en härlig balans mellan sportighet, lyx och modern laddhybridteknik. Besiktigad till oktober 2028."
+      },
+      "generatedValuatorComment": {
+        "en": "",
+        "sv": "Tänk dig att åka i en BMW X5 med laddhybrid och automat som gör varje resa tyst, kraftfull och avslappnad. Öppningsbart panoramatak ger extra rymd och ljus, medan helläder invändigt skapar en ombonad känsla på längre turer. 4WD ger trygghet året runt och 360-kamera ihop med adaptiv farthållare hjälper dig både i stadstrafik och på motorväg. Besiktigad till oktober 2028."
+      },
+      "carDealerPrice": 820000,
+      "endUserTestProtocol": {
+        "tires": {
+          "mountedTires": {
+            "other": {
+              "rimSize": "22",
+              "rimType": "Alu.fälg",
+              "tireType": "Sommardäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "SUMMER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 3,
+              "frontLeft": 3,
+              "rearRight": 3,
+              "frontRight": 3
+            },
+            "treadDepths": {
+              "rearLeft": 5,
+              "frontLeft": 5,
+              "rearRight": 5,
+              "frontRight": 5
+            }
+          }
+        },
+        "grades": {
+          "TOTAL": {
+            "max": 5,
+            "min": 1,
+            "value": 4
+          },
+          "BRAKES": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          },
+          "EXTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 4
+          },
+          "INTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 4
+          },
+          "ENGINE_AND_GEARBOX": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          },
+          "TECHNOLOGY_AND_EQUIPMENT": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          }
+        },
+        "towbar": false,
+        "remarks": {
+          "BRAKES": [],
+          "EXTERIOR": [
+            {
+              "id": "72955302",
+              "key": "Sidospegel höger, kondens i blinkersglas.",
+              "other": null,
+              "point": 0,
+              "category": "EXTERIOR",
+              "text": "Sidospegel höger, kondens i blinkersglas."
+            }
+          ],
+          "INTERIOR": [],
+          "ENGINE_AND_GEARBOX": [],
+          "TECHNOLOGY_AND_EQUIPMENT": []
+        },
+        "textile": "Helläder",
+        "boatType": null,
+        "equipment": [
+          "Backkamera",
+          "GPS",
+          "Luftfjädring (justerbar)",
+          "Öppningsbart panoramatak",
+          "4WD",
+          "Adaptiv farthållare",
+          "Assistanssystem",
+          "Head-up display",
+          "Infällbar dragkrok",
+          "Nyckellöst startsystem",
+          "Autobroms",
+          "Bluetooth",
+          "Dödavinkelvarnare",
+          "Eldriven baklucka",
+          "Elstol med minnesfunktion förarplats",
+          "Elstol passagerarplats",
+          "Filbytesvarnare",
+          "Klimatanläggning",
+          "Rattvärme",
+          "USB-ingång",
+          "Antispinn",
+          "Elspeglar",
+          "Fjärrlås",
+          "Radio",
+          "Regnsensor",
+          "Stolsvärme fram",
+          "Sätesvärme bak",
+          "360-kamera",
+          "Aktiv parkeringshjälp",
+          "Antisladdsystem",
+          "Auto hold",
+          "Elhiss bak",
+          "Elhiss fram",
+          "Elinfällbara speglar",
+          "Isofix bak",
+          "Kurvljus",
+          "Lastskydd/lastnät",
+          "Adaptiv LED-strålkastare",
+          "Parkeringssensorer bak",
+          "Parkeringssensorer fram",
+          "Parkeringsvärmare med tidur",
+          "Smartphone integration",
+          "Urkopplingsbar passagerarairbag",
+          "M Sportpaket Pro",
+          "Akustik komfort glasrutor",
+          "BMW njure iconic glow",
+          "Luftkonditionerad framstol",
+          "Värmekomfortpaket fram",
+          "DAB-mottagarmodul",
+          "Bowers & Wilkins High End Sound System",
+          "Innovationspaket"
+        ],
+        "boatWidth": null,
+        "createdAt": "2026-11-26T16:14:24",
+        "boatEngine": null,
+        "boatLength": null,
+        "boatWeight": null,
+        "finishType": "Metallic",
+        "protocolId": "264114",
+        "stoveFlames": null,
+        "heatingSystem": null,
+        "numberOfKeys": 2,
+        "boatCeBranded": false,
+        "boatGearModel": null,
+        "numberOfBunks": null,
+        "numberOfSeats": 5,
+        "boatEngineFuel": null,
+        "boatSepticTank": false,
+        "isRepairObject": false,
+        "boatEnginePower": null,
+        "serviceBookType": "ELECTRONIC",
+        "boatExteriorColor": null,
+        "serviceBookStatus": "Service utförd vid följande mil: 3126, 5913, 7416 mil, senast 2026-08-11",
+        "serviceBookStatusI18N": {
+          "da": "Service udført ved følgende km: 31260, 59130, 74160 km, senest 2026-08-11",
+          "de": "Service durchgeführt bei folgenden km: 31260, 59130, 74160 km, zuletzt 2026-08-11",
+          "en": "Service performed at the following km: 31260, 59130, 74160 km, latest 2026-08-11",
+          "et": "Teenus teostatud järgmistel km: 31260, 59130, 74160 km, viimane 2026-08-11",
+          "fi": "Huolto suoritettu seuraavilla km: 31260, 59130, 74160 km, viimeksi 2026-08-11",
+          "pl": "Serwis wykonany przy następującym przebiegu km: 31260, 59130, 74160 km, ostatni 2026-08-11",
+          "sv": "Service utförd vid följande mil: 3126, 5913, 7416 mil, senast 2026-08-11"
+        },
+        "boatEngineSerialNumber": null,
+        "odometerReadingAfterTest": {
+          "unit": "Mil",
+          "value": 7867
+        },
+        "odometerReadingAfterTestInKm": 78670
+      },
+      "auctionPriceValuation": {
+        "currency": "SEK"
+      },
+      "finalised": true,
+      "includedImageIds": null,
+      "createdAt": "2026-11-26T15:16:31.239283+00:00",
+      "updatedAt": "2026-12-02T09:29:24.523560+00:00",
+      "generatingInProgress": false,
+      "valuatorCommentLocalized": "Denna BMW X5 xDrive50e med M Sport Pro-paket är en exklusiv laddhybrid som förenar kraftfull prestanda med en imponerande åkkomfort och ett självsäkert yttre. Den ljusa helläderinredningen tillsammans med panoramataket skapar en luftig och påkostad kupé, där Bowers & Wilkins-ljudsystemet bjuder på en ljudupplevelse utöver det vanliga. Med luftfjädring och 360-kamera är detta en riktigt attraktivt utrustad X5 som känns lika hemma på långa motorvägsresor som i stadsmiljö, med en härlig balans mellan sportighet, lyx och modern laddhybridteknik. Besiktigad till oktober 2028."
+    },
+    "facts": {
+      "default": [
+        {
+          "key": "NUMBER_OF_PREVIOUS_OWNERS",
+          "text": "Antal tidigare ägare",
+          "value": 1,
+          "type": "string"
+        },
+        {
+          "key": "REGISTRATION_PLATE",
+          "text": "Registreringsnummer",
+          "value": "UMG62X",
+          "type": "string"
+        },
+        {
+          "key": "MODEL_YEAR",
+          "text": "Modellår",
+          "value": 2024,
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURE_MONTH",
+          "text": "Tillverkningsmånad",
+          "value": "202308",
+          "type": "manufacture_month"
+        },
+        {
+          "key": "ODOMETER_READING",
+          "text": "Mätarställning",
+          "value": 78670,
+          "type": "distance"
+        },
+        {
+          "key": "INITIAL_TRAFFIC_DATE",
+          "text": "Första datum i trafik i Sverige",
+          "value": "2023-10-30",
+          "type": "date"
+        },
+        {
+          "key": "SERVICE_BOOK",
+          "text": "Servicehistorik",
+          "value": "Service utförd vid följande mil: 3126, 5913, 7416 mil, senast 2026-08-11",
+          "type": "string"
+        },
+        {
+          "key": "SERVICE_BOOK_TYPE",
+          "text": "Servicebok",
+          "value": "Elektronisk",
+          "type": "string"
+        },
+        {
+          "key": "GEARBOX",
+          "text": "Växellåda",
+          "value": "Automat",
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_SEATS",
+          "text": "Antal säten",
+          "value": 5,
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_KEYS",
+          "text": "Antal nycklar",
+          "value": 2,
+          "type": "string"
+        },
+        {
+          "key": "EXTERIOR_COLOR",
+          "text": "Färg",
+          "value": "Svart",
+          "type": "string"
+        },
+        {
+          "key": "FINISH_TYPE",
+          "text": "Lack",
+          "value": "Metallic",
+          "type": "string"
+        },
+        {
+          "key": "TEXTILE",
+          "text": "Klädsel",
+          "value": "Helläder",
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURER_WARRANTY",
+          "text": "Nybilsgaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "COLLISION_WARRANTY",
+          "text": "Vagnskadegaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "TAX_FEE",
+          "text": "Skatt årsavgift",
+          "value": "360 SEK",
+          "type": "string"
+        }
+      ],
+      "additional": [
+        {
+          "key": "CHASSIS_NUMBER",
+          "text": "Chassinummer",
+          "value": "WBA41EU04R9T50128",
+          "type": "string"
+        },
+        {
+          "key": "ENGINE_EFFECT_PETROL",
+          "text": "Motoreffekt (bensin)",
+          "value": 313,
+          "type": "engine_power"
+        },
+        {
+          "key": "ENGINE_EFFECT_ELECTRIC",
+          "text": "Motoreffekt (el)",
+          "value": 197,
+          "type": "engine_power"
+        },
+        {
+          "key": "TOWBAR",
+          "text": "Dragkrok",
+          "value": "Nej",
+          "type": "string"
+        },
+        {
+          "key": "MAX_PAYLOAD",
+          "text": "Maxlastvikt",
+          "value": 585,
+          "type": "weight"
+        },
+        {
+          "key": "RANGE_WLTP_DRIVE_ELECTRIC",
+          "text": "Räckvidd WLTP",
+          "value": 106,
+          "type": "distance"
+        },
+        {
+          "key": "RANGE_CITY_WLTP_DRIVE_ELECTRIC",
+          "text": "Räckvidd stad WLTP",
+          "value": 120,
+          "type": "distance"
+        },
+        {
+          "key": "INSPECTION_VALID_TO_DATE",
+          "text": "Nästa besiktning senast",
+          "value": "2028-10-31",
+          "type": "string"
+        },
+        {
+          "key": "CURB_WEIGHT",
+          "text": "Tjänstevikt",
+          "value": 2615,
+          "type": "weight"
+        },
+        {
+          "key": "TAX_WEIGHT",
+          "text": "Skattevikt",
+          "value": 2610,
+          "type": "weight"
+        },
+        {
+          "key": "MAX_TRAILER_WEIGHT",
+          "text": "Maximal släpvagnsvikt",
+          "value": 2700,
+          "type": "weight"
+        },
+        {
+          "key": "TOTAL_WEIGHT",
+          "text": "Fordonets totalvikt",
+          "value": 3200,
+          "type": "weight"
+        },
+        {
+          "key": "LENGTH",
+          "text": "Längd",
+          "value": 4935,
+          "type": "length"
+        },
+        {
+          "key": "WIDTH",
+          "text": "Bredd",
+          "value": 2004,
+          "type": "length"
+        },
+        {
+          "key": "HEIGHT",
+          "text": "Höjd",
+          "value": 1755,
+          "type": "length"
+        }
+      ],
+      "other": [
+        {
+          "key": "SOLD_IN_SWEDEN",
+          "text": "Svensksåld",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "EXPORTABLE",
+          "text": "Kan exporteras",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "DEDUCTIBLE_VAT",
+          "text": "Avlyftbar moms",
+          "value": "Ja",
+          "type": "string"
+        }
+      ]
+    },
+    "majorFeature": [
+      {
+        "key": "RANGE_WLTP_DRIVE_ELECTRIC",
+        "title": "Räckvidd WLTP",
+        "value": 106,
+        "equipment": null
+      },
+      {
+        "key": "ENGINE_EFFECT_PETROL",
+        "title": "Motoreffekt (bensin)",
+        "value": 313,
+        "equipment": null
+      },
+      {
+        "key": "OPPNINGSBART_PANORAMATAK",
+        "title": "Öppningsbart panoramatak",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Glastak som är delvis öppningsbart"
+      },
+      {
+        "key": "BATTSTAT",
+        "title": "Kvdbils batteritest",
+        "value": 3,
+        "equipment": null
+      }
+    ],
+    "batteryTestCertificateAvailable": true
+  },
+  "previewImages": [
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/7a8372bb.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/7a8372bb.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 1
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/c7582ffa.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/c7582ffa.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/40b209c8.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/40b209c8.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 3
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/89579d46.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/89579d46.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 3
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/f1fa0686.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/f1fa0686.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 4
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/37fdbfff.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/37fdbfff.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 4
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/01bce158.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/01bce158.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/17a93ab6.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/17a93ab6.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/613e89ac.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/613e89ac.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 6
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/f63eecb4.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/f63eecb4.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 6
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/eb2d55ad.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/eb2d55ad.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/bbc591e8.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/bbc591e8.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/840b9352.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/840b9352.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/57e6bb46.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/57e6bb46.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/665e2f22.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/665e2f22.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/b7835c22.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/b7835c22.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/f256694d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/f256694d.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/a852f522.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/a852f522.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/d656e230.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/d656e230.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 11
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/6d213e5f.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/6d213e5f.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 12
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/21c3983a.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/21c3983a.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 13
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/4036b323.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/4036b323.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 14
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/365626c1.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/365626c1.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 15
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/843671f8.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/843671f8.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 16
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/dfcedb76.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/dfcedb76.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 17
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/f72879d7.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/f72879d7.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 18
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/3602dea8.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/3602dea8.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 19
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/5cc2e926.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/5cc2e926.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 20
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/9a40baa1.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/9a40baa1.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 21
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/5bf9a8a2.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/5bf9a8a2.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 22
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/77067ec0.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/77067ec0.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 23
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/72a0d0da.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/72a0d0da.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 24
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/fefcee72.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/fefcee72.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 25
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/29685b72.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/29685b72.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 26
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/579420fd.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/579420fd.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 27
+    },
+    {
+      "processObjectId": "7295530",
+      "uri": "https://kvdbil-images.imgix.net/7295530/0a736605.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295530/0a736605.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 28
+    }
+  ],
+  "similarAuctions": [],
+  "activeAuction": {
+    "auctionId": "312991",
+    "closed": true,
+    "countdownInProgress": true,
+    "preliminaryCloseAt": "2026-12-16T09:41:14.238901+00:00",
+    "createdAt": "2026-12-02T09:31:38.668528+00:00",
+    "updatedAt": "2026-12-16T09:41:14.273369+00:00",
+    "vatExcludedBiddingAllowed": false,
+    "reservationPriceReached": false,
+    "bids": [
+      {
+        "id": 18925468,
+        "auctionId": 312991,
+        "bidderAlias": "12",
+        "amount": 695500,
+        "type": "NORMAL",
+        "maxBidId": 11057810,
+        "triggeredBy": 11057810,
+        "createdAt": "2026-12-16T09:37:44.243216+00:00",
+        "updatedAt": "2026-12-16T09:37:44.243220+00:00"
+      },
+      {
+        "id": 18925467,
+        "auctionId": 312991,
+        "bidderAlias": "11",
+        "amount": 695000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057806,
+        "triggeredBy": 11057810,
+        "createdAt": "2026-12-16T09:37:44.243205+00:00",
+        "updatedAt": "2026-12-16T09:37:44.243212+00:00"
+      },
+      {
+        "id": 18925462,
+        "auctionId": 312991,
+        "bidderAlias": "11",
+        "amount": 694500,
+        "type": "NORMAL",
+        "maxBidId": 11057806,
+        "triggeredBy": 11057806,
+        "createdAt": "2026-12-16T09:37:31.812654+00:00",
+        "updatedAt": "2026-12-16T09:37:31.812658+00:00"
+      },
+      {
+        "id": 18925461,
+        "auctionId": 312991,
+        "bidderAlias": "12",
+        "amount": 694000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057786,
+        "triggeredBy": 11057806,
+        "createdAt": "2026-12-16T09:37:31.812642+00:00",
+        "updatedAt": "2026-12-16T09:37:31.812650+00:00"
+      },
+      {
+        "id": 18925425,
+        "auctionId": 312991,
+        "bidderAlias": "12",
+        "amount": 693500,
+        "type": "NORMAL",
+        "maxBidId": 11057786,
+        "triggeredBy": 11057786,
+        "createdAt": "2026-12-16T09:35:00.781800+00:00",
+        "updatedAt": "2026-12-16T09:35:00.781803+00:00"
+      },
+      {
+        "id": 18925424,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 693000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057783,
+        "triggeredBy": 11057786,
+        "createdAt": "2026-12-16T09:35:00.781788+00:00",
+        "updatedAt": "2026-12-16T09:35:00.781797+00:00"
+      },
+      {
+        "id": 18925419,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 692500,
+        "type": "NORMAL",
+        "maxBidId": 11057783,
+        "triggeredBy": 11057783,
+        "createdAt": "2026-12-16T09:34:46.598135+00:00",
+        "updatedAt": "2026-12-16T09:34:46.598140+00:00"
+      },
+      {
+        "id": 18925418,
+        "auctionId": 312991,
+        "bidderAlias": "12",
+        "amount": 692000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057764,
+        "triggeredBy": 11057783,
+        "createdAt": "2026-12-16T09:34:46.598121+00:00",
+        "updatedAt": "2026-12-16T09:34:46.598132+00:00"
+      },
+      {
+        "id": 18925388,
+        "auctionId": 312991,
+        "bidderAlias": "12",
+        "amount": 691500,
+        "type": "NORMAL",
+        "maxBidId": 11057764,
+        "triggeredBy": 11057764,
+        "createdAt": "2026-12-16T09:32:58.589579+00:00",
+        "updatedAt": "2026-12-16T09:32:58.589587+00:00"
+      },
+      {
+        "id": 18925387,
+        "auctionId": 312991,
+        "bidderAlias": "11",
+        "amount": 691000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057755,
+        "triggeredBy": 11057764,
+        "createdAt": "2026-12-16T09:32:58.589535+00:00",
+        "updatedAt": "2026-12-16T09:32:58.589571+00:00"
+      },
+      {
+        "id": 18925371,
+        "auctionId": 312991,
+        "bidderAlias": "11",
+        "amount": 690500,
+        "type": "NORMAL",
+        "maxBidId": 11057755,
+        "triggeredBy": 11057755,
+        "createdAt": "2026-12-16T09:32:18.439893+00:00",
+        "updatedAt": "2026-12-16T09:32:18.439896+00:00"
+      },
+      {
+        "id": 18925370,
+        "auctionId": 312991,
+        "bidderAlias": "12",
+        "amount": 690000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057745,
+        "triggeredBy": 11057755,
+        "createdAt": "2026-12-16T09:32:18.439883+00:00",
+        "updatedAt": "2026-12-16T09:32:18.439889+00:00"
+      },
+      {
+        "id": 18925363,
+        "auctionId": 312991,
+        "bidderAlias": "12",
+        "amount": 688500,
+        "type": "AUTO",
+        "maxBidId": 11057745,
+        "triggeredBy": 11057751,
+        "createdAt": "2026-12-16T09:32:11.953500+00:00",
+        "updatedAt": "2026-12-16T09:32:11.953502+00:00"
+      },
+      {
+        "id": 18925362,
+        "auctionId": 312991,
+        "bidderAlias": "11",
+        "amount": 688000,
+        "type": "NORMAL",
+        "maxBidId": 11057751,
+        "triggeredBy": 11057751,
+        "createdAt": "2026-12-16T09:32:11.953492+00:00",
+        "updatedAt": "2026-12-16T09:32:11.953497+00:00"
+      },
+      {
+        "id": 18925357,
+        "auctionId": 312991,
+        "bidderAlias": "12",
+        "amount": 687500,
+        "type": "AUTO",
+        "maxBidId": 11057745,
+        "triggeredBy": 11057748,
+        "createdAt": "2026-12-16T09:32:02.978607+00:00",
+        "updatedAt": "2026-12-16T09:32:02.978610+00:00"
+      },
+      {
+        "id": 18925356,
+        "auctionId": 312991,
+        "bidderAlias": "11",
+        "amount": 687000,
+        "type": "NORMAL",
+        "maxBidId": 11057748,
+        "triggeredBy": 11057748,
+        "createdAt": "2026-12-16T09:32:02.978596+00:00",
+        "updatedAt": "2026-12-16T09:32:02.978603+00:00"
+      },
+      {
+        "id": 18925351,
+        "auctionId": 312991,
+        "bidderAlias": "12",
+        "amount": 686500,
+        "type": "NORMAL",
+        "maxBidId": 11057745,
+        "triggeredBy": 11057745,
+        "createdAt": "2026-12-16T09:31:51.802121+00:00",
+        "updatedAt": "2026-12-16T09:31:51.802128+00:00"
+      },
+      {
+        "id": 18925350,
+        "auctionId": 312991,
+        "bidderAlias": "11",
+        "amount": 686000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057732,
+        "triggeredBy": 11057745,
+        "createdAt": "2026-12-16T09:31:51.802076+00:00",
+        "updatedAt": "2026-12-16T09:31:51.802114+00:00"
+      },
+      {
+        "id": 18925330,
+        "auctionId": 312991,
+        "bidderAlias": "11",
+        "amount": 685500,
+        "type": "NORMAL",
+        "maxBidId": 11057732,
+        "triggeredBy": 11057732,
+        "createdAt": "2026-12-16T09:31:16.881506+00:00",
+        "updatedAt": "2026-12-16T09:31:16.881513+00:00"
+      },
+      {
+        "id": 18925329,
+        "auctionId": 312991,
+        "bidderAlias": "12",
+        "amount": 685000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057729,
+        "triggeredBy": 11057732,
+        "createdAt": "2026-12-16T09:31:16.881466+00:00",
+        "updatedAt": "2026-12-16T09:31:16.881498+00:00"
+      },
+      {
+        "id": 18925324,
+        "auctionId": 312991,
+        "bidderAlias": "12",
+        "amount": 684500,
+        "type": "NORMAL",
+        "maxBidId": 11057729,
+        "triggeredBy": 11057729,
+        "createdAt": "2026-12-16T09:30:40.345708+00:00",
+        "updatedAt": "2026-12-16T09:30:40.345711+00:00"
+      },
+      {
+        "id": 18925323,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 684000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057722,
+        "triggeredBy": 11057729,
+        "createdAt": "2026-12-16T09:30:40.345697+00:00",
+        "updatedAt": "2026-12-16T09:30:40.345705+00:00"
+      },
+      {
+        "id": 18925313,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 682500,
+        "type": "NORMAL",
+        "maxBidId": 11057722,
+        "triggeredBy": 11057722,
+        "createdAt": "2026-12-16T09:29:41.777288+00:00",
+        "updatedAt": "2026-12-16T09:29:41.777292+00:00"
+      },
+      {
+        "id": 18925312,
+        "auctionId": 312991,
+        "bidderAlias": "12",
+        "amount": 682000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057715,
+        "triggeredBy": 11057722,
+        "createdAt": "2026-12-16T09:29:41.777275+00:00",
+        "updatedAt": "2026-12-16T09:29:41.777283+00:00"
+      },
+      {
+        "id": 18925301,
+        "auctionId": 312991,
+        "bidderAlias": "12",
+        "amount": 680500,
+        "type": "NORMAL",
+        "maxBidId": 11057715,
+        "triggeredBy": 11057715,
+        "createdAt": "2026-12-16T09:28:42.355621+00:00",
+        "updatedAt": "2026-12-16T09:28:42.355623+00:00"
+      },
+      {
+        "id": 18925300,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 680000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057714,
+        "triggeredBy": 11057715,
+        "createdAt": "2026-12-16T09:28:42.355610+00:00",
+        "updatedAt": "2026-12-16T09:28:42.355617+00:00"
+      },
+      {
+        "id": 18925299,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 676500,
+        "type": "NORMAL",
+        "maxBidId": 11057714,
+        "triggeredBy": 11057714,
+        "createdAt": "2026-12-16T09:28:36.609226+00:00",
+        "updatedAt": "2026-12-16T09:28:36.609230+00:00"
+      },
+      {
+        "id": 18925298,
+        "auctionId": 312991,
+        "bidderAlias": "12",
+        "amount": 676000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057679,
+        "triggeredBy": 11057714,
+        "createdAt": "2026-12-16T09:28:36.609211+00:00",
+        "updatedAt": "2026-12-16T09:28:36.609221+00:00"
+      },
+      {
+        "id": 18925236,
+        "auctionId": 312991,
+        "bidderAlias": "12",
+        "amount": 674500,
+        "type": "NORMAL",
+        "maxBidId": 11057679,
+        "triggeredBy": 11057679,
+        "createdAt": "2026-12-16T09:26:04.493359+00:00",
+        "updatedAt": "2026-12-16T09:26:04.493361+00:00"
+      },
+      {
+        "id": 18925235,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 674000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057678,
+        "triggeredBy": 11057679,
+        "createdAt": "2026-12-16T09:26:04.493351+00:00",
+        "updatedAt": "2026-12-16T09:26:04.493356+00:00"
+      },
+      {
+        "id": 18925234,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 673000,
+        "type": "NORMAL",
+        "maxBidId": 11057678,
+        "triggeredBy": 11057678,
+        "createdAt": "2026-12-16T09:25:59.543395+00:00",
+        "updatedAt": "2026-12-16T09:25:59.543403+00:00"
+      },
+      {
+        "id": 18923897,
+        "auctionId": 312991,
+        "bidderAlias": "9",
+        "amount": 672500,
+        "type": "NORMAL",
+        "maxBidId": 11056889,
+        "triggeredBy": 11056889,
+        "createdAt": "2026-12-15T22:00:15.152692+00:00",
+        "updatedAt": "2026-12-15T22:00:15.152694+00:00"
+      },
+      {
+        "id": 18923896,
+        "auctionId": 312991,
+        "bidderAlias": "11",
+        "amount": 672000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11056181,
+        "triggeredBy": 11056889,
+        "createdAt": "2026-12-15T22:00:15.152682+00:00",
+        "updatedAt": "2026-12-15T22:00:15.152689+00:00"
+      },
+      {
+        "id": 18922730,
+        "auctionId": 312991,
+        "bidderAlias": "11",
+        "amount": 671500,
+        "type": "NORMAL",
+        "maxBidId": 11056181,
+        "triggeredBy": 11056181,
+        "createdAt": "2026-12-15T17:43:10.947237+00:00",
+        "updatedAt": "2026-12-15T17:43:10.947240+00:00"
+      },
+      {
+        "id": 18922729,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 671000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11038769,
+        "triggeredBy": 11056181,
+        "createdAt": "2026-12-15T17:43:10.947228+00:00",
+        "updatedAt": "2026-12-15T17:43:10.947235+00:00"
+      },
+      {
+        "id": 18892777,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 670500,
+        "type": "NORMAL",
+        "maxBidId": 11038769,
+        "triggeredBy": 11038769,
+        "createdAt": "2026-12-09T10:44:40.635404+00:00",
+        "updatedAt": "2026-12-09T10:44:40.635407+00:00"
+      },
+      {
+        "id": 18892776,
+        "auctionId": 312991,
+        "bidderAlias": "8",
+        "amount": 670000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11028766,
+        "triggeredBy": 11038769,
+        "createdAt": "2026-12-09T10:44:40.635389+00:00",
+        "updatedAt": "2026-12-09T10:44:40.635399+00:00"
+      },
+      {
+        "id": 18892771,
+        "auctionId": 312991,
+        "bidderAlias": "8",
+        "amount": 666500,
+        "type": "AUTO",
+        "maxBidId": 11028766,
+        "triggeredBy": 11038766,
+        "createdAt": "2026-12-09T10:44:22.746375+00:00",
+        "updatedAt": "2026-12-09T10:44:22.746378+00:00"
+      },
+      {
+        "id": 18892770,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 666000,
+        "type": "NORMAL",
+        "maxBidId": 11038766,
+        "triggeredBy": 11038766,
+        "createdAt": "2026-12-09T10:44:22.746363+00:00",
+        "updatedAt": "2026-12-09T10:44:22.746372+00:00"
+      },
+      {
+        "id": 18892765,
+        "auctionId": 312991,
+        "bidderAlias": "8",
+        "amount": 663500,
+        "type": "AUTO",
+        "maxBidId": 11028766,
+        "triggeredBy": 11038763,
+        "createdAt": "2026-12-09T10:44:13.543265+00:00",
+        "updatedAt": "2026-12-09T10:44:13.543267+00:00"
+      },
+      {
+        "id": 18892764,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 663000,
+        "type": "NORMAL",
+        "maxBidId": 11038763,
+        "triggeredBy": 11038763,
+        "createdAt": "2026-12-09T10:44:13.543254+00:00",
+        "updatedAt": "2026-12-09T10:44:13.543262+00:00"
+      },
+      {
+        "id": 18892761,
+        "auctionId": 312991,
+        "bidderAlias": "8",
+        "amount": 660500,
+        "type": "AUTO",
+        "maxBidId": 11028766,
+        "triggeredBy": 11038761,
+        "createdAt": "2026-12-09T10:44:01.994360+00:00",
+        "updatedAt": "2026-12-09T10:44:01.994362+00:00"
+      },
+      {
+        "id": 18892760,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 660000,
+        "type": "NORMAL",
+        "maxBidId": 11038761,
+        "triggeredBy": 11038761,
+        "createdAt": "2026-12-09T10:44:01.994349+00:00",
+        "updatedAt": "2026-12-09T10:44:01.994357+00:00"
+      },
+      {
+        "id": 18892758,
+        "auctionId": 312991,
+        "bidderAlias": "8",
+        "amount": 657500,
+        "type": "AUTO",
+        "maxBidId": 11028766,
+        "triggeredBy": 11038759,
+        "createdAt": "2026-12-09T10:43:55.022272+00:00",
+        "updatedAt": "2026-12-09T10:43:55.022275+00:00"
+      },
+      {
+        "id": 18892757,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 657000,
+        "type": "NORMAL",
+        "maxBidId": 11038759,
+        "triggeredBy": 11038759,
+        "createdAt": "2026-12-09T10:43:55.022255+00:00",
+        "updatedAt": "2026-12-09T10:43:55.022268+00:00"
+      },
+      {
+        "id": 18892755,
+        "auctionId": 312991,
+        "bidderAlias": "8",
+        "amount": 654500,
+        "type": "AUTO",
+        "maxBidId": 11028766,
+        "triggeredBy": 11038757,
+        "createdAt": "2026-12-09T10:43:44.888182+00:00",
+        "updatedAt": "2026-12-09T10:43:44.888184+00:00"
+      },
+      {
+        "id": 18892754,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 654000,
+        "type": "NORMAL",
+        "maxBidId": 11038757,
+        "triggeredBy": 11038757,
+        "createdAt": "2026-12-09T10:43:44.888171+00:00",
+        "updatedAt": "2026-12-09T10:43:44.888179+00:00"
+      },
+      {
+        "id": 18881041,
+        "auctionId": 312991,
+        "bidderAlias": "8",
+        "amount": 653500,
+        "type": "AUTO",
+        "maxBidId": 11028766,
+        "triggeredBy": 11031902,
+        "createdAt": "2026-12-07T15:20:56.451852+00:00",
+        "updatedAt": "2026-12-07T15:20:56.451854+00:00"
+      },
+      {
+        "id": 18881040,
+        "auctionId": 312991,
+        "bidderAlias": "10",
+        "amount": 653000,
+        "type": "NORMAL",
+        "maxBidId": 11031902,
+        "triggeredBy": 11031902,
+        "createdAt": "2026-12-07T15:20:56.451843+00:00",
+        "updatedAt": "2026-12-07T15:20:56.451849+00:00"
+      },
+      {
+        "id": 18875647,
+        "auctionId": 312991,
+        "bidderAlias": "8",
+        "amount": 652000,
+        "type": "AUTO",
+        "maxBidId": 11028766,
+        "triggeredBy": 11028837,
+        "createdAt": "2026-12-06T18:21:54.664524+00:00",
+        "updatedAt": "2026-12-06T18:21:54.664527+00:00"
+      },
+      {
+        "id": 18875646,
+        "auctionId": 312991,
+        "bidderAlias": "9",
+        "amount": 651500,
+        "type": "NORMAL",
+        "maxBidId": 11028837,
+        "triggeredBy": 11028837,
+        "createdAt": "2026-12-06T18:21:54.664510+00:00",
+        "updatedAt": "2026-12-06T18:21:54.664519+00:00"
+      },
+      {
+        "id": 18875529,
+        "auctionId": 312991,
+        "bidderAlias": "8",
+        "amount": 651000,
+        "type": "NORMAL",
+        "maxBidId": 11028766,
+        "triggeredBy": 11028766,
+        "createdAt": "2026-12-06T18:04:39.726860+00:00",
+        "updatedAt": "2026-12-06T18:04:39.726870+00:00"
+      },
+      {
+        "id": 18871326,
+        "auctionId": 312991,
+        "bidderAlias": "7",
+        "amount": 650500,
+        "type": "NORMAL",
+        "maxBidId": 11026347,
+        "triggeredBy": 11026347,
+        "createdAt": "2026-12-04T12:45:27.412127+00:00",
+        "updatedAt": "2026-12-04T12:45:27.412129+00:00"
+      },
+      {
+        "id": 18871325,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 650000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11024711,
+        "triggeredBy": 11026347,
+        "createdAt": "2026-12-04T12:45:27.412099+00:00",
+        "updatedAt": "2026-12-04T12:45:27.412124+00:00"
+      },
+      {
+        "id": 18871322,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 646000,
+        "type": "AUTO",
+        "maxBidId": 11024711,
+        "triggeredBy": 11026345,
+        "createdAt": "2026-12-04T12:45:17.948381+00:00",
+        "updatedAt": "2026-12-04T12:45:17.948384+00:00"
+      },
+      {
+        "id": 18871321,
+        "auctionId": 312991,
+        "bidderAlias": "7",
+        "amount": 645500,
+        "type": "NORMAL",
+        "maxBidId": 11026345,
+        "triggeredBy": 11026345,
+        "createdAt": "2026-12-04T12:45:17.948372+00:00",
+        "updatedAt": "2026-12-04T12:45:17.948378+00:00"
+      },
+      {
+        "id": 18871320,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 640500,
+        "type": "AUTO",
+        "maxBidId": 11024711,
+        "triggeredBy": 11026344,
+        "createdAt": "2026-12-04T12:45:12.962778+00:00",
+        "updatedAt": "2026-12-04T12:45:12.962782+00:00"
+      },
+      {
+        "id": 18871319,
+        "auctionId": 312991,
+        "bidderAlias": "7",
+        "amount": 640000,
+        "type": "NORMAL",
+        "maxBidId": 11026344,
+        "triggeredBy": 11026344,
+        "createdAt": "2026-12-04T12:45:12.962765+00:00",
+        "updatedAt": "2026-12-04T12:45:12.962774+00:00"
+      },
+      {
+        "id": 18871318,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 635500,
+        "type": "AUTO",
+        "maxBidId": 11024711,
+        "triggeredBy": 11026343,
+        "createdAt": "2026-12-04T12:45:06.375934+00:00",
+        "updatedAt": "2026-12-04T12:45:06.375936+00:00"
+      },
+      {
+        "id": 18871317,
+        "auctionId": 312991,
+        "bidderAlias": "7",
+        "amount": 635000,
+        "type": "NORMAL",
+        "maxBidId": 11026343,
+        "triggeredBy": 11026343,
+        "createdAt": "2026-12-04T12:45:06.375924+00:00",
+        "updatedAt": "2026-12-04T12:45:06.375931+00:00"
+      },
+      {
+        "id": 18868517,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 631000,
+        "type": "NORMAL",
+        "maxBidId": 11024711,
+        "triggeredBy": 11024711,
+        "createdAt": "2026-12-04T07:28:28.907827+00:00",
+        "updatedAt": "2026-12-04T07:28:28.907832+00:00"
+      },
+      {
+        "id": 18868516,
+        "auctionId": 312991,
+        "bidderAlias": "7",
+        "amount": 630500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11024299,
+        "triggeredBy": 11024711,
+        "createdAt": "2026-12-04T07:28:28.907812+00:00",
+        "updatedAt": "2026-12-04T07:28:28.907821+00:00"
+      },
+      {
+        "id": 18867782,
+        "auctionId": 312991,
+        "bidderAlias": "7",
+        "amount": 625500,
+        "type": "NORMAL",
+        "maxBidId": 11024299,
+        "triggeredBy": 11024299,
+        "createdAt": "2026-12-03T20:25:45.390423+00:00",
+        "updatedAt": "2026-12-03T20:25:45.390425+00:00"
+      },
+      {
+        "id": 18867781,
+        "auctionId": 312991,
+        "bidderAlias": "6",
+        "amount": 625000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11021122,
+        "triggeredBy": 11024299,
+        "createdAt": "2026-12-03T20:25:45.390412+00:00",
+        "updatedAt": "2026-12-03T20:25:45.390420+00:00"
+      },
+      {
+        "id": 18867780,
+        "auctionId": 312991,
+        "bidderAlias": "6",
+        "amount": 621000,
+        "type": "AUTO",
+        "maxBidId": 11021122,
+        "triggeredBy": 11024298,
+        "createdAt": "2026-12-03T20:25:38.998788+00:00",
+        "updatedAt": "2026-12-03T20:25:38.998792+00:00"
+      },
+      {
+        "id": 18867779,
+        "auctionId": 312991,
+        "bidderAlias": "7",
+        "amount": 620500,
+        "type": "NORMAL",
+        "maxBidId": 11024298,
+        "triggeredBy": 11024298,
+        "createdAt": "2026-12-03T20:25:38.998776+00:00",
+        "updatedAt": "2026-12-03T20:25:38.998784+00:00"
+      },
+      {
+        "id": 18867778,
+        "auctionId": 312991,
+        "bidderAlias": "6",
+        "amount": 616000,
+        "type": "AUTO",
+        "maxBidId": 11021122,
+        "triggeredBy": 11024297,
+        "createdAt": "2026-12-03T20:25:31.913387+00:00",
+        "updatedAt": "2026-12-03T20:25:31.913390+00:00"
+      },
+      {
+        "id": 18867777,
+        "auctionId": 312991,
+        "bidderAlias": "7",
+        "amount": 615500,
+        "type": "NORMAL",
+        "maxBidId": 11024297,
+        "triggeredBy": 11024297,
+        "createdAt": "2026-12-03T20:25:31.913372+00:00",
+        "updatedAt": "2026-12-03T20:25:31.913382+00:00"
+      },
+      {
+        "id": 18866019,
+        "auctionId": 312991,
+        "bidderAlias": "6",
+        "amount": 614500,
+        "type": "AUTO",
+        "maxBidId": 11021122,
+        "triggeredBy": 11023249,
+        "createdAt": "2026-12-03T13:42:36.913220+00:00",
+        "updatedAt": "2026-12-03T13:42:36.913222+00:00"
+      },
+      {
+        "id": 18866018,
+        "auctionId": 312991,
+        "bidderAlias": "3",
+        "amount": 614000,
+        "type": "NORMAL",
+        "maxBidId": 11023249,
+        "triggeredBy": 11023249,
+        "createdAt": "2026-12-03T13:42:36.913211+00:00",
+        "updatedAt": "2026-12-03T13:42:36.913218+00:00"
+      },
+      {
+        "id": 18862329,
+        "auctionId": 312991,
+        "bidderAlias": "6",
+        "amount": 613000,
+        "type": "NORMAL",
+        "maxBidId": 11021122,
+        "triggeredBy": 11021122,
+        "createdAt": "2026-12-03T08:07:33.172950+00:00",
+        "updatedAt": "2026-12-03T08:07:33.172954+00:00"
+      },
+      {
+        "id": 18862328,
+        "auctionId": 312991,
+        "bidderAlias": "5",
+        "amount": 612500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11019317,
+        "triggeredBy": 11021122,
+        "createdAt": "2026-12-03T08:07:33.172937+00:00",
+        "updatedAt": "2026-12-03T08:07:33.172945+00:00"
+      },
+      {
+        "id": 18860552,
+        "auctionId": 312991,
+        "bidderAlias": "5",
+        "amount": 610500,
+        "type": "AUTO",
+        "maxBidId": 11019317,
+        "triggeredBy": 11020108,
+        "createdAt": "2026-12-02T18:59:30.057876+00:00",
+        "updatedAt": "2026-12-02T18:59:30.057879+00:00"
+      },
+      {
+        "id": 18860551,
+        "auctionId": 312991,
+        "bidderAlias": "6",
+        "amount": 610000,
+        "type": "NORMAL",
+        "maxBidId": 11020108,
+        "triggeredBy": 11020108,
+        "createdAt": "2026-12-02T18:59:30.057862+00:00",
+        "updatedAt": "2026-12-02T18:59:30.057871+00:00"
+      },
+      {
+        "id": 18859270,
+        "auctionId": 312991,
+        "bidderAlias": "5",
+        "amount": 604500,
+        "type": "NORMAL",
+        "maxBidId": 11019317,
+        "triggeredBy": 11019317,
+        "createdAt": "2026-12-02T15:26:46.195759+00:00",
+        "updatedAt": "2026-12-02T15:26:46.195761+00:00"
+      },
+      {
+        "id": 18859269,
+        "auctionId": 312991,
+        "bidderAlias": "4",
+        "amount": 604000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11019181,
+        "triggeredBy": 11019317,
+        "createdAt": "2026-12-02T15:26:46.195750+00:00",
+        "updatedAt": "2026-12-02T15:26:46.195757+00:00"
+      },
+      {
+        "id": 18859046,
+        "auctionId": 312991,
+        "bidderAlias": "4",
+        "amount": 582500,
+        "type": "NORMAL",
+        "maxBidId": 11019181,
+        "triggeredBy": 11019181,
+        "createdAt": "2026-12-02T13:40:19.302341+00:00",
+        "updatedAt": "2026-12-02T13:40:19.302344+00:00"
+      },
+      {
+        "id": 18859045,
+        "auctionId": 312991,
+        "bidderAlias": "3",
+        "amount": 582000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11019150,
+        "triggeredBy": 11019181,
+        "createdAt": "2026-12-02T13:40:19.302330+00:00",
+        "updatedAt": "2026-12-02T13:40:19.302337+00:00"
+      },
+      {
+        "id": 18858993,
+        "auctionId": 312991,
+        "bidderAlias": "3",
+        "amount": 581500,
+        "type": "NORMAL",
+        "maxBidId": 11019150,
+        "triggeredBy": 11019150,
+        "createdAt": "2026-12-02T12:54:33.707559+00:00",
+        "updatedAt": "2026-12-02T12:54:33.707562+00:00"
+      },
+      {
+        "id": 18858992,
+        "auctionId": 312991,
+        "bidderAlias": "2",
+        "amount": 581000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11018831,
+        "triggeredBy": 11019150,
+        "createdAt": "2026-12-02T12:54:33.707551+00:00",
+        "updatedAt": "2026-12-02T12:54:33.707557+00:00"
+      },
+      {
+        "id": 18858457,
+        "auctionId": 312991,
+        "bidderAlias": "2",
+        "amount": 580500,
+        "type": "NORMAL",
+        "maxBidId": 11018831,
+        "triggeredBy": 11018831,
+        "createdAt": "2026-12-02T11:23:20.539780+00:00",
+        "updatedAt": "2026-12-02T11:23:20.539784+00:00"
+      },
+      {
+        "id": 18858456,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 580000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11018710,
+        "triggeredBy": 11018831,
+        "createdAt": "2026-12-02T11:23:20.539765+00:00",
+        "updatedAt": "2026-12-02T11:23:20.539775+00:00"
+      },
+      {
+        "id": 18858263,
+        "auctionId": 312991,
+        "bidderAlias": "1",
+        "amount": 574000,
+        "type": "NORMAL",
+        "maxBidId": 11018710,
+        "triggeredBy": 11018710,
+        "createdAt": "2026-12-02T11:04:10.323145+00:00",
+        "updatedAt": "2026-12-02T11:04:10.323171+00:00"
+      }
+    ],
+    "myBidderAlias": null,
+    "myMaxBid": null,
+    "highestBid": {
+      "id": 18925468,
+      "auctionId": 312991,
+      "bidderAlias": null,
+      "amount": 695500,
+      "type": "NORMAL",
+      "maxBidId": 11057810,
+      "triggeredBy": 11057810,
+      "createdAt": "2026-12-16T09:37:44.243216+00:00",
+      "updatedAt": "2026-12-16T09:37:44.243220+00:00",
+      "eurAmount": 61300
+    },
+    "buyNowAvailable": false,
+    "releasing": null,
+    "isHighestBidLowerThanResidualLoanValue": false
+  },
+  "checkoutOrder": null,
+  "previewImage": "https://kvdbil-images.imgix.net/7295530/7a8372bb.jpg",
+  "_list_meta": {
+    "id": "312991",
+    "slug": "bmw-x5-xdrive50e-lci-g05-489hk",
+    "auctionType": "BIDDING",
+    "closedAt": "2026-12-16T09:41:14.265007+00:00",
+    "updatedAt": "2026-12-16T09:41:14.386973+00:00"
+  },
+  "_scraped_at": "2026-12-16T10:36:42.292926+00:00",
+  "_url": "https://www.kvd.se/auktioner/bmw-x5-xdrive50e-lci-g05-489hk-312991"
+}
