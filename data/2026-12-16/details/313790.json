@@ -1,0 +1,5002 @@
+{
+  "id": "313790",
+  "auctionType": "BIDDING",
+  "biddingFee": "6900.00",
+  "biddingFeeCorporate": "9875.00",
+  "mediationFee": 0,
+  "mediationFeeCorporate": 0,
+  "buyNow": false,
+  "closedAt": "2026-12-16T12:17:08.198860+00:00",
+  "publishedAt": "2026-12-11T11:59:20.457955+00:00",
+  "countdownDuration": 210,
+  "countdownStartAt": "2026-12-16T11:56:30+00:00",
+  "createdAt": "2026-12-03T11:01:05.862429+00:00",
+  "readyForAuctionAt": "2026-12-13",
+  "currency": "SEK",
+  "maxBidRaise": 100000,
+  "minBidRaise": 500,
+  "startBid": 188000,
+  "openedAt": "2026-12-11T15:05:57.517767+00:00",
+  "processObjectId": "7296105",
+  "readyForCheckout": true,
+  "soldFor": 336000,
+  "sellMethod": "BIDDING",
+  "slug": "tesla-model-y-long-range-dual-motor-awd",
+  "auctionUrl": "https://www.kvd.se/auktioner/tesla-model-y-long-range-dual-motor-awd-313790",
+  "state": "WINNER_CHECKOUT_PENDING",
+  "targetedAuctionGroupId": null,
+  "updatedAt": "2026-12-16T12:17:08.267370+00:00",
+  "releasing": null,
+  "loan": {
+    "loanCost": 2863,
+    "loanCostBuyNow": null
+  },
+  "buyNowAmount": null,
+  "buyNowAvailable": false,
+  "buyNowUntil": null,
+  "eligibleForAdditionalServices": true,
+  "comingSoon": false,
+  "preliminaryPrice": 375000,
+  "maxAllowedBid": 562500,
+  "isReserved": false,
+  "isSoldByBuyNow": false,
+  "favouriteCount": 58,
+  "eurBuyNowAmount": null,
+  "winningBid": {
+    "id": 18927376,
+    "type": "NORMAL",
+    "amount": 336000,
+    "auctionId": 313790,
+    "createdAt": "2026-12-16T12:13:38.193636+00:00",
+    "maxBidId": 11058925,
+    "updatedAt": "2026-12-16T12:13:38.193643+00:00",
+    "bidderAlias": null,
+    "triggeredBy": 11058925,
+    "evaluationType": "AUTOMATIC"
+  },
+  "processObject": {
+    "createdAt": "2026-11-19 14:10:38.035780+00:00",
+    "leaseReturnProperties": {},
+    "car360Spin": null,
+    "reducedPrice": false,
+    "baseObjectId": "530698",
+    "initialBuyNowAmount": null,
+    "sellMethod": "BIDDING",
+    "proactiveBrokering": null,
+    "state": "AUCTION_RESOLUTION",
+    "isReleasable": false,
+    "displayCar360Spin": true,
+    "offsiteSalesContact": null,
+    "objectType": "CAR",
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": true,
+      "insurance": true,
+      "finance": true,
+      "warranty": true,
+      "extraTires": false
+    },
+    "vehicleType": "CAR",
+    "properties": {
+      "batterySizeUsable": 72,
+      "drivingBan": false,
+      "ecoFriendly": true,
+      "battstatResult": {
+        "ranking": 3,
+        "rankingRangeMin": 1,
+        "rankingRangeMax": 3,
+        "sohPercent": 95
+      },
+      "gearbox": "Automatic",
+      "totalWeight": 2518,
+      "formattedEquipment": [
+        {
+          "key": "4WD",
+          "title": "4WD",
+          "description": "Konstant eller inkopplingsbar fyrhjulsdrift",
+          "priority": 0
+        },
+        {
+          "key": "AC",
+          "title": "AC",
+          "description": "Luftkonditionering utan möjlighet till automatisk temperaturinställning",
+          "priority": 1
+        },
+        {
+          "key": "ANTISPINN",
+          "title": "Antispinn",
+          "description": "Hjälpsystem som förhindrar att hjulen spinner",
+          "priority": 2
+        },
+        {
+          "key": "BACKKAMERA",
+          "title": "Backkamera",
+          "description": "Kamera som underlättar vid backning",
+          "priority": 3
+        },
+        {
+          "key": "BLUETOOTH",
+          "title": "Bluetooth",
+          "description": "Trådlös uppkoppling mot mobila enheter",
+          "priority": 4
+        },
+        {
+          "key": "ELSPEGLAR",
+          "title": "Elspeglar",
+          "description": "Elektroniskt ställbara sidospeglar",
+          "priority": 5
+        },
+        {
+          "key": "FARTHALLARE",
+          "title": "Farthållare",
+          "description": "Elektroniskt system som håller inprogrammerad hastighet",
+          "priority": 6
+        },
+        {
+          "key": "FJARRLAS",
+          "title": "Fjärrlås",
+          "description": "Möjliggör att du på distans kan låsa och låsa upp bilen",
+          "priority": 7
+        },
+        {
+          "key": "GPS",
+          "title": "GPS",
+          "description": "Navigationssystem med vägbeskrivning",
+          "priority": 8
+        },
+        {
+          "key": "PANORAMATAK",
+          "title": "Panoramatak",
+          "description": "Glastak som i vissa fall är öppningsbart",
+          "priority": 9
+        },
+        {
+          "key": "RADIO",
+          "title": "Radio",
+          "description": "Radiospelare",
+          "priority": 10
+        },
+        {
+          "key": "REGNSENSOR",
+          "title": "Regnsensor",
+          "description": "Automatiska vindrutetorkare, sensorer som reagerar på vatten",
+          "priority": 11
+        },
+        {
+          "key": "STOLSVARME_FRAM",
+          "title": "Stolsvärme fram",
+          "description": "Olika nivåer av värme i stolarna fram som ställs in via en knapp",
+          "priority": 12
+        },
+        {
+          "key": "SATESVARME_BAK",
+          "title": "Sätesvärme bak",
+          "description": "Elektroniskt uppvärmt baksäte",
+          "priority": 13
+        },
+        {
+          "key": "ADAPTIV_FARTHALLARE",
+          "title": "Adaptiv farthållare",
+          "description": "Farthållare som hjälper till att hålla ett givet avstånd till framförvarande fordon.",
+          "priority": 14
+        },
+        {
+          "key": "ANTISLADDSYSTEM",
+          "title": "Antisladdsystem",
+          "description": "Ett system som känner av om bilen håller på att sladda. Genom att bromsa enskilda hjul stabiliseras bilen och sladden förhindras, även kallat ESP.",
+          "priority": 15
+        },
+        {
+          "key": "AUTO_HOLD",
+          "title": "Auto hold",
+          "description": "Hindrar bilen tillfälligt från att rulla bakåt när du startar i motlut",
+          "priority": 16
+        },
+        {
+          "key": "AVTAGBAR_DRAGKROK",
+          "title": "Avtagbar dragkrok",
+          "description": " Anordning för att dra exempelvis personbilssläp, båttrailer. Kan monteras av.",
+          "priority": 17
+        },
+        {
+          "key": "DODAVINKELVARNARE",
+          "title": "Dödavinkelvarnare",
+          "description": "Elektroniskt säkerhetssystem som signalerar om det finns hinder i dödavinkeln. Kallas även BLIS",
+          "priority": 18
+        },
+        {
+          "key": "ELDRIVEN_BAKLUCKA",
+          "title": "Eldriven baklucka",
+          "description": "Baklucka som öppnas/stängs elektroniskt.",
+          "priority": 19
+        },
+        {
+          "key": "ELHISS_BAK",
+          "title": "Elhiss bak",
+          "description": "Elektroniska fönsterhissar bak",
+          "priority": 20
+        },
+        {
+          "key": "ELHISS_FRAM",
+          "title": "Elhiss fram",
+          "description": "Elektronisk fönsterhiss fram",
+          "priority": 21
+        },
+        {
+          "key": "ELINFALLBARA_SPEGLAR",
+          "title": "Elinfällbara backspeglar",
+          "description": "Speglar som fälls in automatiskt när bilen låses eller manuellt via knapp",
+          "priority": 22
+        },
+        {
+          "key": "ELSTOL_FORARPLATS",
+          "title": "Elstol förarplats",
+          "description": "Elektronisk ställbar förarstol",
+          "priority": 23
+        },
+        {
+          "key": "ELSTOL_PASSAGERARPLATS",
+          "title": "Elstol passagerarplat",
+          "description": "Elektronisk ställbar passagerarstol",
+          "priority": 24
+        },
+        {
+          "key": "FILBYTESVARNARE",
+          "title": "Filbytesvarnare",
+          "description": "Elektroniskt säkerhetssystem som varnar vid oplanerade filbyten",
+          "priority": 25
+        },
+        {
+          "key": "ISOFIX_BAK",
+          "title": "Isofix bak",
+          "description": "  Fästsystem för bilbarnstolar enligt internationell standard, även kallat Isofix",
+          "priority": 26
+        },
+        {
+          "key": "KLIMATANLAGGNING",
+          "title": "Klimatanläggning",
+          "description": "Luftkonditionering med möjlighet till automatisk temperaturinställning",
+          "priority": 27
+        },
+        {
+          "key": "NYCKELLOST_STARTSYSTEM",
+          "title": "Nyckellöst startsystem",
+          "description": "Startknapp i bilen utan tändningslås. Även kallat Keyless-go",
+          "priority": 28
+        },
+        {
+          "key": "PARKERINGSSENSORER_BAK",
+          "title": "Parkeringssensorer bak",
+          "description": "Sensorer på stötfångare baktill som varnar för hinder bakom bilen",
+          "priority": 29
+        },
+        {
+          "key": "PARKERINGSSENSORER_FRAM",
+          "title": "Parkeringssensorer fram",
+          "description": "Sensorer på stötfångare som varnar för hinder framför bilen",
+          "priority": 30
+        },
+        {
+          "key": "RATTVARME",
+          "title": "Rattvärme",
+          "description": "Eluppvärmd ratt",
+          "priority": 31
+        }
+      ],
+      "manufactureMonth": "202311",
+      "isRepairObject": false,
+      "title": "Tesla Model Y Long Range Dual Motor AWD",
+      "numberOfKeys": 2,
+      "finishType": "Metallic",
+      "textile": "Helläder",
+      "odometerUnit": "km",
+      "chargingDc": 210,
+      "width": 1921,
+      "familyName": "Model Y",
+      "exteriorColor": "Grey",
+      "registrationPlate": "JAP73G",
+      "exportable": true,
+      "inspectionValidToDate": "2028-10-31",
+      "inspectionPeriod": "2026-10-09 - 2028-10-31",
+      "grades": {
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "min": 1,
+          "value": 2,
+          "max": 3
+        },
+        "INTERIOR": {
+          "min": 1,
+          "value": 3,
+          "max": 5
+        },
+        "TOTAL": {
+          "min": 1,
+          "value": 3,
+          "max": 5
+        },
+        "ENGINE_AND_GEARBOX": {
+          "min": 1,
+          "value": 3,
+          "max": 3
+        },
+        "EXTERIOR": {
+          "min": 1,
+          "value": 3,
+          "max": 5
+        },
+        "BRAKES": {
+          "min": 1,
+          "value": 2,
+          "max": 3
+        }
+      },
+      "deductibleVat": true,
+      "taxFee": 360,
+      "saleLimitedToCorporate": false,
+      "modelYear": 2024,
+      "maxPayload": 454,
+      "chargePort": "CCS",
+      "numberOfSeats": 5,
+      "registrationCountry": "se",
+      "curbWeight": 2064,
+      "maxPullWeightB": 982,
+      "importedForPersonalUse": false,
+      "batteryType": "NMC",
+      "height": 1624,
+      "dateOfInspection": "2026-10-09",
+      "length": 4750,
+      "body": "SUV",
+      "remarksLocalized": {
+        "TIRES": null,
+        "BRAKES": "Bromsskivor fram och bak rostskadade, bör bytas",
+        "EXTERIOR": "Flertal stenskott, dörruppslag och repor, Spår efter tidigare dekor",
+        "INTERIOR": "Invändigt flertal repor, fläckar och märken",
+        "ENGINE_AND_GEARBOX": null,
+        "TECHNOLOGY_AND_EQUIPMENT": "Strålkastare höger bristfällig fastsättning"
+      },
+      "electricType": "Electric",
+      "mediation": true,
+      "remarks": {
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "key": "Strålkastare höger bristfällig fastsättning",
+            "category": "TECHNOLOGY_AND_EQUIPMENT",
+            "id": "0"
+          }
+        ],
+        "INTERIOR": [
+          {
+            "key": "Invändigt flertal repor, fläckar och märken",
+            "category": "INTERIOR",
+            "id": "0"
+          }
+        ],
+        "TIRES": [],
+        "ENGINE_AND_GEARBOX": [],
+        "EXTERIOR": [
+          {
+            "key": "Flertal stenskott, dörruppslag och repor, Spår efter tidigare dekor",
+            "category": "EXTERIOR",
+            "id": "0"
+          }
+        ],
+        "BRAKES": [
+          {
+            "key": "Bromsskivor fram och bak rostskadade, bör bytas",
+            "category": "BRAKES",
+            "id": "0"
+          }
+        ]
+      },
+      "equipment": [
+        "4WD",
+        "AC",
+        "Antispinn",
+        "Backkamera",
+        "Bluetooth",
+        "Elspeglar",
+        "Farthållare",
+        "Fjärrlås",
+        "GPS",
+        "Panoramatak",
+        "Radio",
+        "Regnsensor",
+        "Stolsvärme fram",
+        "Sätesvärme bak",
+        "Adaptiv farthållare",
+        "Antisladdsystem",
+        "Auto hold",
+        "Avtagbar dragkrok",
+        "Dödavinkelvarnare",
+        "Eldriven baklucka",
+        "Elhiss bak",
+        "Elhiss fram",
+        "Elinfällbara speglar",
+        "Elstol förarplats",
+        "Elstol passagerarplats",
+        "Filbytesvarnare",
+        "Isofix bak",
+        "Klimatanläggning",
+        "Nyckellöst startsystem",
+        "Parkeringssensorer bak",
+        "Parkeringssensorer fram",
+        "Rattvärme"
+      ],
+      "taxWeight": 2060,
+      "fuels": [
+        {
+          "enginePower": 514,
+          "energyConsumptionWltpDrive": 169,
+          "fuelCode": "Electric",
+          "rangeWltpDrive": 533,
+          "rangeCityWltpDrive": 650
+        }
+      ],
+      "registrationPlateCountry": "se",
+      "numberOfPreviousOwners": 1,
+      "hasUnpaidLoan": false,
+      "residualLoanValue": 0,
+      "towbar": false,
+      "batterySizeNominal": 75,
+      "mustExport": false,
+      "heatPump": "Ja",
+      "odometerReading": 111340,
+      "modelName": "Model Y Long Range Dual Motor AWD",
+      "maxTrailerWeight": 1600,
+      "chassisNumber": "XP7YGCEK9RB275759",
+      "heavyEquipment": false,
+      "initialTrafficDate": "2023-11-17",
+      "brand": "Tesla",
+      "heading1": "Tesla Model Y",
+      "heading2": "Model Y Long Range Dual Motor AWD",
+      "heading3": null
+    },
+    "testDriveAllowed": true,
+    "certified": false,
+    "presentationApproved": false,
+    "statisticalValuation": {
+      "bpOrange": 345600,
+      "bpWhite": 345600,
+      "bpGreen": null,
+      "marketPrice": 345600
+    },
+    "buyNowAmount": null,
+    "conditionClassification": "TESTED",
+    "id": "7296105",
+    "baseObject": {
+      "createdAt": "2026-11-19T14:09:58.967035+00:00",
+      "fabricAndMake": "TESLA",
+      "earliestAvailableAt": null,
+      "body": "SUV",
+      "state": "CREATED",
+      "modelId": null,
+      "gearbox": null,
+      "baseObjectType": "CAR",
+      "odometerReading": 105249,
+      "familyName": "Model Y",
+      "registrationCountry": "se",
+      "modelName": "Model Y Long Range Dual Motor AWD",
+      "authorityRegisterInformation": {
+        "vehicleStatus": {
+          "tax": 360
+        },
+        "vehicleInformation": {
+          "vin": "XP7YGCEK9RB275759",
+          "body": "AF",
+          "type": "CAR",
+          "year": "2023",
+          "model": "MODEL Y",
+          "rawType": "PB",
+          "modelYear": null,
+          "categoryEu": "e4*2007/46*1293*30",
+          "groupNumber": "T- 221113",
+          "modelNumber": "T- 000000",
+          "chassisNumber": "XP7YGCEK9RB275759",
+          "exteriorColor": "Grey",
+          "fabricAndMake": "TESLA",
+          "baseObjectType": "CAR",
+          "manufactureCode": null,
+          "manufactureMonth": "202311",
+          "registrationDate": "2023-11-07",
+          "initialTrafficDate": "2023-11-17",
+          "registrationPlateReused": null
+        },
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": 0,
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Electric",
+              "hcThcNox": "",
+              "consumption": "",
+              "noiseLevel": 69,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": "533",
+              "consumptionUrban": "",
+              "rangeCityWltpDrive": "650",
+              "consumptionExtraUrban": "",
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": "169"
+            }
+          ],
+          "ecoFriendly": true,
+          "emissionClass": "EL",
+          "innovationCode": null,
+          "environmentalClass": "EL",
+          "environmentalClassEuro": null
+        },
+        "generalTechSpecification": {
+          "eeg": "e4*2007/46*1293*30",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 378,
+              "enginePowerHp": 514,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 1921,
+          "height": 1624,
+          "length": 4750,
+          "gearbox": null,
+          "variant": "Y5LD",
+          "version": "BVB3S5T3",
+          "taxWeight": 2060,
+          "curbWeight": 2064,
+          "maxPayload": 454,
+          "totalWeight": 2518,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": null,
+          "numPassengers": "4",
+          "numberOfSeats": 5,
+          "fourWheelDrive": true,
+          "maxPullWeightB": 982,
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": 1600,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2890,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 217,
+          "numAxleShafts": 2,
+          "passengerAirBag": true,
+          "tyreDimensionRear": "255/45R19",
+          "tyreDimensionFront": "255/45R19",
+          "dualSteeringControl": null
+        },
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 105249,
+              "dateOfInspection": "2026-10-09"
+            },
+            {
+              "inspectionType": "13",
+              "odometerReading": null,
+              "dateOfInspection": "2023-11-10"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 105249,
+          "inspectionPeriod": "2026-10-09 - 2028-10-31",
+          "dateOfInspection": "2026-10-09",
+          "inspectionValidToDate": "2028-10-31",
+          "inspectionExemptionGroup": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "JAP73G",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        }
+      },
+      "year": "2024",
+      "id": "530698",
+      "fuels": [
+        {
+          "fuelCode": "Electric",
+          "powerUnit": "EG",
+          "enginePower": 378,
+          "enginePowerHp": 514,
+          "fuelTankVolume": ""
+        }
+      ],
+      "brand": "Tesla",
+      "odometerUnit": "km",
+      "salesFlow": "CORPORATE_CARS",
+      "exteriorColor": "Grey",
+      "registrationPlate": "JAP73G",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": "Tesla",
+          "body": "SUV",
+          "modelName": "Model Y Long Range Dual Motor AWD",
+          "familyName": "Model Y"
+        },
+        "year": "2024"
+      }
+    },
+    "isFixedPrice": false,
+    "exportable": true,
+    "deductibleVat": true,
+    "collisionWarranty": null,
+    "title": "Tesla Model Y Long Range Dual Motor AWD",
+    "brand": "Tesla",
+    "familyName": "Model Y",
+    "modelName": "Model Y Long Range Dual Motor AWD",
+    "package": null,
+    "heading1": "Tesla Model Y",
+    "heading2": "Model Y Long Range Dual Motor AWD",
+    "heading3": null,
+    "media": [
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/0cadd952.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/0cadd952.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 1
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/d76fcc1c.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/d76fcc1c.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 1
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/03292452.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/03292452.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/49208157.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/49208157.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/4be3ec6e.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/4be3ec6e.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 3
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/47811aca.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/47811aca.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 3
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/ae8e1ccc.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/ae8e1ccc.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 4
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/1cf7bb95.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/1cf7bb95.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 4
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/4f88f5a0.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/4f88f5a0.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/a750bc43.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/a750bc43.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/7d0dc298.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/7d0dc298.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 6
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/d1c02189.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/d1c02189.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 6
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/a4cac8e4.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/a4cac8e4.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/1eb36081.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/1eb36081.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/b6545f66.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/b6545f66.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/8a8fe6b5.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/8a8fe6b5.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/cc8e2b77.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/cc8e2b77.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/84b942bf.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/84b942bf.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/c4d355be.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/c4d355be.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/e08d6486.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/e08d6486.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/f1848daa.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/f1848daa.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 11
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/81052b76.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/81052b76.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 11
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/3340b737.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/3340b737.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 12
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/b7b04c8e.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/b7b04c8e.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 12
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/f2fcc167.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/f2fcc167.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 13
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/77f83327.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/77f83327.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 14
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/b3c253a3.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/b3c253a3.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 15
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/06a9aeae.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/06a9aeae.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 16
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/e8ad2eb5.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/e8ad2eb5.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 17
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/3423ad8c.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/3423ad8c.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 18
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/3973e882.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/3973e882.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 19
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/6ca0b115.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/6ca0b115.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 20
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/668082d4.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/668082d4.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 21
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/102f1f80.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/102f1f80.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 22
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/5dced87c.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/5dced87c.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 23
+      },
+      {
+        "processObjectId": "7296105",
+        "uri": "https://kvdbil-images.imgix.net/7296105/1dd149e6.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/1dd149e6.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 24
+      }
+    ],
+    "locationInfo": {
+      "id": "559884",
+      "processObjectId": "7296105",
+      "locationType": "FACILITY",
+      "createdAt": "2026-11-30T09:31:16.457279+00:00",
+      "updatedAt": "2026-11-30T09:31:16.457282+00:00",
+      "facilityId": "00000004-0004-0004-0004-000000000004",
+      "parkingZone": "A",
+      "parkingNumber": null,
+      "outgoingTime": null,
+      "leftAt": null,
+      "outgoingType": null,
+      "publicFacilityId": "00000004-0004-0004-0004-000000000004",
+      "facility": {
+        "id": "00000004-0004-0004-0004-000000000004",
+        "name": "Luleå",
+        "operator": "PARTNER",
+        "legacyIdentifiers": [
+          "Luleå"
+        ],
+        "objectTypes": [
+          "CAR",
+          "LIGHT_TRANSPORT"
+        ],
+        "createdAt": "2018-03-04T13:18:23.295898+00:00",
+        "calendarOrganisationalUnitId": "6",
+        "parkingAreas": [
+          {
+            "id": 7,
+            "name": "A1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          },
+          {
+            "id": 8,
+            "name": "B1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          }
+        ],
+        "active": true,
+        "latitude": 65.612583,
+        "longitude": 22.1402219,
+        "distance": null,
+        "address": "Gårdsvägen 8",
+        "postCode": "97347",
+        "city": "Luleå",
+        "facilityType": "MTV_LU",
+        "facilityMapUrl": "https://www.google.com/maps/dir/65.612583,22.1402219/@65.612583,22.1402219,z13",
+        "contactPhone": "+46727181825",
+        "contactEmail": "filial.lulea@kvdbil.se",
+        "allowIncomingTransport": true,
+        "allowLeaseReturns": false,
+        "allowUnplannedDropOffFleetManager": true,
+        "parentFacilityId": null,
+        "publicFacilityId": "00000004-0004-0004-0004-000000000004"
+      }
+    },
+    "valuation": {
+      "id": 241982,
+      "processObjectId": "7296105",
+      "valuatorComment": {
+        "da": "Denne Tesla Model Y i grå metallic kører på el og har firehjulstræk, der giver tryghed året rundt. Fuld læderindtræk indvendigt giver en luksuriøs fornemmelse, mens panoramataget lukker ekstra lys og rummelighed ind i kabinen. 360-kamera og adaptiv fartpilot gør hverdagens kørsel både nemmere og sikrere. Synet til oktober 2028.",
+        "de": "Dieser Tesla Model Y in Grau Metallic fährt elektrisch und hat Allradantrieb, der ganzjährig Sicherheit bietet. Vollleder innen sorgt für ein luxuriöses Gefühl, während das Panoramadach zusätzliches Licht und Raum im Innenraum hineinlässt. 360-Kamera und adaptiver Tempomat machen den Alltagsverkehr sowohl komfortabler als auch sicherer. Geprüft bis Oktober 2028.",
+        "en": "This Tesla Model Y in gray metallic runs on electricity and features all-wheel drive that provides security all year round. Full leather interior gives a luxurious feel, while the panoramic roof lets in extra light and spaciousness in the cabin. 360-degree camera and adaptive cruise control make everyday driving both smoother and safer. Inspected until October 2028.",
+        "et": "See Tesla Model Y halli metallikvärviga sõidab elektriga ja on nelikveoga, mis tagab turvalisuse aastaringselt. Täisnahkpolster sisemuses annab luksusliku tunde, samal ajal kui panoraamkatus lubab salongi rohkem valgust ja ruumi. 360-kraadine kaamera ja adaptiivne kiirushoidik muudavad igapäevase sõidu sujuvamaks ja ohutumaks. Kontrollitud kuni oktoober 2028.",
+        "fi": "Tämä harmaan metallinhohtoinen Tesla Model Y kulkee sähköllä ja siinä on neliveto, joka tarjoaa turvallisuutta ympäri vuoden. Täysnahkasisusta antaa ylellisen tunnelman, ja panoraamakatto päästää sisään lisää valoa ja avaruutta matkustamoon. 360-kamerajärjestelmä ja adaptiivinen vakionopeudensäädin tekevät arkiajamisesta sujuvampaa ja turvallisempaa. Katsastettu lokakuuhun 2028 asti.",
+        "pl": "Ten Tesla Model Y w kolorze szary metalik napędzany jest elektrycznie i wyposażony w napęd na wszystkie koła, co zapewnia bezpieczeństwo przez cały rok. Wnętrze wykończone pełną skórą daje luksusowe wrażenie, a panoramiczny dach wpuszcza dodatkowe światło i przestrzeń do kabiny. Kamera 360° oraz adaptacyjny tempomat sprawiają, że codzienna jazda jest bardziej płynna i bezpieczniejsza. Przegląd ważny do października 2028.",
+        "sv": "Denna Tesla Model Y i grå metallic går på el och har fyrhjulsdrift som ger trygghet året runt. Helläder invändigt ger en lyxig känsla medan panoramatak släpper in extra ljus och rymd i kupén. 360-kamera och adaptiv farthållare gör vardagskörningen både smidigare och säkrare. Besiktigad till oktober 2028."
+      },
+      "generatedValuatorComment": {
+        "en": "",
+        "sv": "Denna Tesla Model Y i grå metallic går på el och har fyrhjulsdrift som ger trygghet året runt. Helläder invändigt ger en lyxig känsla medan panoramatak släpper in extra ljus och rymd i kupén. 360-kamera och adaptiv farthållare gör vardagskörningen både smidigare och säkrare. Besiktigad till oktober 2028."
+      },
+      "carDealerPrice": 375000,
+      "endUserTestProtocol": {
+        "tires": {
+          "extraTires": {
+            "other": {
+              "rimSize": "19",
+              "rimType": "Alu.fälg",
+              "tireType": "Sommardäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "SUMMER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 3,
+              "frontLeft": 3,
+              "rearRight": 3,
+              "frontRight": 3
+            },
+            "treadDepths": {
+              "rearLeft": 7,
+              "frontLeft": 7,
+              "rearRight": 7,
+              "frontRight": 7
+            }
+          },
+          "mountedTires": {
+            "other": {
+              "rimSize": "19",
+              "rimType": "Alu.fälg",
+              "tireType": "Dubbade vinterdäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "STUDDED_WINTER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 3,
+              "frontLeft": 3,
+              "rearRight": 3,
+              "frontRight": 3
+            },
+            "treadDepths": {
+              "rearLeft": 9,
+              "frontLeft": 9,
+              "rearRight": 9,
+              "frontRight": 9
+            }
+          }
+        },
+        "grades": {
+          "TOTAL": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "BRAKES": {
+            "max": 3,
+            "min": 1,
+            "value": 2
+          },
+          "EXTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "INTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "ENGINE_AND_GEARBOX": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          },
+          "TECHNOLOGY_AND_EQUIPMENT": {
+            "max": 3,
+            "min": 1,
+            "value": 2
+          }
+        },
+        "towbar": false,
+        "remarks": {
+          "BRAKES": [
+            {
+              "id": "72961053",
+              "key": "Bromsskivor fram och bak rostskadade, bör bytas.",
+              "other": null,
+              "point": 0,
+              "category": "BRAKES",
+              "text": "Bromsskivor fram och bak rostskadade, bör bytas."
+            }
+          ],
+          "EXTERIOR": [
+            {
+              "id": "72961052",
+              "key": "Flertal stenskott, dörruppslag och repor, Spår efter tidigare dekor.",
+              "other": null,
+              "point": 0,
+              "category": "EXTERIOR",
+              "text": "Flertal stenskott, dörruppslag och repor, Spår efter tidigare dekor."
+            }
+          ],
+          "INTERIOR": [
+            {
+              "id": "72961051",
+              "key": "Invändigt flertal repor, fläckar och märken.",
+              "other": null,
+              "point": 0,
+              "category": "INTERIOR",
+              "text": "Invändigt flertal repor, fläckar och märken."
+            }
+          ],
+          "ENGINE_AND_GEARBOX": [],
+          "TECHNOLOGY_AND_EQUIPMENT": [
+            {
+              "id": "72961054",
+              "key": "Strålkastare höger bristfällig fastsättning.",
+              "other": null,
+              "point": 0,
+              "category": "TECHNOLOGY_AND_EQUIPMENT",
+              "text": "Strålkastare höger bristfällig fastsättning."
+            }
+          ]
+        },
+        "textile": "Helläder",
+        "boatType": null,
+        "equipment": [
+          "Backkamera",
+          "GPS",
+          "Panoramatak",
+          "4WD",
+          "Adaptiv farthållare",
+          "Nyckellöst startsystem",
+          "AC",
+          "Bluetooth",
+          "Farthållare",
+          "Dödavinkelvarnare",
+          "Eldriven baklucka",
+          "Elstol förarplats",
+          "Elstol passagerarplats",
+          "Filbytesvarnare",
+          "Klimatanläggning",
+          "Rattvärme",
+          "Antispinn",
+          "Elspeglar",
+          "Fjärrlås",
+          "Radio",
+          "Regnsensor",
+          "Stolsvärme fram",
+          "Sätesvärme bak",
+          "Antisladdsystem",
+          "Auto hold",
+          "Avtagbar dragkrok",
+          "Elhiss bak",
+          "Elhiss fram",
+          "Elinfällbara speglar",
+          "Isofix bak",
+          "Parkeringssensorer bak",
+          "Parkeringssensorer fram"
+        ],
+        "boatWidth": null,
+        "createdAt": "2026-12-03T11:59:20",
+        "boatEngine": null,
+        "boatLength": null,
+        "boatWeight": null,
+        "finishType": "Metallic",
+        "protocolId": "264642",
+        "stoveFlames": null,
+        "heatingSystem": null,
+        "numberOfKeys": 2,
+        "boatCeBranded": false,
+        "boatGearModel": null,
+        "numberOfBunks": null,
+        "numberOfSeats": 5,
+        "boatEngineFuel": null,
+        "boatSepticTank": false,
+        "isRepairObject": false,
+        "boatEnginePower": null,
+        "serviceBookType": "MISSING",
+        "boatExteriorColor": null,
+        "serviceBookStatus": "Ej tillgängligt för denna bilmodell, kontakta märkesverkstad för information.",
+        "serviceBookStatusI18N": {
+          "da": "Ikke tilgængelig for denne bilmodel, kontakt mærkeværksted for information.",
+          "de": "Für dieses Automodell nicht verfügbar, wenden Sie sich für Informationen an die Markenwerkstatt.",
+          "en": "Not available for this car model, contact brand workshop for information.",
+          "et": "Seda automudelit ei ole saadaval, lisateabe saamiseks võtke ühendust margiteenindusega.",
+          "fi": "Ei saatavilla tälle automallille, ota yhteyttä merkkihuoltoon lisätietoja varten.",
+          "pl": "Niedostępne dla tego modelu samochodu, skontaktuj się z serwisem marki w celu uzyskania informacji.",
+          "sv": "Ej tillgängligt för denna bilmodell, kontakta märkesverkstad för information."
+        },
+        "boatEngineSerialNumber": null,
+        "odometerReadingAfterTest": {
+          "unit": "Mil",
+          "value": 11134
+        },
+        "odometerReadingAfterTestInKm": 111340
+      },
+      "auctionPriceValuation": {
+        "currency": "SEK"
+      },
+      "finalised": true,
+      "includedImageIds": null,
+      "createdAt": "2026-12-03T11:01:05.899916+00:00",
+      "updatedAt": "2026-12-11T11:59:30.789267+00:00",
+      "generatingInProgress": false,
+      "valuatorCommentLocalized": "Denna Tesla Model Y i grå metallic går på el och har fyrhjulsdrift som ger trygghet året runt. Helläder invändigt ger en lyxig känsla medan panoramatak släpper in extra ljus och rymd i kupén. 360-kamera och adaptiv farthållare gör vardagskörningen både smidigare och säkrare. Besiktigad till oktober 2028."
+    },
+    "facts": {
+      "default": [
+        {
+          "key": "NUMBER_OF_PREVIOUS_OWNERS",
+          "text": "Antal tidigare ägare",
+          "value": 1,
+          "type": "string"
+        },
+        {
+          "key": "REGISTRATION_PLATE",
+          "text": "Registreringsnummer",
+          "value": "JAP73G",
+          "type": "string"
+        },
+        {
+          "key": "MODEL_YEAR",
+          "text": "Modellår",
+          "value": 2024,
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURE_MONTH",
+          "text": "Tillverkningsmånad",
+          "value": "202311",
+          "type": "manufacture_month"
+        },
+        {
+          "key": "ODOMETER_READING",
+          "text": "Mätarställning",
+          "value": 111340,
+          "type": "distance"
+        },
+        {
+          "key": "INITIAL_TRAFFIC_DATE",
+          "text": "Första datum i trafik i Sverige",
+          "value": "2023-11-17",
+          "type": "date"
+        },
+        {
+          "key": "SERVICE_BOOK",
+          "text": "Servicehistorik",
+          "value": "Ej tillgängligt för denna bilmodell, kontakta märkesverkstad för information.",
+          "type": "string"
+        },
+        {
+          "key": "SERVICE_BOOK_TYPE",
+          "text": "Servicebok",
+          "value": "Saknas",
+          "type": "string"
+        },
+        {
+          "key": "GEARBOX",
+          "text": "Växellåda",
+          "value": "Automat",
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_SEATS",
+          "text": "Antal säten",
+          "value": 5,
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_KEYS",
+          "text": "Antal nycklar",
+          "value": 2,
+          "type": "string"
+        },
+        {
+          "key": "EXTERIOR_COLOR",
+          "text": "Färg",
+          "value": "Grå",
+          "type": "string"
+        },
+        {
+          "key": "FINISH_TYPE",
+          "text": "Lack",
+          "value": "Metallic",
+          "type": "string"
+        },
+        {
+          "key": "TEXTILE",
+          "text": "Klädsel",
+          "value": "Helläder",
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURER_WARRANTY",
+          "text": "Nybilsgaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "COLLISION_WARRANTY",
+          "text": "Vagnskadegaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "TAX_FEE",
+          "text": "Skatt årsavgift",
+          "value": "360 SEK",
+          "type": "string"
+        }
+      ],
+      "additional": [
+        {
+          "key": "CHASSIS_NUMBER",
+          "text": "Chassinummer",
+          "value": "XP7YGCEK9RB275759",
+          "type": "string"
+        },
+        {
+          "key": "ENGINE_EFFECT_ELECTRIC",
+          "text": "Motoreffekt (el)",
+          "value": 514,
+          "type": "engine_power"
+        },
+        {
+          "key": "TOWBAR",
+          "text": "Dragkrok",
+          "value": "Nej",
+          "type": "string"
+        },
+        {
+          "key": "MAX_PAYLOAD",
+          "text": "Maxlastvikt",
+          "value": 454,
+          "type": "weight"
+        },
+        {
+          "key": "RANGE_WLTP_DRIVE_ELECTRIC",
+          "text": "Räckvidd WLTP",
+          "value": 533,
+          "type": "distance"
+        },
+        {
+          "key": "RANGE_CITY_WLTP_DRIVE_ELECTRIC",
+          "text": "Räckvidd stad WLTP",
+          "value": 650,
+          "type": "distance"
+        },
+        {
+          "key": "ENERGY_CONSUMPTION_WLTP_DRIVE_ELECTRIC",
+          "text": "Förbrukning (batteri)",
+          "value": 169,
+          "type": "consumption_wh_km"
+        },
+        {
+          "key": "INSPECTION_VALID_TO_DATE",
+          "text": "Nästa besiktning senast",
+          "value": "2028-10-31",
+          "type": "string"
+        },
+        {
+          "key": "CURB_WEIGHT",
+          "text": "Tjänstevikt",
+          "value": 2064,
+          "type": "weight"
+        },
+        {
+          "key": "TAX_WEIGHT",
+          "text": "Skattevikt",
+          "value": 2060,
+          "type": "weight"
+        },
+        {
+          "key": "MAX_TRAILER_WEIGHT",
+          "text": "Maximal släpvagnsvikt",
+          "value": 1600,
+          "type": "weight"
+        },
+        {
+          "key": "TOTAL_WEIGHT",
+          "text": "Fordonets totalvikt",
+          "value": 2518,
+          "type": "weight"
+        },
+        {
+          "key": "LENGTH",
+          "text": "Längd",
+          "value": 4750,
+          "type": "length"
+        },
+        {
+          "key": "WIDTH",
+          "text": "Bredd",
+          "value": 1921,
+          "type": "length"
+        },
+        {
+          "key": "HEIGHT",
+          "text": "Höjd",
+          "value": 1624,
+          "type": "length"
+        },
+        {
+          "key": "BATTERY_SIZE_USABLE",
+          "text": "Batteristorlek (netto)",
+          "value": 72,
+          "type": "kilowatt_hours"
+        },
+        {
+          "key": "BATTERY_SIZE_NOMINAL",
+          "text": "Batteristorlek (brutto)",
+          "value": 75,
+          "type": "kilowatt_hours"
+        },
+        {
+          "key": "CHARGE_PORT",
+          "text": "Laddport",
+          "value": "CCS",
+          "type": "string"
+        },
+        {
+          "key": "CHARGING_DC",
+          "text": "Laddning DC",
+          "value": 210,
+          "type": "kilowatts"
+        },
+        {
+          "key": "BATTERY_TYPE",
+          "text": "Batterityp",
+          "value": "NMC",
+          "type": "string"
+        },
+        {
+          "key": "HEAT_PUMP",
+          "text": "Värmepump",
+          "value": "Ja",
+          "type": "string"
+        }
+      ],
+      "other": [
+        {
+          "key": "SOLD_IN_SWEDEN",
+          "text": "Svensksåld",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "EXPORTABLE",
+          "text": "Kan exporteras",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "DEDUCTIBLE_VAT",
+          "text": "Avlyftbar moms",
+          "value": "Ja",
+          "type": "string"
+        }
+      ]
+    },
+    "majorFeature": [
+      {
+        "key": "RANGE_WLTP_DRIVE_ELECTRIC",
+        "title": "Räckvidd WLTP",
+        "value": 533,
+        "equipment": null
+      },
+      {
+        "key": "ENGINE_EFFECT_ELECTRIC",
+        "title": "Motoreffekt (el)",
+        "value": 514,
+        "equipment": null
+      },
+      {
+        "key": "PANORAMATAK",
+        "title": "Panoramatak",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Glastak som i vissa fall är öppningsbart"
+      },
+      {
+        "key": "BATTSTAT",
+        "title": "Kvdbils batteritest",
+        "value": 3,
+        "equipment": null
+      }
+    ],
+    "batteryTestCertificateAvailable": true
+  },
+  "previewImages": [
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/0cadd952.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/0cadd952.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 1
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/d76fcc1c.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/d76fcc1c.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 1
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/03292452.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/03292452.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/49208157.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/49208157.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/4be3ec6e.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/4be3ec6e.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 3
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/47811aca.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/47811aca.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 3
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/ae8e1ccc.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/ae8e1ccc.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 4
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/1cf7bb95.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/1cf7bb95.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 4
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/4f88f5a0.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/4f88f5a0.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/a750bc43.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/a750bc43.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/7d0dc298.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/7d0dc298.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 6
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/d1c02189.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/d1c02189.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 6
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/a4cac8e4.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/a4cac8e4.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/1eb36081.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/1eb36081.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/b6545f66.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/b6545f66.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/8a8fe6b5.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/8a8fe6b5.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/cc8e2b77.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/cc8e2b77.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/84b942bf.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/84b942bf.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/c4d355be.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/c4d355be.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/e08d6486.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/e08d6486.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/f1848daa.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/f1848daa.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 11
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/81052b76.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/81052b76.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 11
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/3340b737.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/3340b737.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 12
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/b7b04c8e.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/b7b04c8e.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 12
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/f2fcc167.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/f2fcc167.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 13
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/77f83327.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/77f83327.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 14
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/b3c253a3.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/b3c253a3.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 15
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/06a9aeae.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/06a9aeae.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 16
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/e8ad2eb5.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/e8ad2eb5.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 17
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/3423ad8c.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/3423ad8c.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 18
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/3973e882.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/3973e882.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 19
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/6ca0b115.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/6ca0b115.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 20
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/668082d4.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/668082d4.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 21
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/102f1f80.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/102f1f80.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 22
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/5dced87c.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/5dced87c.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 23
+    },
+    {
+      "processObjectId": "7296105",
+      "uri": "https://kvdbil-images.imgix.net/7296105/1dd149e6.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296105/1dd149e6.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 24
+    }
+  ],
+  "similarAuctions": [
+    {
+      "id": "313989",
+      "auctionType": "BIDDING",
+      "biddingFee": "8325.00",
+      "biddingFeeCorporate": "11800.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-12-11T13:43:09.252515+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-22T10:34:30+00:00",
+      "createdAt": "2026-12-04T12:58:04.624825+00:00",
+      "readyForAuctionAt": "2026-12-20",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 301000,
+      "openedAt": "2026-12-11T13:46:23.422795+00:00",
+      "processObjectId": "7296964",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "tesla-model-y-long-range-dual-motor-awd",
+      "auctionUrl": "https://www.kvd.se/auktioner/tesla-model-y-long-range-dual-motor-awd-313989",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-16T10:54:09.039843+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 2586,
+        "loanCostBuyNow": 3322
+      },
+      "buyNowAmount": 389900,
+      "buyNowAvailable": true,
+      "buyNowUntil": "2026-12-20T10:34:30+00:00",
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 430000,
+      "maxAllowedBid": 645000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 52,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "313989",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-22T10:38:00+00:00",
+        "createdAt": "2026-12-11T13:46:23.425960+00:00",
+        "updatedAt": "2026-12-11T13:46:23.447227+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18926280,
+            "auctionId": 313989,
+            "bidderAlias": "2",
+            "amount": 303500,
+            "type": "NORMAL",
+            "maxBidId": 11058264,
+            "triggeredBy": 11058264,
+            "createdAt": "2026-12-16T10:42:29.089857+00:00",
+            "updatedAt": "2026-12-16T10:42:29.089859+00:00"
+          },
+          {
+            "id": 18926279,
+            "auctionId": 313989,
+            "bidderAlias": "1",
+            "amount": 303000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11047603,
+            "triggeredBy": 11058264,
+            "createdAt": "2026-12-16T10:42:29.089846+00:00",
+            "updatedAt": "2026-12-16T10:42:29.089854+00:00"
+          },
+          {
+            "id": 18907878,
+            "auctionId": 313989,
+            "bidderAlias": "1",
+            "amount": 301000,
+            "type": "NORMAL",
+            "maxBidId": 11047603,
+            "triggeredBy": 11047603,
+            "createdAt": "2026-12-11T20:51:19.795547+00:00",
+            "updatedAt": "2026-12-11T20:51:19.795555+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18926280,
+          "auctionId": 313989,
+          "bidderAlias": null,
+          "amount": 303500,
+          "type": "NORMAL",
+          "maxBidId": 11058264,
+          "triggeredBy": 11058264,
+          "createdAt": "2026-12-16T10:42:29.089857+00:00",
+          "updatedAt": "2026-12-16T10:42:29.089859+00:00",
+          "eurAmount": 26750
+        },
+        "buyNowAvailable": true,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "id": "7296964",
+        "conditionClassification": "CERTIFIED",
+        "baseObject": {
+          "id": "532383",
+          "familyName": "Model Y",
+          "fabricAndMake": "TESLA",
+          "brand": "Tesla",
+          "registrationCountry": "se",
+          "baseObjectType": "CAR",
+          "body": "SUV",
+          "year": "2024",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 378,
+              "enginePowerHp": 514,
+              "fuelTankVolume": ""
+            }
+          ],
+          "registrationPlate": "BOY38P",
+          "salesFlow": "CORPORATE_CARS_SMALL",
+          "odometerReading": 0,
+          "createdAt": "2026-11-30T11:58:01.643616+00:00",
+          "state": "CREATED",
+          "gearbox": null,
+          "exteriorColor": "White",
+          "modelName": "Model Y Long Range Dual Motor AWD",
+          "earliestAvailableAt": null,
+          "modelId": null,
+          "odometerUnit": "km",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Tesla",
+              "body": "SUV",
+              "modelName": "Model Y Long Range Dual Motor AWD",
+              "familyName": "Model Y"
+            },
+            "year": "2024"
+          }
+        },
+        "leaseReturnProperties": {},
+        "offsiteSalesContact": null,
+        "car360Spin": null,
+        "vehicleType": "CAR",
+        "baseObjectId": "532383",
+        "proactiveBrokering": null,
+        "objectType": "CAR",
+        "isFixedPrice": false,
+        "certified": true,
+        "buyNowAmount": 389900,
+        "statisticalValuation": null,
+        "presentationApproved": false,
+        "displayCar360Spin": true,
+        "reducedPrice": true,
+        "createdAt": "2026-11-30 11:58:30.776838+00:00",
+        "testDriveAllowed": true,
+        "state": "AUCTION",
+        "isReleasable": false,
+        "sellMethod": "BIDDING",
+        "initialBuyNowAmount": 394900,
+        "properties": {
+          "familyName": "Model Y",
+          "batterySizeUsable": 72,
+          "mustExport": false,
+          "brand": "Tesla",
+          "saleLimitedToCorporate": false,
+          "ecoFriendly": true,
+          "body": "SUV",
+          "heavyEquipment": false,
+          "chargePort": "CCS",
+          "registrationPlate": "BOY38P",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "enginePower": 514,
+              "rangeWltpDrive": 533,
+              "energyConsumptionWltpDrive": 169,
+              "rangeCityWltpDrive": 650
+            }
+          ],
+          "heatPump": "Ja",
+          "deductibleVat": true,
+          "odometerReading": 59290,
+          "modelYear": 2024,
+          "gearbox": "Automatic",
+          "title": "Tesla Model Y Long Range Dual Motor AWD",
+          "exteriorColor": "White",
+          "batteryType": "NMC",
+          "chargingDc": 210,
+          "modelName": "Model Y Long Range Dual Motor AWD",
+          "batterySizeNominal": 75,
+          "hasUnpaidLoan": false,
+          "odometerUnit": "km",
+          "electricType": "Electric",
+          "numberOfPreviousOwners": 2,
+          "exportable": true,
+          "battstatResult": {
+            "rankingRangeMin": 1,
+            "sohPercent": 99,
+            "rankingRangeMax": 3,
+            "ranking": 3
+          },
+          "heading1": "Tesla Model Y",
+          "heading2": "Model Y Long Range Dual Motor AWD",
+          "heading3": null
+        },
+        "exportable": true,
+        "deductibleVat": true,
+        "collisionWarranty": null,
+        "title": "Tesla Model Y Long Range Dual Motor AWD",
+        "brand": "Tesla",
+        "familyName": "Model Y",
+        "modelName": "Model Y Long Range Dual Motor AWD",
+        "package": null,
+        "heading1": "Tesla Model Y",
+        "heading2": "Model Y Long Range Dual Motor AWD",
+        "heading3": null
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7296964",
+          "uri": "https://kvdbil-images.imgix.net/7296964/df521b97.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296964/df521b97.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7296964",
+          "uri": "https://kvdbil-images.imgix.net/7296964/eb70ab54.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296964/eb70ab54.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7296964/df521b97.jpg"
+    },
+    {
+      "id": "314783",
+      "auctionType": "BUY_NOW",
+      "biddingFee": "0.00",
+      "biddingFeeCorporate": "0.00",
+      "mediationFee": 6900,
+      "mediationFeeCorporate": 9875,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-12-11T15:15:00.141989+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": null,
+      "createdAt": "2026-12-10T17:57:45.720350+00:00",
+      "readyForAuctionAt": null,
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": null,
+      "openedAt": "2026-12-11T15:15:00.032502+00:00",
+      "processObjectId": "7298054",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "tesla-model-y-performance-dual-motor-awd",
+      "auctionUrl": "https://www.kvd.se/fast-pris/tesla-model-y-performance-dual-motor-awd-314783",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-15T23:54:27.215376+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": null,
+        "loanCostBuyNow": 2870
+      },
+      "buyNowAmount": 336800,
+      "buyNowAvailable": true,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": null,
+      "maxAllowedBid": null,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 16,
+      "winningBid": null,
+      "activeAuction": null,
+      "processObject": {
+        "id": "7298054",
+        "conditionClassification": "CERTIFIED",
+        "baseObject": {
+          "id": "534337",
+          "familyName": "Model Y",
+          "fabricAndMake": "TESLA",
+          "brand": "Tesla",
+          "registrationCountry": "se",
+          "baseObjectType": "CAR",
+          "body": "SUV",
+          "year": "2022",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 393,
+              "enginePowerHp": 534,
+              "fuelTankVolume": ""
+            }
+          ],
+          "registrationPlate": "NXF53D",
+          "salesFlow": "CORPORATE_CARS_SMALL",
+          "odometerReading": null,
+          "createdAt": "2026-12-10T17:56:33.495778+00:00",
+          "state": "MANUAL_VALUATION_PENDING",
+          "gearbox": null,
+          "exteriorColor": "Black",
+          "modelName": "Model Y Performance Dual Motor AWD",
+          "earliestAvailableAt": null,
+          "modelId": null,
+          "odometerUnit": "km",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Tesla",
+              "body": "SUV",
+              "modelName": "Model Y Performance Dual Motor AWD",
+              "familyName": "Model Y"
+            },
+            "year": "2022"
+          }
+        },
+        "leaseReturnProperties": {},
+        "offsiteSalesContact": null,
+        "car360Spin": null,
+        "vehicleType": "CAR",
+        "baseObjectId": "534337",
+        "proactiveBrokering": null,
+        "objectType": "CAR",
+        "isFixedPrice": false,
+        "certified": true,
+        "buyNowAmount": 336800,
+        "statisticalValuation": {
+          "bpGreen": null,
+          "bpOrange": 327700,
+          "marketPrice": 327700,
+          "bpWhite": 327700
+        },
+        "presentationApproved": false,
+        "displayCar360Spin": true,
+        "reducedPrice": false,
+        "createdAt": "2026-12-10 17:56:33.721489+00:00",
+        "testDriveAllowed": true,
+        "state": "AUCTION",
+        "isReleasable": false,
+        "sellMethod": "BUY_NOW",
+        "initialBuyNowAmount": 336800,
+        "properties": {
+          "familyName": "Model Y",
+          "batterySizeUsable": 75,
+          "mustExport": false,
+          "brand": "Tesla",
+          "saleLimitedToCorporate": false,
+          "ecoFriendly": true,
+          "body": "SUV",
+          "heavyEquipment": false,
+          "chargePort": "CCS",
+          "registrationPlate": "NXF53D",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "enginePower": 534,
+              "rangeWltpDrive": 514,
+              "energyConsumptionWltpDrive": 173,
+              "rangeCityWltpDrive": 607
+            }
+          ],
+          "heatPump": "Ja",
+          "deductibleVat": true,
+          "odometerReading": 110660,
+          "modelYear": 2022,
+          "gearbox": "Automatic",
+          "title": "Tesla Model Y Performance Dual Motor AWD",
+          "exteriorColor": "Black",
+          "batteryType": "NMC",
+          "chargingDc": 250,
+          "modelName": "Model Y Performance Dual Motor AWD",
+          "batterySizeNominal": 78.1,
+          "hasUnpaidLoan": false,
+          "odometerUnit": "km",
+          "electricType": "Electric",
+          "numberOfPreviousOwners": 1,
+          "exportable": true,
+          "battstatResult": {
+            "rankingRangeMin": 1,
+            "sohPercent": 95,
+            "rankingRangeMax": 3,
+            "ranking": 3
+          },
+          "heading1": "Tesla Model Y",
+          "heading2": "Model Y Performance Dual Motor AWD",
+          "heading3": null
+        },
+        "exportable": true,
+        "deductibleVat": true,
+        "collisionWarranty": null,
+        "title": "Tesla Model Y Performance Dual Motor AWD",
+        "brand": "Tesla",
+        "familyName": "Model Y",
+        "modelName": "Model Y Performance Dual Motor AWD",
+        "package": null,
+        "heading1": "Tesla Model Y",
+        "heading2": "Model Y Performance Dual Motor AWD",
+        "heading3": null
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7298054",
+          "uri": "https://kvdbil-images.imgix.net/7298054/c2e7b278.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7298054/c2e7b278.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7298054",
+          "uri": "https://kvdbil-images.imgix.net/7298054/7b46fe69.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7298054/7b46fe69.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7298054/c2e7b278.jpg"
+    },
+    {
+      "id": "312840",
+      "auctionType": "BIDDING",
+      "biddingFee": "6900.00",
+      "biddingFeeCorporate": "9875.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-12-14T09:37:28.255519+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-17T11:00:30+00:00",
+      "createdAt": "2026-11-26T07:33:05.283005+00:00",
+      "readyForAuctionAt": "2026-12-13",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 185000,
+      "openedAt": "2026-12-14T15:12:47.698699+00:00",
+      "processObjectId": "7295965",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "tesla-model-y-long-range-dual-motor-awd",
+      "auctionUrl": "https://www.kvd.se/auktioner/tesla-model-y-long-range-dual-motor-awd-312840",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-15T23:27:06.210071+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 2352,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 370000,
+      "maxAllowedBid": 555000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 34,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "312840",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-17T11:04:00+00:00",
+        "createdAt": "2026-12-14T15:12:47.700724+00:00",
+        "updatedAt": "2026-12-14T15:12:47.718342+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18923267,
+            "auctionId": 312840,
+            "bidderAlias": "4",
+            "amount": 276000,
+            "type": "NORMAL",
+            "maxBidId": 11056494,
+            "triggeredBy": 11056494,
+            "createdAt": "2026-12-15T19:06:47.008474+00:00",
+            "updatedAt": "2026-12-15T19:06:47.008479+00:00"
+          },
+          {
+            "id": 18923266,
+            "auctionId": 312840,
+            "bidderAlias": "2",
+            "amount": 275500,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11053921,
+            "triggeredBy": 11056494,
+            "createdAt": "2026-12-15T19:06:47.008459+00:00",
+            "updatedAt": "2026-12-15T19:06:47.008469+00:00"
+          },
+          {
+            "id": 18918882,
+            "auctionId": 312840,
+            "bidderAlias": "2",
+            "amount": 260500,
+            "type": "NORMAL",
+            "maxBidId": 11053921,
+            "triggeredBy": 11053921,
+            "createdAt": "2026-12-15T07:29:25.418768+00:00",
+            "updatedAt": "2026-12-15T07:29:25.418770+00:00"
+          },
+          {
+            "id": 18918881,
+            "auctionId": 312840,
+            "bidderAlias": "3",
+            "amount": 260000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11053897,
+            "triggeredBy": 11053921,
+            "createdAt": "2026-12-15T07:29:25.418759+00:00",
+            "updatedAt": "2026-12-15T07:29:25.418765+00:00"
+          },
+          {
+            "id": 18918841,
+            "auctionId": 312840,
+            "bidderAlias": "3",
+            "amount": 255500,
+            "type": "NORMAL",
+            "maxBidId": 11053897,
+            "triggeredBy": 11053897,
+            "createdAt": "2026-12-15T06:57:35.470787+00:00",
+            "updatedAt": "2026-12-15T06:57:35.470789+00:00"
+          },
+          {
+            "id": 18918840,
+            "auctionId": 312840,
+            "bidderAlias": "2",
+            "amount": 255000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11053816,
+            "triggeredBy": 11053897,
+            "createdAt": "2026-12-15T06:57:35.470777+00:00",
+            "updatedAt": "2026-12-15T06:57:35.470784+00:00"
+          },
+          {
+            "id": 18918690,
+            "auctionId": 312840,
+            "bidderAlias": "2",
+            "amount": 230500,
+            "type": "NORMAL",
+            "maxBidId": 11053816,
+            "triggeredBy": 11053816,
+            "createdAt": "2026-12-15T04:47:28.285169+00:00",
+            "updatedAt": "2026-12-15T04:47:28.285171+00:00"
+          },
+          {
+            "id": 18918689,
+            "auctionId": 312840,
+            "bidderAlias": "1",
+            "amount": 230000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11053784,
+            "triggeredBy": 11053816,
+            "createdAt": "2026-12-15T04:47:28.285158+00:00",
+            "updatedAt": "2026-12-15T04:47:28.285166+00:00"
+          },
+          {
+            "id": 18918630,
+            "auctionId": 312840,
+            "bidderAlias": "1",
+            "amount": 185000,
+            "type": "NORMAL",
+            "maxBidId": 11053784,
+            "triggeredBy": 11053784,
+            "createdAt": "2026-12-15T03:26:02.495428+00:00",
+            "updatedAt": "2026-12-15T03:26:02.495434+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18923267,
+          "auctionId": 312840,
+          "bidderAlias": null,
+          "amount": 276000,
+          "type": "NORMAL",
+          "maxBidId": 11056494,
+          "triggeredBy": 11056494,
+          "createdAt": "2026-12-15T19:06:47.008474+00:00",
+          "updatedAt": "2026-12-15T19:06:47.008479+00:00",
+          "eurAmount": 24330
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "id": "7295965",
+        "conditionClassification": "TESTED",
+        "baseObject": {
+          "id": "530466",
+          "familyName": "Model Y",
+          "fabricAndMake": "TESLA",
+          "brand": "Tesla",
+          "registrationCountry": "se",
+          "baseObjectType": "CAR",
+          "body": "SUV",
+          "year": "2024",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 378,
+              "enginePowerHp": 514,
+              "fuelTankVolume": ""
+            }
+          ],
+          "registrationPlate": "LHG00H",
+          "salesFlow": "CONSUMER_CARS",
+          "odometerReading": 127000,
+          "createdAt": "2026-11-18T13:19:25.931067+00:00",
+          "state": "MANUAL_VALUATION_PENDING",
+          "gearbox": null,
+          "exteriorColor": "White",
+          "modelName": "Model Y Long Range Dual Motor AWD",
+          "earliestAvailableAt": null,
+          "modelId": null,
+          "odometerUnit": "km",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Tesla",
+              "body": "SUV",
+              "modelName": "Model Y Long Range Dual Motor AWD",
+              "familyName": "Model Y"
+            },
+            "year": "2024"
+          }
+        },
+        "leaseReturnProperties": {},
+        "offsiteSalesContact": null,
+        "car360Spin": null,
+        "vehicleType": "CAR",
+        "baseObjectId": "530466",
+        "proactiveBrokering": null,
+        "objectType": "CAR",
+        "isFixedPrice": false,
+        "certified": false,
+        "buyNowAmount": null,
+        "statisticalValuation": {
+          "bpGreen": null,
+          "bpOrange": 368100,
+          "marketPrice": 368100,
+          "bpWhite": 368100
+        },
+        "presentationApproved": false,
+        "displayCar360Spin": true,
+        "reducedPrice": false,
+        "createdAt": "2026-11-18 13:20:59.490231+00:00",
+        "testDriveAllowed": true,
+        "state": "AUCTION",
+        "isReleasable": false,
+        "sellMethod": "BIDDING",
+        "initialBuyNowAmount": null,
+        "properties": {
+          "familyName": "Model Y",
+          "batterySizeUsable": 72,
+          "mustExport": false,
+          "brand": "Tesla",
+          "saleLimitedToCorporate": false,
+          "ecoFriendly": true,
+          "body": "SUV",
+          "heavyEquipment": false,
+          "chargePort": "CCS",
+          "registrationPlate": "LHG00H",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "enginePower": 514,
+              "rangeWltpDrive": 533,
+              "energyConsumptionWltpDrive": 169,
+              "rangeCityWltpDrive": 654
+            }
+          ],
+          "heatPump": "Ja",
+          "deductibleVat": false,
+          "odometerReading": 127210,
+          "modelYear": 2024,
+          "gearbox": "Automatic",
+          "title": "Tesla Model Y Long Range Dual Motor AWD",
+          "exteriorColor": "White",
+          "batteryType": "NMC",
+          "chargingDc": 210,
+          "modelName": "Model Y Long Range Dual Motor AWD",
+          "batterySizeNominal": 75,
+          "hasUnpaidLoan": true,
+          "odometerUnit": "km",
+          "electricType": "Electric",
+          "numberOfPreviousOwners": 1,
+          "exportable": true,
+          "battstatResult": {
+            "rankingRangeMin": 1,
+            "sohPercent": 93,
+            "rankingRangeMax": 3,
+            "ranking": 3
+          },
+          "heading1": "Tesla Model Y",
+          "heading2": "Model Y Long Range Dual Motor AWD",
+          "heading3": null
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "Tesla Model Y Long Range Dual Motor AWD",
+        "brand": "Tesla",
+        "familyName": "Model Y",
+        "modelName": "Model Y Long Range Dual Motor AWD",
+        "package": null,
+        "heading1": "Tesla Model Y",
+        "heading2": "Model Y Long Range Dual Motor AWD",
+        "heading3": null
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7295965",
+          "uri": "https://kvdbil-images.imgix.net/7295965/3490919b.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295965/3490919b.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7295965",
+          "uri": "https://kvdbil-images.imgix.net/7295965/3615c11c.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295965/3615c11c.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7295965/3490919b.jpg"
+    },
+    {
+      "id": "314648",
+      "auctionType": "BIDDING",
+      "biddingFee": "8325.00",
+      "biddingFeeCorporate": "11800.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-12-11T09:29:56.722979+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-22T11:46:30+00:00",
+      "createdAt": "2026-12-10T08:47:12.129725+00:00",
+      "readyForAuctionAt": "2026-12-20",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 287000,
+      "openedAt": "2026-12-11T09:31:18.861658+00:00",
+      "processObjectId": "7296911",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "tesla-model-y-performance-dual-motor-awd",
+      "auctionUrl": "https://www.kvd.se/auktioner/tesla-model-y-performance-dual-motor-awd-314648",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-16T09:02:17.744636+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": null,
+        "loanCostBuyNow": 3236
+      },
+      "buyNowAmount": 379900,
+      "buyNowAvailable": true,
+      "buyNowUntil": "2026-12-20T11:46:30+00:00",
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 410000,
+      "maxAllowedBid": 615000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 48,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "314648",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-22T11:50:00+00:00",
+        "createdAt": "2026-12-11T09:31:18.863477+00:00",
+        "updatedAt": "2026-12-11T09:31:18.885479+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": null,
+        "buyNowAvailable": true,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "id": "7296911",
+        "conditionClassification": "CERTIFIED",
+        "baseObject": {
+          "id": "532314",
+          "familyName": "Model Y",
+          "fabricAndMake": "TESLA",
+          "brand": "Tesla",
+          "registrationCountry": "se",
+          "baseObjectType": "CAR",
+          "body": "SUV",
+          "year": "2023",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 393,
+              "enginePowerHp": 534,
+              "fuelTankVolume": ""
+            }
+          ],
+          "registrationPlate": "WAU74X",
+          "salesFlow": "CORPORATE_CARS",
+          "odometerReading": null,
+          "createdAt": "2026-11-30T09:32:45.851744+00:00",
+          "state": "MANUAL_VALUATION_PENDING",
+          "gearbox": null,
+          "exteriorColor": "Grey",
+          "modelName": "Model Y Performance Dual Motor AWD",
+          "earliestAvailableAt": null,
+          "modelId": null,
+          "odometerUnit": "km",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Tesla",
+              "body": "SUV",
+              "modelName": "Model Y Performance Dual Motor AWD",
+              "familyName": "Model Y"
+            },
+            "year": "2023"
+          }
+        },
+        "leaseReturnProperties": {},
+        "offsiteSalesContact": null,
+        "car360Spin": null,
+        "vehicleType": "CAR",
+        "baseObjectId": "532314",
+        "proactiveBrokering": null,
+        "objectType": "CAR",
+        "isFixedPrice": false,
+        "certified": true,
+        "buyNowAmount": 379900,
+        "statisticalValuation": {
+          "bpGreen": null,
+          "bpOrange": 380200,
+          "marketPrice": 380200,
+          "bpWhite": 380200
+        },
+        "presentationApproved": false,
+        "displayCar360Spin": true,
+        "reducedPrice": true,
+        "createdAt": "2026-11-30 09:32:46.175323+00:00",
+        "testDriveAllowed": true,
+        "state": "AUCTION",
+        "isReleasable": false,
+        "sellMethod": "BIDDING",
+        "initialBuyNowAmount": 384900,
+        "properties": {
+          "familyName": "Model Y",
+          "batterySizeUsable": 75,
+          "mustExport": false,
+          "brand": "Tesla",
+          "saleLimitedToCorporate": false,
+          "ecoFriendly": true,
+          "body": "SUV",
+          "heavyEquipment": false,
+          "chargePort": "CCS",
+          "registrationPlate": "WAU74X",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "enginePower": 534,
+              "rangeWltpDrive": 514,
+              "energyConsumptionWltpDrive": 173,
+              "rangeCityWltpDrive": 635
+            }
+          ],
+          "heatPump": "Ja",
+          "deductibleVat": true,
+          "odometerReading": 75280,
+          "modelYear": 2023,
+          "gearbox": "Automatic",
+          "title": "Tesla Model Y Performance Dual Motor AWD",
+          "exteriorColor": "Grey",
+          "batteryType": "NMC",
+          "chargingDc": 250,
+          "modelName": "Model Y Performance Dual Motor AWD",
+          "batterySizeNominal": 78.1,
+          "hasUnpaidLoan": false,
+          "odometerUnit": "km",
+          "electricType": "Electric",
+          "numberOfPreviousOwners": 1,
+          "exportable": true,
+          "battstatResult": {
+            "rankingRangeMin": 1,
+            "sohPercent": 97,
+            "rankingRangeMax": 3,
+            "ranking": 3
+          },
+          "heading1": "Tesla Model Y",
+          "heading2": "Model Y Performance Dual Motor AWD",
+          "heading3": null
+        },
+        "exportable": true,
+        "deductibleVat": true,
+        "collisionWarranty": null,
+        "title": "Tesla Model Y Performance Dual Motor AWD",
+        "brand": "Tesla",
+        "familyName": "Model Y",
+        "modelName": "Model Y Performance Dual Motor AWD",
+        "package": null,
+        "heading1": "Tesla Model Y",
+        "heading2": "Model Y Performance Dual Motor AWD",
+        "heading3": null
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7296911",
+          "uri": "https://kvdbil-images.imgix.net/7296911/30605c76.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296911/30605c76.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7296911",
+          "uri": "https://kvdbil-images.imgix.net/7296911/df5e89ca.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296911/df5e89ca.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7296911/30605c76.jpg"
+    },
+    {
+      "id": "315100",
+      "auctionType": "BIDDING",
+      "biddingFee": "6900.00",
+      "biddingFeeCorporate": "9875.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-12-15T11:16:07.858447+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-18T11:52:30+00:00",
+      "createdAt": "2026-12-14T15:01:30.529266+00:00",
+      "readyForAuctionAt": "2026-12-13",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 188000,
+      "openedAt": "2026-12-15T14:46:04.932120+00:00",
+      "processObjectId": "7293386",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "tesla-model-y-performance-dual-motor-awd",
+      "auctionUrl": "https://www.kvd.se/auktioner/tesla-model-y-performance-dual-motor-awd-315100",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-16T10:45:23.228505+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 1606,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 375000,
+      "maxAllowedBid": 562500,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 25,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "315100",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-18T11:56:00+00:00",
+        "createdAt": "2026-12-15T14:46:04.934015+00:00",
+        "updatedAt": "2026-12-15T14:46:04.955427+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18924526,
+            "auctionId": 315100,
+            "bidderAlias": "2",
+            "amount": 188500,
+            "type": "NORMAL",
+            "maxBidId": 11057255,
+            "triggeredBy": 11057255,
+            "createdAt": "2026-12-16T08:28:20.641528+00:00",
+            "updatedAt": "2026-12-16T08:28:20.641593+00:00"
+          },
+          {
+            "id": 18923546,
+            "auctionId": 315100,
+            "bidderAlias": "1",
+            "amount": 188000,
+            "type": "NORMAL",
+            "maxBidId": 11056676,
+            "triggeredBy": 11056676,
+            "createdAt": "2026-12-15T19:44:09.318520+00:00",
+            "updatedAt": "2026-12-15T19:44:09.318531+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18924526,
+          "auctionId": 315100,
+          "bidderAlias": null,
+          "amount": 188500,
+          "type": "NORMAL",
+          "maxBidId": 11057255,
+          "triggeredBy": 11057255,
+          "createdAt": "2026-12-16T08:28:20.641528+00:00",
+          "updatedAt": "2026-12-16T08:28:20.641593+00:00",
+          "eurAmount": 16620
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "id": "7293386",
+        "conditionClassification": "CERTIFIED",
+        "baseObject": {
+          "id": "524908",
+          "familyName": "Model Y",
+          "fabricAndMake": "TESLA",
+          "brand": "Tesla",
+          "registrationCountry": "se",
+          "baseObjectType": "CAR",
+          "body": "SUV",
+          "year": "2023",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 393,
+              "enginePowerHp": 534,
+              "fuelTankVolume": ""
+            }
+          ],
+          "registrationPlate": "XKM21R",
+          "salesFlow": "CORPORATE_CARS_SMALL",
+          "odometerReading": 105000,
+          "createdAt": "2026-10-22T16:07:14.671368+00:00",
+          "state": "PREPARING_SALES_AGREEMENT",
+          "gearbox": null,
+          "exteriorColor": "White",
+          "modelName": "Model Y Performance Dual Motor AWD",
+          "earliestAvailableAt": null,
+          "modelId": null,
+          "odometerUnit": "km",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Tesla",
+              "body": "SUV",
+              "modelName": "Model Y Performance Dual Motor AWD",
+              "familyName": "Model Y"
+            },
+            "year": "2023"
+          }
+        },
+        "leaseReturnProperties": {},
+        "offsiteSalesContact": null,
+        "car360Spin": null,
+        "vehicleType": "CAR",
+        "baseObjectId": "524908",
+        "proactiveBrokering": null,
+        "objectType": "CAR",
+        "isFixedPrice": false,
+        "certified": true,
+        "buyNowAmount": null,
+        "statisticalValuation": {
+          "bpGreen": null,
+          "bpOrange": 359300,
+          "marketPrice": 359300,
+          "bpWhite": 359300
+        },
+        "presentationApproved": false,
+        "displayCar360Spin": true,
+        "reducedPrice": false,
+        "createdAt": "2026-10-23 11:49:55.427059+00:00",
+        "testDriveAllowed": true,
+        "state": "AUCTION",
+        "isReleasable": false,
+        "sellMethod": "BIDDING",
+        "initialBuyNowAmount": null,
+        "properties": {
+          "familyName": "Model Y",
+          "batterySizeUsable": 75,
+          "mustExport": false,
+          "brand": "Tesla",
+          "saleLimitedToCorporate": false,
+          "ecoFriendly": true,
+          "body": "SUV",
+          "heavyEquipment": false,
+          "chargePort": "CCS",
+          "registrationPlate": "XKM21R",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "enginePower": 534,
+              "rangeWltpDrive": 514,
+              "energyConsumptionWltpDrive": 173,
+              "rangeCityWltpDrive": 635
+            }
+          ],
+          "heatPump": "Ja",
+          "deductibleVat": true,
+          "odometerReading": 108930,
+          "modelYear": 2023,
+          "gearbox": "Automatic",
+          "title": "Tesla Model Y Performance Dual Motor AWD",
+          "exteriorColor": "White",
+          "batteryType": "NMC",
+          "chargingDc": 250,
+          "modelName": "Model Y Performance Dual Motor AWD",
+          "batterySizeNominal": 78.1,
+          "hasUnpaidLoan": true,
+          "odometerUnit": "km",
+          "electricType": "Electric",
+          "numberOfPreviousOwners": 1,
+          "exportable": true,
+          "battstatResult": {
+            "rankingRangeMin": 1,
+            "sohPercent": 100,
+            "rankingRangeMax": 3,
+            "ranking": 3
+          },
+          "heading1": "Tesla Model Y",
+          "heading2": "Model Y Performance Dual Motor AWD",
+          "heading3": null
+        },
+        "exportable": true,
+        "deductibleVat": true,
+        "collisionWarranty": null,
+        "title": "Tesla Model Y Performance Dual Motor AWD",
+        "brand": "Tesla",
+        "familyName": "Model Y",
+        "modelName": "Model Y Performance Dual Motor AWD",
+        "package": null,
+        "heading1": "Tesla Model Y",
+        "heading2": "Model Y Performance Dual Motor AWD",
+        "heading3": null
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7293386",
+          "uri": "https://kvdbil-images.imgix.net/7293386/cc8c3b22.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293386/cc8c3b22.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7293386",
+          "uri": "https://kvdbil-images.imgix.net/7293386/cecabc46.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7293386/cecabc46.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7293386/cc8c3b22.jpg"
+    },
+    {
+      "id": "314006",
+      "auctionType": "BIDDING",
+      "biddingFee": "8325.00",
+      "biddingFeeCorporate": "11800.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-12-14T14:31:13.698456+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-17T09:44:30+00:00",
+      "createdAt": "2026-12-04T13:53:12.195568+00:00",
+      "readyForAuctionAt": "2026-12-13",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 198000,
+      "openedAt": "2026-12-14T15:12:48.123952+00:00",
+      "processObjectId": "7297023",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "tesla-model-y-long-range-dual-motor-awd",
+      "auctionUrl": "https://www.kvd.se/auktioner/tesla-model-y-long-range-dual-motor-awd-314006",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-16T09:35:25.677506+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 1708,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 395000,
+      "maxAllowedBid": 592500,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 54,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "314006",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-17T09:48:00+00:00",
+        "createdAt": "2026-12-14T15:12:48.125635+00:00",
+        "updatedAt": "2026-12-14T15:12:48.147744+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18924014,
+            "auctionId": 314006,
+            "bidderAlias": "1",
+            "amount": 200500,
+            "type": "AUTO",
+            "maxBidId": 11053363,
+            "triggeredBy": 11056957,
+            "createdAt": "2026-12-15T23:18:42.760269+00:00",
+            "updatedAt": "2026-12-15T23:18:42.760273+00:00"
+          },
+          {
+            "id": 18924013,
+            "auctionId": 314006,
+            "bidderAlias": "2",
+            "amount": 200000,
+            "type": "NORMAL",
+            "maxBidId": 11056957,
+            "triggeredBy": 11056957,
+            "createdAt": "2026-12-15T23:18:42.760232+00:00",
+            "updatedAt": "2026-12-15T23:18:42.760263+00:00"
+          },
+          {
+            "id": 18924005,
+            "auctionId": 314006,
+            "bidderAlias": "1",
+            "amount": 199500,
+            "type": "AUTO",
+            "maxBidId": 11053363,
+            "triggeredBy": 11056952,
+            "createdAt": "2026-12-15T23:16:01.394725+00:00",
+            "updatedAt": "2026-12-15T23:16:01.394729+00:00"
+          },
+          {
+            "id": 18924004,
+            "auctionId": 314006,
+            "bidderAlias": "2",
+            "amount": 199000,
+            "type": "NORMAL",
+            "maxBidId": 11056952,
+            "triggeredBy": 11056952,
+            "createdAt": "2026-12-15T23:16:01.394707+00:00",
+            "updatedAt": "2026-12-15T23:16:01.394720+00:00"
+          },
+          {
+            "id": 18917884,
+            "auctionId": 314006,
+            "bidderAlias": "1",
+            "amount": 198000,
+            "type": "NORMAL",
+            "maxBidId": 11053363,
+            "triggeredBy": 11053363,
+            "createdAt": "2026-12-14T19:41:35.970487+00:00",
+            "updatedAt": "2026-12-14T19:41:35.970494+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18924014,
+          "auctionId": 314006,
+          "bidderAlias": null,
+          "amount": 200500,
+          "type": "AUTO",
+          "maxBidId": 11053363,
+          "triggeredBy": 11056957,
+          "createdAt": "2026-12-15T23:18:42.760269+00:00",
+          "updatedAt": "2026-12-15T23:18:42.760273+00:00",
+          "eurAmount": 17680
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "id": "7297023",
+        "conditionClassification": "TESTED",
+        "baseObject": {
+          "id": "532451",
+          "familyName": "Model Y",
+          "fabricAndMake": "TESLA",
+          "brand": "Tesla",
+          "registrationCountry": "se",
+          "baseObjectType": "CAR",
+          "body": "SUV",
+          "year": "2023",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 378,
+              "enginePowerHp": 514,
+              "fuelTankVolume": ""
+            }
+          ],
+          "registrationPlate": "SJA26G",
+          "salesFlow": "CONSUMER_CARS",
+          "odometerReading": 71000,
+          "createdAt": "2026-11-30T14:36:54.620421+00:00",
+          "state": "PREPARING_SALES_AGREEMENT",
+          "gearbox": null,
+          "exteriorColor": "Black",
+          "modelName": "Model Y Long Range Dual Motor AWD",
+          "earliestAvailableAt": null,
+          "modelId": null,
+          "odometerUnit": "km",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Tesla",
+              "body": "SUV",
+              "modelName": "Model Y Long Range Dual Motor AWD",
+              "familyName": "Model Y"
+            },
+            "year": "2023"
+          }
+        },
+        "leaseReturnProperties": {},
+        "offsiteSalesContact": null,
+        "car360Spin": null,
+        "vehicleType": "CAR",
+        "baseObjectId": "532451",
+        "proactiveBrokering": null,
+        "objectType": "CAR",
+        "isFixedPrice": false,
+        "certified": false,
+        "buyNowAmount": null,
+        "statisticalValuation": {
+          "bpGreen": null,
+          "bpOrange": 383800,
+          "marketPrice": 383800,
+          "bpWhite": 383800
+        },
+        "presentationApproved": false,
+        "displayCar360Spin": true,
+        "reducedPrice": false,
+        "createdAt": "2026-11-30 15:25:18.874165+00:00",
+        "testDriveAllowed": true,
+        "state": "AUCTION",
+        "isReleasable": false,
+        "sellMethod": "BIDDING",
+        "initialBuyNowAmount": null,
+        "properties": {
+          "familyName": "Model Y",
+          "batterySizeUsable": 72,
+          "mustExport": false,
+          "brand": "Tesla",
+          "saleLimitedToCorporate": false,
+          "ecoFriendly": true,
+          "body": "SUV",
+          "heavyEquipment": false,
+          "chargePort": "CCS",
+          "registrationPlate": "SJA26G",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "enginePower": 514,
+              "rangeWltpDrive": 533,
+              "energyConsumptionWltpDrive": 169,
+              "rangeCityWltpDrive": 650
+            }
+          ],
+          "heatPump": "Ja",
+          "deductibleVat": false,
+          "odometerReading": 71110,
+          "modelYear": 2023,
+          "gearbox": "Automatic",
+          "title": "Tesla Model Y Long Range Dual Motor AWD",
+          "exteriorColor": "Black",
+          "batteryType": "NMC",
+          "chargingDc": 210,
+          "modelName": "Model Y Long Range Dual Motor AWD",
+          "batterySizeNominal": 75,
+          "hasUnpaidLoan": false,
+          "odometerUnit": "km",
+          "electricType": "Electric",
+          "numberOfPreviousOwners": 1,
+          "exportable": true,
+          "battstatResult": {
+            "rankingRangeMin": 1,
+            "sohPercent": 96,
+            "rankingRangeMax": 3,
+            "ranking": 3
+          },
+          "heading1": "Tesla Model Y",
+          "heading2": "Model Y Long Range Dual Motor AWD",
+          "heading3": null
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "Tesla Model Y Long Range Dual Motor AWD",
+        "brand": "Tesla",
+        "familyName": "Model Y",
+        "modelName": "Model Y Long Range Dual Motor AWD",
+        "package": null,
+        "heading1": "Tesla Model Y",
+        "heading2": "Model Y Long Range Dual Motor AWD",
+        "heading3": null
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7297023",
+          "uri": "https://kvdbil-images.imgix.net/7297023/36d30e0f.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297023/36d30e0f.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7297023",
+          "uri": "https://kvdbil-images.imgix.net/7297023/192d0f15.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297023/192d0f15.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7297023/36d30e0f.jpg"
+    },
+    {
+      "id": "313437",
+      "auctionType": "BIDDING",
+      "biddingFee": "6900.00",
+      "biddingFeeCorporate": "9875.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-12-07T07:23:35.376249+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-21T08:56:30+00:00",
+      "createdAt": "2026-12-01T09:24:11.721478+00:00",
+      "readyForAuctionAt": "2026-12-20",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 252000,
+      "openedAt": "2026-12-07T07:24:38.575646+00:00",
+      "processObjectId": "7295108",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "tesla-model-y-rwd",
+      "auctionUrl": "https://www.kvd.se/auktioner/tesla-model-y-rwd-313437",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-14T19:11:49.725138+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 2573,
+        "loanCostBuyNow": 2846
+      },
+      "buyNowAmount": 334000,
+      "buyNowAvailable": true,
+      "buyNowUntil": "2026-12-19T08:56:30+00:00",
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 360000,
+      "maxAllowedBid": 540000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 43,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "313437",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-21T09:00:00+00:00",
+        "createdAt": "2026-12-07T07:24:38.577292+00:00",
+        "updatedAt": "2026-12-07T07:24:39.631763+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18908960,
+            "auctionId": 313437,
+            "bidderAlias": "2",
+            "amount": 302000,
+            "type": "AUTO",
+            "maxBidId": 11039479,
+            "triggeredBy": 11048209,
+            "createdAt": "2026-12-12T17:50:24.369019+00:00",
+            "updatedAt": "2026-12-12T17:50:24.369022+00:00"
+          },
+          {
+            "id": 18908959,
+            "auctionId": 313437,
+            "bidderAlias": "3",
+            "amount": 301500,
+            "type": "NORMAL",
+            "maxBidId": 11048209,
+            "triggeredBy": 11048209,
+            "createdAt": "2026-12-12T17:50:24.369006+00:00",
+            "updatedAt": "2026-12-12T17:50:24.369014+00:00"
+          },
+          {
+            "id": 18893995,
+            "auctionId": 313437,
+            "bidderAlias": "2",
+            "amount": 285500,
+            "type": "AUTO",
+            "maxBidId": 11039479,
+            "triggeredBy": 11039482,
+            "createdAt": "2026-12-09T13:56:24.100450+00:00",
+            "updatedAt": "2026-12-09T13:56:24.100452+00:00"
+          },
+          {
+            "id": 18893994,
+            "auctionId": 313437,
+            "bidderAlias": "1",
+            "amount": 285000,
+            "type": "NORMAL",
+            "maxBidId": 11039482,
+            "triggeredBy": 11039482,
+            "createdAt": "2026-12-09T13:56:24.100440+00:00",
+            "updatedAt": "2026-12-09T13:56:24.100448+00:00"
+          },
+          {
+            "id": 18893993,
+            "auctionId": 313437,
+            "bidderAlias": "2",
+            "amount": 280500,
+            "type": "AUTO",
+            "maxBidId": 11039479,
+            "triggeredBy": 11039481,
+            "createdAt": "2026-12-09T13:56:06.028169+00:00",
+            "updatedAt": "2026-12-09T13:56:06.028171+00:00"
+          },
+          {
+            "id": 18893992,
+            "auctionId": 313437,
+            "bidderAlias": "1",
+            "amount": 280000,
+            "type": "NORMAL",
+            "maxBidId": 11039481,
+            "triggeredBy": 11039481,
+            "createdAt": "2026-12-09T13:56:06.028161+00:00",
+            "updatedAt": "2026-12-09T13:56:06.028166+00:00"
+          },
+          {
+            "id": 18893989,
+            "auctionId": 313437,
+            "bidderAlias": "2",
+            "amount": 270500,
+            "type": "NORMAL",
+            "maxBidId": 11039479,
+            "triggeredBy": 11039479,
+            "createdAt": "2026-12-09T13:52:38.347808+00:00",
+            "updatedAt": "2026-12-09T13:52:38.347811+00:00"
+          },
+          {
+            "id": 18893988,
+            "auctionId": 313437,
+            "bidderAlias": "1",
+            "amount": 270000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11032037,
+            "triggeredBy": 11039479,
+            "createdAt": "2026-12-09T13:52:38.347799+00:00",
+            "updatedAt": "2026-12-09T13:52:38.347806+00:00"
+          },
+          {
+            "id": 18881260,
+            "auctionId": 313437,
+            "bidderAlias": "1",
+            "amount": 252000,
+            "type": "NORMAL",
+            "maxBidId": 11032037,
+            "triggeredBy": 11032037,
+            "createdAt": "2026-12-07T16:38:34.482907+00:00",
+            "updatedAt": "2026-12-07T16:38:34.482916+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18908960,
+          "auctionId": 313437,
+          "bidderAlias": null,
+          "amount": 302000,
+          "type": "AUTO",
+          "maxBidId": 11039479,
+          "triggeredBy": 11048209,
+          "createdAt": "2026-12-12T17:50:24.369019+00:00",
+          "updatedAt": "2026-12-12T17:50:24.369022+00:00",
+          "eurAmount": 26620
+        },
+        "buyNowAvailable": true,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "id": "7295108",
+        "conditionClassification": "CERTIFIED",
+        "baseObject": {
+          "id": "528873",
+          "familyName": "Model Y",
+          "fabricAndMake": "TESLA",
+          "brand": "Tesla",
+          "registrationCountry": "se",
+          "baseObjectType": "CAR",
+          "body": "SUV",
+          "year": "2023",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 220,
+              "enginePowerHp": 299,
+              "fuelTankVolume": ""
+            }
+          ],
+          "registrationPlate": "FBK36C",
+          "salesFlow": "CORPORATE_CARS",
+          "odometerReading": null,
+          "createdAt": "2026-11-10T15:22:49.558429+00:00",
+          "state": "MANUAL_VALUATION_PENDING",
+          "gearbox": null,
+          "exteriorColor": "Blue",
+          "modelName": "Model Y RWD",
+          "earliestAvailableAt": null,
+          "modelId": null,
+          "odometerUnit": "km",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Tesla",
+              "body": "SUV",
+              "modelName": "Model Y RWD",
+              "familyName": "Model Y"
+            },
+            "year": "2023"
+          }
+        },
+        "leaseReturnProperties": {},
+        "offsiteSalesContact": null,
+        "car360Spin": null,
+        "vehicleType": "CAR",
+        "baseObjectId": "528873",
+        "proactiveBrokering": null,
+        "objectType": "CAR",
+        "isFixedPrice": false,
+        "certified": true,
+        "buyNowAmount": 334000,
+        "statisticalValuation": {
+          "bpGreen": null,
+          "bpOrange": 326100,
+          "marketPrice": 326100,
+          "bpWhite": 326100
+        },
+        "presentationApproved": false,
+        "displayCar360Spin": true,
+        "reducedPrice": true,
+        "createdAt": "2026-11-10 15:22:49.859692+00:00",
+        "testDriveAllowed": true,
+        "state": "AUCTION",
+        "isReleasable": false,
+        "sellMethod": "BIDDING",
+        "initialBuyNowAmount": 339000,
+        "properties": {
+          "familyName": "Model Y",
+          "batterySizeUsable": 57,
+          "mustExport": false,
+          "brand": "Tesla",
+          "saleLimitedToCorporate": false,
+          "adHeader": "Model Y RWD",
+          "ecoFriendly": true,
+          "body": "SUV",
+          "heavyEquipment": false,
+          "registrationPlate": "FBK36C",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "enginePower": 299,
+              "rangeWltpDrive": 455,
+              "energyConsumptionWltpDrive": 157,
+              "rangeCityWltpDrive": 646
+            }
+          ],
+          "heatPump": "Ja",
+          "deductibleVat": true,
+          "odometerReading": 64170,
+          "modelYear": 2023,
+          "gearbox": "Automatic",
+          "title": "Tesla Model Y RWD",
+          "exteriorColor": "Blue",
+          "batteryType": "LFP",
+          "chargingDc": 170,
+          "modelName": "Model Y RWD",
+          "batterySizeNominal": 60,
+          "hasUnpaidLoan": false,
+          "odometerUnit": "km",
+          "electricType": "Electric",
+          "numberOfPreviousOwners": 1,
+          "exportable": true,
+          "battstatResult": {
+            "rankingRangeMin": 1,
+            "sohPercent": 100,
+            "rankingRangeMax": 3,
+            "ranking": 3
+          },
+          "heading1": "Tesla Model Y",
+          "heading2": "Model Y RWD",
+          "heading3": null
+        },
+        "exportable": true,
+        "deductibleVat": true,
+        "collisionWarranty": null,
+        "title": "Tesla Model Y RWD",
+        "brand": "Tesla",
+        "familyName": "Model Y",
+        "modelName": "Model Y RWD",
+        "package": null,
+        "heading1": "Tesla Model Y",
+        "heading2": "Model Y RWD",
+        "heading3": null
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7295108",
+          "uri": "https://kvdbil-images.imgix.net/7295108/a81012a7.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295108/a81012a7.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7295108",
+          "uri": "https://kvdbil-images.imgix.net/7295108/cb85f393.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7295108/cb85f393.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7295108/a81012a7.jpg"
+    },
+    {
+      "id": "314519",
+      "auctionType": "BIDDING",
+      "biddingFee": "6900.00",
+      "biddingFeeCorporate": "9875.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": false,
+      "closedAt": null,
+      "publishedAt": "2026-12-15T08:15:12.167523+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-18T08:56:30+00:00",
+      "createdAt": "2026-12-09T10:20:15.439672+00:00",
+      "readyForAuctionAt": "2026-12-13",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 175000,
+      "openedAt": "2026-12-15T14:46:03.441890+00:00",
+      "processObjectId": "7292506",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "tesla-model-y-performance-dual-motor-awd",
+      "auctionUrl": "https://www.kvd.se/auktioner/tesla-model-y-performance-dual-motor-awd-314519",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-16T11:27:00.959443+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 1491,
+        "loanCostBuyNow": null
+      },
+      "buyNowAmount": null,
+      "buyNowAvailable": false,
+      "buyNowUntil": null,
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 350000,
+      "maxAllowedBid": 525000,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 32,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "314519",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-18T09:00:00+00:00",
+        "createdAt": "2026-12-15T14:46:03.444349+00:00",
+        "updatedAt": "2026-12-15T14:46:03.463551+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": false,
+        "bids": [
+          {
+            "id": 18924538,
+            "auctionId": 314519,
+            "bidderAlias": "1",
+            "amount": 175000,
+            "type": "NORMAL",
+            "maxBidId": 11057262,
+            "triggeredBy": 11057262,
+            "createdAt": "2026-12-16T08:30:54.152641+00:00",
+            "updatedAt": "2026-12-16T08:30:54.152649+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18924538,
+          "auctionId": 314519,
+          "bidderAlias": null,
+          "amount": 175000,
+          "type": "NORMAL",
+          "maxBidId": 11057262,
+          "triggeredBy": 11057262,
+          "createdAt": "2026-12-16T08:30:54.152641+00:00",
+          "updatedAt": "2026-12-16T08:30:54.152649+00:00",
+          "eurAmount": 15430
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "id": "7292506",
+        "conditionClassification": "TESTED",
+        "baseObject": {
+          "id": "523265",
+          "familyName": "Model Y",
+          "fabricAndMake": "TESLA",
+          "brand": "Tesla",
+          "registrationCountry": "se",
+          "baseObjectType": "CAR",
+          "body": "SUV",
+          "year": "2023",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 393,
+              "enginePowerHp": 534,
+              "fuelTankVolume": ""
+            }
+          ],
+          "registrationPlate": "HMH57D",
+          "salesFlow": "CORPORATE_CARS",
+          "odometerReading": null,
+          "createdAt": "2026-10-15T14:30:24.505863+00:00",
+          "state": "MANUAL_VALUATION_PENDING",
+          "gearbox": null,
+          "exteriorColor": "Black",
+          "modelName": "Model Y Performance Dual Motor AWD",
+          "earliestAvailableAt": null,
+          "modelId": null,
+          "odometerUnit": "km",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Tesla",
+              "body": "SUV",
+              "modelName": "Model Y Performance Dual Motor AWD",
+              "familyName": "Model Y"
+            },
+            "year": "2023"
+          }
+        },
+        "leaseReturnProperties": {},
+        "offsiteSalesContact": null,
+        "car360Spin": null,
+        "vehicleType": "CAR",
+        "baseObjectId": "523265",
+        "proactiveBrokering": null,
+        "objectType": "CAR",
+        "isFixedPrice": false,
+        "certified": false,
+        "buyNowAmount": null,
+        "statisticalValuation": {
+          "bpGreen": null,
+          "bpOrange": 329400,
+          "marketPrice": 329400,
+          "bpWhite": 329400
+        },
+        "presentationApproved": false,
+        "displayCar360Spin": true,
+        "reducedPrice": false,
+        "createdAt": "2026-10-15 14:30:24.749839+00:00",
+        "testDriveAllowed": true,
+        "state": "AUCTION",
+        "isReleasable": false,
+        "sellMethod": "BIDDING",
+        "initialBuyNowAmount": null,
+        "properties": {
+          "familyName": "Model Y",
+          "batterySizeUsable": 75,
+          "package": "Dragkrok",
+          "mustExport": false,
+          "brand": "Tesla",
+          "saleLimitedToCorporate": false,
+          "adHeader": "Model Y Performance Dual Motor AWD Dragkrok",
+          "ecoFriendly": true,
+          "body": "SUV",
+          "heavyEquipment": false,
+          "chargePort": "CCS",
+          "registrationPlate": "HMH57D",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "enginePower": 534,
+              "rangeWltpDrive": 514,
+              "energyConsumptionWltpDrive": 173,
+              "rangeCityWltpDrive": 607
+            }
+          ],
+          "heatPump": "Ja",
+          "deductibleVat": true,
+          "odometerReading": 128530,
+          "modelYear": 2023,
+          "gearbox": "Automatic",
+          "title": "Tesla Model Y Performance Dual Motor AWD",
+          "exteriorColor": "Black",
+          "batteryType": "NMC",
+          "chargingDc": 250,
+          "modelName": "Model Y Performance Dual Motor AWD",
+          "batterySizeNominal": 78.1,
+          "hasUnpaidLoan": false,
+          "odometerUnit": "km",
+          "electricType": "Electric",
+          "numberOfPreviousOwners": 1,
+          "exportable": true,
+          "battstatResult": {
+            "rankingRangeMin": 1,
+            "sohPercent": 94,
+            "rankingRangeMax": 3,
+            "ranking": 3
+          },
+          "heading1": "Tesla Model Y",
+          "heading2": "Model Y Performance Dual Motor AWD",
+          "heading3": "Dragkrok"
+        },
+        "exportable": true,
+        "deductibleVat": true,
+        "collisionWarranty": null,
+        "title": "Tesla Model Y Performance Dual Motor AWD",
+        "brand": "Tesla",
+        "familyName": "Model Y",
+        "modelName": "Model Y Performance Dual Motor AWD",
+        "package": "Dragkrok",
+        "heading1": "Tesla Model Y",
+        "heading2": "Model Y Performance Dual Motor AWD",
+        "heading3": "Dragkrok"
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7292506",
+          "uri": "https://kvdbil-images.imgix.net/7292506/86a8c57d.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7292506/86a8c57d.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7292506",
+          "uri": "https://kvdbil-images.imgix.net/7292506/5d952b9d.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7292506/5d952b9d.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7292506/86a8c57d.jpg"
+    },
+    {
+      "id": "313546",
+      "auctionType": "BIDDING",
+      "biddingFee": "6900.00",
+      "biddingFeeCorporate": "9875.00",
+      "mediationFee": 0,
+      "mediationFeeCorporate": 0,
+      "buyNow": true,
+      "closedAt": null,
+      "publishedAt": "2026-12-02T12:56:27.969555+00:00",
+      "countdownDuration": 210,
+      "countdownStartAt": "2026-12-17T08:56:30+00:00",
+      "createdAt": "2026-12-01T15:01:03.367656+00:00",
+      "readyForAuctionAt": "2026-11-29",
+      "currency": "SEK",
+      "maxBidRaise": 100000,
+      "minBidRaise": 500,
+      "startBid": 220000,
+      "openedAt": "2026-12-02T12:56:39.119332+00:00",
+      "processObjectId": "7296331",
+      "readyForCheckout": false,
+      "soldFor": null,
+      "sellMethod": null,
+      "slug": "tesla-model-y-rwd",
+      "auctionUrl": "https://www.kvd.se/auktioner/tesla-model-y-rwd-313546",
+      "state": "OPEN",
+      "targetedAuctionGroupId": null,
+      "updatedAt": "2026-12-15T22:58:42.579922+00:00",
+      "releasing": null,
+      "loan": {
+        "loanCost": 2411,
+        "loanCostBuyNow": 2597
+      },
+      "buyNowAmount": 304800,
+      "buyNowAvailable": false,
+      "buyNowUntil": "2026-12-15T08:56:30+00:00",
+      "eligibleForAdditionalServices": true,
+      "comingSoon": false,
+      "preliminaryPrice": 315000,
+      "maxAllowedBid": 472500,
+      "isReserved": false,
+      "isSoldByBuyNow": false,
+      "favouriteCount": 40,
+      "winningBid": null,
+      "activeAuction": {
+        "auctionId": "313546",
+        "closed": false,
+        "countdownInProgress": false,
+        "preliminaryCloseAt": "2026-12-17T09:00:00+00:00",
+        "createdAt": "2026-12-02T12:56:39.120960+00:00",
+        "updatedAt": "2026-12-02T12:56:40.170004+00:00",
+        "vatExcludedBiddingAllowed": false,
+        "reservationPriceReached": true,
+        "bids": [
+          {
+            "id": 18898392,
+            "auctionId": 313546,
+            "bidderAlias": "1",
+            "amount": 283000,
+            "type": "NORMAL",
+            "maxBidId": 11042051,
+            "triggeredBy": 11042051,
+            "createdAt": "2026-12-10T09:52:39.253092+00:00",
+            "updatedAt": "2026-12-10T09:52:39.253096+00:00"
+          },
+          {
+            "id": 18898391,
+            "auctionId": 313546,
+            "bidderAlias": "4",
+            "amount": 282500,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11039478,
+            "triggeredBy": 11042051,
+            "createdAt": "2026-12-10T09:52:39.253078+00:00",
+            "updatedAt": "2026-12-10T09:52:39.253087+00:00"
+          },
+          {
+            "id": 18893987,
+            "auctionId": 313546,
+            "bidderAlias": "4",
+            "amount": 275500,
+            "type": "NORMAL",
+            "maxBidId": 11039478,
+            "triggeredBy": 11039478,
+            "createdAt": "2026-12-09T13:49:23.035562+00:00",
+            "updatedAt": "2026-12-09T13:49:23.035563+00:00"
+          },
+          {
+            "id": 18893986,
+            "auctionId": 313546,
+            "bidderAlias": "1",
+            "amount": 275000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11035820,
+            "triggeredBy": 11039478,
+            "createdAt": "2026-12-09T13:49:23.035551+00:00",
+            "updatedAt": "2026-12-09T13:49:23.035558+00:00"
+          },
+          {
+            "id": 18887803,
+            "auctionId": 313546,
+            "bidderAlias": "1",
+            "amount": 265500,
+            "type": "NORMAL",
+            "maxBidId": 11035820,
+            "triggeredBy": 11035820,
+            "createdAt": "2026-12-08T14:21:54.366319+00:00",
+            "updatedAt": "2026-12-08T14:21:54.366322+00:00"
+          },
+          {
+            "id": 18887802,
+            "auctionId": 313546,
+            "bidderAlias": "3",
+            "amount": 265000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11033555,
+            "triggeredBy": 11035820,
+            "createdAt": "2026-12-08T14:21:54.366306+00:00",
+            "updatedAt": "2026-12-08T14:21:54.366316+00:00"
+          },
+          {
+            "id": 18883809,
+            "auctionId": 313546,
+            "bidderAlias": "3",
+            "amount": 250500,
+            "type": "NORMAL",
+            "maxBidId": 11033555,
+            "triggeredBy": 11033555,
+            "createdAt": "2026-12-08T06:18:55.455514+00:00",
+            "updatedAt": "2026-12-08T06:18:55.455518+00:00"
+          },
+          {
+            "id": 18883808,
+            "auctionId": 313546,
+            "bidderAlias": "1",
+            "amount": 250000,
+            "type": "LIMIT_REACHED",
+            "maxBidId": 11023465,
+            "triggeredBy": 11033555,
+            "createdAt": "2026-12-08T06:18:55.455497+00:00",
+            "updatedAt": "2026-12-08T06:18:55.455510+00:00"
+          },
+          {
+            "id": 18883382,
+            "auctionId": 313546,
+            "bidderAlias": "1",
+            "amount": 221500,
+            "type": "AUTO",
+            "maxBidId": 11023465,
+            "triggeredBy": 11033310,
+            "createdAt": "2026-12-07T22:00:27.952310+00:00",
+            "updatedAt": "2026-12-07T22:00:27.952312+00:00"
+          },
+          {
+            "id": 18883381,
+            "auctionId": 313546,
+            "bidderAlias": "2",
+            "amount": 221000,
+            "type": "NORMAL",
+            "maxBidId": 11033310,
+            "triggeredBy": 11033310,
+            "createdAt": "2026-12-07T22:00:27.952302+00:00",
+            "updatedAt": "2026-12-07T22:00:27.952307+00:00"
+          },
+          {
+            "id": 18866390,
+            "auctionId": 313546,
+            "bidderAlias": "1",
+            "amount": 220000,
+            "type": "NORMAL",
+            "maxBidId": 11023465,
+            "triggeredBy": 11023465,
+            "createdAt": "2026-12-03T16:16:18.251318+00:00",
+            "updatedAt": "2026-12-03T16:16:18.251325+00:00"
+          }
+        ],
+        "myBidderAlias": null,
+        "myMaxBid": null,
+        "highestBid": {
+          "id": 18898392,
+          "auctionId": 313546,
+          "bidderAlias": null,
+          "amount": 283000,
+          "type": "NORMAL",
+          "maxBidId": 11042051,
+          "triggeredBy": 11042051,
+          "createdAt": "2026-12-10T09:52:39.253092+00:00",
+          "updatedAt": "2026-12-10T09:52:39.253096+00:00",
+          "eurAmount": 24950
+        },
+        "buyNowAvailable": false,
+        "releasing": null,
+        "isHighestBidLowerThanResidualLoanValue": false
+      },
+      "processObject": {
+        "id": "7296331",
+        "conditionClassification": "TESTED",
+        "baseObject": {
+          "id": "531247",
+          "familyName": "Model Y",
+          "fabricAndMake": "TESLA",
+          "brand": "Tesla",
+          "registrationCountry": "se",
+          "baseObjectType": "CAR",
+          "body": "SUV",
+          "year": "2023",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "powerUnit": "EG",
+              "enginePower": 220,
+              "enginePowerHp": 299,
+              "fuelTankVolume": ""
+            }
+          ],
+          "registrationPlate": "BGL01K",
+          "salesFlow": "CONSUMER_CARS",
+          "odometerReading": null,
+          "createdAt": "2026-11-23T10:31:09.728152+00:00",
+          "state": "MANUAL_VALUATION_PENDING",
+          "gearbox": null,
+          "exteriorColor": "White",
+          "modelName": "Model Y RWD",
+          "earliestAvailableAt": null,
+          "modelId": null,
+          "odometerUnit": "km",
+          "technicalSpecification": {
+            "modelId": null,
+            "vehicle": {
+              "brand": "Tesla",
+              "body": "SUV",
+              "modelName": "Model Y RWD",
+              "familyName": "Model Y"
+            },
+            "year": "2023"
+          }
+        },
+        "leaseReturnProperties": {},
+        "offsiteSalesContact": null,
+        "car360Spin": null,
+        "vehicleType": "CAR",
+        "baseObjectId": "531247",
+        "proactiveBrokering": null,
+        "objectType": "CAR",
+        "isFixedPrice": false,
+        "certified": false,
+        "buyNowAmount": 304800,
+        "statisticalValuation": {
+          "bpGreen": null,
+          "bpOrange": 293000,
+          "marketPrice": 293000,
+          "bpWhite": 293000
+        },
+        "presentationApproved": false,
+        "displayCar360Spin": true,
+        "reducedPrice": false,
+        "createdAt": "2026-11-23 10:31:09.946809+00:00",
+        "testDriveAllowed": true,
+        "state": "AUCTION",
+        "isReleasable": false,
+        "sellMethod": "BIDDING",
+        "initialBuyNowAmount": 304800,
+        "properties": {
+          "familyName": "Model Y",
+          "batterySizeUsable": 57,
+          "mustExport": false,
+          "brand": "Tesla",
+          "saleLimitedToCorporate": false,
+          "ecoFriendly": true,
+          "body": "SUV",
+          "heavyEquipment": false,
+          "registrationPlate": "BGL01K",
+          "fuels": [
+            {
+              "fuelCode": "Electric",
+              "enginePower": 299,
+              "rangeWltpDrive": 455,
+              "energyConsumptionWltpDrive": 157,
+              "rangeCityWltpDrive": 646
+            }
+          ],
+          "heatPump": "Ja",
+          "deductibleVat": false,
+          "odometerReading": 113280,
+          "modelYear": 2023,
+          "gearbox": "Automatic",
+          "title": "Tesla Model Y RWD",
+          "exteriorColor": "White",
+          "batteryType": "LFP",
+          "chargingDc": 170,
+          "modelName": "Model Y RWD",
+          "batterySizeNominal": 60,
+          "hasUnpaidLoan": false,
+          "odometerUnit": "km",
+          "electricType": "Electric",
+          "numberOfPreviousOwners": 3,
+          "exportable": true,
+          "battstatResult": {
+            "rankingRangeMin": 1,
+            "sohPercent": 98,
+            "rankingRangeMax": 3,
+            "ranking": 3
+          },
+          "heading1": "Tesla Model Y",
+          "heading2": "Model Y RWD",
+          "heading3": null
+        },
+        "exportable": true,
+        "deductibleVat": false,
+        "collisionWarranty": null,
+        "title": "Tesla Model Y RWD",
+        "brand": "Tesla",
+        "familyName": "Model Y",
+        "modelName": "Model Y RWD",
+        "package": null,
+        "heading1": "Tesla Model Y",
+        "heading2": "Model Y RWD",
+        "heading3": null
+      },
+      "previewImages": [
+        {
+          "processObjectId": "7296331",
+          "uri": "https://kvdbil-images.imgix.net/7296331/174ae822.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296331/174ae822.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 1
+        },
+        {
+          "processObjectId": "7296331",
+          "uri": "https://kvdbil-images.imgix.net/7296331/c0cc9413.jpg",
+          "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7296331/c0cc9413.jpg",
+          "type": "PRESENTATION",
+          "contentType": "image",
+          "order": 2
+        }
+      ],
+      "previewImage": "https://kvdbil-images.imgix.net/7296331/174ae822.jpg"
+    }
+  ],
+  "activeAuction": {
+    "auctionId": "313790",
+    "closed": true,
+    "countdownInProgress": true,
+    "preliminaryCloseAt": "2026-12-16T12:17:08.189753+00:00",
+    "createdAt": "2026-12-11T15:05:57.519627+00:00",
+    "updatedAt": "2026-12-16T12:17:08.201081+00:00",
+    "vatExcludedBiddingAllowed": false,
+    "reservationPriceReached": true,
+    "bids": [
+      {
+        "id": 18927376,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 336000,
+        "type": "NORMAL",
+        "maxBidId": 11058925,
+        "triggeredBy": 11058925,
+        "createdAt": "2026-12-16T12:13:38.193636+00:00",
+        "updatedAt": "2026-12-16T12:13:38.193643+00:00"
+      },
+      {
+        "id": 18927375,
+        "auctionId": 313790,
+        "bidderAlias": "14",
+        "amount": 335500,
+        "type": "NORMAL",
+        "maxBidId": 11058924,
+        "triggeredBy": 11058924,
+        "createdAt": "2026-12-16T12:11:17.498636+00:00",
+        "updatedAt": "2026-12-16T12:11:17.498638+00:00"
+      },
+      {
+        "id": 18927374,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 335000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11058923,
+        "triggeredBy": 11058924,
+        "createdAt": "2026-12-16T12:11:17.498628+00:00",
+        "updatedAt": "2026-12-16T12:11:17.498633+00:00"
+      },
+      {
+        "id": 18927373,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 334000,
+        "type": "NORMAL",
+        "maxBidId": 11058923,
+        "triggeredBy": 11058923,
+        "createdAt": "2026-12-16T12:10:06.493852+00:00",
+        "updatedAt": "2026-12-16T12:10:06.493854+00:00"
+      },
+      {
+        "id": 18927372,
+        "auctionId": 313790,
+        "bidderAlias": "14",
+        "amount": 333500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11058922,
+        "triggeredBy": 11058923,
+        "createdAt": "2026-12-16T12:10:06.493840+00:00",
+        "updatedAt": "2026-12-16T12:10:06.493848+00:00"
+      },
+      {
+        "id": 18927371,
+        "auctionId": 313790,
+        "bidderAlias": "14",
+        "amount": 332500,
+        "type": "NORMAL",
+        "maxBidId": 11058922,
+        "triggeredBy": 11058922,
+        "createdAt": "2026-12-16T12:10:00.098784+00:00",
+        "updatedAt": "2026-12-16T12:10:00.098790+00:00"
+      },
+      {
+        "id": 18927361,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 332000,
+        "type": "NORMAL",
+        "maxBidId": 11058915,
+        "triggeredBy": 11058915,
+        "createdAt": "2026-12-16T12:06:42.322207+00:00",
+        "updatedAt": "2026-12-16T12:06:42.322209+00:00"
+      },
+      {
+        "id": 18927360,
+        "auctionId": 313790,
+        "bidderAlias": "14",
+        "amount": 331500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11058912,
+        "triggeredBy": 11058915,
+        "createdAt": "2026-12-16T12:06:42.322198+00:00",
+        "updatedAt": "2026-12-16T12:06:42.322204+00:00"
+      },
+      {
+        "id": 18927357,
+        "auctionId": 313790,
+        "bidderAlias": "14",
+        "amount": 329000,
+        "type": "AUTO",
+        "maxBidId": 11058912,
+        "triggeredBy": 11058913,
+        "createdAt": "2026-12-16T12:06:07.172314+00:00",
+        "updatedAt": "2026-12-16T12:06:07.172318+00:00"
+      },
+      {
+        "id": 18927356,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 328500,
+        "type": "NORMAL",
+        "maxBidId": 11058913,
+        "triggeredBy": 11058913,
+        "createdAt": "2026-12-16T12:06:07.172299+00:00",
+        "updatedAt": "2026-12-16T12:06:07.172309+00:00"
+      },
+      {
+        "id": 18927355,
+        "auctionId": 313790,
+        "bidderAlias": "14",
+        "amount": 327000,
+        "type": "NORMAL",
+        "maxBidId": 11058912,
+        "triggeredBy": 11058912,
+        "createdAt": "2026-12-16T12:05:51.790625+00:00",
+        "updatedAt": "2026-12-16T12:05:51.790627+00:00"
+      },
+      {
+        "id": 18927354,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 326500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11058911,
+        "triggeredBy": 11058912,
+        "createdAt": "2026-12-16T12:05:51.790617+00:00",
+        "updatedAt": "2026-12-16T12:05:51.790623+00:00"
+      },
+      {
+        "id": 18927353,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 326000,
+        "type": "NORMAL",
+        "maxBidId": 11058911,
+        "triggeredBy": 11058911,
+        "createdAt": "2026-12-16T12:05:38.324621+00:00",
+        "updatedAt": "2026-12-16T12:05:38.324631+00:00"
+      },
+      {
+        "id": 18927352,
+        "auctionId": 313790,
+        "bidderAlias": "14",
+        "amount": 325500,
+        "type": "AUTO",
+        "maxBidId": 11058909,
+        "triggeredBy": 11058910,
+        "createdAt": "2026-12-16T12:05:18.661714+00:00",
+        "updatedAt": "2026-12-16T12:05:18.661716+00:00"
+      },
+      {
+        "id": 18927351,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 325000,
+        "type": "NORMAL",
+        "maxBidId": 11058910,
+        "triggeredBy": 11058910,
+        "createdAt": "2026-12-16T12:05:18.661705+00:00",
+        "updatedAt": "2026-12-16T12:05:18.661711+00:00"
+      },
+      {
+        "id": 18927350,
+        "auctionId": 313790,
+        "bidderAlias": "14",
+        "amount": 323000,
+        "type": "NORMAL",
+        "maxBidId": 11058909,
+        "triggeredBy": 11058909,
+        "createdAt": "2026-12-16T12:05:03.471388+00:00",
+        "updatedAt": "2026-12-16T12:05:03.471390+00:00"
+      },
+      {
+        "id": 18927349,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 322500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11058908,
+        "triggeredBy": 11058909,
+        "createdAt": "2026-12-16T12:05:03.471378+00:00",
+        "updatedAt": "2026-12-16T12:05:03.471385+00:00"
+      },
+      {
+        "id": 18927348,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 322000,
+        "type": "NORMAL",
+        "maxBidId": 11058908,
+        "triggeredBy": 11058908,
+        "createdAt": "2026-12-16T12:04:52.815445+00:00",
+        "updatedAt": "2026-12-16T12:04:52.815447+00:00"
+      },
+      {
+        "id": 18927347,
+        "auctionId": 313790,
+        "bidderAlias": "14",
+        "amount": 321500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11058907,
+        "triggeredBy": 11058908,
+        "createdAt": "2026-12-16T12:04:52.815436+00:00",
+        "updatedAt": "2026-12-16T12:04:52.815442+00:00"
+      },
+      {
+        "id": 18927346,
+        "auctionId": 313790,
+        "bidderAlias": "14",
+        "amount": 320500,
+        "type": "NORMAL",
+        "maxBidId": 11058907,
+        "triggeredBy": 11058907,
+        "createdAt": "2026-12-16T12:04:07.328858+00:00",
+        "updatedAt": "2026-12-16T12:04:07.328861+00:00"
+      },
+      {
+        "id": 18927345,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 320000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11058905,
+        "triggeredBy": 11058907,
+        "createdAt": "2026-12-16T12:04:07.328847+00:00",
+        "updatedAt": "2026-12-16T12:04:07.328855+00:00"
+      },
+      {
+        "id": 18927342,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 318500,
+        "type": "NORMAL",
+        "maxBidId": 11058905,
+        "triggeredBy": 11058905,
+        "createdAt": "2026-12-16T12:03:41.546726+00:00",
+        "updatedAt": "2026-12-16T12:03:41.546734+00:00"
+      },
+      {
+        "id": 18927335,
+        "auctionId": 313790,
+        "bidderAlias": "14",
+        "amount": 318000,
+        "type": "NORMAL",
+        "maxBidId": 11058900,
+        "triggeredBy": 11058900,
+        "createdAt": "2026-12-16T12:02:40.287887+00:00",
+        "updatedAt": "2026-12-16T12:02:40.287890+00:00"
+      },
+      {
+        "id": 18927334,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 317500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11058877,
+        "triggeredBy": 11058900,
+        "createdAt": "2026-12-16T12:02:40.287877+00:00",
+        "updatedAt": "2026-12-16T12:02:40.287884+00:00"
+      },
+      {
+        "id": 18927309,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 316500,
+        "type": "AUTO",
+        "maxBidId": 11058877,
+        "triggeredBy": 11058886,
+        "createdAt": "2026-12-16T11:59:37.890639+00:00",
+        "updatedAt": "2026-12-16T11:59:37.890641+00:00"
+      },
+      {
+        "id": 18927308,
+        "auctionId": 313790,
+        "bidderAlias": "11",
+        "amount": 316000,
+        "type": "NORMAL",
+        "maxBidId": 11058886,
+        "triggeredBy": 11058886,
+        "createdAt": "2026-12-16T11:59:37.890630+00:00",
+        "updatedAt": "2026-12-16T11:59:37.890636+00:00"
+      },
+      {
+        "id": 18927306,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 315500,
+        "type": "AUTO",
+        "maxBidId": 11058877,
+        "triggeredBy": 11058884,
+        "createdAt": "2026-12-16T11:59:18.636274+00:00",
+        "updatedAt": "2026-12-16T11:59:18.636276+00:00"
+      },
+      {
+        "id": 18927305,
+        "auctionId": 313790,
+        "bidderAlias": "11",
+        "amount": 315000,
+        "type": "NORMAL",
+        "maxBidId": 11058884,
+        "triggeredBy": 11058884,
+        "createdAt": "2026-12-16T11:59:18.636265+00:00",
+        "updatedAt": "2026-12-16T11:59:18.636271+00:00"
+      },
+      {
+        "id": 18927301,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 314500,
+        "type": "AUTO",
+        "maxBidId": 11058877,
+        "triggeredBy": 11058881,
+        "createdAt": "2026-12-16T11:59:12.121782+00:00",
+        "updatedAt": "2026-12-16T11:59:12.121784+00:00"
+      },
+      {
+        "id": 18927300,
+        "auctionId": 313790,
+        "bidderAlias": "11",
+        "amount": 314000,
+        "type": "NORMAL",
+        "maxBidId": 11058881,
+        "triggeredBy": 11058881,
+        "createdAt": "2026-12-16T11:59:12.121772+00:00",
+        "updatedAt": "2026-12-16T11:59:12.121779+00:00"
+      },
+      {
+        "id": 18927295,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 311500,
+        "type": "NORMAL",
+        "maxBidId": 11058877,
+        "triggeredBy": 11058877,
+        "createdAt": "2026-12-16T11:58:44.869337+00:00",
+        "updatedAt": "2026-12-16T11:58:44.869348+00:00"
+      },
+      {
+        "id": 18927288,
+        "auctionId": 313790,
+        "bidderAlias": "13",
+        "amount": 311000,
+        "type": "NORMAL",
+        "maxBidId": 11058872,
+        "triggeredBy": 11058872,
+        "createdAt": "2026-12-16T11:58:15.832795+00:00",
+        "updatedAt": "2026-12-16T11:58:15.832802+00:00"
+      },
+      {
+        "id": 18927272,
+        "auctionId": 313790,
+        "bidderAlias": "11",
+        "amount": 310500,
+        "type": "NORMAL",
+        "maxBidId": 11058860,
+        "triggeredBy": 11058860,
+        "createdAt": "2026-12-16T11:56:54.345239+00:00",
+        "updatedAt": "2026-12-16T11:56:54.345240+00:00"
+      },
+      {
+        "id": 18927271,
+        "auctionId": 313790,
+        "bidderAlias": "13",
+        "amount": 310000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11058854,
+        "triggeredBy": 11058860,
+        "createdAt": "2026-12-16T11:56:54.345229+00:00",
+        "updatedAt": "2026-12-16T11:56:54.345236+00:00"
+      },
+      {
+        "id": 18927268,
+        "auctionId": 313790,
+        "bidderAlias": "13",
+        "amount": 309500,
+        "type": "AUTO",
+        "maxBidId": 11058854,
+        "triggeredBy": 11058858,
+        "createdAt": "2026-12-16T11:56:36.556986+00:00",
+        "updatedAt": "2026-12-16T11:56:36.556990+00:00"
+      },
+      {
+        "id": 18927267,
+        "auctionId": 313790,
+        "bidderAlias": "11",
+        "amount": 309000,
+        "type": "NORMAL",
+        "maxBidId": 11058858,
+        "triggeredBy": 11058858,
+        "createdAt": "2026-12-16T11:56:36.556939+00:00",
+        "updatedAt": "2026-12-16T11:56:36.556980+00:00"
+      },
+      {
+        "id": 18927266,
+        "auctionId": 313790,
+        "bidderAlias": "13",
+        "amount": 308500,
+        "type": "AUTO",
+        "maxBidId": 11058854,
+        "triggeredBy": 11058857,
+        "createdAt": "2026-12-16T11:56:26.431328+00:00",
+        "updatedAt": "2026-12-16T11:56:26.431332+00:00"
+      },
+      {
+        "id": 18927265,
+        "auctionId": 313790,
+        "bidderAlias": "11",
+        "amount": 308000,
+        "type": "NORMAL",
+        "maxBidId": 11058857,
+        "triggeredBy": 11058857,
+        "createdAt": "2026-12-16T11:56:26.431315+00:00",
+        "updatedAt": "2026-12-16T11:56:26.431324+00:00"
+      },
+      {
+        "id": 18927260,
+        "auctionId": 313790,
+        "bidderAlias": "13",
+        "amount": 306000,
+        "type": "NORMAL",
+        "maxBidId": 11058854,
+        "triggeredBy": 11058854,
+        "createdAt": "2026-12-16T11:56:01.489592+00:00",
+        "updatedAt": "2026-12-16T11:56:01.489601+00:00"
+      },
+      {
+        "id": 18927247,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 305500,
+        "type": "NORMAL",
+        "maxBidId": 11058846,
+        "triggeredBy": 11058846,
+        "createdAt": "2026-12-16T11:54:50.775317+00:00",
+        "updatedAt": "2026-12-16T11:54:50.775321+00:00"
+      },
+      {
+        "id": 18927246,
+        "auctionId": 313790,
+        "bidderAlias": "11",
+        "amount": 305000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11058837,
+        "triggeredBy": 11058846,
+        "createdAt": "2026-12-16T11:54:50.775288+00:00",
+        "updatedAt": "2026-12-16T11:54:50.775310+00:00"
+      },
+      {
+        "id": 18927233,
+        "auctionId": 313790,
+        "bidderAlias": "11",
+        "amount": 301000,
+        "type": "NORMAL",
+        "maxBidId": 11058837,
+        "triggeredBy": 11058837,
+        "createdAt": "2026-12-16T11:53:31.326065+00:00",
+        "updatedAt": "2026-12-16T11:53:31.326075+00:00"
+      },
+      {
+        "id": 18927223,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 300500,
+        "type": "NORMAL",
+        "maxBidId": 11058831,
+        "triggeredBy": 11058831,
+        "createdAt": "2026-12-16T11:52:31.175111+00:00",
+        "updatedAt": "2026-12-16T11:52:31.175114+00:00"
+      },
+      {
+        "id": 18927222,
+        "auctionId": 313790,
+        "bidderAlias": "11",
+        "amount": 300000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11057911,
+        "triggeredBy": 11058831,
+        "createdAt": "2026-12-16T11:52:31.175098+00:00",
+        "updatedAt": "2026-12-16T11:52:31.175106+00:00"
+      },
+      {
+        "id": 18927207,
+        "auctionId": 313790,
+        "bidderAlias": "11",
+        "amount": 291500,
+        "type": "AUTO",
+        "maxBidId": 11057911,
+        "triggeredBy": 11058823,
+        "createdAt": "2026-12-16T11:51:55.374515+00:00",
+        "updatedAt": "2026-12-16T11:51:55.374517+00:00"
+      },
+      {
+        "id": 18927206,
+        "auctionId": 313790,
+        "bidderAlias": "12",
+        "amount": 291000,
+        "type": "NORMAL",
+        "maxBidId": 11058823,
+        "triggeredBy": 11058823,
+        "createdAt": "2026-12-16T11:51:55.374503+00:00",
+        "updatedAt": "2026-12-16T11:51:55.374512+00:00"
+      },
+      {
+        "id": 18925653,
+        "auctionId": 313790,
+        "bidderAlias": "11",
+        "amount": 290500,
+        "type": "NORMAL",
+        "maxBidId": 11057911,
+        "triggeredBy": 11057911,
+        "createdAt": "2026-12-16T09:47:25.761454+00:00",
+        "updatedAt": "2026-12-16T09:47:25.761458+00:00"
+      },
+      {
+        "id": 18925652,
+        "auctionId": 313790,
+        "bidderAlias": "10",
+        "amount": 290000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11056987,
+        "triggeredBy": 11057911,
+        "createdAt": "2026-12-16T09:47:25.761439+00:00",
+        "updatedAt": "2026-12-16T09:47:25.761449+00:00"
+      },
+      {
+        "id": 18924064,
+        "auctionId": 313790,
+        "bidderAlias": "10",
+        "amount": 280500,
+        "type": "NORMAL",
+        "maxBidId": 11056987,
+        "triggeredBy": 11056987,
+        "createdAt": "2026-12-16T00:29:28.487673+00:00",
+        "updatedAt": "2026-12-16T00:29:28.487675+00:00"
+      },
+      {
+        "id": 18924063,
+        "auctionId": 313790,
+        "bidderAlias": "6",
+        "amount": 280000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11055978,
+        "triggeredBy": 11056987,
+        "createdAt": "2026-12-16T00:29:28.487661+00:00",
+        "updatedAt": "2026-12-16T00:29:28.487670+00:00"
+      },
+      {
+        "id": 18923959,
+        "auctionId": 313790,
+        "bidderAlias": "6",
+        "amount": 270500,
+        "type": "AUTO",
+        "maxBidId": 11055978,
+        "triggeredBy": 11056923,
+        "createdAt": "2026-12-15T22:33:37.894066+00:00",
+        "updatedAt": "2026-12-15T22:33:37.894069+00:00"
+      },
+      {
+        "id": 18923958,
+        "auctionId": 313790,
+        "bidderAlias": "9",
+        "amount": 270000,
+        "type": "NORMAL",
+        "maxBidId": 11056923,
+        "triggeredBy": 11056923,
+        "createdAt": "2026-12-15T22:33:37.894055+00:00",
+        "updatedAt": "2026-12-15T22:33:37.894064+00:00"
+      },
+      {
+        "id": 18922901,
+        "auctionId": 313790,
+        "bidderAlias": "6",
+        "amount": 266500,
+        "type": "AUTO",
+        "maxBidId": 11055978,
+        "triggeredBy": 11056283,
+        "createdAt": "2026-12-15T18:15:35.395359+00:00",
+        "updatedAt": "2026-12-15T18:15:35.395361+00:00"
+      },
+      {
+        "id": 18922900,
+        "auctionId": 313790,
+        "bidderAlias": "7",
+        "amount": 266000,
+        "type": "NORMAL",
+        "maxBidId": 11056283,
+        "triggeredBy": 11056283,
+        "createdAt": "2026-12-15T18:15:35.395348+00:00",
+        "updatedAt": "2026-12-15T18:15:35.395356+00:00"
+      },
+      {
+        "id": 18922854,
+        "auctionId": 313790,
+        "bidderAlias": "6",
+        "amount": 265500,
+        "type": "AUTO",
+        "maxBidId": 11055978,
+        "triggeredBy": 11056255,
+        "createdAt": "2026-12-15T18:03:56.590810+00:00",
+        "updatedAt": "2026-12-15T18:03:56.590812+00:00"
+      },
+      {
+        "id": 18922853,
+        "auctionId": 313790,
+        "bidderAlias": "8",
+        "amount": 265000,
+        "type": "NORMAL",
+        "maxBidId": 11056255,
+        "triggeredBy": 11056255,
+        "createdAt": "2026-12-15T18:03:56.590799+00:00",
+        "updatedAt": "2026-12-15T18:03:56.590807+00:00"
+      },
+      {
+        "id": 18922403,
+        "auctionId": 313790,
+        "bidderAlias": "6",
+        "amount": 250500,
+        "type": "NORMAL",
+        "maxBidId": 11055978,
+        "triggeredBy": 11055978,
+        "createdAt": "2026-12-15T16:19:59.311938+00:00",
+        "updatedAt": "2026-12-15T16:19:59.311941+00:00"
+      },
+      {
+        "id": 18922402,
+        "auctionId": 313790,
+        "bidderAlias": "4",
+        "amount": 250000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11053801,
+        "triggeredBy": 11055978,
+        "createdAt": "2026-12-15T16:19:59.311928+00:00",
+        "updatedAt": "2026-12-15T16:19:59.311935+00:00"
+      },
+      {
+        "id": 18921476,
+        "auctionId": 313790,
+        "bidderAlias": "4",
+        "amount": 241500,
+        "type": "AUTO",
+        "maxBidId": 11053801,
+        "triggeredBy": 11055417,
+        "createdAt": "2026-12-15T11:43:27.182330+00:00",
+        "updatedAt": "2026-12-15T11:43:27.182334+00:00"
+      },
+      {
+        "id": 18921475,
+        "auctionId": 313790,
+        "bidderAlias": "7",
+        "amount": 241000,
+        "type": "NORMAL",
+        "maxBidId": 11055417,
+        "triggeredBy": 11055417,
+        "createdAt": "2026-12-15T11:43:27.182320+00:00",
+        "updatedAt": "2026-12-15T11:43:27.182328+00:00"
+      },
+      {
+        "id": 18918660,
+        "auctionId": 313790,
+        "bidderAlias": "4",
+        "amount": 240500,
+        "type": "NORMAL",
+        "maxBidId": 11053801,
+        "triggeredBy": 11053801,
+        "createdAt": "2026-12-15T04:32:47.341612+00:00",
+        "updatedAt": "2026-12-15T04:32:47.341613+00:00"
+      },
+      {
+        "id": 18918659,
+        "auctionId": 313790,
+        "bidderAlias": "5",
+        "amount": 240000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11053785,
+        "triggeredBy": 11053801,
+        "createdAt": "2026-12-15T04:32:47.341603+00:00",
+        "updatedAt": "2026-12-15T04:32:47.341609+00:00"
+      },
+      {
+        "id": 18918638,
+        "auctionId": 313790,
+        "bidderAlias": "5",
+        "amount": 225500,
+        "type": "AUTO",
+        "maxBidId": 11053785,
+        "triggeredBy": 11053788,
+        "createdAt": "2026-12-15T03:40:58.360998+00:00",
+        "updatedAt": "2026-12-15T03:40:58.361001+00:00"
+      },
+      {
+        "id": 18918637,
+        "auctionId": 313790,
+        "bidderAlias": "6",
+        "amount": 225000,
+        "type": "NORMAL",
+        "maxBidId": 11053788,
+        "triggeredBy": 11053788,
+        "createdAt": "2026-12-15T03:40:58.360989+00:00",
+        "updatedAt": "2026-12-15T03:40:58.360996+00:00"
+      },
+      {
+        "id": 18918632,
+        "auctionId": 313790,
+        "bidderAlias": "5",
+        "amount": 210500,
+        "type": "NORMAL",
+        "maxBidId": 11053785,
+        "triggeredBy": 11053785,
+        "createdAt": "2026-12-15T03:26:53.124785+00:00",
+        "updatedAt": "2026-12-15T03:26:53.124788+00:00"
+      },
+      {
+        "id": 18918631,
+        "auctionId": 313790,
+        "bidderAlias": "4",
+        "amount": 210000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11053523,
+        "triggeredBy": 11053785,
+        "createdAt": "2026-12-15T03:26:53.124773+00:00",
+        "updatedAt": "2026-12-15T03:26:53.124782+00:00"
+      },
+      {
+        "id": 18918166,
+        "auctionId": 313790,
+        "bidderAlias": "4",
+        "amount": 205500,
+        "type": "NORMAL",
+        "maxBidId": 11053523,
+        "triggeredBy": 11053523,
+        "createdAt": "2026-12-14T21:02:49.394564+00:00",
+        "updatedAt": "2026-12-14T21:02:49.394566+00:00"
+      },
+      {
+        "id": 18918165,
+        "auctionId": 313790,
+        "bidderAlias": "2",
+        "amount": 205000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11048416,
+        "triggeredBy": 11053523,
+        "createdAt": "2026-12-14T21:02:49.394538+00:00",
+        "updatedAt": "2026-12-14T21:02:49.394560+00:00"
+      },
+      {
+        "id": 18910282,
+        "auctionId": 313790,
+        "bidderAlias": "2",
+        "amount": 189500,
+        "type": "AUTO",
+        "maxBidId": 11048416,
+        "triggeredBy": 11048928,
+        "createdAt": "2026-12-13T14:56:22.438528+00:00",
+        "updatedAt": "2026-12-13T14:56:22.438530+00:00"
+      },
+      {
+        "id": 18910281,
+        "auctionId": 313790,
+        "bidderAlias": "3",
+        "amount": 189000,
+        "type": "NORMAL",
+        "maxBidId": 11048928,
+        "triggeredBy": 11048928,
+        "createdAt": "2026-12-13T14:56:22.438517+00:00",
+        "updatedAt": "2026-12-13T14:56:22.438525+00:00"
+      },
+      {
+        "id": 18909340,
+        "auctionId": 313790,
+        "bidderAlias": "2",
+        "amount": 188500,
+        "type": "NORMAL",
+        "maxBidId": 11048416,
+        "triggeredBy": 11048416,
+        "createdAt": "2026-12-12T22:33:26.015817+00:00",
+        "updatedAt": "2026-12-12T22:33:26.015828+00:00"
+      },
+      {
+        "id": 18907414,
+        "auctionId": 313790,
+        "bidderAlias": "1",
+        "amount": 188000,
+        "type": "NORMAL",
+        "maxBidId": 11047319,
+        "triggeredBy": 11047319,
+        "createdAt": "2026-12-11T15:12:08.892388+00:00",
+        "updatedAt": "2026-12-11T15:12:08.892394+00:00"
+      }
+    ],
+    "myBidderAlias": null,
+    "myMaxBid": null,
+    "highestBid": {
+      "id": 18927376,
+      "auctionId": 313790,
+      "bidderAlias": null,
+      "amount": 336000,
+      "type": "NORMAL",
+      "maxBidId": 11058925,
+      "triggeredBy": 11058925,
+      "createdAt": "2026-12-16T12:13:38.193636+00:00",
+      "updatedAt": "2026-12-16T12:13:38.193643+00:00",
+      "eurAmount": 29620
+    },
+    "buyNowAvailable": false,
+    "releasing": null,
+    "isHighestBidLowerThanResidualLoanValue": false
+  },
+  "checkoutOrder": null,
+  "previewImage": "https://kvdbil-images.imgix.net/7296105/0cadd952.jpg",
+  "_list_meta": {
+    "id": "313790",
+    "slug": "tesla-model-y-long-range-dual-motor-awd",
+    "auctionType": "BIDDING",
+    "closedAt": "2026-12-16T12:17:08.198860+00:00",
+    "updatedAt": "2026-12-16T12:17:08.267370+00:00"
+  },
+  "_scraped_at": "2026-12-16T12:36:59.276363+00:00",
+  "_url": "https://www.kvd.se/auktioner/tesla-model-y-long-range-dual-motor-awd-313790"
+}
