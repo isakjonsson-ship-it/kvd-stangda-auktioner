@@ -1,0 +1,2386 @@
+{
+  "id": "315361",
+  "auctionType": "BIDDING",
+  "biddingFee": "5238.00",
+  "biddingFeeCorporate": "6663.00",
+  "mediationFee": 0,
+  "mediationFeeCorporate": 0,
+  "buyNow": false,
+  "closedAt": "2026-12-29T17:51:03.912315+00:00",
+  "publishedAt": "2026-12-19T20:27:44.513024+00:00",
+  "countdownDuration": 210,
+  "countdownStartAt": "2026-12-29T17:32:30+00:00",
+  "createdAt": "2026-12-16T09:56:26.572229+00:00",
+  "readyForAuctionAt": "2026-12-20",
+  "currency": "SEK",
+  "maxBidRaise": 100000,
+  "minBidRaise": 500,
+  "startBid": 70000,
+  "openedAt": "2026-12-21T15:21:16.128583+00:00",
+  "processObjectId": "7297790",
+  "readyForCheckout": true,
+  "soldFor": 167500,
+  "sellMethod": "BIDDING",
+  "slug": "volvo-v60-d3-150hk",
+  "auctionUrl": "https://www.kvd.se/auktioner/volvo-v60-d3-150hk-315361",
+  "state": "WINNER_CHECKOUT_PENDING",
+  "targetedAuctionGroupId": null,
+  "updatedAt": "2026-12-29T17:51:03.977401+00:00",
+  "releasing": null,
+  "loan": {
+    "loanCost": 1427,
+    "loanCostBuyNow": null
+  },
+  "buyNowAmount": null,
+  "buyNowAvailable": false,
+  "buyNowUntil": null,
+  "eligibleForAdditionalServices": true,
+  "comingSoon": false,
+  "preliminaryPrice": 195000,
+  "maxAllowedBid": 292500,
+  "isReserved": false,
+  "isSoldByBuyNow": false,
+  "favouriteCount": 42,
+  "eurBuyNowAmount": null,
+  "winningBid": {
+    "id": 18976094,
+    "type": "NORMAL",
+    "amount": 167500,
+    "auctionId": 315361,
+    "createdAt": "2026-12-29T17:47:33.910656+00:00",
+    "maxBidId": 11087248,
+    "updatedAt": "2026-12-29T17:47:33.910658+00:00",
+    "bidderAlias": null,
+    "triggeredBy": 11087248,
+    "evaluationType": "AUTOMATIC"
+  },
+  "processObject": {
+    "proactiveBrokering": null,
+    "presentationApproved": false,
+    "testDriveAllowed": true,
+    "certified": false,
+    "properties": {
+      "width": 1850,
+      "remarksLocalized": {
+        "TIRES": null,
+        "BRAKES": "Vibrerar vid inbromsning",
+        "EXTERIOR": null,
+        "INTERIOR": null,
+        "ENGINE_AND_GEARBOX": null,
+        "TECHNOLOGY_AND_EQUIPMENT": "Hjulvibrationer"
+      },
+      "brand": "Volvo",
+      "numberOfSeats": 5,
+      "curbWeight": 1777,
+      "odometerUnit": "km",
+      "formattedEquipment": [
+        {
+          "key": "ADAPTIV_FARTHALLARE",
+          "title": "Adaptiv farthållare",
+          "description": "Farthållare som hjälper till att hålla ett givet avstånd till framförvarande fordon.",
+          "priority": 0
+        },
+        {
+          "key": "ANTISLADDSYSTEM",
+          "title": "Antisladdsystem",
+          "description": "Ett system som känner av om bilen håller på att sladda. Genom att bromsa enskilda hjul stabiliseras bilen och sladden förhindras, även kallat ESP.",
+          "priority": 1
+        },
+        {
+          "key": "ASSISTANSSYSTEM",
+          "title": "Assistanssystem",
+          "description": "Uppkopplad tjänst för att exempelvis kunna kontrollera din bil på distans med hjälp av en mobilapp. Funktioner som bygger på 2G eller 3G-uppkoppling kan sluta fungera i samband med att dessa nätverk stängs ner av operatörerna.",
+          "priority": 2
+        },
+        {
+          "key": "AUTO_HOLD",
+          "title": "Auto hold",
+          "description": "Hindrar bilen tillfälligt från att rulla bakåt när du startar i motlut",
+          "priority": 3
+        },
+        {
+          "key": "ELDRIVEN_BAKLUCKA",
+          "title": "Eldriven baklucka",
+          "description": "Baklucka som öppnas/stängs elektroniskt.",
+          "priority": 4
+        },
+        {
+          "key": "ELHISS_BAK",
+          "title": "Elhiss bak",
+          "description": "Elektroniska fönsterhissar bak",
+          "priority": 5
+        },
+        {
+          "key": "ELHISS_FRAM",
+          "title": "Elhiss fram",
+          "description": "Elektronisk fönsterhiss fram",
+          "priority": 6
+        },
+        {
+          "key": "ELINFALLBARA_SPEGLAR",
+          "title": "Elinfällbara backspeglar",
+          "description": "Speglar som fälls in automatiskt när bilen låses eller manuellt via knapp",
+          "priority": 7
+        },
+        {
+          "key": "FILBYTESVARNARE",
+          "title": "Filbytesvarnare",
+          "description": "Elektroniskt säkerhetssystem som varnar vid oplanerade filbyten",
+          "priority": 8
+        },
+        {
+          "key": "FJARRLAS",
+          "title": "Fjärrlås",
+          "description": "Möjliggör att du på distans kan låsa och låsa upp bilen",
+          "priority": 9
+        },
+        {
+          "key": "GPS",
+          "title": "GPS",
+          "description": "Navigationssystem med vägbeskrivning",
+          "priority": 10
+        },
+        {
+          "key": "INFALLBAR_DRAGKROK",
+          "title": "Infällbar dragkrok",
+          "description": " Anordning för att dra exempelvis personbilssläp, båttrailer mm. Kan fällas in/ut.",
+          "priority": 11
+        },
+        {
+          "key": "ISOFIX_BAK",
+          "title": "Isofix bak",
+          "description": "  Fästsystem för bilbarnstolar enligt internationell standard, även kallat Isofix",
+          "priority": 12
+        },
+        {
+          "key": "KLIMATANLAGGNING",
+          "title": "Klimatanläggning",
+          "description": "Luftkonditionering med möjlighet till automatisk temperaturinställning",
+          "priority": 13
+        },
+        {
+          "key": "NYCKELLOST_STARTSYSTEM",
+          "title": "Nyckellöst startsystem",
+          "description": "Startknapp i bilen utan tändningslås. Även kallat Keyless-go",
+          "priority": 14
+        },
+        {
+          "key": "PARKERINGSSENSORER_BAK",
+          "title": "Parkeringssensorer bak",
+          "description": "Sensorer på stötfångare baktill som varnar för hinder bakom bilen",
+          "priority": 15
+        },
+        {
+          "key": "PARKERINGSSENSORER_FRAM",
+          "title": "Parkeringssensorer fram",
+          "description": "Sensorer på stötfångare som varnar för hinder framför bilen",
+          "priority": 16
+        },
+        {
+          "key": "PARKERINGSVARMARE_MED_TIDUR",
+          "title": "Parkeringsvärmare med tidur",
+          "description": null,
+          "priority": 17
+        },
+        {
+          "key": "RATTVARME",
+          "title": "Rattvärme",
+          "description": "Eluppvärmd ratt",
+          "priority": 18
+        },
+        {
+          "key": "START_STOP_FUNKTION",
+          "title": "Start/Stopp-funktion",
+          "description": "Automatisk på och avstängning av motor vid exempelvis trafikljus",
+          "priority": 19
+        },
+        {
+          "key": "STOLSVARME_FRAM",
+          "title": "Stolsvärme fram",
+          "description": "Olika nivåer av värme i stolarna fram som ställs in via en knapp",
+          "priority": 20
+        },
+        {
+          "key": "SATESVARME_BAK",
+          "title": "Sätesvärme bak",
+          "description": "Elektroniskt uppvärmt baksäte",
+          "priority": 21
+        },
+        {
+          "key": "USB_INGANG",
+          "title": "USB-ingång",
+          "description": "Inkoppling av mobil enhet via USB-kontakt",
+          "priority": 22
+        },
+        {
+          "key": "VOLVO_ON_CALL",
+          "title": "Volvo On Call",
+          "description": "Uppkopplad tjänst för att exempelvis kunna kontrollera din Volvo på distans med hjälp av en mobilapp. Funktioner som bygger på 2G eller 3G-uppkoppling kan sluta fungera i samband med att dessa nätverk stängs ner av operatörerna.",
+          "priority": 23
+        }
+      ],
+      "registrationPlateCountry": "se",
+      "package": "Momentum",
+      "environmentalClassEuro": "6",
+      "body": "Wagon",
+      "modelYear": 2019,
+      "mustExport": false,
+      "finishType": "Metallic",
+      "drivingBan": false,
+      "height": 1421,
+      "grades": {
+        "TECHNOLOGY_AND_EQUIPMENT": {
+          "min": 1,
+          "max": 3,
+          "value": 2
+        },
+        "ENGINE_AND_GEARBOX": {
+          "min": 1,
+          "max": 3,
+          "value": 3
+        },
+        "TOTAL": {
+          "min": 1,
+          "max": 5,
+          "value": 3
+        },
+        "BRAKES": {
+          "min": 1,
+          "max": 3,
+          "value": 2
+        },
+        "EXTERIOR": {
+          "min": 1,
+          "max": 5,
+          "value": 3
+        },
+        "INTERIOR": {
+          "min": 1,
+          "max": 5,
+          "value": 3
+        }
+      },
+      "familyName": "V60",
+      "odometerReading": 167560,
+      "gearbox": "Automatic",
+      "remarks": {
+        "TIRES": [],
+        "TECHNOLOGY_AND_EQUIPMENT": [
+          {
+            "category": "TECHNOLOGY_AND_EQUIPMENT",
+            "id": "0",
+            "key": "Hjulvibrationer"
+          }
+        ],
+        "ENGINE_AND_GEARBOX": [],
+        "BRAKES": [
+          {
+            "category": "BRAKES",
+            "id": "0",
+            "key": "Vibrerar vid inbromsning"
+          }
+        ],
+        "EXTERIOR": [],
+        "INTERIOR": []
+      },
+      "equipment": [
+        "Adaptiv farthållare",
+        "Antisladdsystem",
+        "Assistanssystem",
+        "Auto hold",
+        "Eldriven baklucka",
+        "Elhiss bak",
+        "Elhiss fram",
+        "Elinfällbara speglar",
+        "Filbytesvarnare",
+        "Fjärrlås",
+        "GPS",
+        "Infällbar dragkrok",
+        "Isofix bak",
+        "Klimatanläggning",
+        "Nyckellöst startsystem",
+        "Parkeringssensorer bak",
+        "Parkeringssensorer fram",
+        "Parkeringsvärmare med tidur",
+        "Rattvärme",
+        "Start/Stop-funktion",
+        "Stolsvärme fram",
+        "Sätesvärme bak",
+        "USB-ingång",
+        "Volvo On Call"
+      ],
+      "taxWeight": 1770,
+      "adHeader": "V60 D3 (150hk) Momentum",
+      "chassisNumber": "YV1ZW72VDK2028178",
+      "residualLoanValue": 0,
+      "ecoFriendly": false,
+      "saleLimitedToCorporate": false,
+      "textile": "Textil",
+      "dateOfInspection": "2026-04-24",
+      "registrationPlate": "YWZ045",
+      "isRepairObject": false,
+      "heavyEquipment": false,
+      "exteriorColor": "Grey",
+      "initialTrafficDate": "2018-12-19",
+      "taxFee": 2430,
+      "maxTrailerWeight": 1800,
+      "title": "Volvo V60 D3 (150hk)",
+      "registrationCountry": "se",
+      "manufactureMonth": "201812",
+      "inspectionValidToDate": "2027-06-30",
+      "maxPullWeightB": 1270,
+      "modelName": "V60 D3 (150hk)",
+      "deductibleVat": false,
+      "hasUnpaidLoan": false,
+      "towbar": false,
+      "length": 4761,
+      "maxPayload": 453,
+      "exportable": true,
+      "importedForPersonalUse": false,
+      "totalWeight": 2230,
+      "numberOfKeys": 2,
+      "inspectionPeriod": "2026-04-24 - 2027-06-30",
+      "mediation": true,
+      "numberOfPreviousOwners": 6,
+      "fuels": [
+        {
+          "enginePower": 150,
+          "fuelCode": "Diesel",
+          "co2": 120,
+          "consumption": 4.6
+        }
+      ],
+      "heading1": "Volvo V60",
+      "heading2": "D3",
+      "heading3": "Momentum"
+    },
+    "sellMethod": "BIDDING",
+    "vehicleType": "CAR",
+    "objectType": "CAR",
+    "initialBuyNowAmount": null,
+    "displayCar360Spin": true,
+    "reducedPrice": false,
+    "isFixedPrice": false,
+    "isReleasable": false,
+    "statisticalValuation": {
+      "bpWhite": 199300,
+      "bpGreen": null,
+      "bpOrange": 199300,
+      "marketPrice": 199300
+    },
+    "offsiteSalesContact": null,
+    "id": "7297790",
+    "state": "AUCTION_RESOLUTION",
+    "createdAt": "2026-12-08 14:29:40.997671+00:00",
+    "car360Spin": null,
+    "conditionClassification": "TESTED",
+    "baseObjectId": "533099",
+    "baseObject": {
+      "authorityRegisterInformation": {
+        "generalTechSpecification": {
+          "eeg": "e4*2007/46*1315*03",
+          "fuels": [
+            {
+              "fuelCode": "Diesel",
+              "powerUnit": "EG",
+              "enginePower": 110,
+              "enginePowerHp": 150,
+              "fuelTankVolume": ""
+            }
+          ],
+          "width": 1850,
+          "height": 1421,
+          "length": 4761,
+          "gearbox": "Automatic",
+          "variant": "ZW72",
+          "version": "ZW72VD0?",
+          "taxWeight": 1770,
+          "curbWeight": 1777,
+          "maxPayload": 453,
+          "totalWeight": 2230,
+          "chassisCode1": null,
+          "chassisCode2": null,
+          "cubicCapacity": "1969",
+          "numPassengers": "4",
+          "numberOfSeats": 5,
+          "fourWheelDrive": false,
+          "maxPullWeightB": 1270,
+          "clutchMechanism1": null,
+          "clutchMechanism2": null,
+          "maxTrailerWeight": 1800,
+          "chassisCodeSupplement": null,
+          "maxPullWieghtNoBreaks": null,
+          "maxPullWeightBExtended": null,
+          "maxSingle Axle TrailerWeight": null
+        },
+        "vehicleOrigin": {
+          "originCode": "INFÖRT",
+          "originCodeReason": null,
+          "importerIdentifier": null,
+          "preRegistrationDate": null,
+          "importRegistrationDate": null,
+          "importedForPersonalUse": false,
+          "importedPreviouslyRegistered": false
+        },
+        "vehicleInformation": {
+          "vin": "YV1ZW72VDK2028178",
+          "body": "AC",
+          "type": "CAR",
+          "year": "2018",
+          "model": "V60",
+          "rawType": "PB",
+          "modelYear": null,
+          "categoryEu": "e4*2007/46*1315*03",
+          "groupNumber": "VO 019302",
+          "modelNumber": "VO 000000",
+          "chassisNumber": "YV1ZW72VDK2028178",
+          "exteriorColor": "Grey",
+          "fabricAndMake": "VOLVO",
+          "baseObjectType": "CAR",
+          "manufactureCode": null,
+          "manufactureMonth": "201812",
+          "registrationDate": "2018-12-06",
+          "initialTrafficDate": "2018-12-19",
+          "registrationPlateReused": null
+        },
+        "additionalTechSpecification": {
+          "raceCar": null,
+          "wheelbase1": 2872,
+          "wheelbase2": null,
+          "wheelbase3": null,
+          "wheelbase4": null,
+          "equipment1": null,
+          "equipment2": null,
+          "equipment3": null,
+          "maximumSpeed": 205,
+          "numAxleShafts": "",
+          "passengerAirBag": true,
+          "tyreDimensionRear": "225/50R17 98V",
+          "tyreDimensionFront": "225/50R17 98V",
+          "dualSteeringControl": null
+        },
+        "vehicleInspectionInformation": {
+          "inspections": [
+            {
+              "inspectionType": "5",
+              "odometerReading": 150094,
+              "dateOfInspection": "2026-04-24"
+            },
+            {
+              "inspectionType": "5",
+              "odometerReading": 119596,
+              "dateOfInspection": "2025-02-14"
+            }
+          ],
+          "inspectionGroup": "36/24/14",
+          "odometerReading": 150094,
+          "inspectionPeriod": "2026-04-24 - 2027-06-30",
+          "dateOfInspection": "2026-04-24",
+          "inspectionValidToDate": "2027-06-30",
+          "inspectionExemptionGroup": null
+        },
+        "registrationInformation": {
+          "registrationPlate": "YWZ045",
+          "deregistrationDate": null,
+          "deregistrationText": null,
+          "deregistrationReason": null
+        },
+        "environmentalClassification": {
+          "fuels": [
+            {
+              "co2": 120,
+              "nox": "",
+              "nox4": null,
+              "fuelCode": "Diesel",
+              "hcThcNox": "",
+              "consumption": 4.6,
+              "noiseLevel": 69,
+              "emissionUnit": "g/km",
+              "innovationCo2": null,
+              "particleValue": "",
+              "particleMass4": null,
+              "consumptionUnit": "4,6",
+              "rangeNedcDrive": null,
+              "rangeWltpDrive": null,
+              "consumptionUrban": 5.4,
+              "rangeCityWltpDrive": null,
+              "consumptionExtraUrban": 4.1,
+              "electricEnergyConsumption": null,
+              "energyConsumptionWltpDrive": null
+            }
+          ],
+          "ecoFriendly": false,
+          "emissionClass": "EURO 6",
+          "innovationCode": null,
+          "environmentalClass": null,
+          "environmentalClassEuro": "6"
+        },
+        "vehicleStatus": {
+          "tax": 2430
+        }
+      },
+      "salesFlow": "CONSUMER_CARS",
+      "fabricAndMake": "VOLVO",
+      "earliestAvailableAt": null,
+      "brand": "Volvo",
+      "registrationPlate": "YWZ045",
+      "year": "2019",
+      "familyName": "V60",
+      "odometerReading": 167000,
+      "gearbox": "Automatic",
+      "exteriorColor": "Grey",
+      "id": "533099",
+      "odometerUnit": "km",
+      "state": "IMPORTING_INTO_PROCESS_OBJECT",
+      "modelId": null,
+      "baseObjectType": "CAR",
+      "createdAt": "2026-12-03T14:08:33.004820+00:00",
+      "registrationCountry": "se",
+      "modelName": "V60 D3 (150hk)",
+      "fuels": [
+        {
+          "fuelCode": "Diesel",
+          "powerUnit": "EG",
+          "enginePower": 110,
+          "enginePowerHp": 150,
+          "fuelTankVolume": ""
+        }
+      ],
+      "body": "Wagon",
+      "technicalSpecification": {
+        "modelId": null,
+        "vehicle": {
+          "brand": "Volvo",
+          "body": "Wagon",
+          "modelName": "V60 D3 (150hk)",
+          "familyName": "V60"
+        },
+        "year": "2019"
+      }
+    },
+    "orderableAdditionalServices": {
+      "tradein": false,
+      "transport": true,
+      "insurance": true,
+      "finance": true,
+      "warranty": true,
+      "extraTires": false
+    },
+    "leaseReturnProperties": {},
+    "buyNowAmount": null,
+    "exportable": true,
+    "deductibleVat": false,
+    "collisionWarranty": null,
+    "title": "Volvo V60 D3 (150hk)",
+    "brand": "Volvo",
+    "familyName": "V60",
+    "modelName": "V60 D3 (150hk)",
+    "package": "Momentum",
+    "heading1": "Volvo V60",
+    "heading2": "D3",
+    "heading3": "Momentum",
+    "media": [
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/bd0d5dc4.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/bd0d5dc4.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 1
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/8a57a58f.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/8a57a58f.jpg",
+        "type": "DEVIATION",
+        "contentType": "image",
+        "order": 1
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/58abaf43.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/58abaf43.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 2
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/5cd9035a.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/5cd9035a.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 3
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/63c2cca5.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/63c2cca5.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 4
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/2a619588.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/2a619588.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 5
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/4d0774a3.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/4d0774a3.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 6
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/9460eda9.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/9460eda9.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 7
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/cf64831a.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/cf64831a.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 8
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/dfd3298d.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/dfd3298d.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 9
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/b2e064d9.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/b2e064d9.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 10
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/40abb4f7.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/40abb4f7.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 11
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/36de50c7.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/36de50c7.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 12
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/8a0b4889.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/8a0b4889.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 13
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/14eed0bc.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/14eed0bc.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 14
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/19dc1621.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/19dc1621.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 15
+      },
+      {
+        "processObjectId": "7297790",
+        "uri": "https://kvdbil-images.imgix.net/7297790/50eefc34.jpg",
+        "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/50eefc34.jpg",
+        "type": "PRESENTATION",
+        "contentType": "image",
+        "order": 16
+      }
+    ],
+    "locationInfo": {
+      "id": "562026",
+      "processObjectId": "7297790",
+      "locationType": "FACILITY",
+      "createdAt": "2026-12-15T07:33:46.492120+00:00",
+      "updatedAt": "2026-12-15T07:33:46.492122+00:00",
+      "facilityId": "00000001-0001-0001-0001-000000000001",
+      "parkingZone": "A",
+      "parkingNumber": null,
+      "outgoingTime": null,
+      "leftAt": null,
+      "outgoingType": null,
+      "publicFacilityId": "00000001-0001-0001-0001-000000000001",
+      "facility": {
+        "id": "00000001-0001-0001-0001-000000000001",
+        "name": "Kungälv (Ellesbo)",
+        "operator": "KVD",
+        "legacyIdentifiers": [
+          "GBG, Kungälv",
+          "Kungälv (Ellesbo)"
+        ],
+        "objectTypes": [
+          "CAR",
+          "LIGHT_TRANSPORT",
+          "RECREATIONAL_VEHICLE"
+        ],
+        "createdAt": "2018-03-04T13:18:23.295898+00:00",
+        "calendarOrganisationalUnitId": "3",
+        "parkingAreas": [
+          {
+            "id": 1,
+            "name": "A1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          },
+          {
+            "id": 2,
+            "name": "B1",
+            "createdAt": "2018-03-04T13:18:23.295898+00:00"
+          }
+        ],
+        "active": true,
+        "latitude": 57.8325714,
+        "longitude": 12.0013274,
+        "distance": null,
+        "address": "Ellesbovägen 150",
+        "postCode": "44290",
+        "city": "Kungälv",
+        "facilityType": "MAXI",
+        "facilityMapUrl": "https://www.google.com/maps/dir/57.8325714,12.0013274/@57.8325714,12.0013274,z13",
+        "contactPhone": "+46101673040",
+        "contactEmail": "leverans.kungalv@kvdbil.se",
+        "allowIncomingTransport": true,
+        "allowLeaseReturns": true,
+        "allowUnplannedDropOffFleetManager": true,
+        "parentFacilityId": null,
+        "publicFacilityId": "00000001-0001-0001-0001-000000000001"
+      }
+    },
+    "valuation": {
+      "id": 243002,
+      "processObjectId": "7297790",
+      "valuatorComment": {
+        "da": "Nu er muligheden her for en Volvo V60 med automatgear i flot grå metallic, som gør hver rejse både komfortabel og letkørt. Adaptiv fartpilot, vognbaneskiftadvarsel og forskellige hjælpesystemer hjælper dig med at køre mere sikkert og afslappet i hverdagen. Desuden giver nøglefri startsystem en smidig start og standsning af bilen.",
+        "de": "Jetzt gibt es die Chance auf einen Volvo V60 mit Automatik in schickem Grau Metallic, der jede Fahrt sowohl komfortabel als auch leicht fahrbar macht. Adaptive Geschwindigkeitsregelanlage, Spurwechselwarnung und verschiedene Assistenzsysteme helfen Ihnen, im Alltag sicherer und entspannter zu fahren. Zudem ermöglicht das schlüssellose Startsystem einen reibungslosen Start und Stopp des Fahrzeugs.",
+        "en": "Now there is a chance to get a Volvo V60 with automatic transmission in stylish grey metallic that makes every journey both comfortable and easy to drive. Adaptive cruise control, lane change warning, and various assistance systems help you drive more safely and relaxed in everyday life. Additionally, the keyless start system provides smooth starting and stopping of the car.",
+        "et": "Nüüd on võimalus saada Volvo V60 automaatkäigukastiga stiilses hallis metallikvärvis, mis muudab iga sõidu mugavaks ja võrdlemisi lihtsaks. Adaptatiivne püsikiirusehoidja, sõiduraja vahetuse hoiatus ja erinevad abisüsteemid aitavad sul igapäevaselt ohutumalt ja lõdvestunumalt sõita. Lisaks tagab võtmeta käivitussüsteem mugava auto käivitamise ja peatamise.",
+        "fi": "Nyt on mahdollisuus saada Volvo V60 automaatilla tyylikkäässä harmaassa metallivärissä, joka tekee jokaisesta matkasta sekä mukavan että helposti ajettavan. Mukautuva vakionopeudensäädin, kaistanvaihtoavustin ja erilaiset avustinjärjestelmät auttavat sinua ajamaan turvallisemmin ja rennommin arjessa. Lisäksi avaimeton käynnistysjärjestelmä tarjoaa sujuvan auton käynnistyksen ja pysäytyksen.",
+        "pl": "Teraz jest okazja na Volvo V60 z automatyczną skrzynią biegów w ładnym szarym metalicznym kolorze, który sprawia, że każda podróż jest komfortowa i łatwa w prowadzeniu. Adaptacyjny tempomat, ostrzeganie o zmianie pasa oraz różne systemy wsparcia pomagają jeździć bezpieczniej i bardziej zrelaksowanym na co dzień. Dodatkowo bezkluczykowy system startu zapewnia płynny rozruch i zatrzymanie samochodu.",
+        "sv": "Nu finns chansen på en Volvo V60 med automat i snygg grå metallic som gör varje resa både bekväm och lättkörd. Adaptiv farthållare, filbytesvarnare och olika assistanssystem hjälper dig att köra tryggare och mer avslappnat i vardagen. Dessutom ger nyckellöst startsystem en smidig start och stopp av bilen."
+      },
+      "generatedValuatorComment": {
+        "en": "",
+        "sv": "Nu finns chansen på en Volvo V60 med automat i snygg grå metallic som gör varje resa både bekväm och lättkörd. Adaptiv farthållare, filbytesvarnare och olika assistanssystem hjälper dig att köra tryggare och mer avslappnat i vardagen. Dessutom ger nyckellöst startsystem en smidig start och stopp av bilen."
+      },
+      "carDealerPrice": 195000,
+      "endUserTestProtocol": {
+        "tires": {
+          "extraTires": {
+            "other": {
+              "rimSize": "17",
+              "rimType": "Alu.fälg",
+              "tireType": "Sommardäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "SUMMER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 3,
+              "frontLeft": 2,
+              "rearRight": 3,
+              "frontRight": 2
+            },
+            "treadDepths": {
+              "rearLeft": 5,
+              "frontLeft": 3,
+              "rearRight": 5,
+              "frontRight": 3
+            }
+          },
+          "mountedTires": {
+            "other": {
+              "rimSize": "17",
+              "rimType": "Alu.fälg",
+              "tireType": "Dubbade vinterdäck",
+              "otherInfo": "Behövs ej",
+              "tireTypeKey": "STUDDED_WINTER_TIRES"
+            },
+            "grades": {
+              "rearLeft": 3,
+              "frontLeft": 3,
+              "rearRight": 3,
+              "frontRight": 3
+            },
+            "treadDepths": {
+              "rearLeft": 6,
+              "frontLeft": 6,
+              "rearRight": 6,
+              "frontRight": 6
+            }
+          }
+        },
+        "grades": {
+          "TOTAL": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "BRAKES": {
+            "max": 3,
+            "min": 1,
+            "value": 2
+          },
+          "EXTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "INTERIOR": {
+            "max": 5,
+            "min": 1,
+            "value": 3
+          },
+          "ENGINE_AND_GEARBOX": {
+            "max": 3,
+            "min": 1,
+            "value": 3
+          },
+          "TECHNOLOGY_AND_EQUIPMENT": {
+            "max": 3,
+            "min": 1,
+            "value": 2
+          }
+        },
+        "towbar": false,
+        "remarks": {
+          "BRAKES": [
+            {
+              "id": "72977903",
+              "key": "Vibrerar vid inbromsning.",
+              "other": null,
+              "point": 0,
+              "category": "BRAKES",
+              "text": "Vibrerar vid inbromsning."
+            }
+          ],
+          "EXTERIOR": [],
+          "INTERIOR": [],
+          "ENGINE_AND_GEARBOX": [],
+          "TECHNOLOGY_AND_EQUIPMENT": [
+            {
+              "id": "72977904",
+              "key": "Hjulvibrationer.",
+              "other": null,
+              "point": 0,
+              "category": "TECHNOLOGY_AND_EQUIPMENT",
+              "text": "Hjulvibrationer."
+            }
+          ]
+        },
+        "textile": "Textil",
+        "boatType": null,
+        "equipment": [
+          "GPS",
+          "Adaptiv farthållare",
+          "Assistanssystem",
+          "Infällbar dragkrok",
+          "Nyckellöst startsystem",
+          "Volvo On Call",
+          "Eldriven baklucka",
+          "Filbytesvarnare",
+          "Klimatanläggning",
+          "Rattvärme",
+          "Start/Stop-funktion",
+          "USB-ingång",
+          "Antisladdsystem",
+          "Auto hold",
+          "Elhiss bak",
+          "Elhiss fram",
+          "Elinfällbara speglar",
+          "Fjärrlås",
+          "Isofix bak",
+          "Parkeringssensorer bak",
+          "Parkeringssensorer fram",
+          "Parkeringsvärmare med tidur",
+          "Stolsvärme fram",
+          "Sätesvärme bak"
+        ],
+        "boatWidth": null,
+        "createdAt": "2026-12-16T10:54:06",
+        "boatEngine": null,
+        "boatLength": null,
+        "boatWeight": null,
+        "finishType": "Metallic",
+        "protocolId": "265721",
+        "stoveFlames": null,
+        "heatingSystem": null,
+        "numberOfKeys": 2,
+        "boatCeBranded": false,
+        "boatGearModel": null,
+        "numberOfBunks": null,
+        "numberOfSeats": 5,
+        "boatEngineFuel": null,
+        "boatSepticTank": false,
+        "isRepairObject": false,
+        "boatEnginePower": null,
+        "serviceBookType": "EXISTS",
+        "boatExteriorColor": null,
+        "serviceBookStatus": "Service utförd vid följande mil: 1393, 3030, 5219, 7674, 7857, 9644, 11311, 12430, 14981 mil, senast 2026-04-21",
+        "serviceBookStatusI18N": {
+          "da": "Service udført ved følgende km: 13930, 30300, 52190, 76740, 78570, 96440, 113110, 124300, 149810 km, senest 2026-04-21",
+          "de": "Service durchgeführt bei folgenden km: 13930, 30300, 52190, 76740, 78570, 96440, 113110, 124300, 149810 km, zuletzt 2026-04-21",
+          "en": "Service performed at the following km: 13930, 30300, 52190, 76740, 78570, 96440, 113110, 124300, 149810 km, last on 2026-04-21",
+          "et": "Teenindus tehtud järgmiste km juures: 13930, 30300, 52190, 76740, 78570, 96440, 113110, 124300, 149810 km, viimane 2026-04-21",
+          "fi": "Huolto tehty seuraavilla km: 13930, 30300, 52190, 76740, 78570, 96440, 113110, 124300, 149810 km, viimeksi 2026-04-21",
+          "pl": "Serwis wykonany przy następującym przebiegu km: 13930, 30300, 52190, 76740, 78570, 96440, 113110, 124300, 149810 km, ostatnio 2026-04-21",
+          "sv": "Service utförd vid följande mil: 1393, 3030, 5219, 7674, 7857, 9644, 11311, 12430, 14981 mil, senast 2026-04-21"
+        },
+        "boatEngineSerialNumber": null,
+        "odometerReadingAfterTest": {
+          "unit": "Mil",
+          "value": 16756
+        },
+        "odometerReadingAfterTestInKm": 167560
+      },
+      "auctionPriceValuation": {
+        "currency": "SEK"
+      },
+      "finalised": true,
+      "includedImageIds": null,
+      "createdAt": "2026-12-16T09:56:26.595353+00:00",
+      "updatedAt": "2026-12-19T20:27:52.519633+00:00",
+      "generatingInProgress": false,
+      "valuatorCommentLocalized": "Nu finns chansen på en Volvo V60 med automat i snygg grå metallic som gör varje resa både bekväm och lättkörd. Adaptiv farthållare, filbytesvarnare och olika assistanssystem hjälper dig att köra tryggare och mer avslappnat i vardagen. Dessutom ger nyckellöst startsystem en smidig start och stopp av bilen."
+    },
+    "facts": {
+      "default": [
+        {
+          "key": "NUMBER_OF_PREVIOUS_OWNERS",
+          "text": "Antal tidigare ägare",
+          "value": 6,
+          "type": "string"
+        },
+        {
+          "key": "REGISTRATION_PLATE",
+          "text": "Registreringsnummer",
+          "value": "YWZ045",
+          "type": "string"
+        },
+        {
+          "key": "MODEL_YEAR",
+          "text": "Modellår",
+          "value": 2019,
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURE_MONTH",
+          "text": "Tillverkningsmånad",
+          "value": "201812",
+          "type": "manufacture_month"
+        },
+        {
+          "key": "ODOMETER_READING",
+          "text": "Mätarställning",
+          "value": 167560,
+          "type": "distance"
+        },
+        {
+          "key": "INITIAL_TRAFFIC_DATE",
+          "text": "Första datum i trafik i Sverige",
+          "value": "2018-12-19",
+          "type": "date"
+        },
+        {
+          "key": "SERVICE_BOOK",
+          "text": "Servicehistorik",
+          "value": "Service utförd vid följande mil: 1393, 3030, 5219, 7674, 7857, 9644, 11311, 12430, 14981 mil, senast 2026-04-21",
+          "type": "string"
+        },
+        {
+          "key": "SERVICE_BOOK_TYPE",
+          "text": "Servicebok",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "GEARBOX",
+          "text": "Växellåda",
+          "value": "Automat",
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_SEATS",
+          "text": "Antal säten",
+          "value": 5,
+          "type": "string"
+        },
+        {
+          "key": "NUMBER_OF_KEYS",
+          "text": "Antal nycklar",
+          "value": 2,
+          "type": "string"
+        },
+        {
+          "key": "EXTERIOR_COLOR",
+          "text": "Färg",
+          "value": "Grå",
+          "type": "string"
+        },
+        {
+          "key": "FINISH_TYPE",
+          "text": "Lack",
+          "value": "Metallic",
+          "type": "string"
+        },
+        {
+          "key": "TEXTILE",
+          "text": "Klädsel",
+          "value": "Textil",
+          "type": "string"
+        },
+        {
+          "key": "MANUFACTURER_WARRANTY",
+          "text": "Nybilsgaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "COLLISION_WARRANTY",
+          "text": "Vagnskadegaranti",
+          "value": "Inte undersökt",
+          "type": "string"
+        },
+        {
+          "key": "TAX_FEE",
+          "text": "Skatt årsavgift",
+          "value": "2430 SEK",
+          "type": "string"
+        }
+      ],
+      "additional": [
+        {
+          "key": "CHASSIS_NUMBER",
+          "text": "Chassinummer",
+          "value": "YV1ZW72VDK2028178",
+          "type": "string"
+        },
+        {
+          "key": "ENGINE_EFFECT_DIESEL",
+          "text": "Motoreffekt (diesel)",
+          "value": 150,
+          "type": "engine_power"
+        },
+        {
+          "key": "TOWBAR",
+          "text": "Dragkrok",
+          "value": "Nej",
+          "type": "string"
+        },
+        {
+          "key": "MAX_PAYLOAD",
+          "text": "Maxlastvikt",
+          "value": 453,
+          "type": "weight"
+        },
+        {
+          "key": "CONSUMPTION_DIESEL",
+          "text": "Bränsleförbr. blandad körning (diesel)",
+          "value": 4.6,
+          "type": "consumption"
+        },
+        {
+          "key": "CO2_DIESEL",
+          "text": "CO2-utsläpp (diesel)",
+          "value": 120,
+          "type": "emission"
+        },
+        {
+          "key": "INSPECTION_VALID_TO_DATE",
+          "text": "Nästa besiktning senast",
+          "value": "2027-06-30",
+          "type": "string"
+        },
+        {
+          "key": "CURB_WEIGHT",
+          "text": "Tjänstevikt",
+          "value": 1777,
+          "type": "weight"
+        },
+        {
+          "key": "TAX_WEIGHT",
+          "text": "Skattevikt",
+          "value": 1770,
+          "type": "weight"
+        },
+        {
+          "key": "MAX_TRAILER_WEIGHT",
+          "text": "Maximal släpvagnsvikt",
+          "value": 1800,
+          "type": "weight"
+        },
+        {
+          "key": "TOTAL_WEIGHT",
+          "text": "Fordonets totalvikt",
+          "value": 2230,
+          "type": "weight"
+        },
+        {
+          "key": "LENGTH",
+          "text": "Längd",
+          "value": 4761,
+          "type": "length"
+        },
+        {
+          "key": "WIDTH",
+          "text": "Bredd",
+          "value": 1850,
+          "type": "length"
+        },
+        {
+          "key": "HEIGHT",
+          "text": "Höjd",
+          "value": 1421,
+          "type": "length"
+        }
+      ],
+      "other": [
+        {
+          "key": "SOLD_IN_SWEDEN",
+          "text": "Svensksåld",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "EXPORTABLE",
+          "text": "Kan exporteras",
+          "value": "Ja",
+          "type": "string"
+        },
+        {
+          "key": "DEDUCTIBLE_VAT",
+          "text": "Avlyftbar moms",
+          "value": "Nej",
+          "type": "string"
+        }
+      ]
+    },
+    "majorFeature": [
+      {
+        "key": "INFALLBAR_DRAGKROK",
+        "title": "Infällbar dragkrok",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": " Anordning för att dra exempelvis personbilssläp, båttrailer mm. Kan fällas in/ut."
+      },
+      {
+        "key": "ADAPTIV_FARTHALLARE",
+        "title": "Adaptiv farthållare",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Farthållare som hjälper till att hålla ett givet avstånd till framförvarande fordon."
+      },
+      {
+        "key": "GPS",
+        "title": "GPS",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Navigationssystem med vägbeskrivning"
+      },
+      {
+        "key": "FILBYTESVARNARE",
+        "title": "Filbytesvarnare",
+        "value": null,
+        "equipment": "Utrustning",
+        "description": "Elektroniskt säkerhetssystem som varnar vid oplanerade filbyten"
+      }
+    ],
+    "batteryTestCertificateAvailable": false
+  },
+  "previewImages": [
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/bd0d5dc4.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/bd0d5dc4.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 1
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/8a57a58f.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/8a57a58f.jpg",
+      "type": "DEVIATION",
+      "contentType": "image",
+      "order": 1
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/58abaf43.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/58abaf43.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 2
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/5cd9035a.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/5cd9035a.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 3
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/63c2cca5.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/63c2cca5.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 4
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/2a619588.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/2a619588.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 5
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/4d0774a3.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/4d0774a3.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 6
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/9460eda9.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/9460eda9.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 7
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/cf64831a.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/cf64831a.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 8
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/dfd3298d.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/dfd3298d.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 9
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/b2e064d9.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/b2e064d9.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 10
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/40abb4f7.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/40abb4f7.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 11
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/36de50c7.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/36de50c7.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 12
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/8a0b4889.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/8a0b4889.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 13
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/14eed0bc.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/14eed0bc.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 14
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/19dc1621.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/19dc1621.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 15
+    },
+    {
+      "processObjectId": "7297790",
+      "uri": "https://kvdbil-images.imgix.net/7297790/50eefc34.jpg",
+      "storageUri": "https://storage.googleapis.com/kvdbil-production/production-cropped/7297790/50eefc34.jpg",
+      "type": "PRESENTATION",
+      "contentType": "image",
+      "order": 16
+    }
+  ],
+  "similarAuctions": [],
+  "activeAuction": {
+    "auctionId": "315361",
+    "closed": true,
+    "countdownInProgress": true,
+    "preliminaryCloseAt": "2026-12-29T17:51:03.905967+00:00",
+    "createdAt": "2026-12-21T15:21:16.130628+00:00",
+    "updatedAt": "2026-12-29T17:51:03.914538+00:00",
+    "vatExcludedBiddingAllowed": false,
+    "reservationPriceReached": true,
+    "bids": [
+      {
+        "id": 18976094,
+        "auctionId": 315361,
+        "bidderAlias": "6",
+        "amount": 167500,
+        "type": "NORMAL",
+        "maxBidId": 11087248,
+        "triggeredBy": 11087248,
+        "createdAt": "2026-12-29T17:47:33.910656+00:00",
+        "updatedAt": "2026-12-29T17:47:33.910658+00:00"
+      },
+      {
+        "id": 18976093,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 167000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11087234,
+        "triggeredBy": 11087248,
+        "createdAt": "2026-12-29T17:47:33.910647+00:00",
+        "updatedAt": "2026-12-29T17:47:33.910653+00:00"
+      },
+      {
+        "id": 18976072,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 166500,
+        "type": "NORMAL",
+        "maxBidId": 11087234,
+        "triggeredBy": 11087234,
+        "createdAt": "2026-12-29T17:45:07.670931+00:00",
+        "updatedAt": "2026-12-29T17:45:07.670936+00:00"
+      },
+      {
+        "id": 18976060,
+        "auctionId": 315361,
+        "bidderAlias": "6",
+        "amount": 166000,
+        "type": "NORMAL",
+        "maxBidId": 11087223,
+        "triggeredBy": 11087223,
+        "createdAt": "2026-12-29T17:42:24.124160+00:00",
+        "updatedAt": "2026-12-29T17:42:24.124162+00:00"
+      },
+      {
+        "id": 18976059,
+        "auctionId": 315361,
+        "bidderAlias": "7",
+        "amount": 165500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11087217,
+        "triggeredBy": 11087223,
+        "createdAt": "2026-12-29T17:42:24.124151+00:00",
+        "updatedAt": "2026-12-29T17:42:24.124157+00:00"
+      },
+      {
+        "id": 18976051,
+        "auctionId": 315361,
+        "bidderAlias": "7",
+        "amount": 164500,
+        "type": "AUTO",
+        "maxBidId": 11087217,
+        "triggeredBy": 11087218,
+        "createdAt": "2026-12-29T17:40:51.043841+00:00",
+        "updatedAt": "2026-12-29T17:40:51.043843+00:00"
+      },
+      {
+        "id": 18976050,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 164000,
+        "type": "NORMAL",
+        "maxBidId": 11087218,
+        "triggeredBy": 11087218,
+        "createdAt": "2026-12-29T17:40:51.043830+00:00",
+        "updatedAt": "2026-12-29T17:40:51.043838+00:00"
+      },
+      {
+        "id": 18976049,
+        "auctionId": 315361,
+        "bidderAlias": "7",
+        "amount": 163500,
+        "type": "NORMAL",
+        "maxBidId": 11087217,
+        "triggeredBy": 11087217,
+        "createdAt": "2026-12-29T17:40:44.840492+00:00",
+        "updatedAt": "2026-12-29T17:40:44.840494+00:00"
+      },
+      {
+        "id": 18976048,
+        "auctionId": 315361,
+        "bidderAlias": "6",
+        "amount": 163000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11087211,
+        "triggeredBy": 11087217,
+        "createdAt": "2026-12-29T17:40:44.840483+00:00",
+        "updatedAt": "2026-12-29T17:40:44.840489+00:00"
+      },
+      {
+        "id": 18976041,
+        "auctionId": 315361,
+        "bidderAlias": "6",
+        "amount": 162500,
+        "type": "NORMAL",
+        "maxBidId": 11087211,
+        "triggeredBy": 11087211,
+        "createdAt": "2026-12-29T17:39:16.855376+00:00",
+        "updatedAt": "2026-12-29T17:39:16.855377+00:00"
+      },
+      {
+        "id": 18976040,
+        "auctionId": 315361,
+        "bidderAlias": "7",
+        "amount": 162000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11087202,
+        "triggeredBy": 11087211,
+        "createdAt": "2026-12-29T17:39:16.855368+00:00",
+        "updatedAt": "2026-12-29T17:39:16.855373+00:00"
+      },
+      {
+        "id": 18976028,
+        "auctionId": 315361,
+        "bidderAlias": "7",
+        "amount": 161000,
+        "type": "NORMAL",
+        "maxBidId": 11087202,
+        "triggeredBy": 11087202,
+        "createdAt": "2026-12-29T17:38:15.102806+00:00",
+        "updatedAt": "2026-12-29T17:38:15.102809+00:00"
+      },
+      {
+        "id": 18976027,
+        "auctionId": 315361,
+        "bidderAlias": "6",
+        "amount": 160500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11087201,
+        "triggeredBy": 11087202,
+        "createdAt": "2026-12-29T17:38:15.102794+00:00",
+        "updatedAt": "2026-12-29T17:38:15.102803+00:00"
+      },
+      {
+        "id": 18976026,
+        "auctionId": 315361,
+        "bidderAlias": "6",
+        "amount": 159500,
+        "type": "NORMAL",
+        "maxBidId": 11087201,
+        "triggeredBy": 11087201,
+        "createdAt": "2026-12-29T17:38:02.431387+00:00",
+        "updatedAt": "2026-12-29T17:38:02.431395+00:00"
+      },
+      {
+        "id": 18976025,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 159000,
+        "type": "NORMAL",
+        "maxBidId": 11087200,
+        "triggeredBy": 11087200,
+        "createdAt": "2026-12-29T17:37:48.324547+00:00",
+        "updatedAt": "2026-12-29T17:37:48.324553+00:00"
+      },
+      {
+        "id": 18976013,
+        "auctionId": 315361,
+        "bidderAlias": "6",
+        "amount": 158500,
+        "type": "NORMAL",
+        "maxBidId": 11087192,
+        "triggeredBy": 11087192,
+        "createdAt": "2026-12-29T17:36:11.295462+00:00",
+        "updatedAt": "2026-12-29T17:36:11.295469+00:00"
+      },
+      {
+        "id": 18976004,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 158000,
+        "type": "NORMAL",
+        "maxBidId": 11087186,
+        "triggeredBy": 11087186,
+        "createdAt": "2026-12-29T17:35:14.273505+00:00",
+        "updatedAt": "2026-12-29T17:35:14.273512+00:00"
+      },
+      {
+        "id": 18976003,
+        "auctionId": 315361,
+        "bidderAlias": "6",
+        "amount": 157500,
+        "type": "NORMAL",
+        "maxBidId": 11087185,
+        "triggeredBy": 11087185,
+        "createdAt": "2026-12-29T17:34:53.008671+00:00",
+        "updatedAt": "2026-12-29T17:34:53.008680+00:00"
+      },
+      {
+        "id": 18976001,
+        "auctionId": 315361,
+        "bidderAlias": "8",
+        "amount": 157000,
+        "type": "NORMAL",
+        "maxBidId": 11087183,
+        "triggeredBy": 11087183,
+        "createdAt": "2026-12-29T17:34:24.610238+00:00",
+        "updatedAt": "2026-12-29T17:34:24.610245+00:00"
+      },
+      {
+        "id": 18975999,
+        "auctionId": 315361,
+        "bidderAlias": "6",
+        "amount": 156500,
+        "type": "NORMAL",
+        "maxBidId": 11087181,
+        "triggeredBy": 11087181,
+        "createdAt": "2026-12-29T17:33:57.852333+00:00",
+        "updatedAt": "2026-12-29T17:33:57.852335+00:00"
+      },
+      {
+        "id": 18975998,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 156000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11087175,
+        "triggeredBy": 11087181,
+        "createdAt": "2026-12-29T17:33:57.852324+00:00",
+        "updatedAt": "2026-12-29T17:33:57.852329+00:00"
+      },
+      {
+        "id": 18975989,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 155500,
+        "type": "NORMAL",
+        "maxBidId": 11087175,
+        "triggeredBy": 11087175,
+        "createdAt": "2026-12-29T17:32:14.689362+00:00",
+        "updatedAt": "2026-12-29T17:32:14.689365+00:00"
+      },
+      {
+        "id": 18975988,
+        "auctionId": 315361,
+        "bidderAlias": "7",
+        "amount": 155000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11087166,
+        "triggeredBy": 11087175,
+        "createdAt": "2026-12-29T17:32:14.689351+00:00",
+        "updatedAt": "2026-12-29T17:32:14.689358+00:00"
+      },
+      {
+        "id": 18975986,
+        "auctionId": 315361,
+        "bidderAlias": "7",
+        "amount": 154500,
+        "type": "AUTO",
+        "maxBidId": 11087166,
+        "triggeredBy": 11087173,
+        "createdAt": "2026-12-29T17:31:43.943781+00:00",
+        "updatedAt": "2026-12-29T17:31:43.943783+00:00"
+      },
+      {
+        "id": 18975985,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 154000,
+        "type": "NORMAL",
+        "maxBidId": 11087173,
+        "triggeredBy": 11087173,
+        "createdAt": "2026-12-29T17:31:43.943772+00:00",
+        "updatedAt": "2026-12-29T17:31:43.943778+00:00"
+      },
+      {
+        "id": 18975981,
+        "auctionId": 315361,
+        "bidderAlias": "7",
+        "amount": 153500,
+        "type": "AUTO",
+        "maxBidId": 11087166,
+        "triggeredBy": 11087170,
+        "createdAt": "2026-12-29T17:31:32.042152+00:00",
+        "updatedAt": "2026-12-29T17:31:32.042154+00:00"
+      },
+      {
+        "id": 18975980,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 153000,
+        "type": "NORMAL",
+        "maxBidId": 11087170,
+        "triggeredBy": 11087170,
+        "createdAt": "2026-12-29T17:31:32.042142+00:00",
+        "updatedAt": "2026-12-29T17:31:32.042149+00:00"
+      },
+      {
+        "id": 18975978,
+        "auctionId": 315361,
+        "bidderAlias": "7",
+        "amount": 152000,
+        "type": "AUTO",
+        "maxBidId": 11087166,
+        "triggeredBy": 11087168,
+        "createdAt": "2026-12-29T17:31:09.553636+00:00",
+        "updatedAt": "2026-12-29T17:31:09.553640+00:00"
+      },
+      {
+        "id": 18975977,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 151500,
+        "type": "NORMAL",
+        "maxBidId": 11087168,
+        "triggeredBy": 11087168,
+        "createdAt": "2026-12-29T17:31:09.553621+00:00",
+        "updatedAt": "2026-12-29T17:31:09.553631+00:00"
+      },
+      {
+        "id": 18975975,
+        "auctionId": 315361,
+        "bidderAlias": "7",
+        "amount": 151000,
+        "type": "NORMAL",
+        "maxBidId": 11087166,
+        "triggeredBy": 11087166,
+        "createdAt": "2026-12-29T17:30:52.085563+00:00",
+        "updatedAt": "2026-12-29T17:30:52.085573+00:00"
+      },
+      {
+        "id": 18975974,
+        "auctionId": 315361,
+        "bidderAlias": "6",
+        "amount": 150500,
+        "type": "NORMAL",
+        "maxBidId": 11087165,
+        "triggeredBy": 11087165,
+        "createdAt": "2026-12-29T17:30:42.824393+00:00",
+        "updatedAt": "2026-12-29T17:30:42.824403+00:00"
+      },
+      {
+        "id": 18975972,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 150000,
+        "type": "NORMAL",
+        "maxBidId": 11087163,
+        "triggeredBy": 11087163,
+        "createdAt": "2026-12-29T17:30:12.127449+00:00",
+        "updatedAt": "2026-12-29T17:30:12.127451+00:00"
+      },
+      {
+        "id": 18975971,
+        "auctionId": 315361,
+        "bidderAlias": "6",
+        "amount": 149500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11086981,
+        "triggeredBy": 11087163,
+        "createdAt": "2026-12-29T17:30:12.127441+00:00",
+        "updatedAt": "2026-12-29T17:30:12.127447+00:00"
+      },
+      {
+        "id": 18975968,
+        "auctionId": 315361,
+        "bidderAlias": "6",
+        "amount": 148500,
+        "type": "AUTO",
+        "maxBidId": 11086981,
+        "triggeredBy": 11087161,
+        "createdAt": "2026-12-29T17:30:03.134814+00:00",
+        "updatedAt": "2026-12-29T17:30:03.134816+00:00"
+      },
+      {
+        "id": 18975967,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 148000,
+        "type": "NORMAL",
+        "maxBidId": 11087161,
+        "triggeredBy": 11087161,
+        "createdAt": "2026-12-29T17:30:03.134806+00:00",
+        "updatedAt": "2026-12-29T17:30:03.134812+00:00"
+      },
+      {
+        "id": 18975965,
+        "auctionId": 315361,
+        "bidderAlias": "6",
+        "amount": 147000,
+        "type": "AUTO",
+        "maxBidId": 11086981,
+        "triggeredBy": 11087159,
+        "createdAt": "2026-12-29T17:29:49.792706+00:00",
+        "updatedAt": "2026-12-29T17:29:49.792708+00:00"
+      },
+      {
+        "id": 18975964,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 146500,
+        "type": "NORMAL",
+        "maxBidId": 11087159,
+        "triggeredBy": 11087159,
+        "createdAt": "2026-12-29T17:29:49.792698+00:00",
+        "updatedAt": "2026-12-29T17:29:49.792703+00:00"
+      },
+      {
+        "id": 18975673,
+        "auctionId": 315361,
+        "bidderAlias": "6",
+        "amount": 146000,
+        "type": "NORMAL",
+        "maxBidId": 11086981,
+        "triggeredBy": 11086981,
+        "createdAt": "2026-12-29T15:47:39.837920+00:00",
+        "updatedAt": "2026-12-29T15:47:39.837928+00:00"
+      },
+      {
+        "id": 18975619,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 145500,
+        "type": "NORMAL",
+        "maxBidId": 11086952,
+        "triggeredBy": 11086952,
+        "createdAt": "2026-12-29T15:12:55.680110+00:00",
+        "updatedAt": "2026-12-29T15:12:55.680111+00:00"
+      },
+      {
+        "id": 18975618,
+        "auctionId": 315361,
+        "bidderAlias": "5",
+        "amount": 145000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11083592,
+        "triggeredBy": 11086952,
+        "createdAt": "2026-12-29T15:12:55.680101+00:00",
+        "updatedAt": "2026-12-29T15:12:55.680107+00:00"
+      },
+      {
+        "id": 18975617,
+        "auctionId": 315361,
+        "bidderAlias": "5",
+        "amount": 142500,
+        "type": "AUTO",
+        "maxBidId": 11083592,
+        "triggeredBy": 11086951,
+        "createdAt": "2026-12-29T15:12:36.036815+00:00",
+        "updatedAt": "2026-12-29T15:12:36.036818+00:00"
+      },
+      {
+        "id": 18975616,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 142000,
+        "type": "NORMAL",
+        "maxBidId": 11086951,
+        "triggeredBy": 11086951,
+        "createdAt": "2026-12-29T15:12:36.036801+00:00",
+        "updatedAt": "2026-12-29T15:12:36.036810+00:00"
+      },
+      {
+        "id": 18975615,
+        "auctionId": 315361,
+        "bidderAlias": "5",
+        "amount": 139500,
+        "type": "AUTO",
+        "maxBidId": 11083592,
+        "triggeredBy": 11086950,
+        "createdAt": "2026-12-29T15:12:28.707222+00:00",
+        "updatedAt": "2026-12-29T15:12:28.707225+00:00"
+      },
+      {
+        "id": 18975614,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 139000,
+        "type": "NORMAL",
+        "maxBidId": 11086950,
+        "triggeredBy": 11086950,
+        "createdAt": "2026-12-29T15:12:28.707194+00:00",
+        "updatedAt": "2026-12-29T15:12:28.707200+00:00"
+      },
+      {
+        "id": 18975613,
+        "auctionId": 315361,
+        "bidderAlias": "5",
+        "amount": 138500,
+        "type": "AUTO",
+        "maxBidId": 11083592,
+        "triggeredBy": 11086949,
+        "createdAt": "2026-12-29T15:12:19.451312+00:00",
+        "updatedAt": "2026-12-29T15:12:19.451315+00:00"
+      },
+      {
+        "id": 18975612,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 138000,
+        "type": "NORMAL",
+        "maxBidId": 11086949,
+        "triggeredBy": 11086949,
+        "createdAt": "2026-12-29T15:12:19.451299+00:00",
+        "updatedAt": "2026-12-29T15:12:19.451307+00:00"
+      },
+      {
+        "id": 18975481,
+        "auctionId": 315361,
+        "bidderAlias": "5",
+        "amount": 137500,
+        "type": "AUTO",
+        "maxBidId": 11083592,
+        "triggeredBy": 11086871,
+        "createdAt": "2026-12-29T12:32:02.251792+00:00",
+        "updatedAt": "2026-12-29T12:32:02.251795+00:00"
+      },
+      {
+        "id": 18975480,
+        "auctionId": 315361,
+        "bidderAlias": "1",
+        "amount": 137000,
+        "type": "NORMAL",
+        "maxBidId": 11086871,
+        "triggeredBy": 11086871,
+        "createdAt": "2026-12-29T12:32:02.251779+00:00",
+        "updatedAt": "2026-12-29T12:32:02.251788+00:00"
+      },
+      {
+        "id": 18969823,
+        "auctionId": 315361,
+        "bidderAlias": "5",
+        "amount": 136500,
+        "type": "NORMAL",
+        "maxBidId": 11083592,
+        "triggeredBy": 11083592,
+        "createdAt": "2026-12-28T23:56:16.174998+00:00",
+        "updatedAt": "2026-12-28T23:56:16.175003+00:00"
+      },
+      {
+        "id": 18969822,
+        "auctionId": 315361,
+        "bidderAlias": "4",
+        "amount": 136000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11082786,
+        "triggeredBy": 11083592,
+        "createdAt": "2026-12-28T23:56:16.174983+00:00",
+        "updatedAt": "2026-12-28T23:56:16.174994+00:00"
+      },
+      {
+        "id": 18969821,
+        "auctionId": 315361,
+        "bidderAlias": "4",
+        "amount": 130500,
+        "type": "AUTO",
+        "maxBidId": 11082786,
+        "triggeredBy": 11083591,
+        "createdAt": "2026-12-28T23:56:07.646769+00:00",
+        "updatedAt": "2026-12-28T23:56:07.646771+00:00"
+      },
+      {
+        "id": 18969820,
+        "auctionId": 315361,
+        "bidderAlias": "5",
+        "amount": 130000,
+        "type": "NORMAL",
+        "maxBidId": 11083591,
+        "triggeredBy": 11083591,
+        "createdAt": "2026-12-28T23:56:07.646760+00:00",
+        "updatedAt": "2026-12-28T23:56:07.646766+00:00"
+      },
+      {
+        "id": 18969819,
+        "auctionId": 315361,
+        "bidderAlias": "4",
+        "amount": 128500,
+        "type": "AUTO",
+        "maxBidId": 11082786,
+        "triggeredBy": 11083590,
+        "createdAt": "2026-12-28T23:56:01.658154+00:00",
+        "updatedAt": "2026-12-28T23:56:01.658158+00:00"
+      },
+      {
+        "id": 18969818,
+        "auctionId": 315361,
+        "bidderAlias": "5",
+        "amount": 128000,
+        "type": "NORMAL",
+        "maxBidId": 11083590,
+        "triggeredBy": 11083590,
+        "createdAt": "2026-12-28T23:56:01.658142+00:00",
+        "updatedAt": "2026-12-28T23:56:01.658151+00:00"
+      },
+      {
+        "id": 18968435,
+        "auctionId": 315361,
+        "bidderAlias": "4",
+        "amount": 127500,
+        "type": "NORMAL",
+        "maxBidId": 11082786,
+        "triggeredBy": 11082786,
+        "createdAt": "2026-12-28T15:02:31.733504+00:00",
+        "updatedAt": "2026-12-28T15:02:31.733511+00:00"
+      },
+      {
+        "id": 18965762,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 127000,
+        "type": "NORMAL",
+        "maxBidId": 11081287,
+        "triggeredBy": 11081287,
+        "createdAt": "2026-12-28T08:19:30.141273+00:00",
+        "updatedAt": "2026-12-28T08:19:30.141286+00:00"
+      },
+      {
+        "id": 18965243,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 126500,
+        "type": "NORMAL",
+        "maxBidId": 11081006,
+        "triggeredBy": 11081006,
+        "createdAt": "2026-12-28T00:14:40.491414+00:00",
+        "updatedAt": "2026-12-28T00:14:40.491424+00:00"
+      },
+      {
+        "id": 18963709,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 126000,
+        "type": "NORMAL",
+        "maxBidId": 11080088,
+        "triggeredBy": 11080088,
+        "createdAt": "2026-12-27T16:19:12.909616+00:00",
+        "updatedAt": "2026-12-27T16:19:12.909623+00:00"
+      },
+      {
+        "id": 18963708,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 125500,
+        "type": "AUTO",
+        "maxBidId": 11079585,
+        "triggeredBy": 11080087,
+        "createdAt": "2026-12-27T16:18:57.718019+00:00",
+        "updatedAt": "2026-12-27T16:18:57.718021+00:00"
+      },
+      {
+        "id": 18963707,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 125000,
+        "type": "NORMAL",
+        "maxBidId": 11080087,
+        "triggeredBy": 11080087,
+        "createdAt": "2026-12-27T16:18:57.718010+00:00",
+        "updatedAt": "2026-12-27T16:18:57.718016+00:00"
+      },
+      {
+        "id": 18963157,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 120500,
+        "type": "AUTO",
+        "maxBidId": 11079585,
+        "triggeredBy": 11079774,
+        "createdAt": "2026-12-27T08:52:41.016297+00:00",
+        "updatedAt": "2026-12-27T08:52:41.016301+00:00"
+      },
+      {
+        "id": 18963156,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 120000,
+        "type": "NORMAL",
+        "maxBidId": 11079774,
+        "triggeredBy": 11079774,
+        "createdAt": "2026-12-27T08:52:41.016276+00:00",
+        "updatedAt": "2026-12-27T08:52:41.016285+00:00"
+      },
+      {
+        "id": 18963136,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 115500,
+        "type": "AUTO",
+        "maxBidId": 11079585,
+        "triggeredBy": 11079762,
+        "createdAt": "2026-12-27T07:46:06.835525+00:00",
+        "updatedAt": "2026-12-27T07:46:06.835528+00:00"
+      },
+      {
+        "id": 18963135,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 115000,
+        "type": "NORMAL",
+        "maxBidId": 11079762,
+        "triggeredBy": 11079762,
+        "createdAt": "2026-12-27T07:46:06.835515+00:00",
+        "updatedAt": "2026-12-27T07:46:06.835522+00:00"
+      },
+      {
+        "id": 18963117,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 110500,
+        "type": "AUTO",
+        "maxBidId": 11079585,
+        "triggeredBy": 11079751,
+        "createdAt": "2026-12-27T07:05:01.615292+00:00",
+        "updatedAt": "2026-12-27T07:05:01.615294+00:00"
+      },
+      {
+        "id": 18963116,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 110000,
+        "type": "NORMAL",
+        "maxBidId": 11079751,
+        "triggeredBy": 11079751,
+        "createdAt": "2026-12-27T07:05:01.615281+00:00",
+        "updatedAt": "2026-12-27T07:05:01.615288+00:00"
+      },
+      {
+        "id": 18963115,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 105500,
+        "type": "AUTO",
+        "maxBidId": 11079585,
+        "triggeredBy": 11079750,
+        "createdAt": "2026-12-27T07:04:51.617897+00:00",
+        "updatedAt": "2026-12-27T07:04:51.617899+00:00"
+      },
+      {
+        "id": 18963114,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 105000,
+        "type": "NORMAL",
+        "maxBidId": 11079750,
+        "triggeredBy": 11079750,
+        "createdAt": "2026-12-27T07:04:51.617888+00:00",
+        "updatedAt": "2026-12-27T07:04:51.617894+00:00"
+      },
+      {
+        "id": 18962920,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 100500,
+        "type": "AUTO",
+        "maxBidId": 11079585,
+        "triggeredBy": 11079644,
+        "createdAt": "2026-12-26T23:03:03.989771+00:00",
+        "updatedAt": "2026-12-26T23:03:03.989773+00:00"
+      },
+      {
+        "id": 18962919,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 100000,
+        "type": "NORMAL",
+        "maxBidId": 11079644,
+        "triggeredBy": 11079644,
+        "createdAt": "2026-12-26T23:03:03.989758+00:00",
+        "updatedAt": "2026-12-26T23:03:03.989766+00:00"
+      },
+      {
+        "id": 18962918,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 90500,
+        "type": "AUTO",
+        "maxBidId": 11079585,
+        "triggeredBy": 11079643,
+        "createdAt": "2026-12-26T23:02:50.459087+00:00",
+        "updatedAt": "2026-12-26T23:02:50.459089+00:00"
+      },
+      {
+        "id": 18962917,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 90000,
+        "type": "NORMAL",
+        "maxBidId": 11079643,
+        "triggeredBy": 11079643,
+        "createdAt": "2026-12-26T23:02:50.459064+00:00",
+        "updatedAt": "2026-12-26T23:02:50.459084+00:00"
+      },
+      {
+        "id": 18962916,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 85500,
+        "type": "AUTO",
+        "maxBidId": 11079585,
+        "triggeredBy": 11079642,
+        "createdAt": "2026-12-26T23:02:40.229644+00:00",
+        "updatedAt": "2026-12-26T23:02:40.229647+00:00"
+      },
+      {
+        "id": 18962915,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 85000,
+        "type": "NORMAL",
+        "maxBidId": 11079642,
+        "triggeredBy": 11079642,
+        "createdAt": "2026-12-26T23:02:40.229631+00:00",
+        "updatedAt": "2026-12-26T23:02:40.229640+00:00"
+      },
+      {
+        "id": 18962820,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 80500,
+        "type": "AUTO",
+        "maxBidId": 11079585,
+        "triggeredBy": 11079587,
+        "createdAt": "2026-12-26T21:30:50.284803+00:00",
+        "updatedAt": "2026-12-26T21:30:50.284807+00:00"
+      },
+      {
+        "id": 18962819,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 80000,
+        "type": "NORMAL",
+        "maxBidId": 11079587,
+        "triggeredBy": 11079587,
+        "createdAt": "2026-12-26T21:30:50.284789+00:00",
+        "updatedAt": "2026-12-26T21:30:50.284798+00:00"
+      },
+      {
+        "id": 18962818,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 78500,
+        "type": "AUTO",
+        "maxBidId": 11079585,
+        "triggeredBy": 11079586,
+        "createdAt": "2026-12-26T21:30:08.485997+00:00",
+        "updatedAt": "2026-12-26T21:30:08.486000+00:00"
+      },
+      {
+        "id": 18962817,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 78000,
+        "type": "NORMAL",
+        "maxBidId": 11079586,
+        "triggeredBy": 11079586,
+        "createdAt": "2026-12-26T21:30:08.485984+00:00",
+        "updatedAt": "2026-12-26T21:30:08.485992+00:00"
+      },
+      {
+        "id": 18962816,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 76500,
+        "type": "NORMAL",
+        "maxBidId": 11079585,
+        "triggeredBy": 11079585,
+        "createdAt": "2026-12-26T21:29:26.226576+00:00",
+        "updatedAt": "2026-12-26T21:29:26.226638+00:00"
+      },
+      {
+        "id": 18962815,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 76000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11079583,
+        "triggeredBy": 11079585,
+        "createdAt": "2026-12-26T21:29:26.226566+00:00",
+        "updatedAt": "2026-12-26T21:29:26.226573+00:00"
+      },
+      {
+        "id": 18962812,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 75500,
+        "type": "NORMAL",
+        "maxBidId": 11079583,
+        "triggeredBy": 11079583,
+        "createdAt": "2026-12-26T21:28:56.148908+00:00",
+        "updatedAt": "2026-12-26T21:28:56.148912+00:00"
+      },
+      {
+        "id": 18962811,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 75000,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11079578,
+        "triggeredBy": 11079583,
+        "createdAt": "2026-12-26T21:28:56.148894+00:00",
+        "updatedAt": "2026-12-26T21:28:56.148904+00:00"
+      },
+      {
+        "id": 18962810,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 73500,
+        "type": "AUTO",
+        "maxBidId": 11079578,
+        "triggeredBy": 11079582,
+        "createdAt": "2026-12-26T21:28:40.971081+00:00",
+        "updatedAt": "2026-12-26T21:28:40.971084+00:00"
+      },
+      {
+        "id": 18962809,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 73000,
+        "type": "NORMAL",
+        "maxBidId": 11079582,
+        "triggeredBy": 11079582,
+        "createdAt": "2026-12-26T21:28:40.971063+00:00",
+        "updatedAt": "2026-12-26T21:28:40.971076+00:00"
+      },
+      {
+        "id": 18962804,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 72500,
+        "type": "AUTO",
+        "maxBidId": 11079578,
+        "triggeredBy": 11079579,
+        "createdAt": "2026-12-26T21:28:23.172052+00:00",
+        "updatedAt": "2026-12-26T21:28:23.172057+00:00"
+      },
+      {
+        "id": 18962803,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 72000,
+        "type": "NORMAL",
+        "maxBidId": 11079579,
+        "triggeredBy": 11079579,
+        "createdAt": "2026-12-26T21:28:23.172027+00:00",
+        "updatedAt": "2026-12-26T21:28:23.172036+00:00"
+      },
+      {
+        "id": 18962802,
+        "auctionId": 315361,
+        "bidderAlias": "3",
+        "amount": 71500,
+        "type": "NORMAL",
+        "maxBidId": 11079578,
+        "triggeredBy": 11079578,
+        "createdAt": "2026-12-26T21:27:33.621069+00:00",
+        "updatedAt": "2026-12-26T21:27:33.621074+00:00"
+      },
+      {
+        "id": 18960943,
+        "auctionId": 315361,
+        "bidderAlias": "2",
+        "amount": 71000,
+        "type": "NORMAL",
+        "maxBidId": 11078536,
+        "triggeredBy": 11078536,
+        "createdAt": "2026-12-24T23:47:26.236257+00:00",
+        "updatedAt": "2026-12-24T23:47:26.236260+00:00"
+      },
+      {
+        "id": 18960942,
+        "auctionId": 315361,
+        "bidderAlias": "1",
+        "amount": 70500,
+        "type": "LIMIT_REACHED",
+        "maxBidId": 11077806,
+        "triggeredBy": 11078536,
+        "createdAt": "2026-12-24T23:47:26.236247+00:00",
+        "updatedAt": "2026-12-24T23:47:26.236255+00:00"
+      },
+      {
+        "id": 18959683,
+        "auctionId": 315361,
+        "bidderAlias": "1",
+        "amount": 70000,
+        "type": "NORMAL",
+        "maxBidId": 11077806,
+        "triggeredBy": 11077806,
+        "createdAt": "2026-12-23T16:34:36.426763+00:00",
+        "updatedAt": "2026-12-23T16:34:36.426770+00:00"
+      }
+    ],
+    "myBidderAlias": null,
+    "myMaxBid": null,
+    "highestBid": {
+      "id": 18976094,
+      "auctionId": 315361,
+      "bidderAlias": null,
+      "amount": 167500,
+      "type": "NORMAL",
+      "maxBidId": 11087248,
+      "triggeredBy": 11087248,
+      "createdAt": "2026-12-29T17:47:33.910656+00:00",
+      "updatedAt": "2026-12-29T17:47:33.910658+00:00",
+      "eurAmount": 14920
+    },
+    "buyNowAvailable": false,
+    "releasing": null,
+    "isHighestBidLowerThanResidualLoanValue": false
+  },
+  "checkoutOrder": null,
+  "previewImage": "https://kvdbil-images.imgix.net/7297790/bd0d5dc4.jpg",
+  "_list_meta": {
+    "id": "315361",
+    "slug": "volvo-v60-d3-150hk",
+    "auctionType": "BIDDING",
+    "closedAt": "2026-12-29T17:51:03.912315+00:00",
+    "updatedAt": "2026-12-29T17:51:03.977401+00:00"
+  },
+  "_scraped_at": "2026-12-29T18:07:41.915261+00:00",
+  "_url": "https://www.kvd.se/auktioner/volvo-v60-d3-150hk-315361"
+}
